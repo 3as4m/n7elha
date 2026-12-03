@@ -3,7 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/lib/auth";
-import { Copy, Play, Users, Zap, Heart, Skull, Timer, Trophy, Flame, ChevronLeft, Check, Minus, Plus, ListChecks, Biohazard, ChevronUp, QrCode, BookOpen, Link2 } from "lucide-react";
+import { Copy, Play, Users, Zap, Heart, Skull, Timer, Trophy, Flame, ChevronLeft, Check, Minus, Plus, ListChecks, Biohazard, ChevronUp, QrCode, Link2, Presentation, House } from "lucide-react";
 import { BitcoinIcon, LavaBucketIcon, DynamiteIcon, PaintRollerIcon } from "@/components/game/icons";
 import { computeArenaSize } from "@/lib/paintFight";
 import { roomsFor, zeroCount } from "@/lib/humansVsZombies";
@@ -11,13 +11,14 @@ import { LF_MODES, LAVA_START, MIN_RATE, type LfMode } from "@/lib/lavaFloor";
 import { toast } from "@/components/ui/sonner";
 import { readSettings } from "@/lib/sessionSettings";
 import { PlayerRow } from "@/components/teacher/PlayerManager";
+import { isAssignable } from "@/lib/assign";
 
 const genCode = () => {
   const c = "0123456789";
   return Array.from({ length: 4 }, () => c[Math.floor(Math.random() * c.length)]).join("");
 };
 
-type GameMode = "crypto_rush" | "hotpotato" | "lavafloor" | "classic" | "humansvszombies" | "dontlookdown" | "paintfight" | "physical" | "homework";
+type GameMode = "crypto_rush" | "hotpotato" | "lavafloor" | "classic" | "humansvszombies" | "dontlookdown" | "paintfight" | "physical";
 
 const MODES: { id: GameMode; icon: React.ReactNode; label: string; labelAr: string; desc: string; descAr: string; accent: string; num: string }[] = [
   {
@@ -99,16 +100,6 @@ const MODES: { id: GameMode; icon: React.ReactNode; label: string; labelAr: stri
     descAr: "العب على لوحة مطبوعة — امسح المربعات للحصول على أسئلة، بدون أجهزة للطلاب",
     accent: "#5b4636",
     num: "07",
-  },
-  {
-    id: "homework",
-    icon: <BookOpen className="h-6 w-6" strokeWidth={2} />,
-    label: "Homework",
-    labelAr: "واجب منزلي",
-    desc: "Share a link instead of a code — students answer on their own time",
-    descAr: "شارك رابطاً بدل الرمز — يحلّه الطلاب في وقتهم الخاص",
-    accent: "#6b5bb5",
-    num: "08",
   },
 ];
 
@@ -259,6 +250,9 @@ const HostGame = () => {
   const { user } = useAuth();
 
   const [quiz, setQuiz] = useState<any>(null);
+  // Host (live in class) or Assign (a link, played at home) comes before the
+  // game: it decides which games are on offer. See src/lib/assign.ts.
+  const [delivery, setDelivery] = useState<"host" | "assign" | null>(null);
   const [mode, setMode] = useState<GameMode | null>(null);
   const [code, setCode] = useState(genCode());
   const [sessionId, setSessionId] = useState<string | null>(null);
@@ -269,7 +263,7 @@ const HostGame = () => {
   // teacher explicitly opted in to that many seconds per question. Every mode
   // reads settings.timePerQ with this same contract: absent/null => no timer.
   const [secsPerQ, setSecsPerQ] = useState<number | null>(null);
-  // Homework only. Empty means no deadline — the link stays open until closed.
+  // Assign only. Empty means no deadline — the link stays open until closed.
   const [dueDate, setDueDate] = useState("");
   // Lava Floor only: who shares a tower, and how many teams.
   const [lfMode, setLfMode] = useState<LfMode>("class");
@@ -286,14 +280,16 @@ const HostGame = () => {
   useEffect(() => {
     if (!user || !quizId) return;
     (async () => {
-      const { data } = await supabase.from("game_sessions")
+      const { data: rows } = await supabase.from("game_sessions")
         .select("*")
         .eq("teacher_id", user.id)
         .eq("quiz_id", quizId)
         .in("status", ["lobby", "running"])
         .order("created_at", { ascending: false })
-        .limit(1)
-        .maybeSingle();
+        .limit(10);
+      // Assignments (and old homework) stay running for days; they are not a
+      // live game to bring the teacher back to.
+      const data = (rows ?? []).find((r: any) => !r.settings?.assign && r.settings?.mode !== "homework");
       if (!data) return;
       if (data.status === "running") {
         navigate(`/app/games/${data.id}/monitor`);
@@ -301,6 +297,7 @@ const HostGame = () => {
       }
       const cfg = readSettings(data.settings);
       setMode((cfg.mode as GameMode) ?? null);
+      setDelivery("host");
       setCode(data.code);
       setSessionId(data.id);
       if (cfg.minutes) setMinutes(cfg.minutes);
@@ -410,13 +407,13 @@ const HostGame = () => {
     } catch (e: any) { toast.error(e.message); }
   };
 
-  // Homework skips the lobby entirely, like Physical Games: there is nobody to
-  // wait for. The session is created already `running` so the link works the
-  // instant it is shared, and the teacher lands on the roster/share screen.
-  const startHomework = async () => {
-    if (!user || !quizId) return;
+  // An assignment skips the lobby: nobody plays at the same time. The session
+  // is created already `running` so the link works the instant it is shared,
+  // and each student's clock starts when they join (src/lib/assign.ts).
+  const startAssign = async () => {
+    if (!user || !quizId || !mode) return;
     try {
-      const settings: any = { mode: "homework", lang: i18n.language };
+      const settings: any = { mode, assign: true, minutes, timePerQ: secsPerQ, lang: i18n.language, maxStudents: 200 };
       // Stored as an ISO instant so every client compares against the same
       // moment regardless of the device's timezone.
       if (dueDate) settings.dueAt = new Date(`${dueDate}T23:59:59`).toISOString();
@@ -430,7 +427,7 @@ const HostGame = () => {
         tryCode = genCode();
       }
       if (error) throw error;
-      navigate(`/app/games/${data.id}/homework`);
+      navigate(`/app/games/${data.id}/assignment`);
     } catch (e: any) { toast.error(e.message); }
   };
 
@@ -445,11 +442,64 @@ const HostGame = () => {
 
   const selectedMode = mode ? MODES.find(m => m.id === mode)! : null;
 
-  // ── Mode picker ───────────────────────────────────────────────────────────
-  if (!mode) {
+  // ── Host or Assign ────────────────────────────────────────────────────────
+  if (!mode && !delivery) {
+    const choices = [
+      {
+        id: "host" as const, icon: <Presentation className="h-6 w-6" strokeWidth={2} />, accent: "#3F5A63",
+        label: ar ? "العب في الفصل" : "Host in class",
+        desc: ar ? "لعبة مباشرة على شاشة العرض، والطلاب يدخلون برمز من جوالاتهم." : "A live game on the projector. Students join with a code on their phones.",
+      },
+      {
+        id: "assign" as const, icon: <House className="h-6 w-6" strokeWidth={2} />, accent: "#8FC44A",
+        label: ar ? "واجب في البيت" : "Assign for home",
+        desc: ar ? "أرسل رابط لعبة يلعبها كل طالب في وقته قبل موعد التسليم، ولوحة الصدارة تكبر مع الأيام." : "Send a link to a game each student plays in their own time before the due date. The class board fills up over the week.",
+      },
+    ];
     return (
       <div className="min-h-full p-6 md:p-10" style={{ background: "hsl(var(--background))" }}>
         <div className="max-w-2xl mx-auto space-y-8">
+          <div>
+            {quiz && <p className="text-[12px] font-semibold text-[#8FC44A] mb-3">{quiz.title}</p>}
+            <h1 className="text-[28px] sm:text-[36px] font-bold leading-tight text-[#3F5A63]"
+              style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>
+              {ar ? "وين بيلعبون؟" : "Where will they play?"}
+            </h1>
+          </div>
+          <div className="grid sm:grid-cols-2 gap-4">
+            {choices.map(c => (
+              <button
+                key={c.id}
+                onClick={() => setDelivery(c.id)}
+                className="text-start rounded-2xl p-6 bg-white border-2 border-[hsl(var(--nb-border))] shadow-[4px_4px_0_0_hsl(var(--nb-border))] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_0_hsl(var(--nb-border))] transition-all duration-150"
+              >
+                <div className="h-12 w-12 rounded-xl flex items-center justify-center border-2 border-[hsl(var(--nb-border))] mb-6"
+                  style={{ background: c.accent, color: "white" }}>
+                  {c.icon}
+                </div>
+                <div className="text-[22px] font-bold text-[#3F5A63] leading-tight mb-2">{c.label}</div>
+                <div className="text-[13px] leading-relaxed text-black/55">{c.desc}</div>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // ── Mode picker ───────────────────────────────────────────────────────────
+  if (!mode) {
+    const offered = delivery === "assign" ? MODES.filter(m => isAssignable(m.id)) : MODES;
+    return (
+      <div className="min-h-full p-6 md:p-10" style={{ background: "hsl(var(--background))" }}>
+        <div className="max-w-2xl mx-auto space-y-8">
+          <button
+            onClick={() => setDelivery(null)}
+            className="flex items-center gap-1.5 text-sm font-medium text-black/50 hover:text-[#3F5A63] transition-colors"
+          >
+            <ChevronLeft className="h-4 w-4" />
+            {delivery === "assign" ? (ar ? "واجب في البيت" : "Assign for home") : (ar ? "العب في الفصل" : "Host in class")}
+          </button>
           <div>
             {quiz && (
               <p className="text-[12px] font-semibold text-[#8FC44A] mb-3">
@@ -460,10 +510,15 @@ const HostGame = () => {
               style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>
               {ar ? "اختر وضع اللعبة" : "Choose Game Mode"}
             </h1>
+            {delivery === "assign" && (
+              <p className="mt-2 text-sm text-black/50">
+                {ar ? "هذي الألعاب يقدر الطالب يلعبها لحاله في البيت." : "These are the games a student can play alone at home."}
+              </p>
+            )}
           </div>
 
           <div className="grid sm:grid-cols-2 gap-4">
-            {MODES.map(m => {
+            {offered.map(m => {
               const isCrypto = m.id === "crypto_rush";
               const GREEN = "hsl(120 100% 55%)";
               return (
@@ -511,9 +566,8 @@ const HostGame = () => {
 
   // ── Settings + lobby ──────────────────────────────────────────────────────
   const selectedAccent = selectedMode!.accent;
-  // Homework has no session clock (students answer over days) and no per-question
-  // countdown — the whole point is that nobody is being rushed.
-  const needsTimer = mode !== "physical" && mode !== "homework";
+  const assigning = delivery === "assign";
+  const needsTimer = mode !== "physical";
 
   return (
     <div className="min-h-full p-6 md:p-10" style={{ background: "hsl(var(--background))" }}>
@@ -541,7 +595,7 @@ const HostGame = () => {
         <div>
           <h1 className="text-[26px] sm:text-[32px] font-bold text-[#3F5A63] leading-tight"
             style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>
-            {t("host_game")}
+            {assigning ? (ar ? "واجب في البيت" : "Assign for home") : t("host_game")}
           </h1>
           {quiz && <p className="mt-1 text-sm text-black/45">{quiz.title}</p>}
         </div>
@@ -645,19 +699,6 @@ const HostGame = () => {
                   </div>
                 </>
               )}
-              {mode === "homework" && (
-                <>
-                  <p className="text-black/65 leading-relaxed">
-                    {ar
-                      ? "بدل رمز الغرفة، تحصل على رابط ترسله لطلابك. كل طالب يفتحه في وقته، يكتب اسمه، ويجاوب على الأسئلة بالترتيب مرة واحدة — ويشوف الإجابة الصحيحة بعد كل سؤال. تشوف أنت النتائج هنا أول بأول."
-                      : "Instead of a room code you get a link to send your students. Each one opens it in their own time, enters their name, and answers the questions once in order — seeing the right answer after each. Results land here as they come in."}
-                  </p>
-                  <div className="flex items-center gap-2 text-black/45">
-                    <Link2 className="h-4 w-4 shrink-0" style={{ color: selectedAccent }} />
-                    <span>{ar ? "بدون رمز، بدون ردهة، بدون منافسة" : "No code, no lobby, no race"}</span>
-                  </div>
-                </>
-              )}
               {mode === "physical" && (
                 <>
                   <p className="text-black/65 leading-relaxed">
@@ -680,17 +721,22 @@ const HostGame = () => {
             {needsTimer && (
               <div>
                 <p className="text-xs font-semibold tracking-widest uppercase text-black/40 mb-3">
-                  {ar ? "مدة اللعبة" : "Game Duration"}
+                  {assigning ? (ar ? "وقت اللعب لكل طالب" : "Play time per student") : (ar ? "مدة اللعبة" : "Game Duration")}
                 </p>
+                {assigning && (
+                  <p className="text-[12px] text-black/45 -mt-2 mb-3">
+                    {ar ? "يبدأ وقت كل طالب لما يدخل، وله محاولة وحدة." : "Each student's clock starts when they join. One go each."}
+                  </p>
+                )}
                 <MinuteStepper value={minutes} onChange={setMinutes} />
               </div>
             )}
 
-            {mode !== "physical" && mode !== "homework" && (
+            {mode !== "physical" && (
               <QuestionTimerControl ar={ar} value={secsPerQ} onChange={setSecsPerQ} />
             )}
 
-            {mode === "homework" && (
+            {assigning && (
               <div>
                 <p className="text-xs font-semibold tracking-widest uppercase text-black/40 mb-1">
                   {ar ? "موعد التسليم (اختياري)" : "Due date (optional)"}
@@ -711,20 +757,20 @@ const HostGame = () => {
           </div>
 
           {/* ── Code + lobby card ── */}
-          {mode === "homework" ? (
+          {assigning ? (
             <div className="rounded-2xl p-6 space-y-4 bg-white border-2 border-[hsl(var(--nb-border))] shadow-[4px_4px_0_0_hsl(var(--nb-border))]">
               <h2 className="font-semibold text-[15px] text-[#3F5A63]">{ar ? "جاهز للإرسال" : "Ready to share"}</h2>
               <p className="text-sm text-black/55 leading-relaxed">
                 {ar
-                  ? "اضغط إنشاء وبتحصل على رابط جاهز للنسخ وإرساله لطلابك."
-                  : "Press create and you'll get a link ready to copy and send to your students."}
+                  ? "اضغط إنشاء وبتحصل على رابط ترسله لطلابك. كل واحد يلعب في وقته قبل موعد التسليم، وتشوف لوحة الصدارة تكبر أول بأول."
+                  : "Press create and you'll get a link to send your students. Each one plays in their own time before the due date, and you watch the leaderboard fill up."}
               </p>
               <button
-                onClick={startHomework}
+                onClick={startAssign}
                 className="w-full flex items-center justify-center gap-2 rounded-xl py-3.5 text-base font-bold border-2 border-[hsl(var(--nb-border))] bg-[#3F5A63] text-white shadow-[4px_4px_0_0_hsl(var(--nb-border))] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_0_hsl(var(--nb-border))] transition-all active:scale-[0.99]"
               >
-                <BookOpen className="h-5 w-5" />
-                {ar ? "إنشاء الواجب" : "Create Homework"}
+                <Link2 className="h-5 w-5" />
+                {ar ? "أنشئ رابط الواجب" : "Create assignment link"}
               </button>
             </div>
           ) : mode === "physical" ? (

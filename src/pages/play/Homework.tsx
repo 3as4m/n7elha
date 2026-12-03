@@ -18,7 +18,8 @@
 // can only be one person per session on one device.
 
 import { useEffect, useMemo, useState } from "react";
-import { useParams } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
+import { isAssignment } from "@/lib/assign";
 import { useTranslation } from "react-i18next";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "@/components/ui/sonner";
@@ -38,6 +39,7 @@ const NB = "border-2 border-[hsl(var(--nb-border))]";
 
 const Homework = () => {
   const { sessionId } = useParams();
+  const navigate = useNavigate();
   const { i18n } = useTranslation();
 
   const [session, setSession] = useState<any>(null);
@@ -68,6 +70,9 @@ const Homework = () => {
       const { data: s } = await supabase
         .from("game_sessions").select("*, quizzes(id, title)").eq("id", sessionId).maybeSingle();
       if (!s) { setStage("closed"); return; }
+      // An assignment (a real game played at home) runs through the normal
+      // game route; this page only serves the old question-list homework.
+      if (isAssignment(s.settings)) { navigate(`/join/${sessionId}`, { replace: true }); return; }
       setSession(s);
       setQuizTitle((s as any).quizzes?.title ?? "");
 

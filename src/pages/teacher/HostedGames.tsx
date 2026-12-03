@@ -44,7 +44,8 @@ const HostedGames = () => {
   // Homework isn't a live projector view like the other modes' monitors, and
   // it has no winner, so it never gets the cinematic results screen either —
   // finished or not, it always opens its own roster page inside the app shell.
-  const actionPath = (id: string, status: string, mode: string | undefined) => {
+  const actionPath = (id: string, status: string, mode: string | undefined, assign?: boolean) => {
+    if (assign) return `/app/games/${id}/assignment`;
     if (mode === "homework") return `/app/games/${id}/homework`;
     if (status === "running" || status === "lobby") return `/app/games/${id}/monitor`;
     if (status === "finished") return `/app/games/${id}/results`;
@@ -86,9 +87,11 @@ const HostedGames = () => {
           <div className="rounded-2xl border-2 border-[hsl(var(--nb-border))] bg-white shadow-[4px_4px_0_0_hsl(var(--nb-border))] divide-y divide-black/[0.07] overflow-hidden">
             {visible.map(g => {
               const mode = g.settings?.mode as string | undefined;
-              const path = actionPath(g.id, g.status, mode);
+              const path = actionPath(g.id, g.status, mode, !!g.settings?.assign);
               const count = (g.game_students || []).length;
-              const st = STATUS[g.status];
+              const st = g.settings?.assign && g.status === "running"
+                ? { ar: "واجب مفتوح", en: "Assigned", bg: "#E1F0D2", fg: "#3D6B12" }
+                : STATUS[g.status];
               return (
                 <Link
                   key={g.id}

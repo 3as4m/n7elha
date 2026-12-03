@@ -31,6 +31,7 @@ const QuizEditor  = lazy(() => import("./pages/teacher/QuizEditor"));
 const HostGame    = lazy(() => import("./pages/teacher/HostGame"));
 const HostedGames = lazy(() => import("./pages/teacher/HostedGames"));
 const HomeworkMonitorPage = lazy(() => import("./pages/teacher/HomeworkMonitorPage"));
+const AssignmentMonitor = lazy(() => import("./pages/teacher/AssignmentMonitor"));
 const GameMonitor = lazy(() => import("./pages/teacher/GameMonitor"));
 const GameResults = lazy(() => import("./pages/teacher/GameResults"));
 const Analytics    = lazy(() => import("./pages/teacher/Analytics"));
@@ -100,6 +101,7 @@ const AppContent = () => {
               <Route path="host/:quizId" element={<HostGame />} />
               <Route path="games" element={<HostedGames />} />
               <Route path="games/:sessionId/homework" element={<HomeworkMonitorPage />} />
+              <Route path="games/:sessionId/assignment" element={<AssignmentMonitor />} />
               <Route path="games/:sessionId/results" element={<GameResults />} />
               <Route path="analytics" element={<Analytics />} />
               <Route path="settings" element={<SettingsPage />} />

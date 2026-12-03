@@ -22,6 +22,8 @@ import DontLookDownGame from "./DontLookDownGame";
 import PaintFightGame from "./PaintFightGame";
 import { playSelect, playCorrect, playWrong, playHackAlert, playGameOver, primeAudio } from "@/lib/sound";
 import MissedReview from "@/components/game/MissedReview";
+import { AssignClock } from "@/components/game/AssignClock";
+import { isAssignment } from "@/lib/assign";
 
 type Q = { id: string; text: string; options: string[]; correct_index: number; position: number };
 
@@ -363,6 +365,14 @@ const Game = () => {
 
   // Route to mode-specific game
   const paused = <PausedOverlay session={session} ar={(session.settings?.lang ?? i18n.language) === "ar"} />;
+  // Played at home: the student's own clock and the class board around the game.
+  if (isAssignment(session.settings) && studentId) {
+    const m = session.settings?.mode;
+    const inner = m === "dontlookdown"
+      ? <DontLookDownGame sessionId={sessionId!} studentId={studentId} />
+      : <ClassicGame sessionId={sessionId!} studentId={studentId} />;
+    return <AssignClock session={session} studentId={studentId}>{inner}</AssignClock>;
+  }
   if (session.settings?.mode === "hotpotato" && studentId) {
     return <><HotPotatoGame sessionId={sessionId!} studentId={studentId} />{paused}</>;
   }

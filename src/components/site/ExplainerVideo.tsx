@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { RotateCcw, Volume2, VolumeX } from "lucide-react";
 
-/* The 30-second games explainer, hosted on the nefelha-media R2 bucket. It
+/* The 30-second games explainer, served from the site itself (public/video; *.r2.dev is blocked on some networks). It
    plays muted, once, while it's on screen (so it costs nothing until someone
    scrolls to it); one button turns the sound on, and when it ends a replay
    button takes its place in the middle. */
 
-const R2 = "https://pub-14fafac9de3844818501f61eba8c8b56.r2.dev";
 
 export const ExplainerVideo = ({ soundOn, soundOff, replay }: { soundOn: string; soundOff: string; replay: string }) => {
   const ref = useRef<HTMLVideoElement>(null);
@@ -44,8 +43,8 @@ export const ExplainerVideo = ({ soundOn, soundOff, replay }: { soundOn: string;
     <div className="relative">
       <video
         ref={ref}
-        src={`${R2}/video/platform.mp4`}
-        poster={`${R2}/video/platform-poster.jpg`}
+        src={`/video/platform.mp4`}
+        poster={`/video/platform-poster.jpg`}
         muted
         playsInline
         onEnded={() => setEnded(true)}

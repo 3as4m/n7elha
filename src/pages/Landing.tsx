@@ -74,8 +74,8 @@ const Landing = () => {
         ],
 
         vidKicker: "شوف بنفسك",
-        vidTitleA: "تسع ألعاب",
-        vidTitleB: "في نص دقيقة",
+        vidTitleA: "نظرة سريعة",
+        vidTitleB: "على الألعاب",
         vidSoundOn: "شغّل الصوت",
         vidSoundOff: "اكتم الصوت",
         vidReplay: "شوفه مرة ثانية",
@@ -137,8 +137,8 @@ const Landing = () => {
         ],
 
         vidKicker: "SEE IT",
-        vidTitleA: "Nine games",
-        vidTitleB: "in thirty seconds",
+        vidTitleA: "A quick look",
+        vidTitleB: "at the games",
         vidSoundOn: "Sound on",
         vidSoundOff: "Mute",
         vidReplay: "Watch again",

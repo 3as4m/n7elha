@@ -9,6 +9,7 @@ import logoMark from "@/assets/logo-mark.png";
 import { hueForJoinIndex } from "@/lib/paintFight";
 import { Seo } from "@/components/Seo";
 import { Avatar } from "@/components/Avatar";
+import { isAssignment, assignmentClosed } from "@/lib/assign";
 import { CIRCLE_COLORS, FACES, colorIndexForName, faceIndexForName } from "@/lib/avatarIdentity";
 import { ChevronLeft } from "lucide-react";
 import { Buddy, ShapeField } from "@/components/site/Buddy";
@@ -172,6 +173,11 @@ const Join = () => {
       toast.error(ar ? "رمز غير صحيح" : "Invalid code");
       setCells(["", "", "", ""]);
       setTimeout(() => r0.current?.focus(), 50);
+      return;
+    }
+    if (isAssignment(data.settings) && assignmentClosed(data)) {
+      toast.error(((data.settings as any)?.lang ?? i18n.language) === "ar" ? "انتهى موعد هذا الواجب" : "This assignment is closed");
+      setCells(["", "", "", ""]);
       return;
     }
     // Already in this game on this phone (tab closed, page reloaded, code
