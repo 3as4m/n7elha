@@ -1,8 +1,7 @@
-import { Link, NavLink, Outlet, useNavigate, useLocation } from "react-router-dom";
+import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { useAuth } from "@/lib/auth";
 import logoLight from "@/assets/logo-light.png";
-import { LayoutDashboard, ListChecks, History, BarChart3, Settings, LogOut, Library, Plus } from "lucide-react";
+import { LayoutDashboard, ListChecks, History, BarChart3, Settings, Library } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Seo } from "@/components/Seo";
 
@@ -12,6 +11,7 @@ const main = [
   { to: "/app/library", icon: Library, key: "library" },
   { to: "/app/games", icon: History, key: "hosted_games" },
   { to: "/app/analytics", icon: BarChart3, key: "analytics" },
+  { to: "/app/settings", icon: Settings, key: "settings" },
 ];
 
 const RAIL = "#2B3F45";
@@ -31,15 +31,7 @@ const RailLink = ({ to, end, icon: Icon, label }: { to: string; end?: boolean; i
 );
 
 const AppSidebar = () => {
-  const { t, i18n } = useTranslation();
-  const ar = i18n.language === "ar";
-  const { signOut } = useAuth();
-  const navigate = useNavigate();
-
-  const handleLogout = async () => {
-    await signOut();
-    navigate("/auth", { replace: true });
-  };
+  const { t } = useTranslation();
 
   return (
     <aside className="sticky top-0 h-screen w-[4.25rem] md:w-[5.5rem] shrink-0 flex flex-col border-e-2 border-[hsl(var(--nb-border))]"
@@ -48,27 +40,10 @@ const AppSidebar = () => {
         <img src={logoLight} alt="nefelha" className="h-8 w-8 md:h-10 md:w-10 object-contain" />
       </Link>
 
-      {/* the one thing a teacher starts here: a new quiz */}
-      <div className="px-2 md:px-3 pb-3">
-        <Link to="/app" title={ar ? "اختبار جديد" : "New quiz"} aria-label={ar ? "اختبار جديد" : "New quiz"}
-          className="mx-auto h-11 w-11 md:h-12 md:w-12 grid place-items-center rounded-2xl border-2 border-[#14282D] shadow-[2px_2px_0_0_#14282D] transition-transform hover:-translate-y-0.5"
-          style={{ background: LIME, color: "#14282D" }}>
-          <Plus className="h-6 w-6" strokeWidth={3} />
-        </Link>
-      </div>
-
-      <nav className="flex-1 flex flex-col gap-1 px-1.5 md:px-2 overflow-y-auto">
+      <nav className="flex-1 flex flex-col gap-1 px-1.5 md:px-2 pt-2 overflow-y-auto">
         {main.map(l => <RailLink key={l.to} to={l.to} end={l.end} icon={l.icon} label={t(l.key)} />)}
       </nav>
 
-      <div className="flex flex-col gap-1 px-1.5 md:px-2 py-2 border-t border-white/10">
-        <RailLink to="/app/settings" icon={Settings} label={t("settings")} />
-        <button onClick={handleLogout}
-          className="flex flex-col items-center gap-1 rounded-2xl py-2.5 px-1 text-white/55 hover:text-white hover:bg-white/10 transition-colors">
-          <LogOut className="h-5 w-5 shrink-0" />
-          <span className="text-[10px] md:text-[11px] font-bold leading-tight">{t("logout")}</span>
-        </button>
-      </div>
     </aside>
   );
 };
