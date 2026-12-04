@@ -1,29 +1,38 @@
-import type { CSSProperties } from "react";
 import { Link, NavLink, Outlet, useNavigate, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useAuth } from "@/lib/auth";
-import { Logo } from "@/components/Logo";
 import logoLight from "@/assets/logo-light.png";
-import {
-  Sidebar, SidebarContent, SidebarProvider,
-  SidebarHeader, SidebarFooter,
-} from "@/components/ui/sidebar";
-import { useIsMobile } from "@/hooks/use-mobile";
-import { LayoutDashboard, ListChecks, History, BarChart3, Settings, LogOut, Library } from "lucide-react";
+import { LayoutDashboard, ListChecks, History, BarChart3, Settings, LogOut, Library, Plus } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Seo } from "@/components/Seo";
 
-const links = [
+const main = [
   { to: "/app", icon: LayoutDashboard, key: "dashboard", end: true },
   { to: "/app/quizzes", icon: ListChecks, key: "my_quizzes" },
   { to: "/app/library", icon: Library, key: "library" },
   { to: "/app/games", icon: History, key: "hosted_games" },
   { to: "/app/analytics", icon: BarChart3, key: "analytics" },
-  { to: "/app/settings", icon: Settings, key: "settings" },
 ];
 
+const RAIL = "#2B3F45";
+const LIME = "#A9CB1E";
+
+// One rail item: icon over a short label. The page you're on gets a lime pill.
+const RailLink = ({ to, end, icon: Icon, label }: { to: string; end?: boolean; icon: typeof LayoutDashboard; label: string }) => (
+  <NavLink to={to} end={end}
+    className={({ isActive }) => cn(
+      "group flex flex-col items-center gap-1 rounded-2xl py-2.5 px-1 transition-colors",
+      isActive ? "text-[#14282D]" : "text-white/75 hover:text-white hover:bg-white/10",
+    )}
+    style={({ isActive }) => (isActive ? { background: LIME } : undefined)}>
+    <Icon className="h-[22px] w-[22px] shrink-0" strokeWidth={2.2} />
+    <span className="text-[10px] md:text-[11px] font-bold text-center leading-tight w-full truncate">{label}</span>
+  </NavLink>
+);
+
 const AppSidebar = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const ar = i18n.language === "ar";
   const { signOut } = useAuth();
   const navigate = useNavigate();
 
@@ -33,66 +42,42 @@ const AppSidebar = () => {
   };
 
   return (
-    <Sidebar collapsible="none" className="border-2 border-[hsl(var(--nb-border))] rounded-l-2xl overflow-hidden mb-2" style={{ height: "calc(100vh - 0.5rem)", boxShadow: "-4px 0px 0px 0px hsl(var(--nb-border))" }}>
-      {/* Logo */}
-      <SidebarHeader className="h-12 md:h-16 flex items-center justify-center border-b border-sidebar-border px-2">
-        <Link to="/app" className="flex items-center justify-center">
-          <img src={logoLight} alt="nefelha" className="h-7 w-7 md:h-10 md:w-10 object-contain" />
+    <aside className="sticky top-0 h-screen w-[4.25rem] md:w-[5.5rem] shrink-0 flex flex-col border-e-2 border-[hsl(var(--nb-border))]"
+      style={{ background: RAIL }}>
+      <Link to="/app" className="h-16 md:h-[4.5rem] shrink-0 grid place-items-center" aria-label="nefelha">
+        <img src={logoLight} alt="nefelha" className="h-8 w-8 md:h-10 md:w-10 object-contain" />
+      </Link>
+
+      {/* the one thing a teacher starts here: a new quiz */}
+      <div className="px-2 md:px-3 pb-3">
+        <Link to="/app" title={ar ? "اختبار جديد" : "New quiz"} aria-label={ar ? "اختبار جديد" : "New quiz"}
+          className="mx-auto h-11 w-11 md:h-12 md:w-12 grid place-items-center rounded-2xl border-2 border-[#14282D] shadow-[2px_2px_0_0_#14282D] transition-transform hover:-translate-y-0.5"
+          style={{ background: LIME, color: "#14282D" }}>
+          <Plus className="h-6 w-6" strokeWidth={3} />
         </Link>
-      </SidebarHeader>
+      </div>
 
-      {/* Nav items */}
-      <SidebarContent className="py-2 md:py-3">
-        <nav className="flex flex-col gap-1 px-1 md:px-2">
-          {links.map((l) => (
-            <NavLink
-              key={l.to}
-              to={l.to}
-              end={l.end}
-              className={({ isActive }) =>
-                cn(
-                  "flex flex-col items-center gap-1 md:gap-1.5 rounded-xl py-2 md:py-3 px-0.5 md:px-1 transition-all text-sidebar-foreground/70 hover:bg-sidebar-accent hover:text-sidebar-foreground",
-                  isActive && "bg-sidebar-accent text-sidebar-foreground"
-                )
-              }
-            >
-              {({ isActive }) => (
-                <>
-                  <l.icon className={cn("h-5 w-5 md:h-6 md:w-6 shrink-0", isActive && "text-accent")} />
-                  <span className="text-[8px] md:text-[10px] font-medium text-center leading-tight max-w-[3rem] md:max-w-[3.5rem] truncate">
-                    {t(l.key)}
-                  </span>
-                </>
-              )}
-            </NavLink>
-          ))}
-        </nav>
-      </SidebarContent>
+      <nav className="flex-1 flex flex-col gap-1 px-1.5 md:px-2 overflow-y-auto">
+        {main.map(l => <RailLink key={l.to} to={l.to} end={l.end} icon={l.icon} label={t(l.key)} />)}
+      </nav>
 
-      {/* Logout */}
-      <SidebarFooter className="border-t border-sidebar-border p-1.5 md:p-2">
-        <button
-          onClick={handleLogout}
-          className="w-full flex flex-col items-center gap-1 md:gap-1.5 py-2 md:py-3 px-0.5 md:px-1 rounded-xl text-sidebar-foreground/60 hover:bg-sidebar-accent hover:text-sidebar-foreground transition-all"
-        >
-          <LogOut className="h-4 w-4 md:h-5 md:w-5 shrink-0" />
-          <span className="text-[8px] md:text-[10px] font-medium">{t("logout")}</span>
+      <div className="flex flex-col gap-1 px-1.5 md:px-2 py-2 border-t border-white/10">
+        <RailLink to="/app/settings" icon={Settings} label={t("settings")} />
+        <button onClick={handleLogout}
+          className="flex flex-col items-center gap-1 rounded-2xl py-2.5 px-1 text-white/55 hover:text-white hover:bg-white/10 transition-colors">
+          <LogOut className="h-5 w-5 shrink-0" />
+          <span className="text-[10px] md:text-[11px] font-bold leading-tight">{t("logout")}</span>
         </button>
-      </SidebarFooter>
-    </Sidebar>
+      </div>
+    </aside>
   );
 };
 
 export const TeacherLayout = () => {
-  const isMobile = useIsMobile();
   const location = useLocation();
-  // SidebarProvider applies --sidebar-width as an inline style, which always
-  // wins over a responsive Tailwind class on the same property — so the
-  // breakpoint has to be resolved in JS rather than in CSS here.
-  const sidebarWidth = isMobile ? "3.75rem" : "5.5rem";
 
   return (
-    <SidebarProvider style={{ "--sidebar-width": sidebarWidth } as CSSProperties}>
+    <>
       {/* Everything under /app is behind auth — a teacher's own dashboard,
           quiz editor, live game controls. None of it is content the public
           should land on from search, so the whole layout is noindex. */}
@@ -105,15 +90,13 @@ export const TeacherLayout = () => {
         index={false}
       />
       <div className="min-h-screen bg-background flex w-full items-start">
-        <div className="sticky top-2 self-start shrink-0">
-          <AppSidebar />
-        </div>
+        <AppSidebar />
         <div className="flex-1 flex flex-col min-w-0">
           <main className="flex-1 p-4 md:p-8">
             <Outlet />
           </main>
         </div>
       </div>
-    </SidebarProvider>
+    </>
   );
 };
