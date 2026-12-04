@@ -1,1 +1,1777 @@
-{"id":"math","nameAr":"الرياضيات","nameEn":"Math","units":[{"titleAr":"الأعداد الكلية والعمليات","titleEn":"Whole numbers and operations","lessons":[{"titleAr":"القيمة المنزلية والتقريب","titleEn":"Place value and rounding","questions":[{"text":"ما قيمة الرقم 7 في العدد 4739؟","options":["7","70","700","7000"],"correct_index":2,"difficulty":"easy"},{"text":"ما العدد المكون من 6 آلاف و5 مئات و3 عشرات؟","options":["6503","6530","6035","6053"],"correct_index":1,"difficulty":"easy"},{"text":"أي العددين أكبر: 58240 أم 58420؟","options":["58240","58420","هما متساويان","لا يمكن المقارنة"],"correct_index":1,"difficulty":"easy"},{"text":"قرّب العدد 4765 إلى أقرب مئة.","options":["4700","4800","4770","5000"],"correct_index":1,"difficulty":"medium"},{"text":"قرّب العدد 2348 إلى أقرب ألف.","options":["2000","2300","2400","3000"],"correct_index":0,"difficulty":"easy"}]},{"titleAr":"ضرب الأعداد وقسمتها","titleEn":"Multiplying and dividing whole numbers","questions":[{"text":"ناتج 24 × 15 هو:","options":["340","360","380","420"],"correct_index":1,"difficulty":"medium"},{"text":"ناتج 728 ÷ 8 هو:","options":["89","81","101","91"],"correct_index":3,"difficulty":"medium"},{"text":"ناتج 3046 × 4 هو:","options":["12184","12084","11184","12284"],"correct_index":0,"difficulty":"hard"},{"text":"ما باقي قسمة 47 على 6؟","options":["1","3","5","7"],"correct_index":2,"difficulty":"medium"},{"text":"اشترت سارة 12 كراسة سعر الكراسة الواحدة 3 ريالات، ودفعت 50 ريالاً. كم ريالاً بقي معها؟","options":["36","12","14","26"],"correct_index":2,"difficulty":"medium"}]},{"titleAr":"أولويات العمليات والعوامل","titleEn":"Order of operations and factors","questions":[{"text":"ناتج 5 + 3 × 4 هو:","options":["32","17","21","13"],"correct_index":1,"difficulty":"easy"},{"text":"ناتج (8 + 4) ÷ 3 + 2 هو:","options":["4","6","10","14"],"correct_index":1,"difficulty":"medium"},{"text":"ما العامل المشترك الأكبر للعددين 12 و18؟","options":["2","3","6","36"],"correct_index":2,"difficulty":"medium"},{"text":"أي الأعداد التالية مضاعف للعدد 7؟","options":["27","35","45","52"],"correct_index":1,"difficulty":"easy"},{"text":"ما المضاعف المشترك الأصغر للعددين 4 و6؟","options":["8","10","18","12"],"correct_index":3,"difficulty":"hard"}]}]},{"titleAr":"الكسور","titleEn":"Fractions","lessons":[{"titleAr":"الكسور المتكافئة وتبسيطها","titleEn":"Equivalent fractions and simplifying","questions":[{"text":"أي الكسور التالية يكافئ 2/3؟","options":["4/6","2/6","3/2","4/5"],"correct_index":0,"difficulty":"easy"},{"text":"بسّط الكسر 12/18.","options":["4/9","2/3","3/4","1/2"],"correct_index":1,"difficulty":"medium"},{"text":"أي الكسرين أكبر: 3/5 أم 2/3؟","options":["3/5","2/3","تساويهما","لا يمكن المقارنة"],"correct_index":1,"difficulty":"medium"},{"text":"حوّل 5/4 إلى عدد كسري.","options":["1 1/4","1 4/5","4 1/5","5 1/4"],"correct_index":0,"difficulty":"medium"},{"text":"حوّل 2 3/5 إلى كسر غير فعلي.","options":["6/5","13/5","11/5","23/5"],"correct_index":1,"difficulty":"medium"}]},{"titleAr":"جمع الكسور وطرحها","titleEn":"Adding and subtracting fractions","questions":[{"text":"1/4 + 2/4 = ؟","options":["3/8","3/4","2/4","1/2"],"correct_index":1,"difficulty":"easy"},{"text":"2/3 + 1/6 = ؟","options":["3/9","3/6","5/6","1"],"correct_index":2,"difficulty":"medium"},{"text":"7/8 - 3/8 = ؟","options":["1/2","1/4","5/8","3/4"],"correct_index":0,"difficulty":"easy"},{"text":"3/4 - 1/2 = ؟","options":["1/2","1/8","2/2","1/4"],"correct_index":3,"difficulty":"medium"},{"text":"1 1/3 + 1 1/2 = ؟","options":["2 2/6","2 5/6","3 1/6","2 1/3"],"correct_index":1,"difficulty":"hard"}]},{"titleAr":"ضرب الكسور وقسمتها","titleEn":"Multiplying and dividing fractions","questions":[{"text":"1/2 × 1/3 = ؟","options":["2/5","3/6","1/6","1/5"],"correct_index":2,"difficulty":"easy"},{"text":"2/3 × 6 = ؟","options":["4","12","9","3"],"correct_index":0,"difficulty":"medium"},{"text":"3/4 ÷ 3 = ؟","options":["9/4","1/4","1/2","3/7"],"correct_index":1,"difficulty":"medium"},{"text":"1/2 ÷ 1/4 = ؟","options":["1/8","2","1/2","4"],"correct_index":1,"difficulty":"medium"},{"text":"قطعة حبل طولها 3/4 متر قُسّمت إلى 3 أجزاء متساوية. ما طول كل جزء بالمتر؟","options":["1/12","9/4","3/7","1/4"],"correct_index":3,"difficulty":"hard"}]}]},{"titleAr":"الكسور العشرية","titleEn":"Decimals","lessons":[{"titleAr":"القيمة المنزلية للكسور العشرية","titleEn":"Decimal place value","questions":[{"text":"ما قيمة الرقم 5 في العدد 3.56؟","options":["0.5","0.05","5","0.005"],"correct_index":0,"difficulty":"easy"},{"text":"أي الأعداد التالية أكبر من 0.65؟","options":["0.07","0.56","0.7","0.6"],"correct_index":2,"difficulty":"medium"},{"text":"اكتب 0.4 على صورة كسر عادي.","options":["4/100","1/4","2/5","5/2"],"correct_index":2,"difficulty":"easy"},{"text":"حوّل 7/10 إلى عدد عشري.","options":["0.07","7.0","0.17","0.7"],"correct_index":3,"difficulty":"easy"},{"text":"أي الأعداد التالية يساوي 1.5؟","options":["1.05","1.5","15","0.15"],"correct_index":1,"difficulty":"medium"}]},{"titleAr":"جمع الكسور العشرية وطرحها","titleEn":"Adding and subtracting decimals","questions":[{"text":"2.35 + 1.4 = ؟","options":["3.75","3.34","3.8","4.75"],"correct_index":0,"difficulty":"easy"},{"text":"5.6 - 2.85 = ؟","options":["3.25","2.75","2.85","3.75"],"correct_index":1,"difficulty":"medium"},{"text":"4.08 + 0.92 = ؟","options":["4.10","5.10","5","4.90"],"correct_index":2,"difficulty":"easy"},{"text":"اشترى خالد قلماً بـ 3.75 ريال ودفتراً بـ 4.5 ريال. كم دفع في المجموع؟","options":["7.25","8.15","9.25","8.25"],"correct_index":3,"difficulty":"medium"},{"text":"معي 10 ريالات وأنفقت 6.4 ريال. كم ريالاً بقي معي؟","options":["3.4","4.6","3.6","16.4"],"correct_index":2,"difficulty":"medium"}]},{"titleAr":"ضرب الكسور العشرية وقسمتها","titleEn":"Multiplying and dividing decimals","questions":[{"text":"0.3 × 4 = ؟","options":["0.12","1.2","12","2.1"],"correct_index":1,"difficulty":"easy"},{"text":"2.5 × 0.6 = ؟","options":["1.5","0.15","15","1.05"],"correct_index":0,"difficulty":"medium"},{"text":"0.36 ÷ 4 = ؟","options":["0.9","0.11","0.009","0.09"],"correct_index":3,"difficulty":"medium"},{"text":"4.8 ÷ 2 = ؟","options":["2.8","0.24","2.4","24"],"correct_index":2,"difficulty":"easy"},{"text":"1.2 × 1.5 = ؟","options":["2.7","1.8","12.5","0.18"],"correct_index":1,"difficulty":"hard"}]}]},{"titleAr":"النسبة والتناسب","titleEn":"Ratio and proportion","lessons":[{"titleAr":"النسبة","titleEn":"Ratio","questions":[{"text":"في فصل 12 ولداً و8 بنات، ما نسبة عدد الأولاد إلى عدد البنات في أبسط صورة؟","options":["3:2","2:3","12:20","4:3"],"correct_index":0,"difficulty":"medium"},{"text":"ما نسبة 15 إلى 25 في أبسط صورة؟","options":["5:3","3:5","15:25","1:10"],"correct_index":1,"difficulty":"medium"},{"text":"في صندوق 4 تفاحات و6 برتقالات، ما نسبة التفاح إلى عدد الفواكه كلها؟","options":["4:6","2:3","2:5","5:2"],"correct_index":2,"difficulty":"medium"},{"text":"ما النسبة المئوية للعدد 7 من 20؟","options":["20%","7%","28%","35%"],"correct_index":3,"difficulty":"medium"},{"text":"ما نسبة 3 ساعات إلى 90 دقيقة في أبسط صورة؟","options":["1:2","3:90","2:1","90:3"],"correct_index":2,"difficulty":"hard"}]},{"titleAr":"النسب المتكافئة والمعدل","titleEn":"Equivalent ratios and rates","questions":[{"text":"أي النسب التالية تكافئ 2:3؟","options":["4:9","4:6","6:4","3:2"],"correct_index":1,"difficulty":"easy"},{"text":"تقطع سيارة 120 كم في ساعتين. كم كيلومتراً تقطع في الساعة الواحدة؟","options":["240","30","60","12"],"correct_index":2,"difficulty":"easy"},{"text":"اشترت هناء 5 أقلام بـ 15 ريالاً. ما سعر القلم الواحد؟","options":["10","20","75","3"],"correct_index":3,"difficulty":"easy"},{"text":"اشترى أحمد 4 كيلوغرامات تفاح بـ 20 ريالاً. كم يدفع ثمن 6 كيلوغرامات؟","options":["24","26","30","36"],"correct_index":2,"difficulty":"medium"},{"text":"أي العرضين أرخص: 5 كتب بـ 40 ريالاً أم 3 كتب بـ 21 ريالاً؟","options":["5 كتب بـ 40 ريالاً","3 كتب بـ 21 ريالاً","العرضان متساويان","لا يمكن المقارنة"],"correct_index":1,"difficulty":"medium"}]},{"titleAr":"التناسب والنسبة المئوية","titleEn":"Proportion and percentages","questions":[{"text":"إذا كان 2/5 = س/20، فما قيمة س؟","options":["8","4","10","12"],"correct_index":0,"difficulty":"medium"},{"text":"ما 25% من 80؟","options":["16","25","20","8"],"correct_index":2,"difficulty":"easy"},{"text":"قميص ثمنه 50 ريالاً عليه خصم 10%. كم يصبح سعره بعد الخصم؟","options":["40","55","5","45"],"correct_index":3,"difficulty":"medium"},{"text":"ينجح 3 من كل 5 طلاب. كم طالباً ينجح من بين 40 طالباً؟","options":["15","24","30","35"],"correct_index":1,"difficulty":"medium"},{"text":"قرأ أحمد 30% من كتاب عدد صفحاته 200 صفحة. كم صفحة قرأ؟","options":["30","60","70","140"],"correct_index":1,"difficulty":"hard"}]}]},{"titleAr":"الهندسة والقياس","titleEn":"Geometry and measurement","lessons":[{"titleAr":"المساحة والمحيط","titleEn":"Area and perimeter","questions":[{"text":"ما محيط مستطيل طوله 8 سم وعرضه 5 سم؟","options":["13","26","40","20"],"correct_index":1,"difficulty":"easy"},{"text":"ما مساحة مربع طول ضلعه 7 سم؟","options":["28","14","49","42"],"correct_index":2,"difficulty":"easy"},{"text":"ما مساحة مستطيل طوله 9 م وعرضه 4 م؟","options":["36","13","72","26"],"correct_index":0,"difficulty":"easy"},{"text":"ما مساحة مثلث قاعدته 10 سم وارتفاعه 6 سم؟","options":["60","16","30","25"],"correct_index":2,"difficulty":"medium"},{"text":"مساحة حديقة مستطيلة 48 متراً مربعاً وطولها 8 أمتار. ما عرضها؟","options":["40","6","56","384"],"correct_index":1,"difficulty":"hard"}]},{"titleAr":"الزوايا","titleEn":"Angles","questions":[{"text":"كم قياس الزاوية القائمة؟","options":["45°","90°","180°","360°"],"correct_index":1,"difficulty":"easy"},{"text":"أي الزوايا التالية منفرجة؟","options":["45°","90°","120°","60°"],"correct_index":2,"difficulty":"medium"},{"text":"في مثلث زاويتان قياسهما 50° و60°. كم قياس الزاوية الثالثة؟","options":["70°","80°","90°","110°"],"correct_index":0,"difficulty":"medium"},{"text":"زاويتان متتامتان إحداهما 35°. كم قياس الأخرى؟","options":["65°","145°","55°","45°"],"correct_index":2,"difficulty":"easy"},{"text":"زاويتان متجاورتان على مستقيم إحداهما 110°. كم قياس الأخرى؟","options":["250°","80°","60°","70°"],"correct_index":3,"difficulty":"medium"}]},{"titleAr":"المجسمات والتحويل بين الوحدات","titleEn":"Solids and unit conversion","questions":[{"text":"كم عدد أوجه المكعب؟","options":["4","6","8","12"],"correct_index":1,"difficulty":"easy"},{"text":"كم عدد أحرف المكعب (الحواف)؟","options":["6","8","10","12"],"correct_index":3,"difficulty":"medium"},{"text":"كم سنتيمتراً في المتر الواحد؟","options":["10","1000","100","1"],"correct_index":2,"difficulty":"easy"},{"text":"كم ملليلتراً في 2.5 لتر؟","options":["2500","250","25000","25"],"correct_index":0,"difficulty":"medium"},{"text":"كم غراماً في 3 كيلوغرامات؟","options":["300","30000","3","3000"],"correct_index":3,"difficulty":"easy"}]}]}]}
+{
+  "id": "math",
+  "nameAr": "الرياضيات",
+  "nameEn": "Math",
+  "units": [
+    {
+      "titleAr": "الأعداد الكلية والعمليات",
+      "titleEn": "Whole numbers and operations",
+      "lessons": [
+        {
+          "titleAr": "القيمة المنزلية والتقريب",
+          "titleEn": "Place value and rounding",
+          "questions": [
+            {
+              "text": "ما قيمة الرقم 7 في العدد 4739؟",
+              "options": [
+                "7",
+                "70",
+                "700",
+                "7000"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما العدد المكون من 6 آلاف و5 مئات و3 عشرات؟",
+              "options": [
+                "6503",
+                "6530",
+                "6035",
+                "6053"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "أي العددين أكبر: 58240 أم 58420؟",
+              "options": [
+                "58240",
+                "58420",
+                "هما متساويان",
+                "لا يمكن المقارنة"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "قرّب العدد 4765 إلى أقرب مئة.",
+              "options": [
+                "4700",
+                "4800",
+                "4770",
+                "5000"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "قرّب العدد 2348 إلى أقرب ألف.",
+              "options": [
+                "2000",
+                "2300",
+                "2400",
+                "3000"
+              ],
+              "correct_index": 0,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما قيمة الرقم 9 في العدد 58963؟",
+              "options": [
+                "90",
+                "900",
+                "9000",
+                "90000"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما العدد المكون من 3 عشرات ألف و4 آلاف و7 مئات و2 عشرة و8 آحاد؟",
+              "options": [
+                "37428",
+                "34728",
+                "34278",
+                "43728"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "قرّب العدد 6849 إلى أقرب عشرة.",
+              "options": [
+                "6800",
+                "6840",
+                "6850",
+                "6900"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "قرّب العدد 36482 إلى أقرب ألف.",
+              "options": [
+                "36000",
+                "37000",
+                "36500",
+                "40000"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي الأعداد التالية أصغر من 70405؟",
+              "options": [
+                "70450",
+                "70045",
+                "70504",
+                "70540"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "titleAr": "ضرب الأعداد وقسمتها",
+          "titleEn": "Multiplying and dividing whole numbers",
+          "questions": [
+            {
+              "text": "ناتج 24 × 15 هو:",
+              "options": [
+                "340",
+                "360",
+                "380",
+                "420"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ناتج 728 ÷ 8 هو:",
+              "options": [
+                "89",
+                "81",
+                "101",
+                "91"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ناتج 3046 × 4 هو:",
+              "options": [
+                "12184",
+                "12084",
+                "11184",
+                "12284"
+              ],
+              "correct_index": 0,
+              "difficulty": "hard"
+            },
+            {
+              "text": "ما باقي قسمة 47 على 6؟",
+              "options": [
+                "1",
+                "3",
+                "5",
+                "7"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "اشترت سارة 12 كراسة سعر الكراسة الواحدة 3 ريالات، ودفعت 50 ريالاً. كم ريالاً بقي معها؟",
+              "options": [
+                "36",
+                "12",
+                "14",
+                "26"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ناتج 36 × 12 هو:",
+              "options": [
+                "432",
+                "442",
+                "412",
+                "342"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ناتج 825 ÷ 5 هو:",
+              "options": [
+                "155",
+                "175",
+                "165",
+                "145"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ناتج 1205 × 3 هو:",
+              "options": [
+                "3605",
+                "3615",
+                "3165",
+                "3715"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما باقي قسمة 85 على 9؟",
+              "options": [
+                "2",
+                "4",
+                "6",
+                "8"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "في مدرسة 8 فصول، وفي كل فصل 24 طالباً. كم طالباً في المدرسة؟",
+              "options": [
+                "182",
+                "192",
+                "212",
+                "164"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "titleAr": "أولويات العمليات والعوامل",
+          "titleEn": "Order of operations and factors",
+          "questions": [
+            {
+              "text": "ناتج 5 + 3 × 4 هو:",
+              "options": [
+                "32",
+                "17",
+                "21",
+                "13"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ناتج (8 + 4) ÷ 3 + 2 هو:",
+              "options": [
+                "4",
+                "6",
+                "10",
+                "14"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما العامل المشترك الأكبر للعددين 12 و18؟",
+              "options": [
+                "2",
+                "3",
+                "6",
+                "36"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي الأعداد التالية مضاعف للعدد 7؟",
+              "options": [
+                "27",
+                "35",
+                "45",
+                "52"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما المضاعف المشترك الأصغر للعددين 4 و6؟",
+              "options": [
+                "8",
+                "10",
+                "18",
+                "12"
+              ],
+              "correct_index": 3,
+              "difficulty": "hard"
+            },
+            {
+              "text": "ناتج 20 - 4 × 3 + 2 هو:",
+              "options": [
+                "38",
+                "6",
+                "10",
+                "14"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ناتج 3 × (7 + 5) - 10 هو:",
+              "options": [
+                "46",
+                "16",
+                "30",
+                "26"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما العامل المشترك الأكبر للعددين 16 و24؟",
+              "options": [
+                "4",
+                "8",
+                "2",
+                "16"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي الأعداد التالية عامل للعدد 30؟",
+              "options": [
+                "4",
+                "6",
+                "12",
+                "20"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما المضاعف المشترك الأصغر للعددين 6 و9؟",
+              "options": [
+                "54",
+                "12",
+                "18",
+                "3"
+              ],
+              "correct_index": 2,
+              "difficulty": "hard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titleAr": "الكسور",
+      "titleEn": "Fractions",
+      "lessons": [
+        {
+          "titleAr": "الكسور المتكافئة وتبسيطها",
+          "titleEn": "Equivalent fractions and simplifying",
+          "questions": [
+            {
+              "text": "أي الكسور التالية يكافئ 2/3؟",
+              "options": [
+                "4/6",
+                "2/6",
+                "3/2",
+                "4/5"
+              ],
+              "correct_index": 0,
+              "difficulty": "easy"
+            },
+            {
+              "text": "بسّط الكسر 12/18.",
+              "options": [
+                "4/9",
+                "2/3",
+                "3/4",
+                "1/2"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي الكسرين أكبر: 3/5 أم 2/3؟",
+              "options": [
+                "3/5",
+                "2/3",
+                "تساويهما",
+                "لا يمكن المقارنة"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "حوّل 5/4 إلى عدد كسري.",
+              "options": [
+                "1 1/4",
+                "1 4/5",
+                "4 1/5",
+                "5 1/4"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "حوّل 2 3/5 إلى كسر غير فعلي.",
+              "options": [
+                "6/5",
+                "13/5",
+                "11/5",
+                "23/5"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي الكسور التالية يكافئ 3/4؟",
+              "options": [
+                "3/8",
+                "6/8",
+                "4/3",
+                "5/8"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "بسّط الكسر 15/25.",
+              "options": [
+                "3/5",
+                "5/3",
+                "3/25",
+                "1/5"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "اكتب الكسر 4/10 في أبسط صورة.",
+              "options": [
+                "4/5",
+                "2/10",
+                "2/5",
+                "1/5"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "حوّل 3 1/2 إلى كسر غير فعلي.",
+              "options": [
+                "6/2",
+                "5/2",
+                "7/2",
+                "9/2"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي الكسرين أكبر: 7/9 أم 5/6؟",
+              "options": [
+                "7/9",
+                "5/6",
+                "تساويهما",
+                "لا يمكن المقارنة"
+              ],
+              "correct_index": 1,
+              "difficulty": "hard"
+            }
+          ]
+        },
+        {
+          "titleAr": "جمع الكسور وطرحها",
+          "titleEn": "Adding and subtracting fractions",
+          "questions": [
+            {
+              "text": "1/4 + 2/4 = ؟",
+              "options": [
+                "3/8",
+                "3/4",
+                "2/4",
+                "1/2"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "2/3 + 1/6 = ؟",
+              "options": [
+                "3/9",
+                "3/6",
+                "5/6",
+                "1"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "7/8 - 3/8 = ؟",
+              "options": [
+                "1/2",
+                "1/4",
+                "5/8",
+                "3/4"
+              ],
+              "correct_index": 0,
+              "difficulty": "easy"
+            },
+            {
+              "text": "3/4 - 1/2 = ؟",
+              "options": [
+                "1/2",
+                "1/8",
+                "2/2",
+                "1/4"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "1 1/3 + 1 1/2 = ؟",
+              "options": [
+                "2 2/6",
+                "2 5/6",
+                "3 1/6",
+                "2 1/3"
+              ],
+              "correct_index": 1,
+              "difficulty": "hard"
+            },
+            {
+              "text": "2/5 + 1/5 = ؟",
+              "options": [
+                "3/10",
+                "3/5",
+                "2/5",
+                "3/25"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "5/6 - 1/3 = ؟",
+              "options": [
+                "4/6",
+                "1/3",
+                "1/2",
+                "3/2"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "1/2 + 1/3 = ؟",
+              "options": [
+                "2/5",
+                "5/6",
+                "1/5",
+                "2/6"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "2 3/4 - 1 1/4 = ؟",
+              "options": [
+                "2 1/2",
+                "1",
+                "1 3/4",
+                "1 1/2"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ركض سالم 3/4 كيلومتر، ثم ركض 1/8 كيلومتر. ما المسافة الكلية بالكيلومتر؟",
+              "options": [
+                "4/12",
+                "4/8",
+                "7/8",
+                "1/2"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "titleAr": "ضرب الكسور وقسمتها",
+          "titleEn": "Multiplying and dividing fractions",
+          "questions": [
+            {
+              "text": "1/2 × 1/3 = ؟",
+              "options": [
+                "2/5",
+                "3/6",
+                "1/6",
+                "1/5"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "2/3 × 6 = ؟",
+              "options": [
+                "4",
+                "12",
+                "9",
+                "3"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "3/4 ÷ 3 = ؟",
+              "options": [
+                "9/4",
+                "1/4",
+                "1/2",
+                "3/7"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "1/2 ÷ 1/4 = ؟",
+              "options": [
+                "1/8",
+                "2",
+                "1/2",
+                "4"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "قطعة حبل طولها 3/4 متر قُسّمت إلى 3 أجزاء متساوية. ما طول كل جزء بالمتر؟",
+              "options": [
+                "1/12",
+                "9/4",
+                "3/7",
+                "1/4"
+              ],
+              "correct_index": 3,
+              "difficulty": "hard"
+            },
+            {
+              "text": "3/4 × 2/5 = ؟",
+              "options": [
+                "5/9",
+                "3/10",
+                "6/9",
+                "5/4"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "5 × 2/7 = ؟",
+              "options": [
+                "10/35",
+                "7/10",
+                "1 3/7",
+                "10/12"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "2/3 ÷ 4 = ؟",
+              "options": [
+                "8/3",
+                "1/6",
+                "2/7",
+                "6/2"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "3/5 ÷ 1/2 = ؟",
+              "options": [
+                "3/10",
+                "1 1/5",
+                "5/6",
+                "3/2"
+              ],
+              "correct_index": 1,
+              "difficulty": "hard"
+            },
+            {
+              "text": "قرأ يوسف 3/5 من كتاب، ثم قرأ نصف ما قرأه في اليوم التالي. ما الجزء الذي قرأه في اليوم التالي؟",
+              "options": [
+                "6/5",
+                "3/10",
+                "1/10",
+                "5/6"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titleAr": "الكسور العشرية",
+      "titleEn": "Decimals",
+      "lessons": [
+        {
+          "titleAr": "القيمة المنزلية للكسور العشرية",
+          "titleEn": "Decimal place value",
+          "questions": [
+            {
+              "text": "ما قيمة الرقم 5 في العدد 3.56؟",
+              "options": [
+                "0.5",
+                "0.05",
+                "5",
+                "0.005"
+              ],
+              "correct_index": 0,
+              "difficulty": "easy"
+            },
+            {
+              "text": "أي الأعداد التالية أكبر من 0.65؟",
+              "options": [
+                "0.07",
+                "0.56",
+                "0.7",
+                "0.6"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "اكتب 0.4 على صورة كسر عادي.",
+              "options": [
+                "4/100",
+                "1/4",
+                "2/5",
+                "5/2"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "حوّل 7/10 إلى عدد عشري.",
+              "options": [
+                "0.07",
+                "7.0",
+                "0.17",
+                "0.7"
+              ],
+              "correct_index": 3,
+              "difficulty": "easy"
+            },
+            {
+              "text": "أي الأعداد التالية يساوي 1.5؟",
+              "options": [
+                "1.05",
+                "1.5",
+                "15",
+                "0.15"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما قيمة الرقم 8 في العدد 4.829؟",
+              "options": [
+                "8",
+                "0.8",
+                "0.08",
+                "0.008"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "اكتب 0.09 على صورة كسر عادي.",
+              "options": [
+                "9/10",
+                "9/100",
+                "1/9",
+                "90/10"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "أي الأعداد التالية أصغر من 0.4؟",
+              "options": [
+                "0.45",
+                "0.34",
+                "0.5",
+                "0.4"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي الترتيبات التالية صحيح من الأصغر إلى الأكبر؟",
+              "options": [
+                "0.3 ، 0.25 ، 0.5",
+                "0.25 ، 0.3 ، 0.5",
+                "0.5 ، 0.3 ، 0.25",
+                "0.3 ، 0.5 ، 0.25"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "حوّل 3/5 إلى عدد عشري.",
+              "options": [
+                "0.35",
+                "0.53",
+                "0.6",
+                "0.06"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "titleAr": "جمع الكسور العشرية وطرحها",
+          "titleEn": "Adding and subtracting decimals",
+          "questions": [
+            {
+              "text": "2.35 + 1.4 = ؟",
+              "options": [
+                "3.75",
+                "3.34",
+                "3.8",
+                "4.75"
+              ],
+              "correct_index": 0,
+              "difficulty": "easy"
+            },
+            {
+              "text": "5.6 - 2.85 = ؟",
+              "options": [
+                "3.25",
+                "2.75",
+                "2.85",
+                "3.75"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "4.08 + 0.92 = ؟",
+              "options": [
+                "4.10",
+                "5.10",
+                "5",
+                "4.90"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "اشترى خالد قلماً بـ 3.75 ريال ودفتراً بـ 4.5 ريال. كم دفع في المجموع؟",
+              "options": [
+                "7.25",
+                "8.15",
+                "9.25",
+                "8.25"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "معي 10 ريالات وأنفقت 6.4 ريال. كم ريالاً بقي معي؟",
+              "options": [
+                "3.4",
+                "4.6",
+                "3.6",
+                "16.4"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "3.6 + 2.75 = ؟",
+              "options": [
+                "5.35",
+                "6.35",
+                "6.11",
+                "6.5"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "7.5 - 3.25 = ؟",
+              "options": [
+                "3.75",
+                "4.5",
+                "4.25",
+                "4.35"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "10 - 0.6 = ؟",
+              "options": [
+                "9.6",
+                "9.4",
+                "9.04",
+                "10.6"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "اشترت منى كيساً بـ 12.5 ريالاً وقلماً بـ 1.75 ريال. ما الفرق بين ثمن الكيس وثمن القلم؟",
+              "options": [
+                "10.75",
+                "11.75",
+                "14.25",
+                "10.25"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "0.85 + 0.15 + 0.3 = ؟",
+              "options": [
+                "1.1",
+                "1.25",
+                "1.3",
+                "1.03"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "titleAr": "ضرب الكسور العشرية وقسمتها",
+          "titleEn": "Multiplying and dividing decimals",
+          "questions": [
+            {
+              "text": "0.3 × 4 = ؟",
+              "options": [
+                "0.12",
+                "1.2",
+                "12",
+                "2.1"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "2.5 × 0.6 = ؟",
+              "options": [
+                "1.5",
+                "0.15",
+                "15",
+                "1.05"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "0.36 ÷ 4 = ؟",
+              "options": [
+                "0.9",
+                "0.11",
+                "0.009",
+                "0.09"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "4.8 ÷ 2 = ؟",
+              "options": [
+                "2.8",
+                "0.24",
+                "2.4",
+                "24"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "1.2 × 1.5 = ؟",
+              "options": [
+                "2.7",
+                "1.8",
+                "12.5",
+                "0.18"
+              ],
+              "correct_index": 1,
+              "difficulty": "hard"
+            },
+            {
+              "text": "0.5 × 0.4 = ؟",
+              "options": [
+                "0.9",
+                "0.02",
+                "2",
+                "0.2"
+              ],
+              "correct_index": 3,
+              "difficulty": "easy"
+            },
+            {
+              "text": "1.6 × 10 = ؟",
+              "options": [
+                "0.16",
+                "16",
+                "1.06",
+                "160"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "7.2 ÷ 3 = ؟",
+              "options": [
+                "2.04",
+                "2.4",
+                "0.24",
+                "24"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "3.5 × 2.4 = ؟",
+              "options": [
+                "0.84",
+                "7.4",
+                "8.4",
+                "84"
+              ],
+              "correct_index": 2,
+              "difficulty": "hard"
+            },
+            {
+              "text": "0.45 ÷ 5 = ؟",
+              "options": [
+                "0.9",
+                "0.009",
+                "0.09",
+                "0.45"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titleAr": "النسبة والتناسب",
+      "titleEn": "Ratio and proportion",
+      "lessons": [
+        {
+          "titleAr": "النسبة",
+          "titleEn": "Ratio",
+          "questions": [
+            {
+              "text": "في فصل 12 ولداً و8 بنات، ما نسبة عدد الأولاد إلى عدد البنات في أبسط صورة؟",
+              "options": [
+                "3:2",
+                "2:3",
+                "12:20",
+                "4:3"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما نسبة 15 إلى 25 في أبسط صورة؟",
+              "options": [
+                "5:3",
+                "3:5",
+                "15:25",
+                "1:10"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "في صندوق 4 تفاحات و6 برتقالات، ما نسبة التفاح إلى عدد الفواكه كلها؟",
+              "options": [
+                "4:6",
+                "2:3",
+                "2:5",
+                "5:2"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما النسبة المئوية للعدد 7 من 20؟",
+              "options": [
+                "20%",
+                "7%",
+                "28%",
+                "35%"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما نسبة 3 ساعات إلى 90 دقيقة في أبسط صورة؟",
+              "options": [
+                "1:2",
+                "3:90",
+                "2:1",
+                "90:3"
+              ],
+              "correct_index": 2,
+              "difficulty": "hard"
+            },
+            {
+              "text": "في فصل 10 أولاد و15 بنتاً، ما نسبة البنات إلى الأولاد في أبسط صورة؟",
+              "options": [
+                "2:3",
+                "10:15",
+                "3:2",
+                "5:3"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما نسبة 18 إلى 24 في أبسط صورة؟",
+              "options": [
+                "4:3",
+                "18:24",
+                "1:6",
+                "3:4"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "في حديقة 6 أشجار ليمون و9 أشجار برتقال، ما نسبة أشجار البرتقال إلى إجمالي الأشجار في أبسط صورة؟",
+              "options": [
+                "9:6",
+                "3:5",
+                "5:3",
+                "6:15"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما النسبة المئوية للعدد 9 من 30؟",
+              "options": [
+                "9%",
+                "3%",
+                "30%",
+                "300%"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي النسب التالية تساوي 3:5؟",
+              "options": [
+                "6:8",
+                "9:15",
+                "12:18",
+                "5:3"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "titleAr": "النسب المتكافئة والمعدل",
+          "titleEn": "Equivalent ratios and rates",
+          "questions": [
+            {
+              "text": "أي النسب التالية تكافئ 2:3؟",
+              "options": [
+                "4:9",
+                "4:6",
+                "6:4",
+                "3:2"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "تقطع سيارة 120 كم في ساعتين. كم كيلومتراً تقطع في الساعة الواحدة؟",
+              "options": [
+                "240",
+                "30",
+                "60",
+                "12"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "اشترت هناء 5 أقلام بـ 15 ريالاً. ما سعر القلم الواحد؟",
+              "options": [
+                "10",
+                "20",
+                "75",
+                "3"
+              ],
+              "correct_index": 3,
+              "difficulty": "easy"
+            },
+            {
+              "text": "اشترى أحمد 4 كيلوغرامات تفاح بـ 20 ريالاً. كم يدفع ثمن 6 كيلوغرامات؟",
+              "options": [
+                "24",
+                "26",
+                "30",
+                "36"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي العرضين أرخص: 5 كتب بـ 40 ريالاً أم 3 كتب بـ 21 ريالاً؟",
+              "options": [
+                "5 كتب بـ 40 ريالاً",
+                "3 كتب بـ 21 ريالاً",
+                "العرضان متساويان",
+                "لا يمكن المقارنة"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "أي النسب التالية تكافئ 3:4؟",
+              "options": [
+                "3:8",
+                "6:9",
+                "6:8",
+                "4:6"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "يقطع قطار 180 كم في 3 ساعات. كم كيلومتراً يقطع في الساعة الواحدة؟",
+              "options": [
+                "540",
+                "60",
+                "183",
+                "45"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "اشترت رنا 6 دفاتر بـ 24 ريالاً. ما سعر الدفتر الواحد؟",
+              "options": [
+                "18",
+                "4",
+                "30",
+                "144"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "سيارة تستهلك 8 لترات من الوقود لتقطع 100 كم. كم لتراً تستهلك لتقطع 250 كم؟",
+              "options": [
+                "18",
+                "20",
+                "25",
+                "200"
+              ],
+              "correct_index": 1,
+              "difficulty": "hard"
+            },
+            {
+              "text": "أيهما أسرع: سيارة تقطع 150 كم في ساعتين، أم دراجة تقطع 60 كم في ساعة؟",
+              "options": [
+                "السيارة",
+                "الدراجة",
+                "متساويتان",
+                "لا يمكن المقارنة"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "titleAr": "التناسب والنسبة المئوية",
+          "titleEn": "Proportion and percentages",
+          "questions": [
+            {
+              "text": "إذا كان 2/5 = س/20، فما قيمة س؟",
+              "options": [
+                "8",
+                "4",
+                "10",
+                "12"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما 25% من 80؟",
+              "options": [
+                "16",
+                "25",
+                "20",
+                "8"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "قميص ثمنه 50 ريالاً عليه خصم 10%. كم يصبح سعره بعد الخصم؟",
+              "options": [
+                "40",
+                "55",
+                "5",
+                "45"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ينجح 3 من كل 5 طلاب. كم طالباً ينجح من بين 40 طالباً؟",
+              "options": [
+                "15",
+                "24",
+                "30",
+                "35"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "قرأ أحمد 30% من كتاب عدد صفحاته 200 صفحة. كم صفحة قرأ؟",
+              "options": [
+                "30",
+                "60",
+                "70",
+                "140"
+              ],
+              "correct_index": 1,
+              "difficulty": "hard"
+            },
+            {
+              "text": "إذا كان 3/4 = س/12، فما قيمة س؟",
+              "options": [
+                "8",
+                "15",
+                "9",
+                "16"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما 40% من 150؟",
+              "options": [
+                "55",
+                "375",
+                "15",
+                "60"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "سعر كتاب 80 ريالاً، ثم زاد سعره بنسبة 25%. كم صار سعره الجديد؟",
+              "options": [
+                "60",
+                "20",
+                "105",
+                "100"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما النسبة المئوية للعدد 18 من 60؟",
+              "options": [
+                "18%",
+                "33%",
+                "30%",
+                "3%"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "في مدرسة 540 طالباً، يشترك 40% منهم في النادي العلمي. كم طالباً يشتركون فيه؟",
+              "options": [
+                "136",
+                "216",
+                "200",
+                "394"
+              ],
+              "correct_index": 1,
+              "difficulty": "hard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titleAr": "الهندسة والقياس",
+      "titleEn": "Geometry and measurement",
+      "lessons": [
+        {
+          "titleAr": "المساحة والمحيط",
+          "titleEn": "Area and perimeter",
+          "questions": [
+            {
+              "text": "ما محيط مستطيل طوله 8 سم وعرضه 5 سم؟",
+              "options": [
+                "13",
+                "26",
+                "40",
+                "20"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما مساحة مربع طول ضلعه 7 سم؟",
+              "options": [
+                "28",
+                "14",
+                "49",
+                "42"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما مساحة مستطيل طوله 9 م وعرضه 4 م؟",
+              "options": [
+                "36",
+                "13",
+                "72",
+                "26"
+              ],
+              "correct_index": 0,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما مساحة مثلث قاعدته 10 سم وارتفاعه 6 سم؟",
+              "options": [
+                "60",
+                "16",
+                "30",
+                "25"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "مساحة حديقة مستطيلة 48 متراً مربعاً وطولها 8 أمتار. ما عرضها؟",
+              "options": [
+                "40",
+                "6",
+                "56",
+                "384"
+              ],
+              "correct_index": 1,
+              "difficulty": "hard"
+            },
+            {
+              "text": "ما محيط مربع طول ضلعه 6 سم؟",
+              "options": [
+                "36",
+                "12",
+                "24",
+                "18"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما مساحة مستطيل طوله 12 سم وعرضه 3 سم؟",
+              "options": [
+                "15",
+                "30",
+                "24",
+                "36"
+              ],
+              "correct_index": 3,
+              "difficulty": "easy"
+            },
+            {
+              "text": "ما محيط مستطيل طوله 10 م وعرضه 6 م؟",
+              "options": [
+                "60",
+                "32",
+                "16",
+                "28"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "ما مساحة متوازي أضلاع قاعدته 9 سم وارتفاعه 4 سم؟",
+              "options": [
+                "26",
+                "36",
+                "13",
+                "72"
+              ],
+              "correct_index": 1,
+              "difficulty": "medium"
+            },
+            {
+              "text": "مساحة قاعة مربعة الشكل 81 متراً مربعاً. ما طول ضلعها؟",
+              "options": [
+                "27",
+                "8",
+                "40",
+                "9"
+              ],
+              "correct_index": 3,
+              "difficulty": "hard"
+            }
+          ]
+        },
+        {
+          "titleAr": "الزوايا",
+          "titleEn": "Angles",
+          "questions": [
+            {
+              "text": "كم قياس الزاوية القائمة؟",
+              "options": [
+                "45°",
+                "90°",
+                "180°",
+                "360°"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "أي الزوايا التالية منفرجة؟",
+              "options": [
+                "45°",
+                "90°",
+                "120°",
+                "60°"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "في مثلث زاويتان قياسهما 50° و60°. كم قياس الزاوية الثالثة؟",
+              "options": [
+                "70°",
+                "80°",
+                "90°",
+                "110°"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "زاويتان متتامتان إحداهما 35°. كم قياس الأخرى؟",
+              "options": [
+                "65°",
+                "145°",
+                "55°",
+                "45°"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "زاويتان متجاورتان على مستقيم إحداهما 110°. كم قياس الأخرى؟",
+              "options": [
+                "250°",
+                "80°",
+                "60°",
+                "70°"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "كم قياس الزاوية المستقيمة؟",
+              "options": [
+                "90°",
+                "180°",
+                "270°",
+                "360°"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "أي الزوايا التالية حادة؟",
+              "options": [
+                "90°",
+                "120°",
+                "75°",
+                "180°"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "في مثلث زاويتان قياسهما 45° و75°. كم قياس الزاوية الثالثة؟",
+              "options": [
+                "60°",
+                "120°",
+                "50°",
+                "30°"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "زاويتان متكاملتان (مجموعهما 180°) إحداهما 128°. كم قياس الأخرى؟",
+              "options": [
+                "128°",
+                "232°",
+                "52°",
+                "62°"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "زاوية قياسها 150°. ما نوعها؟",
+              "options": [
+                "حادة",
+                "قائمة",
+                "منفرجة",
+                "مستقيمة"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "titleAr": "المجسمات والتحويل بين الوحدات",
+          "titleEn": "Solids and unit conversion",
+          "questions": [
+            {
+              "text": "كم عدد أوجه المكعب؟",
+              "options": [
+                "4",
+                "6",
+                "8",
+                "12"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "كم عدد أحرف المكعب (الحواف)؟",
+              "options": [
+                "6",
+                "8",
+                "10",
+                "12"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "كم سنتيمتراً في المتر الواحد؟",
+              "options": [
+                "10",
+                "1000",
+                "100",
+                "1"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "كم ملليلتراً في 2.5 لتر؟",
+              "options": [
+                "2500",
+                "250",
+                "25000",
+                "25"
+              ],
+              "correct_index": 0,
+              "difficulty": "medium"
+            },
+            {
+              "text": "كم غراماً في 3 كيلوغرامات؟",
+              "options": [
+                "300",
+                "30000",
+                "3",
+                "3000"
+              ],
+              "correct_index": 3,
+              "difficulty": "easy"
+            },
+            {
+              "text": "كم عدد رؤوس المكعب؟",
+              "options": [
+                "6",
+                "8",
+                "4",
+                "12"
+              ],
+              "correct_index": 1,
+              "difficulty": "easy"
+            },
+            {
+              "text": "كم عدد أوجه متوازي المستطيلات؟",
+              "options": [
+                "4",
+                "8",
+                "6",
+                "12"
+              ],
+              "correct_index": 2,
+              "difficulty": "easy"
+            },
+            {
+              "text": "كم سنتيمتراً في 3.5 متر؟",
+              "options": [
+                "35",
+                "3500",
+                "350",
+                "0.35"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            },
+            {
+              "text": "كم ملليلتراً في 0.75 لتر؟",
+              "options": [
+                "75",
+                "7500",
+                "0.75",
+                "750"
+              ],
+              "correct_index": 3,
+              "difficulty": "medium"
+            },
+            {
+              "text": "كم كيلوغراماً في 4500 غرام؟",
+              "options": [
+                "45",
+                "0.45",
+                "4.5",
+                "450"
+              ],
+              "correct_index": 2,
+              "difficulty": "medium"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
