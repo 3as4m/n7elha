@@ -3,30 +3,19 @@
 // Pick a subject buddy, scan its units, peek at a lesson's questions, play it.
 
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { ChevronDown, Play } from "lucide-react";
 import { toast } from "@/components/ui/sonner";
 import { useAuth } from "@/lib/auth";
 import { Buddy } from "@/components/site/Buddy";
-import type { BuddyShape } from "@/components/site/buddyShapes";
-import { GRADE6, copyLesson, lessonCount, type LibLesson, type LibSubject } from "@/lib/library";
+import { GRADE6, LOOK, copyLesson, lessonCount, type LibLesson } from "@/lib/library";
 import { cn } from "@/lib/utils";
 
 const SLATE = "#2B3F45";
 const DISPLAY = "'ArslanWessam', 'Almarai', sans-serif";
 const NB = "border-2 border-[hsl(var(--nb-border))] shadow-[3px_3px_0_0_hsl(var(--nb-border))]";
 
-const LOOK: Record<string, { shape: BuddyShape; color: string }> = {
-  nafs:    { shape: "splash",   color: "#E07A5F" },
-  math:    { shape: "blob",     color: "#0E7C7B" },
-  science: { shape: "sprout",   color: "#A9CB1E" },
-  arabic:  { shape: "tulips",   color: "#E3CC98" },
-  english: { shape: "pinwheel", color: "#7FA7C9" },
-  social:  { shape: "hill",     color: "#C9A66B" },
-  islamic: { shape: "bows",     color: "#5E8A1E" },
-  digital: { shape: "stack",    color: "#9C89B8" },
-};
 
 const LEVEL: Record<string, { bg: string; fg: string }> = {
   very_low: { bg: "#F6D3C8", fg: SLATE },
@@ -40,7 +29,8 @@ const Library = () => {
   const ar = i18n.language === "ar";
   const { user } = useAuth();
   const nav = useNavigate();
-  const [subjectId, setSubjectId] = useState(GRADE6[0].id);
+  const [params] = useSearchParams();
+  const [subjectId, setSubjectId] = useState(() => GRADE6.some(s => s.id === params.get("s")) ? params.get("s")! : GRADE6[0].id);
   const [open, setOpen] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const subject = GRADE6.find(s => s.id === subjectId)!;

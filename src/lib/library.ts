@@ -9,6 +9,7 @@
 // quiz) and opens the host screen, so every existing game mode works on it.
 
 import { supabase } from "@/integrations/supabase/client";
+import type { BuddyShape } from "@/components/site/buddyShapes";
 import nafs from "@/data/library/g6-nafs.json";
 import math from "@/data/library/g6-math.json";
 import science from "@/data/library/g6-science.json";
@@ -24,6 +25,18 @@ export type LibUnit = { titleAr: string; titleEn: string; lessons: LibLesson[] }
 export type LibSubject = { id: string; nameAr: string; nameEn: string; units: LibUnit[] };
 
 export const GRADE6: LibSubject[] = [nafs, math, science, arabic, english, social, islamic, digital] as LibSubject[];
+
+/** Each subject drawn as a buddy, in the library and on the dashboard. */
+export const LOOK: Record<string, { shape: BuddyShape; color: string }> = {
+  nafs:    { shape: "splash",   color: "#E07A5F" },
+  math:    { shape: "blob",     color: "#0E7C7B" },
+  science: { shape: "sprout",   color: "#A9CB1E" },
+  arabic:  { shape: "tulips",   color: "#E3CC98" },
+  english: { shape: "pinwheel", color: "#7FA7C9" },
+  social:  { shape: "hill",     color: "#C9A66B" },
+  islamic: { shape: "bows",     color: "#5E8A1E" },
+  digital: { shape: "stack",    color: "#9C89B8" },
+};
 
 export const lessonCount = (s: LibSubject) => s.units.reduce((n, u) => n + u.lessons.length, 0);
 
