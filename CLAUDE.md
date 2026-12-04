@@ -122,6 +122,10 @@ Briefer than the two above since they're less central, but real and shipped:
 - `generate-quiz` → OpenRouter (`gemini-2.0-flash-001`) — document text + images → structured quiz via function calling
 - `generate-question-image` → Google AI (`gemini-2.0-flash-exp-image-generation`) → base64 image, uploaded to `question-images` storage bucket
 
+### Library
+
+`/app/library` (`Library.tsx`, data in `src/lib/library.ts`): ready quizzes laid out grade -> subject -> unit -> lesson. Grade 6 only for now, bundled as JSON in `src/data/library/g6-*.json` (drafted by a model, still needs teacher review), plus `g6-nafs.json`, a Nafs (national test) practice track: reading, math and science, one lesson per official performance level (very_low/low/mid/high, with that level's skills from the ETEC document). Playing a lesson copies it into the teacher's quizzes (like the sample quiz) and opens the host screen. Dev previews: `/join/library-preview`, `/join/editor-preview` (the quiz editor).
+
 ### First game
 
 A new teacher's empty states (dashboard, quiz list) offer `TryGameButton`: one tap inserts the bundled sample quiz (`src/lib/sampleQuiz.ts`, Arabic or English by current language, a real quiz in their account) and opens the host screen, so the first minute ends with a room code on the board.

@@ -35,6 +35,7 @@ const AssignmentMonitor = lazy(() => import("./pages/teacher/AssignmentMonitor")
 const GameMonitor = lazy(() => import("./pages/teacher/GameMonitor"));
 const GameResults = lazy(() => import("./pages/teacher/GameResults"));
 const Analytics    = lazy(() => import("./pages/teacher/Analytics"));
+const LibraryPage  = lazy(() => import("./pages/teacher/Library"));
 const SettingsPage = lazy(() => import("./pages/teacher/Settings").then(m => ({ default: m.SettingsPage })));
 const Join        = lazy(() => import("./pages/play/Join"));
 const Game        = lazy(() => import("./pages/play/Game"));
@@ -88,6 +89,8 @@ const AppContent = () => {
             {import.meta.env.DEV && <Route path="/join/hvz-preview" element={<HvzPreview />} />}
             {import.meta.env.DEV && <Route path="/join/analytics-preview" element={<AnalyticsPreview />} />}
             {import.meta.env.DEV && <Route path="/join/lava-preview" element={<LavaPreview />} />}
+            {import.meta.env.DEV && <Route path="/join/library-preview" element={<LibraryPage />} />}
+            {import.meta.env.DEV && <Route path="/join/editor-preview" element={<QuizEditor />} />}
             <Route path="/join/:sessionId" element={<Game />} />
             <Route path="/scan/:kitId/:typeCode" element={<ScanSquare />} />
             {/* Homework links are shared straight to students — short, no code, no lobby. */}
@@ -103,6 +106,7 @@ const AppContent = () => {
               <Route path="games/:sessionId/homework" element={<HomeworkMonitorPage />} />
               <Route path="games/:sessionId/assignment" element={<AssignmentMonitor />} />
               <Route path="games/:sessionId/results" element={<GameResults />} />
+              <Route path="library" element={<LibraryPage />} />
               <Route path="analytics" element={<Analytics />} />
               <Route path="settings" element={<SettingsPage />} />
             </Route>

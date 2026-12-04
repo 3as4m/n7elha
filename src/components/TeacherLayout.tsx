@@ -9,13 +9,14 @@ import {
   SidebarHeader, SidebarFooter,
 } from "@/components/ui/sidebar";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { LayoutDashboard, ListChecks, History, BarChart3, Settings, LogOut } from "lucide-react";
+import { LayoutDashboard, ListChecks, History, BarChart3, Settings, LogOut, Library } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Seo } from "@/components/Seo";
 
 const links = [
   { to: "/app", icon: LayoutDashboard, key: "dashboard", end: true },
   { to: "/app/quizzes", icon: ListChecks, key: "my_quizzes" },
+  { to: "/app/library", icon: Library, key: "library" },
   { to: "/app/games", icon: History, key: "hosted_games" },
   { to: "/app/analytics", icon: BarChart3, key: "analytics" },
   { to: "/app/settings", icon: Settings, key: "settings" },
