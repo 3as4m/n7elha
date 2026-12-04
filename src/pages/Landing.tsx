@@ -13,6 +13,7 @@ import { PaperSheet } from "@/components/site/PaperSheet";
 import { ExplainerVideo } from "@/components/site/ExplainerVideo";
 import productMockup from "@/assets/product-mockup.png";
 import phoneJoin from "@/assets/phone-join.png";
+import boardTable from "@/assets/board-table.webp";
 import phoneClassic from "@/assets/phone-classic.png";
 import phoneCrypto from "@/assets/phone-crypto.png";
 import saudiMap from "@/assets/saudi-map.svg";
@@ -73,6 +74,11 @@ const Landing = () => {
           ["2X", "تحصيل علمي، بمتعة"],
         ],
 
+        boardKicker: "بدون أجهزة",
+        boardTitleA: "لعبة على",
+        boardTitleB: "الطاولة",
+        boardSub: "لوحة مطبوعة وجوال واحد مع المعلم. الطلاب يلعبون بأيديهم، والأسئلة من نفلها.",
+        boardSteps: ["اطبع اللوحة وحطها على الطاولة", "تحرّكوا على المربعات بالدور", "وقفت على رمز؟ امسحه وجاوب السؤال"],
         vidKicker: "شوف بنفسك",
         vidTitleA: "نظرة سريعة",
         vidTitleB: "على الألعاب",
@@ -136,6 +142,11 @@ const Landing = () => {
           ["2X", "the learning, all fun"],
         ],
 
+        boardKicker: "NO DEVICES NEEDED",
+        boardTitleA: "A game on",
+        boardTitleB: "the table",
+        boardSub: "A printed board and one phone with the teacher. Students play with their hands, the questions come from nefelha.",
+        boardSteps: ["Print the board and lay it on the table", "Take turns moving along the squares", "Land on a code? Scan it and answer the question"],
         vidKicker: "SEE IT",
         vidTitleA: "A quick look",
         vidTitleB: "at the games",
@@ -447,6 +458,41 @@ const Landing = () => {
             </PaperSheet>
             <Buddy shape="splash" color={LIME} mood="grin" className="absolute -top-8 sm:-top-10 -start-4 sm:-start-8 w-16 sm:w-24 -rotate-12" />
             <Buddy shape="heart" color={CORAL} mood="happy" className="absolute -bottom-7 sm:-bottom-9 -end-3 sm:-end-7 w-14 sm:w-20 rotate-12" />
+          </div>
+        </section>
+
+        {/* ---------------- ON THE TABLE (Physical Games) ---------------- */}
+        {/* A real printed board on a classroom table, and the whole idea in
+            three steps beside it. */}
+        <section className="relative px-4 sm:px-8 md:px-12 pt-6 sm:pt-10 pb-10 sm:pb-14">
+          <div className="wrap grid gap-10 md:grid-cols-2 md:items-center">
+            <div className="relative order-2 md:order-1">
+              <PaperSheet color={SAND} tilt={2} edge={2}>
+                <div className="p-3 sm:p-4">
+                  <img src={boardTable} alt={t.boardTitleA + " " + t.boardTitleB} loading="lazy" className="w-full h-auto rounded-lg select-none" />
+                </div>
+              </PaperSheet>
+              <Buddy shape="pebble" color={TEAL} mood="smile" faceColor={CREAM} className="absolute -bottom-7 -start-4 w-16 sm:w-20 -rotate-6" />
+            </div>
+            <div className="order-1 md:order-2 text-center md:text-start">
+              <span className={`text-[12px] font-semibold text-[#8FC44A] ${isAr ? "tracking-normal" : "tracking-[0.25em]"}`}>{t.boardKicker}</span>
+              <h2
+                className="mt-3 text-[30px] sm:text-[42px] md:text-[50px] tracking-tight leading-[1.12]"
+                style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif", color: SLATE }}
+              >
+                <span>{t.boardTitleA} </span>
+                <span className="italic" style={{ color: "#8FC44A" }}>{t.boardTitleB}</span>
+              </h2>
+              <p className="mt-4 text-[16px] sm:text-[18px] leading-relaxed" style={{ color: SLATE, opacity: 0.75 }}>{t.boardSub}</p>
+              <ol className="mt-8 space-y-4 text-start">
+                {t.boardSteps.map((step: string, i: number) => (
+                  <li key={i} className="flex items-center gap-4">
+                    <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full text-[20px] font-black" style={{ background: [LIME, TEAL, "#E3CC98"][i], color: i === 1 ? "white" : SLATE }}>{i + 1}</span>
+                    <span className="text-[17px] sm:text-[19px] font-bold" style={{ color: SLATE }}>{step}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </div>
         </section>
 

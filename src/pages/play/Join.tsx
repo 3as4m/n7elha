@@ -38,6 +38,13 @@ const NB = "border-2 border-[hsl(var(--nb-border))] shadow-[4px_4px_0_0_hsl(var(
 // independently-invented shade.
 const CR = { bg: "#06110d", accent: "hsl(120 100% 55%)", accentDim: "hsl(120 100% 55% / 0.14)", accentBorder: "hsl(120 100% 55% / 0.27)" };
 
+// Arabic-Indic (٠-٩) and Persian (۰-۹) digits typed on an Arabic keyboard,
+// turned into 0-9 so the code still matches; anything else is dropped.
+const toDigits = (s: string) =>
+  s.replace(/[\u0660-\u0669]/g, d => String(d.charCodeAt(0) - 0x0660))
+   .replace(/[\u06F0-\u06F9]/g, d => String(d.charCodeAt(0) - 0x06F0))
+   .replace(/\D/g, "");
+
 type Stage = "code" | "name" | "boot" | "launch";
 
 /**
@@ -146,7 +153,7 @@ const Join = () => {
 
   // Pre-fill from URL ?code=XXXX
   useEffect(() => {
-    const urlCode = (params.get("code") || "").replace(/\D/g, "").slice(0, 4);
+    const urlCode = toDigits(params.get("code") || "").slice(0, 4);
     if (urlCode) setCells(urlCode.split("").concat(["", "", "", ""]).slice(0, 4));
   }, []);
 
@@ -194,7 +201,7 @@ const Join = () => {
 
   // Cell input handlers
   const handleCell = (i: number, e: React.ChangeEvent<HTMLInputElement>) => {
-    const v = e.target.value.replace(/\D/g, "").slice(-1);
+    const v = toDigits(e.target.value).slice(-1);
     const next = [...cells]; next[i] = v; setCells(next);
     if (v && i < 3) cellRefs[i + 1].current?.focus();
   };
@@ -205,7 +212,7 @@ const Join = () => {
     }
   };
   const handlePaste = (e: React.ClipboardEvent) => {
-    const text = e.clipboardData.getData("text").replace(/\D/g, "").slice(0, 4);
+    const text = toDigits(e.clipboardData.getData("text")).slice(0, 4);
     if (!text) return;
     e.preventDefault();
     const next = ["", "", "", ""] as string[];
