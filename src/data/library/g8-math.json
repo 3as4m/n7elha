@@ -1,0 +1,4591 @@
+{
+ "id": "math",
+ "nameAr": "الرياضيات",
+ "nameEn": "Math",
+ "units": [
+  {
+   "titleAr": "الجبر: الأعداد النسبية",
+   "titleEn": "Algebra: Rational Numbers",
+   "lessons": [
+    {
+     "titleAr": "الأعداد النسبية ومقارنتها وترتيبها",
+     "titleEn": "Rational Numbers: Comparing and Ordering",
+     "questions": [
+      {
+       "text": "أي الكسور التالية يساوي العدد العشري 0.75؟",
+       "options": [
+        "3/4",
+        "3/5",
+        "7/5",
+        "4/3"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي العددين أكبر: −3 أم −5؟",
+       "options": [
+        "−5",
+        "−3",
+        "متساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "رتّب الأعداد −2 و 1 و −4 من الأصغر إلى الأكبر.",
+       "options": [
+        "−2، −4، 1",
+        "1، −2، −4",
+        "−4، −2، 1",
+        "−4، 1، −2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "−7 أكبر من 0",
+        "−1 أكبر من −0.5",
+        "−3 أكبر من −2",
+        "0 أكبر من −7"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي عدد يقع بين −1 و −0.5؟",
+       "options": [
+        "−0.75",
+        "−0.25",
+        "0.75",
+        "−1.5"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أيهما أصغر: 5/8 أم 0.6؟",
+       "options": [
+        "5/8",
+        "0.6",
+        "متساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "رتّب الأعداد 1/2 و 1/3 و 1/4 من الأكبر إلى الأصغر.",
+       "options": [
+        "1/4، 1/3، 1/2",
+        "1/3، 1/2، 1/4",
+        "1/2، 1/3، 1/4",
+        "1/2، 1/4، 1/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العدد النسبي الذي يقع بين 2/3 و 3/4؟",
+       "options": [
+        "1/2",
+        "4/5",
+        "1/4",
+        "5/7"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان a عدداً نسبياً سالباً، فأيهما أكبر دائماً: a أم a²؟",
+       "options": [
+        "a²",
+        "a",
+        "متساويان",
+        "لا يمكن تحديد ذلك"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم عدداً صحيحاً يقع بين −3.5 و 2.5؟",
+       "options": [
+        "5",
+        "6",
+        "7",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "ضرب الأعداد النسبية وقسمتها",
+     "titleEn": "Multiplying and Dividing Rational Numbers",
+     "questions": [
+      {
+       "text": "ما ناتج (−3) × (−4)؟",
+       "options": [
+        "−12",
+        "12",
+        "−7",
+        "7"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (−2) × 5؟",
+       "options": [
+        "10",
+        "−7",
+        "−10",
+        "3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 12 ÷ (−3)؟",
+       "options": [
+        "4",
+        "−9",
+        "−36",
+        "−4"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (2/3) × (−9/4)؟",
+       "options": [
+        "−3/2",
+        "3/2",
+        "−6/7",
+        "−1/2"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (−5/6) ÷ (5/12)؟",
+       "options": [
+        "2",
+        "−2",
+        "−25/72",
+        "−1/2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 0.4 × (−2.5)؟",
+       "options": [
+        "1",
+        "−0.9",
+        "−1",
+        "−10"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (−1.2) ÷ 0.3؟",
+       "options": [
+        "4",
+        "−0.36",
+        "−0.4",
+        "−4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مقلوب العدد −3/7؟",
+       "options": [
+        "−7/3",
+        "7/3",
+        "3/7",
+        "−3/7"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (−1/2) × (−1/2) × (−1/2)؟",
+       "options": [
+        "1/8",
+        "−1/8",
+        "−3/2",
+        "−1/4"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما إشارة حاصل ضرب (−2) × 3 × (−4) × (−1) × 5؟",
+       "options": [
+        "موجب",
+        "صفر",
+        "سالب",
+        "لا يمكن تحديدها"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمع الأعداد النسبية وطرحها",
+     "titleEn": "Adding and Subtracting Rational Numbers",
+     "questions": [
+      {
+       "text": "ما ناتج −5 + 8؟",
+       "options": [
+        "−3",
+        "−13",
+        "3",
+        "13"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 4 − (−6)؟",
+       "options": [
+        "−2",
+        "−10",
+        "2",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج −7 − 3؟",
+       "options": [
+        "−10",
+        "10",
+        "−4",
+        "4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 1/2 + (−1/3)؟",
+       "options": [
+        "5/6",
+        "1/6",
+        "−1/6",
+        "−5/6"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج −3/4 + 1/2؟",
+       "options": [
+        "1/4",
+        "−5/4",
+        "−1/4",
+        "−1/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 2.5 − 4.75؟",
+       "options": [
+        "2.25",
+        "−7.25",
+        "−2.5",
+        "−2.25"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 5/6 − (−1/3)؟",
+       "options": [
+        "7/6",
+        "1/2",
+        "3/2",
+        "1/6"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كانت درجة الحرارة −4 °C ثم ارتفعت 9 درجات. ما درجتها الجديدة؟",
+       "options": [
+        "−5 °C",
+        "5 °C",
+        "13 °C",
+        "−13 °C"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج −3/2 + 2/3 + 1/6؟",
+       "options": [
+        "2/3",
+        "−1",
+        "−2/3",
+        "−1/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "إذا كان a = −3.2 و b = −5.8، فما قيمة a − b؟",
+       "options": [
+        "−9",
+        "−2.6",
+        "9",
+        "2.6"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "القوى والأسس والصيغة العلمية",
+     "titleEn": "Powers, Exponents, and Scientific Notation",
+     "questions": [
+      {
+       "text": "ما قيمة 2⁵؟",
+       "options": [
+        "10",
+        "25",
+        "64",
+        "32"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة (−3)²؟",
+       "options": [
+        "9",
+        "−9",
+        "6",
+        "−6"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة −3²؟",
+       "options": [
+        "9",
+        "−9",
+        "6",
+        "−6"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة (2/3)³؟",
+       "options": [
+        "6/9",
+        "8/9",
+        "8/27",
+        "2/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة 10⁻³؟",
+       "options": [
+        "0.01",
+        "0.0001",
+        "1000",
+        "0.001"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة (−2)⁰ + 3⁻¹؟",
+       "options": [
+        "4/3",
+        "2/3",
+        "1/3",
+        "3/4"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اكتب 3.2 × 10⁴ بالصورة العادية.",
+       "options": [
+        "3200",
+        "32000",
+        "320000",
+        "0.00032"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اكتب 0.0005 بالصيغة العلمية.",
+       "options": [
+        "5 × 10⁴",
+        "5 × 10⁻³",
+        "5 × 10⁻⁴",
+        "50 × 10⁻⁶"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة (2³ × 2⁴) ÷ 2⁵؟",
+       "options": [
+        "2",
+        "8",
+        "16",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما ناتج (5 × 10⁶) × (4 × 10³) بالصيغة العلمية؟",
+       "options": [
+        "2 × 10¹⁰",
+        "9 × 10⁹",
+        "2 × 10⁹",
+        "2 × 10¹²"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الأعداد الحقيقية ونظرية فيثاغورس",
+   "titleEn": "Real Numbers and the Pythagorean Theorem",
+   "lessons": [
+    {
+     "titleAr": "الجذور التربيعية وتقديرها",
+     "titleEn": "Square Roots and Estimating Them",
+     "questions": [
+      {
+       "text": "ما الجذر التربيعي الموجب للعدد 64؟",
+       "options": [
+        "8",
+        "32",
+        "6",
+        "16"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة √49؟",
+       "options": [
+        "24.5",
+        "7",
+        "14",
+        "6"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة √0.25؟",
+       "options": [
+        "0.25",
+        "0.05",
+        "0.5",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بين أي عددين صحيحين متتاليين يقع √30؟",
+       "options": [
+        "4 و 5",
+        "6 و 7",
+        "15 و 16",
+        "5 و 6"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قرّب √50 إلى أقرب جزء من عشرة.",
+       "options": [
+        "7.1",
+        "7.0",
+        "7.2",
+        "8"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "√2 أكبر من 2",
+        "√2 يقع بين 1 و 2",
+        "√2 يساوي 1.5 تماماً",
+        "√2 عدد صحيح"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة √(16/25)؟",
+       "options": [
+        "16/25",
+        "2/5",
+        "4/5",
+        "5/4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة √12 × √3؟",
+       "options": [
+        "15",
+        "36",
+        "3",
+        "6"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اكتب √72 بالصورة المبسطة.",
+       "options": [
+        "6√2",
+        "12√6",
+        "9√8",
+        "36√2"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أيهما أكبر: √20 أم 4.5؟",
+       "options": [
+        "√20",
+        "4.5",
+        "متساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأعداد الحقيقية",
+     "titleEn": "Real Numbers",
+     "questions": [
+      {
+       "text": "أي الأعداد التالية عدد غير نسبي؟",
+       "options": [
+        "0.25",
+        "√5",
+        "7/3",
+        "−4"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "هل العدد 0.333... عدد نسبي؟",
+       "options": [
+        "لا، لأنه عدد غير منتهٍ",
+        "لا، لأنه ليس عدداً صحيحاً",
+        "نعم، لأنه يساوي الكسر 1/3",
+        "لا، لأنه سالب"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما نوع العدد π؟",
+       "options": [
+        "عدد نسبي",
+        "عدد صحيح",
+        "عدد كسري منتهٍ",
+        "عدد غير نسبي"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدداً حقيقياً يقع بين 0 و 1؟",
+       "options": [
+        "عدد لا نهائي",
+        "صفر",
+        "واحد فقط",
+        "عشرة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "كل عدد غير نسبي هو عدد صحيح",
+        "كل عدد صحيح هو عدد نسبي",
+        "الجذر التربيعي لكل عدد هو عدد نسبي",
+        "كل عدد نسبي هو عدد غير نسبي"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الأعداد التالية يقع بين 3 و 4؟",
+       "options": [
+        "√5",
+        "√20",
+        "√12",
+        "√2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الأعداد التالية عدد نسبي؟",
+       "options": [
+        "√50",
+        "√8",
+        "π",
+        "√49"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الصورة العشرية للكسر 5/11؟",
+       "options": [
+        "0.4545...",
+        "0.5454...",
+        "0.4",
+        "0.5"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان a عدداً نسبياً و b عدداً غير نسبي، فأي العبارات صحيحة؟",
+       "options": [
+        "a + b عدد نسبي دائماً",
+        "a + b عدد غير نسبي",
+        "b − b عدد غير نسبي",
+        "a × 0 عدد غير نسبي"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما ناتج √18 + √8 بالصورة المبسطة؟",
+       "options": [
+        "√26",
+        "10√2",
+        "5√2",
+        "3√2"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "نظرية فيثاغورس وتطبيقاتها",
+     "titleEn": "The Pythagorean Theorem and Its Applications",
+     "questions": [
+      {
+       "text": "ما طول الوتر في مثلث قائم ضلعاه القائمان 3 و 4؟",
+       "options": [
+        "7",
+        "12",
+        "5",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم أطول ضلع في المثلث القائم الزاوية؟",
+       "options": [
+        "أحد الضلعين القائمين",
+        "الارتفاع",
+        "المتوسط",
+        "الوتر"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مثلث قائم طولا ضلعيه القائمين 6 و 8. ما طول الوتر؟",
+       "options": [
+        "10",
+        "14",
+        "48",
+        "7"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "وتر مثلث قائم طوله 13 وأحد ضلعيه القائمين 5. ما طول الضلع القائم الآخر؟",
+       "options": [
+        "8",
+        "12",
+        "18",
+        "10"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الأطوال التالية تكوّن مثلثاً قائم الزاوية؟",
+       "options": [
+        "4 و 5 و 6",
+        "3 و 4 و 6",
+        "5 و 12 و 13",
+        "6 و 8 و 11"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "سلم طوله 10 م يستند إلى حائط رأسي وقاعدته تبعد 6 م عن الحائط. ما ارتفاع أعلى السلم عن الأرض؟",
+       "options": [
+        "4 م",
+        "16 م",
+        "12 م",
+        "8 م"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مثلث قائم الزاوية وتره 15 وأحد ضلعيه القائمين 9. ما طول الضلع القائم الآخر؟",
+       "options": [
+        "12",
+        "6",
+        "24",
+        "10"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما نوع المثلث الذي أطوال أضلاعه 7 و 24 و 25؟",
+       "options": [
+        "حاد الزوايا",
+        "قائم الزاوية",
+        "متساوي الساقين",
+        "منفرج الزاوية"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مستطيل طوله 12 سم وعرضه 5 سم. ما طول قطره؟",
+       "options": [
+        "17 سم",
+        "7 سم",
+        "13 سم",
+        "60 سم"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما طول قطر مربع طول ضلعه 4 سم؟",
+       "options": [
+        "8 سم",
+        "16 سم",
+        "2√2 سم",
+        "4√2 سم"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأبعاد في المستوى الإحداثي",
+     "titleEn": "Distance in the Coordinate Plane",
+     "questions": [
+      {
+       "text": "ما المسافة بين النقطتين (0، 0) و (3، 4)؟",
+       "options": [
+        "7",
+        "12",
+        "25",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما المسافة بين النقطتين (−2، 3) و (5، 3)؟",
+       "options": [
+        "7",
+        "5",
+        "3",
+        "49"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما المسافة بين النقطتين (2، −1) و (−4، 5)؟",
+       "options": [
+        "12",
+        "6√2",
+        "2√6",
+        "36"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما المسافة بين النقطتين (−3، −2) و (2، 10)؟",
+       "options": [
+        "17",
+        "7",
+        "13",
+        "169"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "نقطة تبعد 5 وحدات عن نقطة الأصل، وإحداثيها السيني 3. ما إحداثيها الصادي؟",
+       "options": [
+        "4 فقط",
+        "8 أو −8",
+        "2 أو −2",
+        "4 أو −4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما طول وتر المثلث الذي رؤوسه (0، 0) و (4، 0) و (0، 3)؟",
+       "options": [
+        "5",
+        "7",
+        "12",
+        "√7"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما محيط المثلث الذي رؤوسه (0، 0) و (3، 0) و (0، 4)؟",
+       "options": [
+        "7",
+        "12",
+        "14",
+        "10"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي النقاط تبعد عن نقطة الأصل المسافة نفسها التي تبعدها عنها النقطة (−6، 8)؟",
+       "options": [
+        "(6، 6)",
+        "(4، 5)",
+        "(10، 0)",
+        "(7، 7)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت المسافة بين (a، 0) و (0، 4) تساوي 5، فما قيمة a الموجبة؟",
+       "options": [
+        "9",
+        "√41",
+        "4",
+        "3"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما طول قطر المستطيل الذي رؤوسه (1، 1) و (7، 1) و (7، 9) و (1، 9)؟",
+       "options": [
+        "10",
+        "14",
+        "48",
+        "100"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "التناسب والتشابه",
+   "titleEn": "Proportion and Similarity",
+   "lessons": [
+    {
+     "titleAr": "العلاقات المتناسبة وغير المتناسبة ومعدل التغير",
+     "titleEn": "Proportional and Nonproportional Relationships and Rate of Change",
+     "questions": [
+      {
+       "text": "أي المعادلات تمثل علاقة متناسبة طردياً؟",
+       "options": [
+        "y = 3x",
+        "y = x + 3",
+        "y = 2x + 1",
+        "y = x²"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في جدول قيمه: x = 1، 2، 3 و y = 4، 8، 12. ما ثابت التناسب؟",
+       "options": [
+        "3",
+        "4",
+        "12",
+        "1/4"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في جدول قيمه: x = 2، 4، 6 و y = 5، 10، 15. ما ثابت التناسب؟",
+       "options": [
+        "5",
+        "0.4",
+        "2.5",
+        "2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في جدول قيمه: x = 0، 1، 2، 3 و y = 3، 5، 7، 9. ما معدل التغير؟",
+       "options": [
+        "3",
+        "1/2",
+        "6",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي المعادلات تمثل علاقة غير متناسبة طردياً؟",
+       "options": [
+        "y = 5x + 1",
+        "y = 5x",
+        "y = x/5",
+        "y = −5x"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في جدول قيمه: x = 0، 1، 2 و y = 4، 7، 10. ما معدل التغير الثابت؟",
+       "options": [
+        "4",
+        "3",
+        "7",
+        "1/3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في خزان يحوي 100 لتر ينقص منه 4 لترات كل دقيقة. كم لتراً يبقى بعد 10 دقائق؟",
+       "options": [
+        "96 لتراً",
+        "40 لتراً",
+        "60 لتراً",
+        "104 لتراً"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قطعت سيارة 150 كم في ساعتين بسرعة ثابتة. ما معدل التغير (السرعة)؟",
+       "options": [
+        "300 كم/ساعة",
+        "50 كم/ساعة",
+        "150 كم/ساعة",
+        "75 كم/ساعة"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في جدول قيمه: x = 1، 3، 5 و y = 2، 8، 14. ما معادلة العلاقة؟",
+       "options": [
+        "y = 3x − 1",
+        "y = 3x + 1",
+        "y = 2x",
+        "y = 3x"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي العبارات صحيحة للعلاقة y = kx حيث k ≠ 0؟",
+       "options": [
+        "المنحنى لا يمر بنقطة الأصل",
+        "النسبة y/x ثابتة وتساوي k لكل x ≠ 0",
+        "معدل التغير يتغير مع قيمة x",
+        "y تساوي k + x"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المعدل الثابت للتغير وحل التناسب",
+     "titleEn": "Constant Rate of Change and Solving Proportions",
+     "questions": [
+      {
+       "text": "حل التناسب: 2/3 = x/9.",
+       "options": [
+        "13.5",
+        "6",
+        "4.5",
+        "27"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل التناسب: 5/x = 15/6.",
+       "options": [
+        "18",
+        "3",
+        "2",
+        "1/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل التناسب: 3/4 = y/20.",
+       "options": [
+        "12",
+        "60",
+        "5",
+        "15"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "يكلف 12 قلماً 18 ريالاً. كم ريالاً تكلف 8 أقلام بالسعر نفسه؟",
+       "options": [
+        "12 ريالاً",
+        "9 ريالات",
+        "24 ريالاً",
+        "13.5 ريالاً"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في جدول قيمه: x = 1، 2، 3 و y = 7، 4، 1. ما معدل التغير الثابت؟",
+       "options": [
+        "3",
+        "−3",
+        "7",
+        "−4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "خريطة مقياسها 1 : 500. طول مسافة عليها 6 سم. ما طولها الحقيقي؟",
+       "options": [
+        "3 م",
+        "300 م",
+        "30 م",
+        "3000 م"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معدل التغير للمعادلة y = −2x + 5؟",
+       "options": [
+        "2",
+        "5",
+        "−5",
+        "−2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة التناسبية: 2x/5 = 6/15.",
+       "options": [
+        "1",
+        "3",
+        "1/2",
+        "6"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "علاقة خطية تمر بالنقطتين (2، 7) و (6، 15). ما معدل تغيرها؟",
+       "options": [
+        "4",
+        "2",
+        "1/2",
+        "22"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "النقطة (x، 10) تقع على المستقيم y = 4x − 2. ما قيمة x؟",
+       "options": [
+        "2",
+        "12",
+        "3",
+        "2.5"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تشابه المضلعات",
+     "titleEn": "Similar Polygons",
+     "questions": [
+      {
+       "text": "ماذا يعني تشابه مضلعين؟",
+       "options": [
+        "أضلاعهما متساوية كلها",
+        "لهما المساحة نفسها",
+        "زواياهما المتناظرة متطابقة وأضلاعهما المتناظرة متناسبة",
+        "عدد أضلاعهما مختلف"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مثلث أضلاعه 3 و 4 و 5، ومثلث مشابه له أضلاعه 6 و 8 و 10. ما عامل التكبير من الأول إلى الثاني؟",
+       "options": [
+        "1/2",
+        "3",
+        "10",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مستطيل طوله 6 وعرضه 4، ومستطيل مشابه له طوله 9. ما عرضه؟",
+       "options": [
+        "6",
+        "4",
+        "8",
+        "9"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مثلثان متشابهان: أضلاع الأول 5 و 6 و 7، وضلعه المناظر للضلع 5 في الثاني هو 10. ما طول الضلع المناظر للضلع 6؟",
+       "options": [
+        "3",
+        "12",
+        "11",
+        "14"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة عن المثلثات؟",
+       "options": [
+        "المتشابهان متطابقان دائماً",
+        "المتشابهان لهما المساحة نفسها",
+        "كل مثلثين متطابقين متشابهان",
+        "المتشابهان لهما المحيط نفسه"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مربعان ضلع الأول 3 سم وضلع الثاني 9 سم. ما نسبة مساحة الصغير إلى مساحة الكبير؟",
+       "options": [
+        "1/3",
+        "1/6",
+        "3",
+        "1/9"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ظل شجرة 8 م، وظل شخص طوله 1.5 م يساوي 2 م. ما ارتفاع الشجرة؟",
+       "options": [
+        "6 م",
+        "12 م",
+        "4 م",
+        "3 م"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مضلعان متشابهان، محيط الأول 24 سم ومحيط الثاني 36 سم. ما نسبة طول أي ضلع في الأول إلى المناظر له في الثاني؟",
+       "options": [
+        "3/2",
+        "2/3",
+        "4/9",
+        "12"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مضلعان متشابهان مساحتاهما 16 سم² و 36 سم². ما نسبة تشابه الأول إلى الثاني؟",
+       "options": [
+        "4/9",
+        "3/2",
+        "2/3",
+        "1/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مستطيل بعداه 2 و 3 كُبّر بعامل 4. ما مساحة المستطيل الجديد؟",
+       "options": [
+        "24",
+        "48",
+        "12",
+        "96"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التكبير والتصغير والقياس غير المباشر",
+     "titleEn": "Dilations and Indirect Measurement",
+     "questions": [
+      {
+       "text": "ما صورة النقطة (3، 4) بالتكبير بمعامل 2 ومركزه نقطة الأصل؟",
+       "options": [
+        "(5، 6)",
+        "(3، 8)",
+        "(1.5، 2)",
+        "(6، 8)"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي معامل تكبير يُصغّر الشكل؟",
+       "options": [
+        "1/2",
+        "2",
+        "3",
+        "5"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مثلث رؤوسه (1، 1) و (2، 1) و (1، 3). بتكبير معامله 3 من نقطة الأصل، ما صورة الرأس (1، 3)؟",
+       "options": [
+        "(3، 3)",
+        "(3، 9)",
+        "(2، 6)",
+        "(4، 9)"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عمود يلقي ظلاً طوله 6 م، ورجل طوله 1.8 م يلقي ظلاً طوله 2 م. ما ارتفاع العمود؟",
+       "options": [
+        "3.6 م",
+        "10.8 م",
+        "5.4 م",
+        "4 م"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "صورة ارتفاعها 12 سم تُكبَّر حتى يصبح ارتفاعها 30 سم. ما معامل التكبير؟",
+       "options": [
+        "0.4",
+        "18",
+        "42",
+        "2.5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "خريطة مقياسها 1 : 20000. إذا كانت المسافة بين نقطتين عليها 4 سم، فما المسافة الحقيقية بالمتر؟",
+       "options": [
+        "800 م",
+        "80 م",
+        "8000 م",
+        "5000 م"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مستطيل رؤوسه (1، 1) و (4، 1) و (4، 2) و (1، 2)، كُبّر من نقطة الأصل بمعامل 3. ما مساحة صورته؟",
+       "options": [
+        "9",
+        "27",
+        "3",
+        "12"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ضلع في مثلث طوله 4 سم، وصورته بتكبير معامله 2. ما طول الضلع المناظر في الصورة؟",
+       "options": [
+        "2 سم",
+        "6 سم",
+        "8 سم",
+        "4 سم"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "نقطة A (2، 3) كُبّرت بمعامل 2 من مركز (1، 1). ما صورة A؟",
+       "options": [
+        "(4، 6)",
+        "(5، 7)",
+        "(2، 3)",
+        "(3، 5)"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "إذا كُبّر شكل بمعامل 3، فكم مرة تزيد مساحته؟",
+       "options": [
+        "9 مرات",
+        "3 مرات",
+        "6 مرات",
+        "27 مرة"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "النسبة المئوية",
+   "titleEn": "Percents",
+   "lessons": [
+    {
+     "titleAr": "إيجاد النسب المئوية ذهنيا والتقدير",
+     "titleEn": "Finding Percents Mentally and Estimating",
+     "questions": [
+      {
+       "text": "ما قيمة 10% من 250؟",
+       "options": [
+        "25",
+        "2.5",
+        "40",
+        "250"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة 50% من 360؟",
+       "options": [
+        "90",
+        "180",
+        "150",
+        "240"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة 25% من 80؟",
+       "options": [
+        "10",
+        "25",
+        "20",
+        "40"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة 1% من 540؟",
+       "options": [
+        "54",
+        "540",
+        "0.54",
+        "5.4"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة 15% من 240؟",
+       "options": [
+        "36",
+        "24",
+        "30",
+        "45"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة 120% من 75؟",
+       "options": [
+        "75",
+        "90",
+        "80",
+        "95"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة 35% من 60؟",
+       "options": [
+        "18",
+        "24",
+        "21",
+        "27"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي تقدير لـ 19% من 398 هو الأنسب بالتقريب الذهني؟",
+       "options": [
+        "40",
+        "60",
+        "100",
+        "80"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "خصم 30% على سلعة سعرها 450 ريالا. ما السعر بعد الخصم؟",
+       "options": [
+        "315",
+        "135",
+        "280",
+        "420"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم تساوي 12.5% من 640؟",
+       "options": [
+        "64",
+        "80",
+        "72",
+        "96"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الجبر: المعادلة المئوية",
+     "titleEn": "Algebra: The Percent Equation",
+     "questions": [
+      {
+       "text": "ما النسبة المئوية لـ 25 من 100؟",
+       "options": [
+        "2.5%",
+        "250%",
+        "25%",
+        "75%"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان الكل 200 والنسبة 40%، فما الجزء؟",
+       "options": [
+        "5",
+        "50",
+        "120",
+        "80"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان 30 يمثل 60% من عدد، فما هذا العدد؟",
+       "options": [
+        "50",
+        "18",
+        "90",
+        "45"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم بالمئة يمثل العدد 15 من 60؟",
+       "options": [
+        "15%",
+        "25%",
+        "20%",
+        "40%"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان 18 يمثل 45% من عدد، فما هذا العدد؟",
+       "options": [
+        "8.1",
+        "30",
+        "40",
+        "80"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة: 0.2 × س = 36، فما قيمة س؟",
+       "options": [
+        "7.2",
+        "72",
+        "1800",
+        "180"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "العدد 45 يمثل 75% من أي عدد؟",
+       "options": [
+        "60",
+        "75",
+        "54",
+        "80"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في فصل فيه 36 طالبا نجح منهم 27. ما النسبة المئوية للناجحين؟",
+       "options": [
+        "60%",
+        "75%",
+        "70%",
+        "80%"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما النسبة المئوية الممثلة بالعدد 40 من 250؟",
+       "options": [
+        "4%",
+        "25%",
+        "16%",
+        "40%"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "إذا كان 35% من عدد يساوي 56، فما هذا العدد؟",
+       "options": [
+        "91",
+        "19.6",
+        "196",
+        "160"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التغير المئوي",
+     "titleEn": "Percent Change",
+     "questions": [
+      {
+       "text": "ارتفع سعر كتاب من 50 ريالا إلى 60 ريالا. ما نسبة الزيادة؟",
+       "options": [
+        "20%",
+        "10%",
+        "25%",
+        "50%"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "نقص عدد الطلاب من 200 إلى 150. ما نسبة النقص؟",
+       "options": [
+        "50%",
+        "25%",
+        "33%",
+        "75%"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كانت القيمة القديمة 40 والقيمة الجديدة 50. ما التغير المئوي؟",
+       "options": [
+        "10%",
+        "20%",
+        "25%",
+        "125%"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "انخفض سعر جهاز من 800 ريال إلى 600 ريال. ما نسبة الانخفاض؟",
+       "options": [
+        "20%",
+        "33%",
+        "75%",
+        "25%"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ارتفع عدد زوار متجر من 80 إلى 104. ما نسبة الزيادة؟",
+       "options": [
+        "30%",
+        "24%",
+        "34%",
+        "130%"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "انخفضت كمية من 60 إلى 45. ما التغير المئوي؟",
+       "options": [
+        "25%",
+        "-25%",
+        "-15%",
+        "15%"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "زاد سعر قميص قيمته 200 ريال بنسبة 15%. ما السعر الجديد؟",
+       "options": [
+        "215",
+        "185",
+        "230",
+        "300"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "انخفض سعر سلعة قيمتها 100 ريال بنسبة 20%، ثم ارتفع السعر الجديد بنسبة 20%. ما السعر النهائي؟",
+       "options": [
+        "100",
+        "80",
+        "104",
+        "96"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "انخفض عدد سكان قرية من 1000 بنسبة 10%، ثم زاد العدد الجديد بنسبة 10%. كم أصبح العدد؟",
+       "options": [
+        "990",
+        "1000",
+        "980",
+        "1010"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "زاد عدد من 50 إلى 75، ثم انخفض من 75 إلى 50. ما نسبة الانخفاض في الخطوة الثانية؟",
+       "options": [
+        "25%",
+        "33.3%",
+        "50%",
+        "66.7%"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الهندسة والاستدلال المكاني",
+   "titleEn": "Geometry and Spatial Reasoning",
+   "lessons": [
+    {
+     "titleAr": "علاقات الزوايا والمستقيمات والمثلثات",
+     "titleEn": "Angle and Line Relationships and Triangles",
+     "questions": [
+      {
+       "text": "ما مجموع قياسات الزوايا الداخلية للمثلث؟",
+       "options": [
+        "90°",
+        "270°",
+        "180°",
+        "360°"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "زاويتان متتامتان إحداهما 35°. ما قياس الأخرى؟",
+       "options": [
+        "145°",
+        "125°",
+        "35°",
+        "55°"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "زاويتان متكاملتان إحداهما 110°. ما قياس الأخرى؟",
+       "options": [
+        "70°",
+        "80°",
+        "180°",
+        "250°"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "زاويتان متقابلتان بالرأس إحداهما 65°. ما قياس الأخرى؟",
+       "options": [
+        "115°",
+        "65°",
+        "25°",
+        "130°"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مثلث فيه زاويتان قياسهما 50° و60°. ما قياس الزاوية الثالثة؟",
+       "options": [
+        "60°",
+        "80°",
+        "70°",
+        "90°"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مستقيمان متوازيان قطعهما قاطع، وكانت إحدى الزاويتين الداخليتين المتبادلتين 72°. ما قياس الأخرى؟",
+       "options": [
+        "18°",
+        "108°",
+        "144°",
+        "72°"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مستقيمان متوازيان قطعهما قاطع، وكانت إحدى الزاويتين الداخليتين على جهة واحدة 115°. ما قياس الأخرى؟",
+       "options": [
+        "65°",
+        "75°",
+        "25°",
+        "245°"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قياس كل زاوية في المثلث متساوي الأضلاع؟",
+       "options": [
+        "45°",
+        "60°",
+        "90°",
+        "120°"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مثلث قائم الزاوية إحدى زاويتيه الحادتين 28°. ما قياس الزاوية الحادة الأخرى؟",
+       "options": [
+        "152°",
+        "72°",
+        "62°",
+        "118°"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مثلث متساوي الساقين زاوية رأسه 40°. ما قياس كل زاوية من زاويتي القاعدة؟",
+       "options": [
+        "50°",
+        "100°",
+        "140°",
+        "70°"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المضلعات والزوايا",
+     "titleEn": "Polygons and Angles",
+     "questions": [
+      {
+       "text": "ما مجموع الزوايا الداخلية للمضلع الخماسي؟",
+       "options": [
+        "540°",
+        "360°",
+        "720°",
+        "900°"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مجموع الزوايا الداخلية للمربع؟",
+       "options": [
+        "180°",
+        "360°",
+        "270°",
+        "450°"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد أضلاع المسدس؟",
+       "options": [
+        "5",
+        "8",
+        "6",
+        "7"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مجموع الزوايا الداخلية للمضلع الثماني؟",
+       "options": [
+        "900°",
+        "1260°",
+        "1440°",
+        "1080°"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مضلع منتظم عدد أضلاعه 9. ما قياس كل زاوية داخلية فيه؟",
+       "options": [
+        "140°",
+        "120°",
+        "150°",
+        "160°"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قياس الزاوية الخارجية لمضلع منتظم 45°. كم عدد أضلاعه؟",
+       "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجموع قياسات الزوايا الخارجية لأي مضلع محدب، بأخذ زاوية خارجية واحدة عند كل رأس؟",
+       "options": [
+        "180°",
+        "540°",
+        "360°",
+        "720°"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مضلع منتظم قياس زاويته الداخلية 150°. كم عدد أضلاعه؟",
+       "options": [
+        "8",
+        "10",
+        "15",
+        "12"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "زوايا مثلث نسبتها 2 : 3 : 4. ما قياس أكبر زاوية فيه؟",
+       "options": [
+        "80°",
+        "40°",
+        "60°",
+        "90°"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "رباعي محدب زواياه x و2x و3x و4x. ما قيمة x؟",
+       "options": [
+        "40",
+        "36",
+        "72",
+        "90"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تطابق المضلعات",
+     "titleEn": "Congruent Polygons",
+     "questions": [
+      {
+       "text": "إذا تطابق مضلعان، فإن أضلاعهما المتناظرة تكون...؟",
+       "options": [
+        "متوازية",
+        "متعامدة",
+        "متساوية في الطول",
+        "مختلفة في الطول"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الرمز الذي يدل على التطابق؟",
+       "options": [
+        "≈",
+        "≠",
+        "∥",
+        "≅"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مستطيلان متطابقان طوله 8 سم وعرضه 5 سم. ما عرض المستطيل الآخر؟",
+       "options": [
+        "5 سم",
+        "8 سم",
+        "13 سم",
+        "40 سم"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مثلثان أضلاع كل منهما 3 سم و4 سم و5 سم. ما العلاقة بينهما؟",
+       "options": [
+        "مختلفان في المحيط",
+        "متطابقان",
+        "متوازيان",
+        "غير متطابقين"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "المثلث ABC يطابق المثلث DEF، وقياس الزاوية A يساوي 50°. ما قياس الزاوية D؟",
+       "options": [
+        "40°",
+        "80°",
+        "50°",
+        "130°"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "محيط مثلث 24 سم، ومثلث آخر يطابقه. ما محيط المثلث الثاني؟",
+       "options": [
+        "12 سم",
+        "30 سم",
+        "48 سم",
+        "24 سم"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي شرط يكفي وحده لتطابق مثلثين؟",
+       "options": [
+        "ضلع وزاويتان مجاورتان له متساوية في المثلثين",
+        "زاويتان متساويتان فقط",
+        "ضلعان متساويان فقط",
+        "الزوايا الثلاث متساوية فقط"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مربعان متطابقان، طول ضلع الأول 7 سم. ما محيط الثاني؟",
+       "options": [
+        "14 سم",
+        "28 سم",
+        "21 سم",
+        "49 سم"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "المثلث ABC يطابق المثلث PQR، وكان AB = 3x و PQ = 12. ما قيمة x؟",
+       "options": [
+        "3",
+        "9",
+        "4",
+        "36"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي المثلثات التالية يطابق مثلثا أضلاعه 5 و12 و13؟",
+       "options": [
+        "أضلاعه 5 و12 و14",
+        "أضلاعه 6 و12 و13",
+        "أضلاعه 5 و12 و12",
+        "أضلاعه 12 و13 و5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التماثل والانعكاس والانسحاب والدوران",
+     "titleEn": "Symmetry, Reflections, Translations, and Rotations",
+     "questions": [
+      {
+       "text": "كم محور تماثل للمستطيل غير المربع؟",
+       "options": [
+        "2",
+        "0",
+        "1",
+        "4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم محور تماثل للمربع؟",
+       "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي تحويل هندسي يحرك الشكل دون أن يقلبه أو يديره أو يغير حجمه؟",
+       "options": [
+        "الانعكاس",
+        "الدوران",
+        "الانسحاب",
+        "التكبير"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "عند انعكاس النقطة (3, 5) عبر محور الصادات (محور y)، ما صورتها؟",
+       "options": [
+        "(3, -5)",
+        "(-3, -5)",
+        "(5, 3)",
+        "(-3, 5)"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "انسحاب النقطة (2, -1) بمقدار (3, 4). ما صورة النقطة؟",
+       "options": [
+        "(5, 3)",
+        "(-1, 3)",
+        "(6, -4)",
+        "(5, -5)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "دوران النقطة (1, 0) حول نقطة الأصل بزاوية 90° عكس اتجاه عقارب الساعة. ما صورتها؟",
+       "options": [
+        "(-1, 0)",
+        "(0, 1)",
+        "(0, -1)",
+        "(1, 1)"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم محور تماثل لمثلث متساوي الأضلاع؟",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما أصغر زاوية دوران تطابق المربع نفسه حول مركزه؟",
+       "options": [
+        "45°",
+        "60°",
+        "180°",
+        "90°"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم مرة يكمل الشكل دورة كاملة (360°) إذا دار 72° في كل مرة؟",
+       "options": [
+        "5",
+        "4",
+        "6",
+        "72"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "انعكس شكل عبر محور السينات (محور x). ما صورة النقطة (4, 1)؟",
+       "options": [
+        "(-4, 1)",
+        "(4, -1)",
+        "(-4, -1)",
+        "(1, -4)"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الإحصاء",
+   "titleEn": "Statistics",
+   "lessons": [
+    {
+     "titleAr": "المدرجات التكرارية والقطاعات الدائرية",
+     "titleEn": "Histograms and Circle Graphs",
+     "questions": [
+      {
+       "text": "في المدرج التكراري، ماذا يمثل ارتفاع العمود؟",
+       "options": [
+        "مركز الفئة",
+        "عدد الفئات",
+        "عدد القيم في الفئة (التكرار)",
+        "مجموع كل القيم"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مجموع تكرارات أربع فئات في مدرج هو: 3 و5 و2 و4. ما المجموع؟",
+       "options": [
+        "12",
+        "10",
+        "16",
+        "14"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما زاوية القطاع الدائري الذي يمثل 25% من البيانات؟",
+       "options": [
+        "90°",
+        "45°",
+        "25°",
+        "180°"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "فئة تمثل 30% من البيانات في دائرة بيانات. ما زاوية قطاعها؟",
+       "options": [
+        "60°",
+        "108°",
+        "90°",
+        "120°"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قطاع في دائرة بيانات زاويته 72°. ما النسبة المئوية التي يمثلها؟",
+       "options": [
+        "72%",
+        "15%",
+        "20%",
+        "25%"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "من بين 60 طالبا، يحب 15 منهم الرياضيات. ما زاوية القطاع الذي يمثلهم؟",
+       "options": [
+        "15°",
+        "25°",
+        "150°",
+        "90°"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في مدرج، تكرار الفئة 0 إلى 10 هو 4، وتكرار الفئة 10 إلى 20 هو 7. ما الفرق بين التكرارين؟",
+       "options": [
+        "3",
+        "11",
+        "2",
+        "28"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجموع زوايا القطاعات الدائرية في دائرة البيانات كلها؟",
+       "options": [
+        "180°",
+        "360°",
+        "90°",
+        "720°"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عدد الطلاب 200، وزاوية قطاع إحدى الفئات 54°. كم طالبا في هذه الفئة؟",
+       "options": [
+        "54",
+        "15",
+        "30",
+        "36"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في دائرة بيانات، قطاعان زاويتاهما 120° و150°. ما زاوية القطاع الثالث الباقي؟",
+       "options": [
+        "60°",
+        "270°",
+        "120°",
+        "90°"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "مقاييس النزعة المركزية والتشتت",
+     "titleEn": "Measures of Central Tendency and Variation",
+     "questions": [
+      {
+       "text": "ما الوسط الحسابي للأعداد 2 و4 و6 و8؟",
+       "options": [
+        "5",
+        "4",
+        "6",
+        "20"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الوسيط للأعداد 3 و7 و9؟",
+       "options": [
+        "6",
+        "7",
+        "9",
+        "19"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما المنوال للقيم 2 و5 و5 و7 و8؟",
+       "options": [
+        "2",
+        "7",
+        "5",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مدى الأعداد 4 و10 و15 و3؟",
+       "options": [
+        "11",
+        "18",
+        "7",
+        "12"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الوسيط للأعداد 1 و3 و4 و8 و10 و12؟",
+       "options": [
+        "6",
+        "4",
+        "8",
+        "7"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "وسط حسابي لستة أعداد مجموعها 84. ما الوسط الحسابي؟",
+       "options": [
+        "12",
+        "14",
+        "16",
+        "84"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما المنوال للأعداد 3 و3 و5 و9 و9 و9 و12؟",
+       "options": [
+        "3",
+        "12",
+        "9",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أربع درجات: 70 و80 و90 و س، ووسطها الحسابي 80. ما قيمة س؟",
+       "options": [
+        "70",
+        "90",
+        "100",
+        "80"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مجموعة عدد عناصرها 4 ووسطها الحسابي 6، أضيف إليها العدد 10. ما الوسط الحسابي الجديد؟",
+       "options": [
+        "6.8",
+        "7",
+        "6",
+        "5.5"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مجموعة الأعداد 5 و8 و س و12 مداها 9، وكانت س أقل من 5. ما قيمة س؟",
+       "options": [
+        "4",
+        "3",
+        "7",
+        "9"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التمثيل بالصندوق وطرفيه والساق والورقة",
+     "titleEn": "Box-and-Whisker and Stem-and-Leaf Plots",
+     "questions": [
+      {
+       "text": "في ورقة الساق والورقة، الساق 2 والورقة 5 تمثل العدد؟",
+       "options": [
+        "52",
+        "2.5",
+        "25",
+        "7"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في مخطط الصندوق وطرفيه، الخط الذي داخل الصندوق يمثل؟",
+       "options": [
+        "المدى",
+        "المنوال",
+        "أكبر قيمة",
+        "الوسيط"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في مخطط الصندوق وطرفيه، الطرفان يمثلان؟",
+       "options": [
+        "أصغر قيمة وأكبر قيمة",
+        "الوسط الحسابي والمنوال",
+        "الربيعين فقط",
+        "المدى والمنوال"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في ورقة الساق والورقة، الساق 3 تحتها الأوراق 1 و2 و4. كم قيمة تمثلها هذه الساق؟",
+       "options": [
+        "1",
+        "3",
+        "4",
+        "7"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الوسيط للأعداد 4 و6 و7 و9 و12 و15 و20؟",
+       "options": [
+        "12",
+        "7",
+        "9",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الربيع الأدنى (الربيع الأول) لمجموعة الأعداد 1 و3 و5 و7 و9 و11 و13 و15؟",
+       "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أصغر قيمة في بيانات هي 12 وأكبر قيمة هي 47. ما المدى؟",
+       "options": [
+        "35",
+        "59",
+        "25",
+        "45"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في ورقة الساق والورقة، الساق 1 وأوراقها 0 و3 و8. ما وسيط هذه القيم الثلاث؟",
+       "options": [
+        "10",
+        "13",
+        "18",
+        "11"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مجموعة بيانات: 2 و4 و6 و8 و10 و12 و14 و16. ما الربيع الأعلى؟",
+       "options": [
+        "12",
+        "14",
+        "13",
+        "11"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في مخطط الصندوق، يمتد الصندوق من 10 إلى 20، وأصغر قيمة 4 وأكبر قيمة 35. ما المدى الربيعي؟",
+       "options": [
+        "31",
+        "16",
+        "35",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "اختيار طريقة التمثيل المناسبة",
+     "titleEn": "Choosing the Appropriate Display",
+     "questions": [
+      {
+       "text": "أي تمثيل يناسب عرض نسب أجزاء من كل واحد؟",
+       "options": [
+        "القطاعات الدائرية",
+        "الخط البياني",
+        "الساق والورقة",
+        "مخطط الصندوق وطرفيه"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي تمثيل يناسب تتبع تغير درجة الحرارة يوما بعد يوم؟",
+       "options": [
+        "القطاعات الدائرية",
+        "الخط البياني",
+        "الساق والورقة",
+        "مخطط الصندوق وطرفيه"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي تمثيل يناسب مقارنة عدد الطلاب في عدة صفوف؟",
+       "options": [
+        "الساق والورقة",
+        "مخطط الصندوق وطرفيه",
+        "الأعمدة",
+        "الخط البياني"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "لعرض بيانات قليلة مع إبقاء كل قيمة ظاهرة وترتيبها، ما أنسب تمثيل؟",
+       "options": [
+        "المدرج التكراري",
+        "القطاعات الدائرية",
+        "الخط البياني",
+        "الساق والورقة"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "لمعرفة أصغر قيمة وأكبر قيمة والوسيط والربيعين بنظرة سريعة، ما أنسب تمثيل؟",
+       "options": [
+        "مخطط الصندوق وطرفيه",
+        "القطاعات الدائرية",
+        "الخط البياني",
+        "الأعمدة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "لعرض عدد القيم في كل فئة من فئات متصلة وإظهار شكل التوزيع، ما أنسب تمثيل؟",
+       "options": [
+        "الساق والورقة",
+        "المدرج التكراري",
+        "مخطط الصندوق وطرفيه",
+        "القطاعات الدائرية"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "لمقارنة توزيع درجات فصلين على محور واحد، ما أنسب تمثيل؟",
+       "options": [
+        "قطاعان دائريان لكل فصل",
+        "خطان بيانيان متقاطعان لكل فصل",
+        "مخططان متوازيان لمخطط الصندوق وطرفيه",
+        "جدول تكراري دون رسم"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "لتوضيح حصة كل نوع من أربعة أنواع سيارات من إجمالي المبيعات، ما أنسب تمثيل؟",
+       "options": [
+        "الخط البياني",
+        "الساق والورقة",
+        "مخطط الصندوق وطرفيه",
+        "القطاعات الدائرية"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "لعرض أعداد الطلاب الذين نجحوا في كل شهر خلال السنة الدراسية بهدف مقارنة الشهور ببعضها، ما أنسب تمثيل؟",
+       "options": [
+        "الأعمدة",
+        "المدرج التكراري",
+        "القطاعات الدائرية",
+        "الساق والورقة"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "بيانات فيها قيمة متطرفة كبيرة جدا بعيدة عن بقية القيم، أي تمثيل يُبرز أصغر قيمة وأكبرها بوضوح؟",
+       "options": [
+        "المدرج التكراري",
+        "مخطط الصندوق وطرفيه",
+        "الخط البياني",
+        "الساق والورقة"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الاحتمالات",
+   "titleEn": "Probability",
+   "lessons": [
+    {
+     "titleAr": "عد النواتج",
+     "titleEn": "Counting Outcomes",
+     "questions": [
+      {
+       "text": "كم عدد النواتج الممكنة عند رمي قطعة نقود مرة واحدة؟",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "عند رمي حجر نرد مرة واحدة، كم عدد النواتج الممكنة؟",
+       "options": [
+        "3",
+        "5",
+        "6",
+        "12"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما عدد النواتج الممكنة عند رمي قطعتي نقود معاً؟",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "يختار طالب قميصاً من 3 ألوان وبنطالاً من لونين. كم زياً مختلفاً يمكنه تكوينه؟",
+       "options": [
+        "5",
+        "6",
+        "9",
+        "12"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما عدد النواتج الممكنة عند رمي قطعة نقود ثلاث مرات؟",
+       "options": [
+        "3",
+        "6",
+        "8",
+        "9"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم عدد الأعداد المكونة من رقمين مختلفين يمكن تكوينها من الأرقام 1 و2 و3؟",
+       "options": [
+        "3",
+        "4",
+        "6",
+        "9"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عند اختيار عدد صحيح من 1 إلى 10 بشكل عشوائي، كم عدد النواتج الممكنة؟",
+       "options": [
+        "10",
+        "9",
+        "11",
+        "100"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "رقم سري مكون من رقمين مختلفين من الأرقام 0 إلى 4، ولا يبدأ بالصفر. كم رقماً سرياً ممكناً؟",
+       "options": [
+        "10",
+        "12",
+        "16",
+        "20"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "رمت نورة قطعة نقود ثم رمت حجر نرد مرة واحدة. كم عدد النواتج الممكنة للتجربة كلها؟",
+       "options": [
+        "6",
+        "8",
+        "12",
+        "18"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم عدد النواتج الممكنة عند رمي حجر نرد مرتين متتاليتين؟",
+       "options": [
+        "36",
+        "12",
+        "216",
+        "24"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "احتمال الحوادث المركبة",
+     "titleEn": "Probability of Compound Events",
+     "questions": [
+      {
+       "text": "عند رمي قطعة نقود مرتين، ما احتمال ظهور صورتين؟",
+       "options": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "3/4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "عند رمي حجر نرد مرة واحدة، ما احتمال ظهور عدد زوجي؟",
+       "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "عند رمي حجر نرد مرة واحدة، ما احتمال ظهور عدد أكبر من 4؟",
+       "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "1/2"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "عند رمي قطعة نقود وحجر نرد معاً، ما احتمال ظهور الكتابة مع عدد أكبر من 4؟",
+       "options": [
+        "1/12",
+        "1/6",
+        "1/4",
+        "1/2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "صندوق فيه 3 كرات حمراء و2 زرقاء، سُحبت منه كرة عشوائياً. ما احتمال أن تكون زرقاء؟",
+       "options": [
+        "3/5",
+        "2/5",
+        "1/5",
+        "2/3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "صندوق فيه 4 كرات مرقمة من 1 إلى 4، سُحبت منه كرة عشوائياً. ما احتمال أن يكون رقمها عدداً فردياً؟",
+       "options": [
+        "1/4",
+        "1/3",
+        "3/4",
+        "1/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قرص مقسم إلى 8 قطاعات متساوية، منها 3 مظللة. ما احتمال أن يستقر المؤشر على قطاع مظلل؟",
+       "options": [
+        "3/8",
+        "3/5",
+        "5/8",
+        "1/3"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "يلقي طالب قطعة نقود ثلاث مرات. ما احتمال ظهور الصورة مرة واحدة على الأقل؟",
+       "options": [
+        "1/8",
+        "3/8",
+        "7/8",
+        "1/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "إذا كان احتمال حدث ما هو 3/10، فما احتمال عدم وقوعه؟",
+       "options": [
+        "3/10",
+        "7/10",
+        "1",
+        "1/3"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما احتمال ظهور عدد أولي عند رمي حجر نرد مرة واحدة؟",
+       "options": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "5/6"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الاحتمال النظري والتجريبي",
+     "titleEn": "Theoretical and Experimental Probability",
+     "questions": [
+      {
+       "text": "ما الاحتمال النظري لظهور الصورة عند رمي قطعة نقود عادلة؟",
+       "options": [
+        "0",
+        "1/4",
+        "1/2",
+        "1"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "رُميت قطعة نقود 100 مرة فظهرت الكتابة 46 مرة. ما الاحتمال التجريبي لظهور الكتابة؟",
+       "options": [
+        "46/100",
+        "54/100",
+        "1/2",
+        "100/46"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ألقى لاعب حجر نرد 60 مرة فظهر العدد 6 في 12 مرة. ما الاحتمال التجريبي لظهور العدد 6؟",
+       "options": [
+        "1/6",
+        "1/5",
+        "1/12",
+        "2/5"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "الاحتمال النظري لحدث يُحسب بالاعتماد على:",
+       "options": [
+        "عدد مرات تكرار التجربة فعلياً",
+        "عدد النواتج الممكنة المتساوية في فرص الظهور",
+        "رأي الطلاب في الحدث",
+        "نتائج تجربة واحدة سابقة فقط"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة عن الاحتمال التجريبي؟",
+       "options": [
+        "قد يكون أكبر من 1",
+        "لا يكون أقل من صفر",
+        "يساوي 1 دائماً للحدث المستحيل",
+        "لا يتغير مهما تكررت التجربة"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "تكررت تجربة 40 مرة، وحدث الحصول على عدد زوجي 22 مرة. ما الاحتمال التجريبي لهذا الحدث؟",
+       "options": [
+        "11/20",
+        "9/20",
+        "2/5",
+        "3/5"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "الاحتمال النظري لظهور عدد زوجي على حجر نرد هو 1/2، وتجريبياً ظهر عدد زوجي 30 مرة من 50 رمية. ما الفرق بين الاحتمال التجريبي والنظري؟",
+       "options": [
+        "1/10",
+        "1/5",
+        "1/2",
+        "3/5"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "تُرمى قطعة نقود عادلة 200 مرة. كم مرة نتوقع نظرياً ظهور الكتابة؟",
+       "options": [
+        "50",
+        "100",
+        "150",
+        "200"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "تكرر ظهور الوجه 3 في 90 رمية لحجر نرد 18 مرة. ما الاحتمال التجريبي لظهور الوجه 3؟",
+       "options": [
+        "1/5",
+        "1/6",
+        "1/9",
+        "1/3"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كلما زاد عدد مرات التجربة، فإن الاحتمال التجريبي غالباً:",
+       "options": [
+        "يقترب من الاحتمال النظري",
+        "يصبح صفراً",
+        "يبتعد عن الاحتمال النظري",
+        "يصبح مساوياً 1"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "استعمال المعاينة في التنبؤ",
+     "titleEn": "Using Sampling to Predict",
+     "questions": [
+      {
+       "text": "في مدرسة فيها 400 طالب، اختير 40 طالباً عشوائياً فكان 10 منهم يحبون كرة القدم. كم طالباً نتوقع أن يحب كرة القدم في المدرسة كلها؟",
+       "options": [
+        "40",
+        "100",
+        "200",
+        "400"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "من عينة عشوائية من 50 طالباً، اختار 20 منهم الشاي. في مدرسة فيها 1000 طالب، كم نتوقع أن يفضلوا الشاي؟",
+       "options": [
+        "200",
+        "400",
+        "500",
+        "800"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "فحصت شركة 120 قطعة من إنتاجها فوجدت 6 معيبة. كم قطعة معيبة نتوقع في 2400 قطعة؟",
+       "options": [
+        "120",
+        "60",
+        "240",
+        "300"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "لماذا تُختار العينة عشوائياً عند التنبؤ؟",
+       "options": [
+        "لتكون النتائج أسرع فقط",
+        "لتمثل المجتمع تمثيلاً عادلاً",
+        "لتقليل عدد الأسئلة",
+        "لتكون العينة أكبر من المجتمع"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عادةً، كلما كانت العينة أكبر:",
+       "options": [
+        "كان التقدير للمجتمع أدق",
+        "كان التقدير أبعد عن الواقع",
+        "لم تتغير النتيجة أبداً",
+        "لم تعد العينة تمثل المجتمع"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في مدرسة فيها 600 طالب، سُئل 30 طالباً عن لعبتهم المفضلة فاختار 9 منهم كرة القدم. كم طالباً نتوقع في المدرسة يفضلون كرة القدم؟",
+       "options": [
+        "90",
+        "120",
+        "180",
+        "300"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "استُطلعت آراء 60 شخصاً فوافق 45 منهم على المشروع. ما نسبة الموافقة في العينة؟",
+       "options": [
+        "25%",
+        "45%",
+        "60%",
+        "75%"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في مزرعة فيها 1500 شجرة، فُحصت 60 شجرة عشوائياً فوُجد 6 منها مصابة. كم شجرة مصابة نتوقع في المزرعة؟",
+       "options": [
+        "15",
+        "150",
+        "250",
+        "600"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "من عينة عشوائية من 200 طالب، يفضل 70 منهم الفن. في مدرسة فيها 1200 طالب، ما التقدير الأقرب لعدد من يفضلون الفن؟",
+       "options": [
+        "350",
+        "600",
+        "700",
+        "420"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "لماذا قد تُخطئ نتيجة المعاينة أحياناً؟",
+       "options": [
+        "لأن العينة قد لا تمثل المجتمع تماماً",
+        "لأن المجتمع لا يمكن عدّه",
+        "لأن الأعداد تكون دائماً متساوية",
+        "لأن العينة أكبر من المجتمع"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "القياس: المساحة والحجم",
+   "titleEn": "Measurement: Area and Volume",
+   "lessons": [
+    {
+     "titleAr": "مساحات الأشكال المركبة والأشكال الثلاثية الأبعاد",
+     "titleEn": "Areas of Composite Figures and Three-Dimensional Figures",
+     "questions": [
+      {
+       "text": "مستطيل طوله 10 سم وعرضه 4 سم. ما مساحته؟",
+       "options": [
+        "14",
+        "28",
+        "40",
+        "80"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مثلث قاعدته 8 سم وارتفاعه 5 سم. ما مساحته؟",
+       "options": [
+        "13",
+        "20",
+        "40",
+        "26"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مستطيل طوله 8 سم وعرضه 5 سم، قُصّ من أحد أركانه مربع طول ضلعه 2 سم. ما مساحة الشكل الباقي؟",
+       "options": [
+        "44",
+        "36",
+        "30",
+        "20"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "دائرة نصف قطرها 7 سم. ما مساحتها بدلالة π؟",
+       "options": [
+        "14π",
+        "7π",
+        "49π",
+        "98π"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "نصف دائرة قطرها 10 سم. ما مساحتها بدلالة π؟",
+       "options": [
+        "25π",
+        "12.5π",
+        "5π",
+        "10π"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "شبه منحرف قاعدتاه 6 سم و10 سم وارتفاعه 4 سم. ما مساحته؟",
+       "options": [
+        "16",
+        "24",
+        "32",
+        "64"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "متوازي أضلاع قاعدته 9 سم وارتفاعه المناظر 4 سم. ما مساحته؟",
+       "options": [
+        "36",
+        "13",
+        "72",
+        "18"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجموع مساحتي مربعين منفصلين ضلعاهما 3 سم و4 سم؟",
+       "options": [
+        "25",
+        "12",
+        "7",
+        "49"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مستطيل أبعاده 12 سم و7 سم، قُطع منه مثلث قائم ضلعاه القائمان 4 سم و3 سم. ما مساحة الباقي؟",
+       "options": [
+        "78",
+        "84",
+        "6",
+        "90"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مربع محيطه 36 سم. ما مساحته؟",
+       "options": [
+        "9",
+        "144",
+        "36",
+        "81"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حجم المنشور والأسطوانة",
+     "titleEn": "Volume of Prisms and Cylinders",
+     "questions": [
+      {
+       "text": "منشور قاعدته مستطيلة طولها 4 سم وعرضها 5 سم، وارتفاعه 6 سم. ما حجمه؟",
+       "options": [
+        "15",
+        "60",
+        "120",
+        "240"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مكعب طول حرفه 4 سم. ما حجمه؟",
+       "options": [
+        "48",
+        "64",
+        "16",
+        "12"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "منشور قاعدته مثلثة مساحتها 12 سم² وارتفاعه 5 سم. ما حجمه؟",
+       "options": [
+        "60",
+        "17",
+        "24",
+        "12"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أسطوانة نصف قطر قاعدتها 3 سم وارتفاعها 10 سم. ما حجمها بدلالة π؟",
+       "options": [
+        "30π",
+        "900π",
+        "60π",
+        "90π"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أسطوانة قطر قاعدتها 8 سم وارتفاعها 5 سم. ما حجمها بدلالة π؟",
+       "options": [
+        "40π",
+        "80π",
+        "160π",
+        "20π"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "وحدة قياس الحجم هي:",
+       "options": [
+        "سم",
+        "سم²",
+        "سم³",
+        "سم°"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا ضوعف ارتفاع منشور مع بقاء قاعدته كما هي، فإن حجمه:",
+       "options": [
+        "يقل إلى النصف",
+        "يتضاعف",
+        "يبقى كما هو",
+        "يزيد أربعة أضعاف"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حوض ماء على شكل منشور قاعدته مستطيلة طولها 50 سم وعرضها 40 سم، وارتفاعه 30 سم. كم لتراً يتسع؟ (1 لتر = 1000 سم³)",
+       "options": [
+        "6 لتر",
+        "60 لتر",
+        "600 لتر",
+        "120 لتر"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "علبة أسطوانية نصف قطر قاعدتها 5 سم وارتفاعها 10 سم. ما حجمها بدلالة π؟",
+       "options": [
+        "250π",
+        "50π",
+        "500π",
+        "100π"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "منشور قاعدته مثلث قائم ضلعاه القائمان 6 سم و8 سم، وارتفاعه 10 سم. ما حجمه؟",
+       "options": [
+        "80",
+        "240",
+        "120",
+        "480"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حجم الهرم والمخروط",
+     "titleEn": "Volume of Pyramids and Cones",
+     "questions": [
+      {
+       "text": "حجم الهرم يساوي:",
+       "options": [
+        "مساحة القاعدة × الارتفاع",
+        "½ × مساحة القاعدة × الارتفاع",
+        "⅓ × مساحة القاعدة × الارتفاع",
+        "⅔ × مساحة القاعدة × الارتفاع"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "هرم قاعدته مربعة طول ضلعها 6 سم وارتفاعه 9 سم. ما حجمه؟",
+       "options": [
+        "54",
+        "108",
+        "162",
+        "324"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مخروط نصف قطر قاعدته 3 سم وارتفاعه 4 سم. ما حجمه بدلالة π؟",
+       "options": [
+        "36π",
+        "4π",
+        "24π",
+        "12π"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مخروط وأسطوانة لهما القاعدة نفسها والارتفاع نفسه، فحجم المخروط يساوي من حجم الأسطوانة:",
+       "options": [
+        "نصف",
+        "ثلث",
+        "ثلثان",
+        "ثلاثة أمثال"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "هرم قاعدته مثلثة مساحتها 10 سم² وارتفاعه 12 سم. ما حجمه؟",
+       "options": [
+        "40",
+        "60",
+        "120",
+        "20"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "هرم قاعدته مستطيلة طولها 8 سم وعرضها 5 سم، وارتفاعه 6 سم. ما حجمه؟",
+       "options": [
+        "120",
+        "80",
+        "40",
+        "240"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مخروط قطر قاعدته 10 سم وارتفاعه 12 سم. ما حجمه بدلالة π؟",
+       "options": [
+        "60π",
+        "120π",
+        "300π",
+        "100π"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "هرم حجمه 48 سم³ وارتفاعه 4 سم. ما مساحة قاعدته؟",
+       "options": [
+        "12",
+        "36",
+        "144",
+        "192"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "هرم حجمه 75 سم³ ومساحة قاعدته 25 سم². ما ارتفاعه؟",
+       "options": [
+        "3",
+        "9",
+        "6",
+        "12"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مخروط نصف قطر قاعدته 6 سم وارتفاعه 3 سم. ما حجمه بدلالة π؟",
+       "options": [
+        "18π",
+        "36π",
+        "12π",
+        "108π"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "مساحة سطح المنشور والأسطوانة والهرم",
+     "titleEn": "Surface Area of Prisms, Cylinders, and Pyramids",
+     "questions": [
+      {
+       "text": "مكعب طول حرفه 5 سم. ما مساحته الكلية؟",
+       "options": [
+        "125",
+        "150",
+        "25",
+        "100"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "متوازي مستطيلات أبعاده 2 سم و3 سم و4 سم. ما مساحته الكلية؟",
+       "options": [
+        "52",
+        "24",
+        "26",
+        "9"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أسطوانة نصف قطر قاعدتها 2 سم وارتفاعها 5 سم. ما مساحتها الكلية بدلالة π؟",
+       "options": [
+        "20π",
+        "40π",
+        "10π",
+        "28π"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "المساحة الجانبية للمنشور هي:",
+       "options": [
+        "مجموع مساحات الأوجه الجانبية فقط",
+        "مساحة القاعدة فقط",
+        "حجم المنشور",
+        "مجموع أطوال الأحرف"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "هرم رباعي منتظم قاعدته مربعة طول ضلعها 6 سم، وارتفاع وجهه الجانبي 5 سم. ما مساحته الكلية؟",
+       "options": [
+        "36",
+        "60",
+        "120",
+        "96"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أسطوانة نصف قطر قاعدتها 1 سم وارتفاعها 10 سم. ما مساحتها الكلية بدلالة π؟",
+       "options": [
+        "12π",
+        "2π",
+        "20π",
+        "22π"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "منشور قاعدته مثلث أضلاعه 3 سم و4 سم و5 سم، وارتفاعه 10 سم. ما مساحته الكلية؟",
+       "options": [
+        "132",
+        "60",
+        "120",
+        "72"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مكعب مساحته الكلية 150 سم². ما طول حرفه؟",
+       "options": [
+        "25",
+        "4",
+        "6",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "هرم رباعي منتظم قاعدته مربعة طول ضلعها 8 سم، وارتفاع وجهه الجانبي 5 سم. ما مساحته الكلية؟",
+       "options": [
+        "80",
+        "64",
+        "208",
+        "144"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أسطوانة قطر قاعدتها 6 سم وارتفاعها 4 سم. ما مساحتها الجانبية بدلالة π؟",
+       "options": [
+        "18π",
+        "36π",
+        "12π",
+        "24π"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الجبر: المعادلات والمتباينات",
+   "titleEn": "Algebra: Equations and Inequalities",
+   "lessons": [
+    {
+     "titleAr": "تبسيط العبارات الجبرية",
+     "titleEn": "Simplifying Algebraic Expressions",
+     "questions": [
+      {
+       "text": "بسّط: 3x + 5x",
+       "options": [
+        "8x",
+        "15x",
+        "8x²",
+        "2x"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بسّط: 4a − 2a + 7",
+       "options": [
+        "2a+5",
+        "2a+7",
+        "6a+7",
+        "2a−7"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بسّط: 2(x + 3)",
+       "options": [
+        "x+6",
+        "2x+5",
+        "2x+3",
+        "2x+6"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بسّط: 5y − (2y − 1)",
+       "options": [
+        "3y−1",
+        "3y+1",
+        "7y−1",
+        "7y+1"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بسّط: 3(2m − 4) + 2m",
+       "options": [
+        "8m−12",
+        "6m−12",
+        "8m−4",
+        "6m−4"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بسّط: x · x · x",
+       "options": [
+        "3x",
+        "x³",
+        "x²",
+        "3x³"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بسّط: 2a · 3b",
+       "options": [
+        "6a+b",
+        "5ab",
+        "6ab",
+        "2ab+3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بسّط: 4x² + 3x − x² + 5",
+       "options": [
+        "3x²+2x+5",
+        "5x²+3x+5",
+        "3x²+3x+5",
+        "3x²+3x"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "بسّط: −3(2x − 5)",
+       "options": [
+        "−6x−15",
+        "−6x+15",
+        "6x+15",
+        "−6x−5"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة 3a + 2b عندما a = 4 و b = −1؟",
+       "options": [
+        "10",
+        "14",
+        "12",
+        "−10"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المعادلات ذات الخطوتين وكتابتها",
+     "titleEn": "Solving and Writing Two-Step Equations",
+     "questions": [
+      {
+       "text": "حل المعادلة: 2x + 3 = 11",
+       "options": [
+        "2",
+        "4",
+        "7",
+        "8"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: 3x − 5 = 16",
+       "options": [
+        "11",
+        "21",
+        "7",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: x/2 + 4 = 9",
+       "options": [
+        "5",
+        "13",
+        "18",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: 5 − 2x = −3",
+       "options": [
+        "−4",
+        "1",
+        "4",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اكتب المعادلة: عدد مجهول ضُرب في 3 ثم أُضيف إليه 4 فكانت النتيجة 19",
+       "options": [
+        "3x + 4 = 19",
+        "4x + 3 = 19",
+        "3(x + 4) = 19",
+        "x + 12 = 19"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اكتب المعادلة: عدد مجهول نقصت منه 5 ثم قُسم الناتج على 2 فكانت النتيجة 7",
+       "options": [
+        "2x − 5 = 7",
+        "x − 5/2 = 7",
+        "(x + 5)/2 = 7",
+        "(x − 5)/2 = 7"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة: 7 − 3x = 16",
+       "options": [
+        "3",
+        "−9",
+        "−3",
+        "9"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة: x/4 − 2 = 1",
+       "options": [
+        "8",
+        "12",
+        "4",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "اشترى سعيد 4 كتب بسعر x ريالاً للكتاب الواحد، ودفع 6 ريالات رسوم شحن، فكان المجموع 46 ريالاً. ما قيمة x؟",
+       "options": [
+        "40",
+        "12",
+        "8",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل المعادلة: 2(x + 3) = 14",
+       "options": [
+        "11",
+        "7",
+        "5",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "معادلات تتضمن متغيرات في طرفيها",
+     "titleEn": "Equations with Variables on Both Sides",
+     "questions": [
+      {
+       "text": "حل المعادلة: 5x = 2x + 9",
+       "options": [
+        "9",
+        "2",
+        "3",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: 4x + 1 = x + 13",
+       "options": [
+        "12",
+        "13",
+        "3",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: 7 − x = 2x − 8",
+       "options": [
+        "−5",
+        "15",
+        "3",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: 3(x − 2) = 2x + 1",
+       "options": [
+        "1",
+        "−7",
+        "5",
+        "7"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عند حل المعادلة 2x + 5 = 5x − 4، أول خطوة مناسبة هي:",
+       "options": [
+        "طرح 2x من الطرفين",
+        "إضافة 5 إلى الطرفين",
+        "قسمة الطرفين على 2",
+        "ضرب الطرفين في 5"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما عدد حلول المعادلة x + 2 = x + 2؟",
+       "options": [
+        "لا يوجد حل",
+        "حل واحد هو 2",
+        "حل واحد هو 0",
+        "عدد لا نهائي من الحلول"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما عدد حلول المعادلة x + 1 = x + 3؟",
+       "options": [
+        "حل واحد",
+        "لا يوجد حل",
+        "عدد لا نهائي من الحلول",
+        "الحل هو 2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة: 6y − 4 = 2y + 12",
+       "options": [
+        "16",
+        "8",
+        "2",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "قطعة سلك طولها 3x + 2 سم وأخرى طولها x + 12 سم، وتساوى طولاهما. ما قيمة x؟",
+       "options": [
+        "7",
+        "10",
+        "14",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل المعادلة: 2(x + 4) = 3x − 2",
+       "options": [
+        "10",
+        "12",
+        "8",
+        "6"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المتباينات وحلها",
+     "titleEn": "Inequalities and Solving Them",
+     "questions": [
+      {
+       "text": "ما حل المتباينة x + 3 > 7؟",
+       "options": [
+        "x>4",
+        "x<4",
+        "x>10",
+        "x<10"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المتباينة 2x ≤ 10؟",
+       "options": [
+        "x≤8",
+        "x≥5",
+        "x≤20",
+        "x≤5"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المتباينة −3x > 12؟",
+       "options": [
+        "x > −4",
+        "x < −4",
+        "x > 4",
+        "x < 4"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي عدد يحقق المتباينة x − 2 < 5؟",
+       "options": [
+        "8",
+        "7",
+        "6",
+        "9"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "الرمز ≤ يعني:",
+       "options": [
+        "أصغر من",
+        "أصغر من أو يساوي",
+        "أكبر من أو يساوي",
+        "لا يساوي"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المتباينة 2x + 1 ≥ 7؟",
+       "options": [
+        "x≥6",
+        "x≥4",
+        "x≤3",
+        "x≥3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الأعداد التالية يحقق المتباينة 5 − x > 1؟",
+       "options": [
+        "4",
+        "3",
+        "5",
+        "6"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المتباينة 4 − 2x ≤ 10؟",
+       "options": [
+        "x≤3",
+        "x≥3",
+        "x≤−3",
+        "x≥−3"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم عدداً صحيحاً يحقق المتباينة −2 < x < 4؟",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "اشترى سالم كتباً ثمن الكتاب الواحد 12 ريالاً، ومعه 50 ريالاً. ما أكبر عدد من الكتب يمكنه شراؤه؟",
+       "options": [
+        "4",
+        "5",
+        "3",
+        "6"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الجبر: الدوال الخطية",
+   "titleEn": "Algebra: Linear Functions",
+   "lessons": [
+    {
+     "titleAr": "المتتابعات",
+     "titleEn": "Sequences",
+     "questions": [
+      {
+       "text": "ما الحد التالي في المتتابعة: 3، 7، 11، 15، ...؟",
+       "options": [
+        "19",
+        "17",
+        "18",
+        "20"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الحد الخامس في المتتابعة: 2، 5، 8، 11، ...؟",
+       "options": [
+        "12",
+        "14",
+        "13",
+        "15"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الفرق المشترك في المتتابعة: 20، 17، 14، 11؟",
+       "options": [
+        "3",
+        "−2",
+        "−3",
+        "−4"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الحد العاشر في المتتابعة: 4، 7، 10، 13، ...؟",
+       "options": [
+        "28",
+        "30",
+        "34",
+        "31"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العدد التالي حد في المتتابعة: 2، 6، 10، 14، ...؟",
+       "options": [
+        "50",
+        "45",
+        "51",
+        "53"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي المتتابعات التالية حسابية؟",
+       "options": [
+        "1، 4، 9، 16",
+        "3، 6، 9، 12",
+        "2، 4، 8، 16",
+        "1، 2، 4، 8"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "متتابعة حسابية حدها الأول 7 وفرقها المشترك −2. ما الحد الرابع فيها؟",
+       "options": [
+        "3",
+        "5",
+        "1",
+        "13"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "متتابعة حسابية حدها الأول 10 وفرقها المشترك 5. ما مجموع أول حدين فيها؟",
+       "options": [
+        "15",
+        "20",
+        "30",
+        "25"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في متتابعة حسابية، الحد الثالث 12 والحد الرابع 15. ما الحد الأول؟",
+       "options": [
+        "6",
+        "3",
+        "9",
+        "12"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي قاعدة تمثل الحد النوني للمتتابعة 1، 3، 5، 7؟",
+       "options": [
+        "a_n = 2n",
+        "a_n = 2n − 1",
+        "a_n = 2n + 1",
+        "a_n = n + 2"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "الدوال وتمثيل الدوال الخطية",
+     "titleEn": "Functions and Graphing Linear Functions",
+     "questions": [
+      {
+       "text": "ما الصيغة العامة للدالة الخطية؟",
+       "options": [
+        "f(x) = ax² + bx + c",
+        "f(x) = k/x",
+        "f(x) = mx + b",
+        "f(x) = √x"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت f(x) = 2x + 3، فما قيمة f(4)؟",
+       "options": [
+        "9",
+        "10",
+        "14",
+        "11"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما نقطة تقاطع المستقيم y = 3x − 6 مع المحور الصادي؟",
+       "options": [
+        "(0، −6)",
+        "(0، 6)",
+        "(2، 0)",
+        "(−6، 0)"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة x عندما تكون y = 0 في المعادلة y = 4x − 12؟",
+       "options": [
+        "0",
+        "3",
+        "2",
+        "12"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي النقاط تقع على التمثيل البياني للدالة y = −x + 5؟",
+       "options": [
+        "(1، 6)",
+        "(2، 2)",
+        "(1، 4)",
+        "(3، 3)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي المعادلات التالية لا تمثل دالة خطية؟",
+       "options": [
+        "y = 3x",
+        "y = x − 1",
+        "y = −5x + 2",
+        "y = 2x² + 1"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت f(x) = 3x − 2 وكانت f(x) = 13، فما قيمة x؟",
+       "options": [
+        "5",
+        "3",
+        "7",
+        "11"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مستقيم يقطع المحور السيني عند (4، 0) ويقطع المحور الصادي عند (0، −2). ما معادلته؟",
+       "options": [
+        "y = 2x − 2",
+        "y = ½x − 2",
+        "y = −2x + 4",
+        "y = ½x + 2"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما شكل التمثيل البياني للدالة الخطية؟",
+       "options": [
+        "قطع مكافئ",
+        "دائرة",
+        "مستقيم",
+        "خط متعرج"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت f(x) = ax + b، وكان f(0) = 5 وf(1) = 8، فما قيمة a وb؟",
+       "options": [
+        "a = 5، b = 3",
+        "a = 8، b = 5",
+        "a = 3، b = 8",
+        "a = 3، b = 5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "ميل المستقيم",
+     "titleEn": "Slope of a Line",
+     "questions": [
+      {
+       "text": "ما ميل المستقيم المار بالنقطتين (1، 2) و(3، 8)؟",
+       "options": [
+        "3",
+        "2",
+        "4",
+        "6"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل المستقيم y = −4x + 7؟",
+       "options": [
+        "4",
+        "−4",
+        "7",
+        "−7"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل المستقيم الأفقي y = 5؟",
+       "options": [
+        "1",
+        "5",
+        "0",
+        "غير معرّف"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل المستقيم الرأسي x = 2؟",
+       "options": [
+        "0",
+        "1",
+        "2",
+        "غير معرّف"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ميل المستقيم المار بالنقطتين (2، 5) و(4، 1)؟",
+       "options": [
+        "−2",
+        "2",
+        "−½",
+        "−4"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ميل المستقيم المار بالنقطتين (0، 3) و(6، 0)؟",
+       "options": [
+        "½",
+        "−½",
+        "2",
+        "−2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم الذي ميله 2 ومقطعه الصادي −1؟",
+       "options": [
+        "y = 2x + 1",
+        "y = −2x − 1",
+        "y = 2x − 1",
+        "y = x − 1"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ميل المستقيم المار بالنقطتين (−2، 1) و(2، −3)؟",
+       "options": [
+        "1",
+        "−4",
+        "4",
+        "−1"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ميل مستقيم يساوي ¾. إذا تحركنا 4 وحدات أفقيا إلى اليمين، فكم وحدة نتحرك رأسيا؟",
+       "options": [
+        "3 وحدات للأعلى",
+        "4 وحدات للأعلى",
+        "3 وحدات للأسفل",
+        "¾ وحدة للأعلى"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي المستقيمات التالية يوازي المستقيم y = 4x − 1؟",
+       "options": [
+        "y = −4x + 1",
+        "y = 4x + 7",
+        "y = ¼x − 1",
+        "y = 3x + 4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "التغير الطردي",
+     "titleEn": "Direct Variation",
+     "questions": [
+      {
+       "text": "إذا كانت y تتغير طرديا مع x، وكانت y = 12 عندما x = 3، فما قيمة ثابت التغير k؟",
+       "options": [
+        "3",
+        "9",
+        "4",
+        "36"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت y = 5x، فما قيمة y عندما x = 6؟",
+       "options": [
+        "11",
+        "25",
+        "35",
+        "30"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي المعادلات التالية تمثل تغيرا طرديا؟",
+       "options": [
+        "y = ⅓x",
+        "y = 2x + 1",
+        "y = x²",
+        "y = 5/x"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت y تتغير طرديا مع x، وكانت y = 10 عندما x = 4، فما قيمة y عندما x = 10؟",
+       "options": [
+        "20",
+        "25",
+        "22",
+        "40"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ثمن 3 أقلام متماثلة 6 ريالات، فما ثمن 7 أقلام من النوع نفسه إذا تناسب الثمن طرديا مع العدد؟",
+       "options": [
+        "12 ريالا",
+        "16 ريالا",
+        "14 ريالا",
+        "21 ريالا"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في التغير الطردي y = kx، إذا كانت x = 0 فإن y تساوي:",
+       "options": [
+        "1",
+        "k",
+        "غير معرّف",
+        "0"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت y = kx، وكانت y = −6 عندما x = 2، فما قيمة y عندما x = −5؟",
+       "options": [
+        "15",
+        "−15",
+        "10",
+        "−10"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في التغير الطردي، ما النسبة الثابتة التي تساوي دائما؟",
+       "options": [
+        "y + x",
+        "y ÷ x",
+        "y − x",
+        "x × y"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما شكل التمثيل البياني للتغير الطردي؟",
+       "options": [
+        "مستقيم لا يمر بنقطة الأصل",
+        "قطع مكافئ",
+        "مستقيم يمر بنقطة الأصل",
+        "دائرة"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "تقطع سيارة مسافة 180 كم في ساعتين بسرعة ثابتة. ما المسافة التي تقطعها في 5 ساعات بالسرعة نفسها؟",
+       "options": [
+        "360 كم",
+        "400 كم",
+        "500 كم",
+        "450 كم"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

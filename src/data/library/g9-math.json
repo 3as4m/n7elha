@@ -1,0 +1,4707 @@
+{
+ "id": "math",
+ "nameAr": "الرياضيات",
+ "nameEn": "Math",
+ "units": [
+  {
+   "titleAr": "المعادلات الخطية",
+   "titleEn": "Linear Equations",
+   "lessons": [
+    {
+     "titleAr": "المعادلات",
+     "titleEn": "Equations",
+     "questions": [
+      {
+       "text": "أي مما يلي يمثل معادلة؟",
+       "options": [
+        "2x + 3 = 9",
+        "2x + 3",
+        "x > 9",
+        "2x + 3 + 9"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المعادلة m - 7 = 3؟",
+       "options": [
+        "4",
+        "10",
+        "-4",
+        "21"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة y في المعادلة 4y = 20؟",
+       "options": [
+        "16",
+        "80",
+        "5",
+        "4"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي قيمة لـ x تجعل المعادلة 2x + 1 = 7 صحيحة؟",
+       "options": [
+        "2",
+        "4",
+        "6",
+        "3"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة x في المعادلة 3x - 4 = 11؟",
+       "options": [
+        "5",
+        "3",
+        "7",
+        "15"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة n في المعادلة n/3 = 6؟",
+       "options": [
+        "2",
+        "18",
+        "9",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت 5x = -30 فإن x تساوي:",
+       "options": [
+        "6",
+        "-25",
+        "-6",
+        "-35"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة x إذا كان 2(x - 3) = 8؟",
+       "options": [
+        "5",
+        "11",
+        "3",
+        "7"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما المتغير في المعادلة 7a + 2 = 16؟",
+       "options": [
+        "a",
+        "7",
+        "2",
+        "16"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت x = -2 حلًا للمعادلة 4x - k = 3، فما قيمة k؟",
+       "options": [
+        "11",
+        "-11",
+        "-5",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المعادلات ذات الخطوة الواحدة والمتعددة الخطوات",
+     "titleEn": "Solving One-Step and Multi-Step Equations",
+     "questions": [
+      {
+       "text": "ما حل المعادلة x + 9 = 15؟",
+       "options": [
+        "24",
+        "-6",
+        "6",
+        "9"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المعادلة 6x = 42؟",
+       "options": [
+        "36",
+        "48",
+        "6",
+        "7"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المعادلة x/4 = 5؟",
+       "options": [
+        "20",
+        "9",
+        "1.25",
+        "4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المعادلة 2x + 7 = 19؟",
+       "options": [
+        "13",
+        "6",
+        "26",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة 4(x + 2) = 20؟",
+       "options": [
+        "8",
+        "18",
+        "3",
+        "2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة (x - 4)/3 = 2؟",
+       "options": [
+        "2",
+        "6",
+        "-2",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة -3x + 8 = 20؟",
+       "options": [
+        "-4",
+        "4",
+        "-9",
+        "-12"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة 2(3x - 1) + 4 = 26؟",
+       "options": [
+        "5",
+        "4",
+        "8",
+        "6"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حل المعادلة 0.2x + 3 = 7؟",
+       "options": [
+        "4",
+        "2",
+        "20",
+        "40"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حل المعادلة 3x/4 = 9؟",
+       "options": [
+        "6.75",
+        "36",
+        "3",
+        "12"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المعادلات التي تحتوي متغيرًا في طرفيها",
+     "titleEn": "Equations with Variables on Both Sides",
+     "questions": [
+      {
+       "text": "ما حل المعادلة 3x = x + 10؟",
+       "options": [
+        "5",
+        "2",
+        "13",
+        "7"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المعادلة 4x + 2 = 2x + 10؟",
+       "options": [
+        "6",
+        "4",
+        "2",
+        "12"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المعادلة 7x - 5 = 3x + 11؟",
+       "options": [
+        "3",
+        "-4",
+        "4",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة 5 - x = 2x - 1؟",
+       "options": [
+        "-2",
+        "3",
+        "4",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة 2(x + 3) = 3x - 1؟",
+       "options": [
+        "7",
+        "5",
+        "-7",
+        "1"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان 3x - 2 = x + 6، فما قيمة 2x + 1؟",
+       "options": [
+        "7",
+        "9",
+        "8",
+        "11"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة 6x + 4 = 4x + 4 + 2x؟",
+       "options": [
+        "لا يوجد حل",
+        "x = 0",
+        "كل الأعداد الحقيقية",
+        "x = 4"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حل المعادلة 3x + 2 = 3x - 5؟",
+       "options": [
+        "x = 0",
+        "x = 7/3",
+        "كل الأعداد الحقيقية",
+        "لا يوجد حل"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة x في المعادلة (x + 1)/2 = (x - 1)/3 + 1؟",
+       "options": [
+        "1",
+        "-1",
+        "5",
+        "2"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة a إذا كانت المعادلة 5x + a = 2x + 12 حلها x = 3؟",
+       "options": [
+        "-3",
+        "3",
+        "6",
+        "9"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المعادلات التي تتضمن القيمة المطلقة",
+     "titleEn": "Equations Involving Absolute Value",
+     "questions": [
+      {
+       "text": "ما مجموعة حلول المعادلة |x| = 4؟",
+       "options": [
+        "{4}",
+        "{-4}",
+        "{4, -4}",
+        "{0}"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حلول المعادلة |x - 2| = 5؟",
+       "options": [
+        "{7}",
+        "{-7, 3}",
+        "{5, -5}",
+        "{7, -3}"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حلول المعادلة |2x + 1| = 7؟",
+       "options": [
+        "{3, -4}",
+        "{3, 4}",
+        "{-3, 4}",
+        "{-4, -3}"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما عدد حلول المعادلة |x| = -3؟",
+       "options": [
+        "حل واحد",
+        "لا يوجد حل",
+        "حلان",
+        "ثلاثة حلول"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حلول المعادلة |x| = 0؟",
+       "options": [
+        "x = 1 و x = -1",
+        "لا يوجد حل",
+        "x = 0 فقط",
+        "x = 0 و x = 1"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حلول المعادلة |3x - 6| = 9؟",
+       "options": [
+        "{5, 1}",
+        "{-5, 1}",
+        "{5, -5}",
+        "{5, -1}"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حلول المعادلة |x - 1| = 2x؟",
+       "options": [
+        "x = 1/3 فقط",
+        "x = -1 فقط",
+        "x = 1 فقط",
+        "x = 1/3 و x = -1"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حلول المعادلة |x + 4| - 3 = 6؟",
+       "options": [
+        "{5}",
+        "{5, -13}",
+        "{-5, 13}",
+        "{9, -9}"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما مجموع حلول المعادلة |x - 3| = 4؟",
+       "options": [
+        "2",
+        "8",
+        "6",
+        "-6"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حلول المعادلة |x - 5| = x - 5؟",
+       "options": [
+        "x = 5 فقط",
+        "لا يوجد حل",
+        "كل الأعداد الحقيقية",
+        "كل الأعداد الحقيقية x ≥ 5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "العلاقات والدوال الخطية",
+   "titleEn": "Relations and Linear Functions",
+   "lessons": [
+    {
+     "titleAr": "العلاقات والدوال",
+     "titleEn": "Relations and Functions",
+     "questions": [
+      {
+       "text": "أي العلاقات الآتية دالة؟",
+       "options": [
+        "{(1, 2), (2, 2), (3, 2)}",
+        "{(1, 2), (1, 3)}",
+        "{(2, 4), (2, 5), (3, 6)}",
+        "{(4, 1), (4, 2)}"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مجال العلاقة {(1, 4), (2, 5), (3, 6)}؟",
+       "options": [
+        "{4, 5, 6}",
+        "{1, 2, 3}",
+        "{1, 2, 3, 4, 5, 6}",
+        "{2, 5}"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مدى العلاقة {(1, 4), (2, 5), (3, 4)}؟",
+       "options": [
+        "{1, 2, 3}",
+        "{1, 2, 3, 4, 5}",
+        "{4, 5}",
+        "{4}"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت f(x) = 3x - 2 فما قيمة f(4)؟",
+       "options": [
+        "12",
+        "14",
+        "2",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت g(x) = x² + 1 فما قيمة g(3)؟",
+       "options": [
+        "10",
+        "9",
+        "7",
+        "4"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت f(x) = 2x + 5 و f(x) = 11 فما قيمة x؟",
+       "options": [
+        "8",
+        "3",
+        "6",
+        "-3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجال الدالة f(x) = 1/x؟",
+       "options": [
+        "جميع الأعداد الحقيقية",
+        "الأعداد الموجبة فقط",
+        "جميع الأعداد الحقيقية ما عدا الصفر",
+        "الأعداد غير السالبة"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت {(2, a), (2, 4), (5, 1)} دالة فما قيمة a؟",
+       "options": [
+        "2",
+        "5",
+        "1",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت f(x) = x² - 4x و f(a) = 0 حيث a > 0، فما قيمة a؟",
+       "options": [
+        "4",
+        "0",
+        "2",
+        "1"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما مجال الدالة f(x) = √(x - 3)؟",
+       "options": [
+        "x ≤ 3",
+        "x ≥ 3",
+        "x > 0",
+        "جميع الأعداد الحقيقية"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تمثيل المعادلات الخطية بيانيًّا وحلها",
+     "titleEn": "Graphing and Solving Linear Equations",
+     "questions": [
+      {
+       "text": "ما نقطة تقاطع المستقيم y = 2x + 1 مع المحور الصادي؟",
+       "options": [
+        "(1, 0)",
+        "(0, 2)",
+        "(0, 1)",
+        "(-1/2, 0)"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "هل تقع النقطة (2, 7) على المستقيم y = 3x + 1؟",
+       "options": [
+        "لا، لأن 3(2) + 1 = 6",
+        "لا، لأن 3(2) + 1 = 8",
+        "لا، لأن 3(2) + 1 = 9",
+        "نعم، لأن 3(2) + 1 = 7"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي نقطة تقع على المستقيم y = -x + 5؟",
+       "options": [
+        "(2, 3)",
+        "(2, 7)",
+        "(-2, 3)",
+        "(3, 3)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الجذر (الصفر) للدالة f(x) = 3x - 6؟",
+       "options": [
+        "-2",
+        "2",
+        "6",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما نقطة تقاطع المستقيم y = 2x - 4 مع المحور السيني؟",
+       "options": [
+        "(0, -4)",
+        "(-4, 0)",
+        "(2, 0)",
+        "(4, 0)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي معادلة تمثل المستقيم المار بالنقطتين (0, 3) و(3, 0)؟",
+       "options": [
+        "y = x + 3",
+        "y = 3x",
+        "y = x - 3",
+        "y = -x + 3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما نقطة تقاطع المستقيمين y = x + 1 و y = -2x + 7؟",
+       "options": [
+        "(2, 3)",
+        "(3, 2)",
+        "(1, 2)",
+        "(2, 1)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "المستقيم y = 2x + k يمر بالنقطة (3, 1). ما قيمة k؟",
+       "options": [
+        "5",
+        "-5",
+        "-7",
+        "7"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم الذي يوازي y = 3x ويقطع المحور الصادي عند (0, -2)؟",
+       "options": [
+        "y = -3x - 2",
+        "y = 3x + 2",
+        "y = 3x - 2",
+        "y = -2x + 3"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم عدد نقاط تقاطع المستقيمين y = 2x + 1 و y = 2x - 3؟",
+       "options": [
+        "نقطة واحدة",
+        "نقطتان",
+        "عدد لا نهائي من النقاط",
+        "لا توجد نقاط تقاطع"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "معدل التغير والميل",
+     "titleEn": "Rate of Change and Slope",
+     "questions": [
+      {
+       "text": "ما ميل المستقيم الذي يمر بالنقطتين (1, 2) و(3, 6)؟",
+       "options": [
+        "2",
+        "1/2",
+        "4",
+        "3"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل المستقيم الأفقي؟",
+       "options": [
+        "غير معرف",
+        "0",
+        "1",
+        "-1"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل المستقيم الرأسي؟",
+       "options": [
+        "0",
+        "1",
+        "غير معرف",
+        "-1"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما معدل التغير في الجدول: (0, 5)، (2, 9)، (4, 13)؟",
+       "options": [
+        "4",
+        "5",
+        "1/2",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ميل المستقيم الذي يمر بالنقطتين (-2, 4) و(2, -4)؟",
+       "options": [
+        "-2",
+        "2",
+        "-1/2",
+        "8"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا تناقص حجم الماء في خزان بمعدل 3 لترات في الدقيقة، فما ميل التمثيل البياني للحجم بدلالة الزمن؟",
+       "options": [
+        "3",
+        "-3",
+        "-1/3",
+        "1/3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ميل المستقيم 2y = 6x - 8؟",
+       "options": [
+        "6",
+        "-8",
+        "3",
+        "1/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان ميل المستقيم الذي يمر بالنقطتين (k, 1) و(3, 7) يساوي 2، فما قيمة k؟",
+       "options": [
+        "2",
+        "-2",
+        "3",
+        "0"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما معدل التغير المتوسط للدالة f(x) = x² بين x = 1 و x = 3؟",
+       "options": [
+        "4",
+        "2",
+        "5",
+        "8"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مستقيم ميله -3/4 ويمر بالنقطة (0, 2). أي نقطة أخرى تقع عليه؟",
+       "options": [
+        "(4, 5)",
+        "(4, -1)",
+        "(-4, -1)",
+        "(1, -1)"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المتتابعات الحسابية كدوال خطية",
+     "titleEn": "Arithmetic Sequences as Linear Functions",
+     "questions": [
+      {
+       "text": "ما الحد التالي في المتتالية 3، 7، 11، 15؟",
+       "options": [
+        "18",
+        "22",
+        "19",
+        "20"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما أساس المتتالية 10، 7، 4، 1؟",
+       "options": [
+        "3",
+        "-7",
+        "7",
+        "-3"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة الحد الخامس في المتتالية 2، 5، 8، ...؟",
+       "options": [
+        "14",
+        "13",
+        "15",
+        "11"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الصيغة الصريحة للمتتالية 4، 7، 10، 13، ...؟",
+       "options": [
+        "a_n = 4n + 3",
+        "a_n = 3n + 1",
+        "a_n = 3n",
+        "a_n = 3n - 1"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في المتتالية 6، 11، 16، ... ما رقم الحد الذي قيمته 46؟",
+       "options": [
+        "8",
+        "10",
+        "9",
+        "45"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "متتالية حسابية حدها العاشر 30 وأساسها 3. ما حدها الأول؟",
+       "options": [
+        "27",
+        "33",
+        "0",
+        "3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الحد العشرون في المتتالية 1، 4، 7، ...؟",
+       "options": [
+        "58",
+        "57",
+        "61",
+        "60"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "متتالية حسابية فيها a3 = 10 و a7 = 22. ما أساسها؟",
+       "options": [
+        "4",
+        "3",
+        "6",
+        "2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الصيغة الصريحة لمتتالية حسابية حدها الأول 2 وأساسها 5؟",
+       "options": [
+        "a_n = 5n + 2",
+        "a_n = 2n + 5",
+        "a_n = 5n - 3",
+        "a_n = 5n - 5"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "هل العدد 100 حد في المتتالية 3، 8، 13، ...؟",
+       "options": [
+        "نعم، وهو الحد العشرون",
+        "نعم، وهو الحد الحادي والعشرون",
+        "نعم، وهو الحد الثاني والعشرون",
+        "لا، لأن 102 ليس مضاعفًا للعدد 5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الدوال الخطية",
+   "titleEn": "Linear Functions",
+   "lessons": [
+    {
+     "titleAr": "تمثيل المعادلات بصيغة الميل والمقطع",
+     "titleEn": "Slope-Intercept Form",
+     "questions": [
+      {
+       "text": "في الصيغة y = mx + b، ماذا يمثل الثابت b؟",
+       "options": [
+        "المقطع الصادي",
+        "الميل",
+        "المقطع السيني",
+        "قيمة x"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل المستقيم y = -4x + 7؟",
+       "options": [
+        "7",
+        "-4",
+        "4",
+        "-7"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما المقطع الصادي للمستقيم y = 5x - 2؟",
+       "options": [
+        "5",
+        "2",
+        "-2",
+        "-5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما معادلة المستقيم الذي ميله 3 ومقطعه الصادي 6؟",
+       "options": [
+        "y = 6x + 3",
+        "y = 3x - 6",
+        "y = -3x + 6",
+        "y = 3x + 6"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما نقطة تقاطع المستقيم y = 2x + 4 مع المحور الصادي؟",
+       "options": [
+        "(0, 4)",
+        "(4, 0)",
+        "(-2, 0)",
+        "(2, 4)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة مستقيم ميله 1/2 ويمر بالنقطة (0, -3)؟",
+       "options": [
+        "y = 2x - 3",
+        "y = (1/2)x - 3",
+        "y = -(1/2)x - 3",
+        "y = (1/2)x + 3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ميل المستقيم y = 4 - 2x؟",
+       "options": [
+        "4",
+        "2",
+        "-2",
+        "-4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم الذي يمر بالنقطتين (0, 5) و(5, 0)؟",
+       "options": [
+        "y = x + 5",
+        "y = -5x + 5",
+        "y = 5x",
+        "y = -x + 5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "تكلفة اشتراك في ناد: 50 ريالًا رسوم ثابتة و20 ريالًا لكل حصة. أي معادلة تمثل التكلفة C بدلالة عدد الحصص n؟",
+       "options": [
+        "C = 20n + 50",
+        "C = 50n + 20",
+        "C = 70n",
+        "C = 20n - 50"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ميل المستقيم 3x + 4y = 12؟",
+       "options": [
+        "3/4",
+        "-3/4",
+        "4/3",
+        "-4/3"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "كتابة المعادلات بصيغة الميل والمقطع",
+     "titleEn": "Writing Equations in Slope-Intercept Form",
+     "questions": [
+      {
+       "text": "اكتب معادلة مستقيم ميله 2 ومقطعه الصادي -1.",
+       "options": [
+        "y = -x + 2",
+        "y = 2x + 1",
+        "y = 2x - 1",
+        "y = x - 2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما صيغة الميل والمقطع للمعادلة 2x + y = 5؟",
+       "options": [
+        "y = 2x + 5",
+        "y = 2x - 5",
+        "y = -2x - 5",
+        "y = -2x + 5"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "اكتب معادلة المستقيم الذي يمر بالنقطة (2, 3) وميله 2.",
+       "options": [
+        "y = 2x - 1",
+        "y = 2x + 3",
+        "y = 2x - 3",
+        "y = 3x - 1"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم المار بالنقطتين (1, 2) و(3, 8) بصيغة الميل والمقطع؟",
+       "options": [
+        "y = 3x + 1",
+        "y = 3x - 1",
+        "y = 6x - 4",
+        "y = 2x - 1"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم الذي ميله -2 ويمر بالنقطة (-1, 4)؟",
+       "options": [
+        "y = -2x - 2",
+        "y = 2x + 6",
+        "y = -2x + 2",
+        "y = -2x + 6"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم المار بالنقطتين (0, -2) و(4, 6)؟",
+       "options": [
+        "y = 2x + 2",
+        "y = 4x - 2",
+        "y = -2x - 2",
+        "y = 2x - 2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اكتب 3y - 6x = 9 بصيغة الميل والمقطع.",
+       "options": [
+        "y = 2x + 3",
+        "y = 2x - 3",
+        "y = -2x + 3",
+        "y = 6x + 9"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مستقيم يمر بالنقطة (4, 1) ويوازي y = -3x + 2. ما معادلته؟",
+       "options": [
+        "y = -3x - 11",
+        "y = -3x + 13",
+        "y = 3x - 11",
+        "y = -3x + 2"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة k إذا كان المستقيم y = kx + 4 يمر بالنقطة (-2, 0)؟",
+       "options": [
+        "-2",
+        "4",
+        "2",
+        "-4"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما المقطع الصادي للمستقيم المار بالنقطتين (-1, 7) و(2, -2)؟",
+       "options": [
+        "-4",
+        "7",
+        "-2",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "كتابة المعادلات بصيغة الميل ونقطة",
+     "titleEn": "Point-Slope Form",
+     "questions": [
+      {
+       "text": "في الصيغة y - y1 = m(x - x1)، ماذا تمثل النقطة (x1, y1)؟",
+       "options": [
+        "نقطة يمر بها المستقيم",
+        "المقطع الصادي",
+        "الميل",
+        "المقطع السيني"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي صيغة تمثل مستقيمًا ميله 4 ويمر بالنقطة (1, 2)؟",
+       "options": [
+        "y - 1 = 4(x - 2)",
+        "y - 2 = 4(x - 1)",
+        "y + 2 = 4(x + 1)",
+        "y - 2 = (x - 4)"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل المستقيم y - 5 = -3(x + 2)؟",
+       "options": [
+        "5",
+        "2",
+        "-3",
+        "3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حوّل y - 3 = 2(x - 4) إلى صيغة الميل والمقطع.",
+       "options": [
+        "y = 2x - 8",
+        "y = 2x + 3",
+        "y = -2x - 5",
+        "y = 2x - 5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم الذي ميله -1/2 ويمر بالنقطة (-3, 6) بصيغة النقطة والميل؟",
+       "options": [
+        "y - 6 = -1/2 (x + 3)",
+        "y - 6 = -1/2 (x - 3)",
+        "y + 6 = -1/2 (x + 3)",
+        "y - 6 = 2 (x + 3)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم المار بالنقطتين (1, 5) و(3, 9) بصيغة الميل والمقطع؟",
+       "options": [
+        "y = 2x + 5",
+        "y = 2x + 3",
+        "y = 4x + 1",
+        "y = 3x + 2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي النقاط تقع على المستقيم y - 2 = 3(x + 1)؟",
+       "options": [
+        "(1, 2)",
+        "(0, 2)",
+        "(0, 5)",
+        "(2, 0)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم المار بالنقطة (2, -1) والموازي للمستقيم y = 4x - 7؟",
+       "options": [
+        "y - 1 = 4(x + 2)",
+        "y + 1 = -4(x - 2)",
+        "y + 1 = 4(x + 2)",
+        "y + 1 = 4(x - 2)"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مستقيم ميله 3 يمر بالنقطة (a, 4) ويمر بالنقطة (0, -2). ما قيمة a؟",
+       "options": [
+        "2",
+        "-2",
+        "6",
+        "3"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حوّل y + 4 = 5(x - 1) إلى صيغة الميل والمقطع.",
+       "options": [
+        "y = 5x - 1",
+        "y = 5x - 9",
+        "y = 5x + 1",
+        "y = 5x - 5"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المستقيمات المتوازية والمتعامدة",
+     "titleEn": "Parallel and Perpendicular Lines",
+     "questions": [
+      {
+       "text": "ما ميل مستقيم يوازي المستقيم y = 3x + 1؟",
+       "options": [
+        "-3",
+        "1/3",
+        "3",
+        "-1/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل مستقيم عمودي على المستقيم y = 2x؟",
+       "options": [
+        "2",
+        "-2",
+        "1/2",
+        "-1/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العلاقة بين المستقيمين y = 2x + 3 و y = 2x - 5؟",
+       "options": [
+        "متوازيان",
+        "متعامدان",
+        "متطابقان",
+        "متقاطعان على زاوية غير قائمة"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ميل المستقيم المتعامد مع المستقيم 4x - 2y = 8؟",
+       "options": [
+        "2",
+        "-1/2",
+        "-2",
+        "1/2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي مستقيم يتعامد مع y = -1/3 x + 2؟",
+       "options": [
+        "y = -3x + 2",
+        "y = 1/3 x + 2",
+        "y = 3x - 4",
+        "y = -1/3 x + 7"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم الذي يوازي y = -2x + 5 ويمر بالنقطة (1, 4)؟",
+       "options": [
+        "y = 2x + 2",
+        "y = -2x + 2",
+        "y = -2x + 8",
+        "y = -2x + 6"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة المستقيم العمودي على y = x - 3 ويمر بالنقطة (2, 5)؟",
+       "options": [
+        "y = -x + 7",
+        "y = x + 3",
+        "y = -x + 3",
+        "y = x + 5"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة k إذا كان المستقيمان y = kx + 2 و y = 4x - 1 متوازيين؟",
+       "options": [
+        "-4",
+        "4",
+        "-1/4",
+        "2"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة k إذا كان المستقيمان 2x + ky = 6 و y = 3x - 1 متعامدين؟",
+       "options": [
+        "-6",
+        "2/3",
+        "6",
+        "-2/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي زوج من المستقيمات متعامد؟",
+       "options": [
+        "y = 5x + 1 و y = 5x - 3",
+        "y = 5x + 1 و y = -5x + 1",
+        "y = 5x + 1 و y = 1/5 x + 1",
+        "y = 5x + 1 و y = -1/5 x - 3"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "المتباينات الخطية",
+   "titleEn": "Linear Inequalities",
+   "lessons": [
+    {
+     "titleAr": "حل المتباينات بالجمع أو الطرح أو بالضرب أو القسمة",
+     "titleEn": "Solving Inequalities by Adding, Subtracting, Multiplying or Dividing",
+     "questions": [
+      {
+       "text": "حل المتباينة x + 3 > 7",
+       "options": [
+        "x > 4",
+        "x > 10",
+        "x < 4",
+        "x > -4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة x - 5 ≤ 2",
+       "options": [
+        "x ≥ 7",
+        "x ≤ -3",
+        "x ≤ 7",
+        "x ≤ 3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة 4x < 20",
+       "options": [
+        "x > 5",
+        "x < 16",
+        "x < 5",
+        "x < 80"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة -2x > 6",
+       "options": [
+        "x > -3",
+        "x < -3",
+        "x > 3",
+        "x < 3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة x/3 ≥ -2",
+       "options": [
+        "x ≤ -6",
+        "x ≥ 6",
+        "x ≥ -6",
+        "x ≥ -5"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة -3x ≥ 9",
+       "options": [
+        "x ≥ -3",
+        "x ≤ -3",
+        "x ≤ 3",
+        "x ≥ 3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما أكبر عدد صحيح يحقق المتباينة x - 4 < 3؟",
+       "options": [
+        "7",
+        "6",
+        "8",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة 5 - x > 2",
+       "options": [
+        "x > 3",
+        "x < -3",
+        "x > -3",
+        "x < 3"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة 0.5x ≤ 4",
+       "options": [
+        "x ≤ 2",
+        "x ≥ 8",
+        "x ≤ 8",
+        "x ≤ 0.125"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان a > b وكان c < 0، فأي العلاقات التالية صحيحة؟",
+       "options": [
+        "ac > bc",
+        "ac < bc",
+        "ac = bc",
+        "لا يمكن تحديد العلاقة"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المتباينات المتعددة الخطوات",
+     "titleEn": "Multi-Step Inequalities",
+     "questions": [
+      {
+       "text": "حل المتباينة 2x + 5 > 11",
+       "options": [
+        "x > 8",
+        "x > 3",
+        "x < 3",
+        "x > 6"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة 3x - 4 ≤ 11",
+       "options": [
+        "x ≥ 5",
+        "x ≤ 9",
+        "x ≤ 5",
+        "x ≤ 15"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة 5 - 2x ≥ 1",
+       "options": [
+        "x ≥ 2",
+        "x ≤ 2",
+        "x ≤ -2",
+        "x ≥ -2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة 4(x - 2) < 2x + 6",
+       "options": [
+        "x < 7",
+        "x > 7",
+        "x < 5",
+        "x < 14"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة 3(2x + 1) - 5 ≥ 4x",
+       "options": [
+        "x ≤ 1",
+        "x ≥ 1",
+        "x ≥ -1",
+        "x ≥ 2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة x/2 + 3 > 5",
+       "options": [
+        "x > 1",
+        "x > 4",
+        "x < 4",
+        "x > 8"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة 7 - 3x > x - 9",
+       "options": [
+        "x > 4",
+        "x < 4",
+        "x < 16",
+        "x > -4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما أكبر عدد صحيح يحقق المتباينة 5x - 3 < 2x + 9؟",
+       "options": [
+        "4",
+        "3",
+        "2",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما أصغر عدد صحيح يحقق المتباينة 3(x - 1) ≥ 2x + 1؟",
+       "options": [
+        "3",
+        "5",
+        "4",
+        "-4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة (x + 1)/2 - (x - 1)/3 > 1",
+       "options": [
+        "x > 1",
+        "x < 1",
+        "x > 5",
+        "x > -1"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المتباينات المركبة",
+     "titleEn": "Compound Inequalities",
+     "questions": [
+      {
+       "text": "حل المتباينة المركبة: -1 < x + 2 < 4",
+       "options": [
+        "-1 < x < 4",
+        "-1 < x < 2",
+        "-3 < x < 2",
+        "1 < x < 6"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة المركبة: 3 ≤ 2x - 1 < 9",
+       "options": [
+        "4 ≤ x < 10",
+        "1 ≤ x < 4",
+        "2 ≤ x < 5",
+        "2 < x ≤ 5"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المتباينتين المركبتين: x > -2 و x < 3؟",
+       "options": [
+        "-2 < x < 3",
+        "x < -2 أو x > 3",
+        "-3 < x < 2",
+        "x > 3"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما معنى المتباينة المركبة: x < 2 أو x > 5؟",
+       "options": [
+        "لا توجد حلول",
+        "2 < x < 5",
+        "x < 2 أو x > 5",
+        "x > 2 و x < 5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حل المتباينة المركبة: 2x > 6 أو x + 1 < -1؟",
+       "options": [
+        "-2 < x < 3",
+        "x > 3 أو x < -2",
+        "x > 3 و x < -2",
+        "x < 3 أو x > -2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة المركبة: -4 ≤ 2x ≤ 6",
+       "options": [
+        "-4 ≤ x ≤ 6",
+        "-2 ≤ x ≤ 6",
+        "x ≥ -2 فقط",
+        "-2 ≤ x ≤ 3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم عدداً صحيحاً يحقق المتباينة -3 < x ≤ 2؟",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المتباينتين: x < 1 و x > 4؟",
+       "options": [
+        "x < 1 أو x > 4",
+        "لا يوجد حل",
+        "1 < x < 4",
+        "x = 4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة المركبة: 5 < 3x - 4 ≤ 11",
+       "options": [
+        "3 < x ≤ 5",
+        "1 < x ≤ 5",
+        "3 < x ≤ 7",
+        "9 < x ≤ 15"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي الأعداد التالية يحقق المتباينتين معاً: 2x - 1 > 5 و x + 4 ≤ 9؟",
+       "options": [
+        "3",
+        "6",
+        "4",
+        "2"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المتباينات التي تتضمن القيمة المطلقة",
+     "titleEn": "Inequalities Involving Absolute Value",
+     "questions": [
+      {
+       "text": "حل المتباينة |x| < 4",
+       "options": [
+        "-4 < x < 4",
+        "x < -4 أو x > 4",
+        "x < 4",
+        "x > -4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة |x| > 3",
+       "options": [
+        "-3 < x < 3",
+        "x > 3 فقط",
+        "x < -3 أو x > 3",
+        "x > -3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة |x - 2| ≤ 5",
+       "options": [
+        "-3 ≤ x ≤ 7",
+        "-7 ≤ x ≤ 3",
+        "x ≤ 3 أو x ≥ 7",
+        "-3 ≤ x ≤ 5"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة |2x + 1| < 7",
+       "options": [
+        "-3 < x < 4",
+        "-8 < x < 6",
+        "-4 < x < 3",
+        "x < -4 أو x > 3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة |x + 3| ≥ 2",
+       "options": [
+        "x ≥ -5 و x ≤ -1",
+        "x ≥ 1 أو x ≤ -1",
+        "-5 ≤ x ≤ -1",
+        "x ≥ -1 أو x ≤ -5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المتباينة |x| ≤ -2",
+       "options": [
+        "x = -2",
+        "لا يوجد حل",
+        "x ≤ -2",
+        "كل الأعداد الحقيقية"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة |3x - 6| < 9",
+       "options": [
+        "-3 < x < 5",
+        "-1 < x < 5",
+        "-5 < x < 1",
+        "x < -1 أو x > 5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم عدداً صحيحاً يحقق المتباينة |x| ≤ 3؟",
+       "options": [
+        "6",
+        "7",
+        "5",
+        "8"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المتباينة |x - 4| > 1",
+       "options": [
+        "3 < x < 5",
+        "x > 3 أو x < 5",
+        "x < 3 أو x > 5",
+        "x > 5 و x < 3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما أكبر عدد صحيح يحقق المتباينة |x - 3| < 2؟",
+       "options": [
+        "5",
+        "3",
+        "4",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "أنظمة المعادلات الخطية",
+   "titleEn": "Systems of Linear Equations",
+   "lessons": [
+    {
+     "titleAr": "حل نظام من معادلتين خطيتين بيانيًّا",
+     "titleEn": "Solving Systems Graphically",
+     "questions": [
+      {
+       "text": "ما حل نظام المعادلتين y = x + 1 و y = 3 بيانياً؟",
+       "options": [
+        "(3, 2)",
+        "(2, 3)",
+        "(1, 3)",
+        "(-2, 3)"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما نقطة تقاطع المستقيمين y = 2x و y = x + 4؟",
+       "options": [
+        "(4, 8)",
+        "(2, 4)",
+        "(4, 4)",
+        "(8, 4)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم حلاً للنظام المكوَّن من المستقيمين المتوازيين y = 2x + 1 و y = 2x - 3؟",
+       "options": [
+        "حل واحد",
+        "لا يوجد حل",
+        "عدد لا نهائي من الحلول",
+        "حلان"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حلاً للنظام المكوَّن من المستقيم y = x - 2 والمعادلة 2y = 2x - 4؟",
+       "options": [
+        "لا يوجد حل",
+        "حل واحد فقط",
+        "عدد لا نهائي من الحلول",
+        "(0, -2) فقط"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل نظام المعادلتين y = -x + 6 و y = x - 2 بيانياً؟",
+       "options": [
+        "(2, 4)",
+        "(6, -2)",
+        "(-2, 6)",
+        "(4, 2)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل النظام: y = 3x - 1 و y = -x + 3؟",
+       "options": [
+        "(1, 2)",
+        "(2, 1)",
+        "(0, -1)",
+        "(1, -2)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عند أي نقطة يقطع المستقيم y = 2x - 4 محور السينات؟",
+       "options": [
+        "(0, -4)",
+        "(2, 0)",
+        "(-4, 0)",
+        "(4, 0)"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حلاً للنظام المكوَّن من مستقيمين متقاطعين؟",
+       "options": [
+        "لا يوجد حل",
+        "عدد لا نهائي من الحلول",
+        "حل واحد فقط",
+        "حلان"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي نقطة تقع على المستقيمين y = x + 2 و y = 4 - x؟",
+       "options": [
+        "(1, 3)",
+        "(2, 4)",
+        "(3, 1)",
+        "(0, 2)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا تقاطع المستقيمان y = mx + 1 و y = 3x - 5 عند x = 2، فما قيمة m؟",
+       "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل نظام بالتعويض",
+     "titleEn": "Solving Systems by Substitution",
+     "questions": [
+      {
+       "text": "حل النظام بالتعويض: y = x + 2 و x + y = 8",
+       "options": [
+        "(3, 5)",
+        "(5, 3)",
+        "(2, 6)",
+        "(6, 2)"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل النظام بالتعويض: x = 2y و x + y = 9",
+       "options": [
+        "(3, 6)",
+        "(6, 3)",
+        "(4.5, 4.5)",
+        "(9, 0)"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل النظام بالتعويض: y = 3x - 1 و 2x + y = 9",
+       "options": [
+        "(1, 4)",
+        "(5, 2)",
+        "(2, 5)",
+        "(2, 3)"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل النظام بالتعويض: 2x - y = 4 و y = x - 1",
+       "options": [
+        "(3, 2)",
+        "(2, 3)",
+        "(5, 4)",
+        "(3, -2)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل النظام بالتعويض: x + 2y = 4 و y = 2x - 3",
+       "options": [
+        "(2, 1)",
+        "(1, 2)",
+        "(-2, 1)",
+        "(2, -1)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما عدد حلول النظام: 4x - 2y = 6 و y = 2x - 3؟",
+       "options": [
+        "حل واحد",
+        "لا يوجد حل",
+        "عدد لا نهائي من الحلول",
+        "(0, -3)"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل النظام بالتعويض: 3x + 2y = 7 و x = y + 4",
+       "options": [
+        "(-1, 3)",
+        "(7, 0)",
+        "(3, 1)",
+        "(3, -1)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل النظام بالتعويض: y = 5 - x و y = 2x - 1",
+       "options": [
+        "(3, 2)",
+        "(2, 3)",
+        "(2, -3)",
+        "(1, 4)"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "عددان مجموعهما 20 والفرق بينهما 6. باستعمال التعويض، ما العددان؟",
+       "options": [
+        "14 و 6",
+        "15 و 5",
+        "13 و 7",
+        "12 و 8"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عمر أحمد ضعف عمر سارة، ومجموع عمريهما 36 سنة. كم عمر سارة؟",
+       "options": [
+        "12",
+        "24",
+        "18",
+        "6"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل نظام بالحذف باستعمال الجمع أو الطرح",
+     "titleEn": "Elimination Using Addition or Subtraction",
+     "questions": [
+      {
+       "text": "حل النظام بالجمع: x + y = 10 و x - y = 4",
+       "options": [
+        "(7, 3)",
+        "(3, 7)",
+        "(6, 4)",
+        "(7, -3)"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل النظام بالجمع: 2x + y = 9 و -2x + 3y = 3",
+       "options": [
+        "(2, 5)",
+        "(4, 1)",
+        "(3, 3)",
+        "(3, 2)"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل النظام بالجمع أو الطرح: 3x + 2y = 12 و 3x - 2y = 0",
+       "options": [
+        "(3, 2)",
+        "(2, 3)",
+        "(4, 0)",
+        "(2, 6)"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل النظام بالطرح: 5x + y = 17 و 2x + y = 8",
+       "options": [
+        "(2, 3)",
+        "(3, 2)",
+        "(4, -3)",
+        "(3, 8)"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "لحذف y من النظام: 2x + 3y = 7 و x - 3y = 2 بالجمع، ماذا نفعل؟",
+       "options": [
+        "نجمع المعادلتين مباشرة",
+        "نطرح المعادلتين",
+        "نضرب الثانية في 3",
+        "نضرب الأولى في -1"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل النظام: x + 2y = 11 و x - 2y = 3",
+       "options": [
+        "(2, 7)",
+        "(4, 7)",
+        "(7, 4)",
+        "(7, 2)"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل النظام: 3x - y = 5 و 3x + 2y = 17",
+       "options": [
+        "(4, 3)",
+        "(2, 4)",
+        "(3, 4)",
+        "(3, -4)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "هل الزوج (2, -1) حل للنظام: 3x + y = 5 و x - 2y = 4؟",
+       "options": [
+        "نعم، هو حل للنظام",
+        "لا، ليس حلاً للنظام",
+        "يحقق المعادلة الأولى فقط",
+        "يحقق المعادلة الثانية فقط"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان x + y = 15 و x - y = 1، فما قيمة xy؟",
+       "options": [
+        "15",
+        "63",
+        "56",
+        "48"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان x + y = 6 و x - y = 2، فما قيمة x² - y²؟",
+       "options": [
+        "8",
+        "12",
+        "4",
+        "24"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل نظام بالحذف باستعمال الضرب وتطبيقات عليه",
+     "titleEn": "Elimination Using Multiplication and Applications",
+     "questions": [
+      {
+       "text": "حل النظام: 2x + 3y = 12 و x + y = 5",
+       "options": [
+        "(2, 3)",
+        "(5, 0)",
+        "(4, 1)",
+        "(3, 2)"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل النظام: 3x + 2y = 16 و x - y = 2",
+       "options": [
+        "(6, 4)",
+        "(4, 2)",
+        "(2, 4)",
+        "(4, 4)"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل النظام: 4x + 3y = 6 و 2x + y = 2",
+       "options": [
+        "(2, 0)",
+        "(1, 1)",
+        "(0, 2)",
+        "(3, -2)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل النظام: 3x + 2y = 11 و x + y = 4",
+       "options": [
+        "(1, 3)",
+        "(4, 0)",
+        "(3, 2)",
+        "(3, 1)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عددان مجموعهما 30، والفرق بينهما 6. ما العددان؟",
+       "options": [
+        "24 و 6",
+        "15 و 15",
+        "18 و 12",
+        "20 و 10"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "تذكرة الكبار 15 ريالاً والطفل 8 ريالات. بيعت 20 تذكرة بمبلغ 230 ريالاً. كم تذكرة للكبار؟",
+       "options": [
+        "12",
+        "14",
+        "10",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "لدى سلمى 14 قطعة نقدية من فئة 0.5 ريال وفئة 1 ريال، مجموعها 10 ريالات. كم قطعة فئة 1 ريال؟",
+       "options": [
+        "8",
+        "6",
+        "10",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "محيط مستطيل 36 سم، وطوله يساوي ضعف عرضه. ما أبعاده؟",
+       "options": [
+        "الطول 9 والعرض 9",
+        "الطول 15 والعرض 3",
+        "الطول 6 والعرض 12",
+        "الطول 12 والعرض 6"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ثمن 3 أقلام و 2 دفتر هو 26 ريالاً، وثمن 2 قلم و 3 دفاتر هو 24 ريالاً. ما سعر القلم الواحد؟",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل النظام: 2x + 3y = 12 و 4x - y = 10",
+       "options": [
+        "(2, 3)",
+        "(4, -2)",
+        "(3, 2)",
+        "(3, -2)"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "كثيرات الحدود",
+   "titleEn": "Polynomials",
+   "lessons": [
+    {
+     "titleAr": "ضرب وحيدات الحد وقسمتها",
+     "titleEn": "Multiplying and Dividing Monomials",
+     "questions": [
+      {
+       "text": "ما ناتج 3x² × 4x³؟",
+       "options": [
+        "12x⁵",
+        "7x⁵",
+        "12x⁶",
+        "7x⁶"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (2a)(5a²b)؟",
+       "options": [
+        "10a²b",
+        "7a³b",
+        "10a³b",
+        "10a³b²"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 6x⁴ ÷ 2x؟",
+       "options": [
+        "3x⁴",
+        "4x³",
+        "3x⁵",
+        "3x³"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (x²)³؟",
+       "options": [
+        "x⁵",
+        "x⁶",
+        "x⁸",
+        "3x²"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (-2x)³؟",
+       "options": [
+        "-6x³",
+        "8x³",
+        "-8x³",
+        "-2x³"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 12m⁵n² ÷ 4m²n؟",
+       "options": [
+        "8m³n",
+        "3m⁷n³",
+        "3m³n",
+        "3m³n²"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة 5x⁰ إذا كان x ≠ 0؟",
+       "options": [
+        "0",
+        "1",
+        "5",
+        "5x"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (3x²y)(-2xy³)؟",
+       "options": [
+        "6x³y⁴",
+        "-5x³y⁴",
+        "-6x²y³",
+        "-6x³y⁴"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 8a⁵ ÷ 8a⁵ إذا كان a ≠ 0؟",
+       "options": [
+        "0",
+        "8",
+        "1",
+        "a"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان (2x^m)(3x⁴) = 6x⁹، فما قيمة m؟",
+       "options": [
+        "13",
+        "5",
+        "9",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "كثيرات الحدود",
+     "titleEn": "Polynomials",
+     "questions": [
+      {
+       "text": "ما درجة كثيرة الحدود 3x² + 5x - 7؟",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد حدود كثيرة الحدود 4x³ - x + 9؟",
+       "options": [
+        "4",
+        "9",
+        "3",
+        "2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم كثيرة الحدود 7x³ + 2x؟",
+       "options": [
+        "أحادية الحد",
+        "ثنائية الحد",
+        "ثلاثية الحد",
+        "رباعية الحد"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما درجة الحد 2x²y³؟",
+       "options": [
+        "2",
+        "3",
+        "5",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الصيغ التالية هي الصيغة القياسية (ترتيب تنازلي للأسس) للعبارة 3x - 5x² + 2؟",
+       "options": [
+        "2 + 3x − 5x²",
+        "−5x² + 3x + 2",
+        "3x + 2 − 5x²",
+        "2 − 5x² + 3x"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما المعامل الرئيس لكثيرة الحدود -4x³ + 2x² - x + 7؟",
+       "options": [
+        "-4",
+        "7",
+        "2",
+        "4"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الحد الثابت في كثيرة الحدود 5x² - 3x + 8؟",
+       "options": [
+        "5",
+        "-3",
+        "8",
+        "2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة P(3) إذا كانت P(x) = x² - 2x + 1؟",
+       "options": [
+        "2",
+        "0",
+        "6",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية كثيرة حدود؟",
+       "options": [
+        "1/x + 2",
+        "√x + 1",
+        "3x² - x + 5",
+        "x⁻² + 4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الحد الثابت للمقدار (x + 2)(x - 3) بعد الفك؟",
+       "options": [
+        "6",
+        "1",
+        "-6",
+        "-1"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمع كثيرات الحدود وطرحها",
+     "titleEn": "Adding and Subtracting Polynomials",
+     "questions": [
+      {
+       "text": "ما ناتج (3x + 2) + (5x - 4)؟",
+       "options": [
+        "8x − 2",
+        "8x + 6",
+        "8x² − 2",
+        "2x − 2"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (4x² + x) + (x² - 3x)؟",
+       "options": [
+        "3x² − 2x",
+        "5x² − 2x",
+        "5x² + 4x",
+        "5x⁴ − 2x"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (2x² - 5x + 3) - (x² - 5x + 1)؟",
+       "options": [
+        "x² − 2",
+        "3x² + 2",
+        "x² − 10x + 2",
+        "x² + 2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (3x + 4y) - (x - 2y)؟",
+       "options": [
+        "2x + 2y",
+        "2x + 6y",
+        "4x + 6y",
+        "2x − 2y"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (x³ + 2x) - (x³ - x)؟",
+       "options": [
+        "0",
+        "x",
+        "2x³ + x",
+        "3x"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (x² + 1) + (2x² - x) + (x - 4)؟",
+       "options": [
+        "3x² + 2x − 3",
+        "3x² − 2x − 3",
+        "3x² − 3",
+        "3x² − 3x − 4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما محيط المثلث الذي أضلاعه 2x + 1 و x + 3 و x؟",
+       "options": [
+        "3x + 4",
+        "4x + 4",
+        "2x + 4",
+        "4x + 3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج −(2x − 3)؟",
+       "options": [
+        "−2x − 3",
+        "−2x + 3",
+        "2x + 3",
+        "2x − 3"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان P = 3x² − 2 و Q = −3x² + x، فما قيمة P + Q؟",
+       "options": [
+        "6x² + x − 2",
+        "x − 4",
+        "x − 2",
+        "−x − 2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان P(x) = 2x² + 3x − 1 و Q(x) = x² − 4، فما قيمة P(x) − Q(x)؟",
+       "options": [
+        "x² + 3x − 5",
+        "x² + 3x + 3",
+        "3x² + 3x + 3",
+        "x² − 3x + 3"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "ضرب كثيرات الحدود وحالات خاصة منه",
+     "titleEn": "Multiplying Polynomials and Special Products",
+     "questions": [
+      {
+       "text": "ما ناتج 2x(x + 3)؟",
+       "options": [
+        "2x² + 3x",
+        "2x² + 6x",
+        "2x + 6x",
+        "x² + 6x"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (x + 2)(x + 5)؟",
+       "options": [
+        "x² + 10x + 7",
+        "x² + 7x + 7",
+        "x² + 7x + 10",
+        "x² + 3x + 10"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (x - 3)(x + 3)؟",
+       "options": [
+        "x² + 9",
+        "x² − 3",
+        "x² − 6x − 9",
+        "x² − 9"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (x + 4)²؟",
+       "options": [
+        "x² + 16",
+        "x² + 8x + 16",
+        "x² + 4x + 16",
+        "x² + 8x + 8"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (2x − 1)²؟",
+       "options": [
+        "4x² + 1",
+        "4x² − 4x + 1",
+        "4x² − 2x + 1",
+        "2x² − 4x + 1"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "باستعمال المتطابقات، ما قيمة 99²؟",
+       "options": [
+        "9999",
+        "10001",
+        "9801",
+        "9901"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (x + 1)(x² − x + 1)؟",
+       "options": [
+        "x³ − 1",
+        "x³ + x + 1",
+        "x³ + 1",
+        "x³ + 2x² + 1"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما ناتج (2x + 3)(x - 4)؟",
+       "options": [
+        "2x² + 5x − 12",
+        "2x² − 5x + 12",
+        "2x² − 11x − 12",
+        "2x² − 5x − 12"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 3x(x² + 2x − 1)؟",
+       "options": [
+        "3x³ + 2x² − 3x",
+        "3x³ + 6x² − 1",
+        "3x³ + 6x² − 3x",
+        "3x² + 6x² − 3x"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج (x + 2)² − (x − 2)²؟",
+       "options": [
+        "0",
+        "8x",
+        "16",
+        "4x"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "التحليل والمعادلات التربيعية",
+   "titleEn": "Factoring and Quadratic Equations",
+   "lessons": [
+    {
+     "titleAr": "تحليل وحيدات الحد واستعمال خاصية التوزيع",
+     "titleEn": "Factoring Monomials and Using the Distributive Property",
+     "questions": [
+      {
+       "text": "حلّل العبارة 6س² + 9س إلى عوامل",
+       "options": [
+        "3س(2س + 3)",
+        "6س(س + 3)",
+        "3س(2س + 9)",
+        "2س(3س + 3)"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للحدين 12س³ و18س²؟",
+       "options": [
+        "3س²",
+        "6س²",
+        "6س³",
+        "36س⁵"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أوجد ناتج 4(3س − 5)",
+       "options": [
+        "12س − 5",
+        "7س − 20",
+        "12س − 20",
+        "12س + 20"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أوجد ناتج −2س(س² − 4س + 1)",
+       "options": [
+        "−2س³ − 8س² − 2س",
+        "2س³ − 8س² + 2س",
+        "−2س³ + 8س² + 2س",
+        "−2س³ + 8س² − 2س"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّل 15س²ص − 10سص² إلى عوامل",
+       "options": [
+        "5سص(3س − 2ص)",
+        "5سص(3س + 2ص)",
+        "3سص(5س − 2ص)",
+        "5سص(2س − 3ص)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّل 8س⁴ − 12س³ + 4س² إلى عوامل",
+       "options": [
+        "4س²(2س² − 3س − 1)",
+        "4س²(2س² − 3س + 1)",
+        "4س²(2س² + 3س + 1)",
+        "4س²(2س² − 3س + 2)"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّل 3س(س − 2) + 5(س − 2) إلى عوامل",
+       "options": [
+        "(س − 2)(3س − 5)",
+        "(س + 2)(3س + 5)",
+        "(س − 2)(3س + 5)",
+        "(س + 5)(3س − 2)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للحدين 24س³ص² و36س²ص³؟",
+       "options": [
+        "12سص",
+        "6س²ص²",
+        "12س²ص³",
+        "12س²ص²"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أوجد قيمة 5س(2س − 1) عندما س = 3",
+       "options": [
+        "75",
+        "45",
+        "25",
+        "65"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أوجد ناتج (س + 2)(س + 3) باستعمال خاصية التوزيع",
+       "options": [
+        "س² + 6س + 5",
+        "س² + 5س + 6",
+        "س² + 5س + 5",
+        "س² + 6س + 6"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المعادلات التربيعية: س² + ب س + جـ = 0",
+     "titleEn": "Quadratic Equations: x² + bx + c = 0",
+     "questions": [
+      {
+       "text": "حلّ المعادلة س² + 5س + 6 = 0",
+       "options": [
+        "س = 2 أو س = 3",
+        "س = −2 أو س = −3",
+        "س = −1 أو س = −6",
+        "س = 1 أو س = 6"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حلّ المعادلة س² − 7س + 12 = 0",
+       "options": [
+        "س = −3 أو س = −4",
+        "س = 2 أو س = 6",
+        "س = 3 أو س = 4",
+        "س = 1 أو س = 12"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حلّ المعادلة س² − 9 = 0",
+       "options": [
+        "س = 9 فقط",
+        "س = 3 فقط",
+        "لا يوجد حل",
+        "س = 3 أو س = −3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّ المعادلة س² + 2س − 15 = 0",
+       "options": [
+        "س = 3 أو س = −5",
+        "س = 5 أو س = −3",
+        "س = −2 أو س = 15",
+        "س = 1 أو س = −15"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة س² − 6س + 9 = 0؟",
+       "options": [
+        "س = −3 فقط",
+        "س = 3 فقط",
+        "س = 3 أو س = −3",
+        "س = 6 أو س = 9"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجموع جذري المعادلة س² − 8س + 7 = 0؟",
+       "options": [
+        "7",
+        "−8",
+        "8",
+        "−7"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حاصل ضرب جذري المعادلة س² + 4س − 12 = 0؟",
+       "options": [
+        "12",
+        "4",
+        "−4",
+        "−12"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّ المعادلة س² + 3س = 0",
+       "options": [
+        "س = 0 أو س = −3",
+        "س = 0 أو س = 3",
+        "س = 3 فقط",
+        "س = −3 فقط"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حلّ المعادلة (س − 1)(س + 4) = 6",
+       "options": [
+        "س = −2 أو س = 5",
+        "س = 2 أو س = −5",
+        "س = 1 أو س = −4",
+        "س = 6 أو س = −1"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي العبارات الآتية تمثل حلًّا للمعادلة س² − 5س + 6 = 0؟",
+       "options": [
+        "−2",
+        "5",
+        "3",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المعادلات التربيعية: أ س² + ب س + جـ = 0",
+     "titleEn": "Quadratic Equations: ax² + bx + c = 0",
+     "questions": [
+      {
+       "text": "ما قيمة a في المعادلة 4س² − 3س + 1 = 0؟",
+       "options": [
+        "−3",
+        "1",
+        "4",
+        "−1"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حلّ المعادلة 2س² − 8 = 0",
+       "options": [
+        "س = 4 فقط",
+        "س = 2 فقط",
+        "س = 8 أو س = −8",
+        "س = 2 أو س = −2"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حلّ المعادلة 2س² + 7س + 3 = 0",
+       "options": [
+        "س = −1/2 أو س = −3",
+        "س = 1/2 أو س = 3",
+        "س = −2 أو س = −3/2",
+        "س = 3 أو س = −1"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّ المعادلة 3س² − 5س − 2 = 0",
+       "options": [
+        "س = −2 أو س = 1/3",
+        "س = 2 أو س = −1/3",
+        "س = 2 أو س = 1/3",
+        "س = −2 أو س = −1/3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّ المعادلة 6س² + س − 1 = 0",
+       "options": [
+        "س = −1/3 أو س = 1/2",
+        "س = 1/6 أو س = −1",
+        "س = 1/3 أو س = −1/2",
+        "س = 3 أو س = −2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّ المعادلة 2س² − 3س = 2",
+       "options": [
+        "س = 1/2 أو س = −2",
+        "س = −1 أو س = 2",
+        "س = 3/2 أو س = −1",
+        "س = −1/2 أو س = 2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّ المعادلة 3س² = 12س",
+       "options": [
+        "س = 0 أو س = 4",
+        "س = 0 أو س = −4",
+        "س = 4 فقط",
+        "س = 3 أو س = 12"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّل 5س² + 13س + 6 إلى عوامل",
+       "options": [
+        "(5س + 2)(س + 3)",
+        "(5س + 3)(س + 2)",
+        "(5س − 3)(س − 2)",
+        "(س + 1)(5س + 6)"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حلا المعادلة (2س − 1)(س + 3) = 0؟",
+       "options": [
+        "س = −1/2 أو س = 3",
+        "س = 2 أو س = 3",
+        "س = 1/2 أو س = −3",
+        "س = −1 أو س = 3"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حلّ المعادلة 4س² = 1",
+       "options": [
+        "س = 1/4 فقط",
+        "س = 2 أو س = −2",
+        "س = 1 أو س = −1",
+        "س = 1/2 أو س = −1/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الفرق بين مربعين والمربعات الكاملة",
+     "titleEn": "Difference of Squares and Perfect Squares",
+     "questions": [
+      {
+       "text": "حلّل س² − 16 إلى عوامل",
+       "options": [
+        "(س − 4)²",
+        "(س + 16)(س − 1)",
+        "(س − 8)(س + 2)",
+        "(س − 4)(س + 4)"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حلّل 9س² − 25ص² إلى عوامل",
+       "options": [
+        "(3س − 5ص)(3س + 5ص)",
+        "(3س − 5ص)²",
+        "(9س − 25ص)(س + ص)",
+        "(3س + 5ص)²"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي العبارات الآتية مربع كامل؟",
+       "options": [
+        "س² + 6س + 6",
+        "س² + 6س + 9",
+        "س² − 9",
+        "س² + 3س + 9"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّل س² + 10س + 25 إلى عوامل",
+       "options": [
+        "(س − 5)²",
+        "(س + 25)(س + 1)",
+        "(س + 5)²",
+        "(س + 5)(س − 5)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّل س² − 14س + 49 إلى عوامل",
+       "options": [
+        "(س + 7)²",
+        "(س − 49)(س − 1)",
+        "(س − 7)(س + 7)",
+        "(س − 7)²"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّل 4س² + 12س + 9 إلى عوامل",
+       "options": [
+        "(2س + 3)²",
+        "(2س − 3)²",
+        "(4س + 3)(س + 3)",
+        "(2س + 9)(2س + 1)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّل 25س² − 1 إلى عوامل",
+       "options": [
+        "(5س − 1)²",
+        "(5س − 1)(5س + 1)",
+        "(25س − 1)(س + 1)",
+        "(5س + 1)²"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حلّ المعادلة س² − 81 = 0",
+       "options": [
+        "س = 81 فقط",
+        "س = −9 فقط",
+        "س = 9 أو س = −9",
+        "س = 9 فقط"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حلّ المعادلة 4س² − 49 = 0",
+       "options": [
+        "س = 49/4 فقط",
+        "س = 7 أو س = −7",
+        "س = 2 أو س = −2",
+        "س = 7/2 أو س = −7/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أوجد قيمة 102² − 98² دون آلة حاسبة",
+       "options": [
+        "800",
+        "400",
+        "200",
+        "1600"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الدوال التربيعية",
+   "titleEn": "Quadratic Functions",
+   "lessons": [
+    {
+     "titleAr": "تمثيل الدوال التربيعية بيانيًّا",
+     "titleEn": "Graphing Quadratic Functions",
+     "questions": [
+      {
+       "text": "في أي اتجاه تفتح قطع المكافئ الذي معادلته د(س) = −2س² + 3؟",
+       "options": [
+        "إلى الأسفل",
+        "إلى الأعلى",
+        "إلى اليمين",
+        "إلى اليسار"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما إحداثيات رأس منحنى الدالة ص = س² − 4س + 1؟",
+       "options": [
+        "(−2، −3)",
+        "(2، −3)",
+        "(2، 3)",
+        "(4، 1)"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما معادلة محور التماثل للدالة ص = 2س² + 8س − 1؟",
+       "options": [
+        "س = 2",
+        "س = −8",
+        "س = −2",
+        "س = 4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما نقطة تقاطع منحنى الدالة ص = 3س² − 5س + 7 مع المحور الصادي؟",
+       "options": [
+        "(7، 0)",
+        "(0، −5)",
+        "(3، 0)",
+        "(0، 7)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما إحداثيات رأس منحنى ص = −س² + 6س؟",
+       "options": [
+        "(3، 9)",
+        "(3، −9)",
+        "(6، 0)",
+        "(−3، 9)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما القيمة الصغرى للدالة د(س) = 2س² − 4س + 5؟",
+       "options": [
+        "5",
+        "3",
+        "1",
+        "−1"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما نقطتا تقاطع منحنى ص = س² − 9 مع المحور السيني؟",
+       "options": [
+        "(9، 0) و(−9، 0)",
+        "(3، 0) فقط",
+        "(3، 0) و(−3، 0)",
+        "(0، 0) فقط"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما إحداثيات رأس منحنى ص = س² − 6س + 2؟",
+       "options": [
+        "(3، 2)",
+        "(−3، 7)",
+        "(6، 2)",
+        "(3، −7)"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما معادلة محور التماثل للدالة د(س) = −3(س − 1)² + 4؟",
+       "options": [
+        "س = 1",
+        "س = −1",
+        "س = 4",
+        "س = −3"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "يمر منحنى ص = س² + 4س + c بالنقطة (1، 0). ما قيمة c؟",
+       "options": [
+        "5",
+        "−5",
+        "−3",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المعادلات التربيعية بيانيًّا",
+     "titleEn": "Solving Quadratic Equations by Graphing",
+     "questions": [
+      {
+       "text": "حل المعادلة س² − 4 = 0 بيانيًّا يعني إيجاد نقاط تقاطع منحنى ص = س² − 4 مع؟",
+       "options": [
+        "المحور الصادي",
+        "المحور السيني",
+        "نقطة الأصل",
+        "المستقيم ص = 4"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما عدد نقاط تقاطع منحنى ص = س² + 1 مع المحور السيني؟",
+       "options": [
+        "نقطة واحدة",
+        "نقطتان",
+        "لا توجد نقاط",
+        "ثلاث نقاط"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما نقطتا تقاطع منحنى ص = س² − 2س − 3 مع المحور السيني؟",
+       "options": [
+        "(−3، 0) و(1، 0)",
+        "(2، 0) و(−3، 0)",
+        "(3، 0) فقط",
+        "(3، 0) و(−1، 0)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما إحداثيات رأس منحنى ص = س² − 2س − 3؟",
+       "options": [
+        "(1، −4)",
+        "(−1، 0)",
+        "(1، 4)",
+        "(2، −3)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما عدد نقاط تقاطع منحنى ص = س² + 2س + 1 مع المحور السيني؟",
+       "options": [
+        "نقطتان",
+        "نقطة واحدة",
+        "لا توجد نقاط",
+        "ثلاث نقاط"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة س² − 4 = 0 بيانيًّا يعطي حلين هما؟",
+       "options": [
+        "4 و −4",
+        "−2 فقط",
+        "2 و −2",
+        "0 و 4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي المعادلات التالية منحناها يقطع المحور السيني في نقطتين؟",
+       "options": [
+        "ص = س² + 1",
+        "ص = (س − 2)²",
+        "ص = (س + 2)²",
+        "ص = س² − 5س + 6"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما إحداثيات نقطة تقاطع منحنى ص = س² − 5س + 6 مع المحور الصادي؟",
+       "options": [
+        "(0، 6)",
+        "(0، −6)",
+        "(2، 0)",
+        "(5، 6)"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حلا المعادلة س² − 2س = 3؟",
+       "options": [
+        "س = −3 أو س = 1",
+        "س = 3 أو س = −1",
+        "س = 3 فقط",
+        "س = 2 أو س = −1"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حل المعادلة س² − 4س + 4 = 0 بيانيًّا؟",
+       "options": [
+        "س = −2 فقط",
+        "س = 4 أو س = 0",
+        "س = 2 فقط",
+        "لا يوجد حل"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المعادلات التربيعية بإكمال المربع",
+     "titleEn": "Completing the Square",
+     "questions": [
+      {
+       "text": "ما العدد الذي يجب إضافته إلى س² + 6س ليصبح مربعًا كاملًا؟",
+       "options": [
+        "3",
+        "36",
+        "9",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي العبارات الآتية تساوي (س − 4)²؟",
+       "options": [
+        "س² − 4س + 16",
+        "س² − 8س − 16",
+        "س² + 8س + 16",
+        "س² − 8س + 16"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "اكتب س² + 10س + 3 على صورة (س + 5)² + ك",
+       "options": [
+        "(س + 5)² − 22",
+        "(س + 5)² + 22",
+        "(س + 10)² − 97",
+        "(س + 5)² − 25"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة س² + 4س − 5 = 0 بإكمال المربع",
+       "options": [
+        "س = −1 أو س = 5",
+        "س = 1 أو س = −5",
+        "س = 2 أو س = −3",
+        "س = 1 أو س = 5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة س² − 6س − 7 = 0 بإكمال المربع",
+       "options": [
+        "س = −7 أو س = 1",
+        "س = 3 أو س = −7",
+        "س = 7 أو س = −1",
+        "س = 6 أو س = −7"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة س² + 2س − 2 = 0 بإكمال المربع",
+       "options": [
+        "س = 1 ± √3",
+        "س = −2 ± √3",
+        "س = −1 ± 3",
+        "س = −1 ± √3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة س² − 5س + 1 = 0",
+       "options": [
+        "س = (5 ± √21) ÷ 2",
+        "س = (5 ± √29) ÷ 2",
+        "س = (−5 ± √21) ÷ 2",
+        "س = 5 ± √21"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة الثابت k الذي يجعل س² + kس + 16 مربعًا كاملًا؟",
+       "options": [
+        "4 أو −4",
+        "8 أو −8",
+        "16 أو −16",
+        "32"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل المعادلة (س − 2)² = 9",
+       "options": [
+        "س = −5 أو س = 1",
+        "س = 5 أو س = 1",
+        "س = 5 أو س = −1",
+        "س = 11 أو س = −7"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل المعادلة س² + 3س − 1 = 0",
+       "options": [
+        "س = (3 ± √13) ÷ 2",
+        "س = −3 ± √13",
+        "س = (−3 ± √11) ÷ 2",
+        "س = (−3 ± √13) ÷ 2"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المعادلات التربيعية باستعمال القانون العام",
+     "titleEn": "The Quadratic Formula",
+     "questions": [
+      {
+       "text": "ما القانون العام لحل المعادلة التربيعية أس² + بس + جـ = 0؟",
+       "options": [
+        "س = (−ب ± √(ب² + 4أجـ)) ÷ 2أ",
+        "س = (ب ± √(ب² − 4أجـ)) ÷ 2أ",
+        "س = (−ب ± √(ب² − 4أجـ)) ÷ أ",
+        "س = (−ب ± √(ب² − 4أجـ)) ÷ 2أ"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة المميز ب² − 4أجـ للمعادلة س² + 2س − 8 = 0؟",
+       "options": [
+        "36",
+        "4",
+        "−28",
+        "20"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة س² − 4س − 5 = 0 باستعمال القانون العام",
+       "options": [
+        "س = −5 أو س = 1",
+        "س = 5 أو س = −1",
+        "س = 4 أو س = −5",
+        "س = 2 أو س = −3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة 2س² + 3س − 2 = 0",
+       "options": [
+        "س = −1/2 أو س = 2",
+        "س = 1 أو س = −2",
+        "س = 1/2 أو س = −2",
+        "س = −1/2 أو س = −2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة س² + 4س + 4 = 0",
+       "options": [
+        "س = 2 فقط",
+        "س = 4 أو س = −4",
+        "لا يوجد حل حقيقي",
+        "س = −2 فقط"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة 3س² − 2س − 1 = 0",
+       "options": [
+        "س = 1 أو س = −1/3",
+        "س = −1 أو س = 1/3",
+        "س = 1 أو س = 1/3",
+        "س = 2 أو س = −1"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة 2س² − 5س + 1 = 0",
+       "options": [
+        "س = (5 ± √33) ÷ 4",
+        "س = (5 ± √17) ÷ 4",
+        "س = (5 ± √17) ÷ 2",
+        "س = (−5 ± √17) ÷ 4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم عدد الحلول الحقيقية للمعادلة س² + س + 1 = 0؟",
+       "options": [
+        "حل واحد",
+        "حلان",
+        "لا يوجد حل حقيقي",
+        "ثلاثة حلول"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل المعادلة (س + 1)(س − 3) = 2",
+       "options": [
+        "س = −1 ± √6",
+        "س = 1 ± √3",
+        "س = 2 ± √6",
+        "س = 1 ± √6"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما مجموع جذري المعادلة 2س² − 6س + 1 = 0؟",
+       "options": [
+        "3",
+        "−3",
+        "6",
+        "1/2"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "المعادلات الجذرية والمثلثات",
+   "titleEn": "Radical Equations and Triangles",
+   "lessons": [
+    {
+     "titleAr": "تبسيط العبارات الجذرية والعمليات عليها",
+     "titleEn": "Simplifying and Operating on Radical Expressions",
+     "questions": [
+      {
+       "text": "بسّط √18",
+       "options": [
+        "3√2",
+        "2√3",
+        "9√2",
+        "6√3"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بسّط √50",
+       "options": [
+        "2√5",
+        "5√2",
+        "25√2",
+        "10"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أوجد ناتج √12 + √27",
+       "options": [
+        "√39",
+        "5√2",
+        "5√3",
+        "3√3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أوجد ناتج 3√5 × 2√5",
+       "options": [
+        "6√5",
+        "5√6",
+        "16",
+        "30"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بسّط √48",
+       "options": [
+        "4√3",
+        "6√2",
+        "4√6",
+        "16√3"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أوجد ناتج (2 + √3)(2 − √3)",
+       "options": [
+        "7",
+        "1",
+        "4 − 2√3",
+        "√3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اكتب 1/√2 بعد إزالة الجذر من المقام",
+       "options": [
+        "2√2",
+        "1/2",
+        "√2/2",
+        "√2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أزل الجذر من المقام: 3 ÷ (√5 − 1)",
+       "options": [
+        "(3√5 − 3) ÷ 4",
+        "(3√5 + 3) ÷ 6",
+        "3√5 + 3",
+        "(3√5 + 3) ÷ 4"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "بسّط √8 + √18 − √32",
+       "options": [
+        "√2",
+        "3√2",
+        "−√2",
+        "2√2"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أوجد مفكوك (√7 + 2)²",
+       "options": [
+        "11 + 2√7",
+        "11 + 4√7",
+        "3 + 4√7",
+        "7 + 4√7"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المعادلات الجذرية ونظرية فيثاغورس",
+     "titleEn": "Radical Equations and the Pythagorean Theorem",
+     "questions": [
+      {
+       "text": "حل المعادلة √(س + 3) = 5",
+       "options": [
+        "8",
+        "22",
+        "−22",
+        "28"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة √س + 2 = 6",
+       "options": [
+        "4",
+        "64",
+        "16",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة √(2س − 1) = 3",
+       "options": [
+        "4",
+        "10",
+        "−4",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم عدد حلول المعادلة √س = −3؟",
+       "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أوجد طول الوتر في مثلث قائم طولا ضلعيه القائمين 6 و8",
+       "options": [
+        "14",
+        "10",
+        "√14",
+        "100"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في مثلث قائم طول وتره 15 وأحد ضلعيه القائمين 9، فما طول الضلع القائم الآخر؟",
+       "options": [
+        "6",
+        "24",
+        "12",
+        "√136"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي مما يلي يمثل أطوال أضلاع مثلث قائم الزاوية؟",
+       "options": [
+        "5، 6، 7",
+        "4، 5، 6",
+        "3، 4، 6",
+        "7، 24، 25"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "سلم طوله 10 م يستند إلى حائط، وقاعدته تبعد 6 م عن الحائط. ما ارتفاع أعلى السلم عن الأرض؟",
+       "options": [
+        "8 م",
+        "4 م",
+        "16 م",
+        "√136 م"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل المعادلة √(س + 7) = س − 5",
+       "options": [
+        "2",
+        "9",
+        "2 و 9",
+        "−2"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حل المعادلة √(2س + 1) + 1 = 4",
+       "options": [
+        "3",
+        "5",
+        "4",
+        "1"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المسافة بين نقطتين والمثلثات المتشابهة",
+     "titleEn": "Distance Between Two Points and Similar Triangles",
+     "questions": [
+      {
+       "text": "أوجد المسافة بين النقطتين (2، 3) و(8، 11)",
+       "options": [
+        "14",
+        "√28",
+        "10",
+        "100"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أوجد المسافة بين النقطتين (−2، 3) و(10، 8)",
+       "options": [
+        "17",
+        "7",
+        "15",
+        "13"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أوجد المسافة بين النقطتين (7، 2) و(7، 9)",
+       "options": [
+        "7",
+        "11",
+        "5",
+        "√130"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مثلث أطوال أضلاعه 3 و4 و5، ومثلث يشابهه طول وتره 10، فما طول أقصر أضلاع المثلث الثاني؟",
+       "options": [
+        "8",
+        "6",
+        "7.5",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مثلثان متشابهان، نسبة طولي ضلعين متناظرين فيهما 2 : 3، فما نسبة مساحتيهما؟",
+       "options": [
+        "2 : 3",
+        "8 : 27",
+        "4 : 9",
+        "6 : 9"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما المسافة بين نقطة الأصل والنقطة (5، 12)؟",
+       "options": [
+        "17",
+        "7",
+        "60",
+        "13"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مثلثان متشابهان، قاعدة الأول 4 وارتفاعه 6، وقاعدة الثاني 10، فما ارتفاعه؟",
+       "options": [
+        "15",
+        "20/3",
+        "24",
+        "10"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ظل شجرة طوله 4 م وارتفاعها 6 م، وشخص طوله 1.5 م. ما طول ظله بالمتر؟",
+       "options": [
+        "2 م",
+        "1 م",
+        "4 م",
+        "9 م"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أوجد قيمة x الموجبة التي تجعل المسافة بين (1، 2) و(x، 2) تساوي 5",
+       "options": [
+        "4",
+        "−4",
+        "6",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "المثلث القائم ABC حيث A(0، 0) و B(4، 0) و C(0، 3). ما طول الوتر BC؟",
+       "options": [
+        "7",
+        "√7",
+        "12",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "النسب المثلثية",
+     "titleEn": "Trigonometric Ratios",
+     "questions": [
+      {
+       "text": "في المثلث القائم، ما نسبة جا θ؟",
+       "options": [
+        "المجاور ÷ الوتر",
+        "المقابل ÷ المجاور",
+        "الوتر ÷ المقابل",
+        "المقابل ÷ الوتر"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في مثلث قائم، المقابل للزاوية θ = 3 والوتر = 5، فما قيمة جا θ؟",
+       "options": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "5/3"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في مثلث قائم أطوال أضلاعه 3 و4 و5، ما قيمة جتا الزاوية المجاورة للضلع 4؟",
+       "options": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "5/4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في مثلث قائم المقابل للزاوية θ = 3 والمجاور لها = 4، ما قيمة ظا θ؟",
+       "options": [
+        "4/3",
+        "3/5",
+        "3/4",
+        "5/4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة جا 30°؟",
+       "options": [
+        "√3/2",
+        "1",
+        "0",
+        "1/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة جتا 0°؟",
+       "options": [
+        "1",
+        "0",
+        "1/2",
+        "√2/2"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة ظا 45°؟",
+       "options": [
+        "0",
+        "1",
+        "√3",
+        "1/2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة جا 45°؟",
+       "options": [
+        "1/2",
+        "√3/2",
+        "√2/2",
+        "1"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في مثلث قائم الوتر فيه 10 وإحدى زواياه الحادة 30°، ما طول الضلع المجاور لها؟",
+       "options": [
+        "5",
+        "10",
+        "√3",
+        "5√3"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في مثلث قائم أطوال أضلاعه 3 و4 و5، ما ظل الزاوية المقابلة للضلع 4؟",
+       "options": [
+        "4/3",
+        "3/4",
+        "4/5",
+        "5/3"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الإحصاء والاحتمال",
+   "titleEn": "Statistics and Probability",
+   "lessons": [
+    {
+     "titleAr": "تصميم دراسة مسحية وتحليل نتائجها",
+     "titleEn": "Designing and Analyzing Surveys",
+     "questions": [
+      {
+       "text": "ما المقصود بالمجتمع الإحصائي في الدراسة المسحية؟",
+       "options": [
+        "جميع الأفراد أو الوحدات التي تهتم الدراسة بخصائصها",
+        "الأفراد الذين اختيروا فقط للعينة",
+        "أداة جمع البيانات مثل الاستبيان",
+        "النتائج النهائية للدراسة"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي طريقة لاختيار العينة تعطي كل فرد في المجتمع فرصة متساوية للاختيار؟",
+       "options": [
+        "العينة القصدية",
+        "العينة العشوائية البسيطة",
+        "العينة الميسّرة",
+        "العينة الحصصية"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم الدراسة التي تشمل جميع مفردات المجتمع دون اختيار عينة؟",
+       "options": [
+        "المسح بالعينة",
+        "الدراسة التجريبية",
+        "الحصر الشامل",
+        "الدراسة الاستطلاعية"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي نوع من الأسئلة يُعطى فيه المجيب خيارات محددة مسبقا ليختار منها؟",
+       "options": [
+        "السؤال المفتوح",
+        "السؤال الإرشادي",
+        "السؤال التجريبي",
+        "السؤال المغلق"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "تُقسَّم مفردات المجتمع إلى فئات (طبقات)، ثم يُسحب من كل فئة عدد يتناسب مع حجمها. ما اسم هذه العينة؟",
+       "options": [
+        "العينة الطبقية",
+        "العينة العنقودية",
+        "العينة المنتظمة",
+        "العينة العشوائية البسيطة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اختير الطالب الأول عشوائيا من قائمة طلاب المدرسة، ثم اختير كل طالب يقع بعد كل 10 طلاب في القائمة. ما اسم هذه العينة؟",
+       "options": [
+        "العينة الطبقية",
+        "العينة المنتظمة",
+        "العينة العنقودية",
+        "العينة القصدية"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "استُطلعت آراء 50 طالبا فكان 20 منهم يفضلون كرة القدم. ما النسبة المئوية للطلاب الذين يفضلون كرة القدم؟",
+       "options": [
+        "20%",
+        "30%",
+        "40%",
+        "50%"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في دائرة نسبية تمثل نتائج استبيان، يمثل أحد القطاعات 25% من الأفراد. ما قياس زاوية هذا القطاع؟",
+       "options": [
+        "25°",
+        "45°",
+        "180°",
+        "90°"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "سُئل 6 طلاب عن عدد الكتب التي قرأوها هذا الشهر، فكانت الإجابات: 2، 2، 4، 4، 4، 8. ما الوسط الحسابي لعدد الكتب؟",
+       "options": [
+        "4",
+        "3",
+        "5",
+        "8"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أُجريت دراسة عن هوايات طلاب المدرسة على الطلاب الذين يشاركون في النادي الرياضي فقط، ثم عُمِّمت النتائج على المدرسة كلها. ما نوع الخطأ الذي وقع في اختيار العينة؟",
+       "options": [
+        "الخطأ في حساب الوسط الحسابي",
+        "التحيز في اختيار العينة",
+        "الخطأ في ترميز البيانات",
+        "زيادة عدد أسئلة الاستبيان"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "إحصائيات العينة ومعالم المجتمع",
+     "titleEn": "Sample Statistics and Population Parameters",
+     "questions": [
+      {
+       "text": "ما الرمز المستخدم عادة للدلالة على الوسط الحسابي لجميع أفراد المجتمع؟",
+       "options": [
+        "x̄",
+        "μ",
+        "σ",
+        "n"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أيّ مما يلي يُعد إحصائية (قيمة تُحسب من العينة)؟",
+       "options": [
+        "الوسط الحسابي لجميع أفراد المجتمع",
+        "عدد أفراد المجتمع الكلي",
+        "الوسط الحسابي لعينة مسحوبة من المجتمع",
+        "الانحراف المعياري للمجتمع كله"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي مما يلي يُعد معلمة (قيمة تُحسب من المجتمع كله)؟",
+       "options": [
+        "الوسط الحسابي لدرجات 30 طالبا مختارا",
+        "الوسط الحسابي لعينة من 10 طلاب",
+        "تكرار فئة في عينة",
+        "الوسط الحسابي لجميع درجات طلاب المدرسة"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الوسط الحسابي لدرجات خمسة طلاب في العينة: 6، 8، 7، 9، 5؟",
+       "options": [
+        "7",
+        "6",
+        "8",
+        "35"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مدى القيم 4، 9، 2، 7، 3؟ (المدى = أكبر قيمة - أصغر قيمة)",
+       "options": [
+        "5",
+        "7",
+        "9",
+        "2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت نسبة المدخنين في عينة مكونة من 40 شخصا هي 15%، فكم عدد المدخنين في العينة؟",
+       "options": [
+        "4",
+        "8",
+        "6",
+        "15"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أُخذت عينة من 50 طالبا من مدرسة فيها 600 طالب، فكان متوسط درجات الطلاب في العينة 80. ما التقدير المعقول لمجموع درجات جميع طلاب المدرسة؟",
+       "options": [
+        "4000",
+        "480",
+        "8000",
+        "48000"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الفرق بين الإحصائية والمعلمة؟",
+       "options": [
+        "الإحصائية تُحسب من العينة والمعلمة تُحسب من المجتمع كله",
+        "المعلمة تُحسب من العينة والإحصائية من المجتمع كله",
+        "لا فرق بينهما إلا في الرموز فقط",
+        "الإحصائية دائما أكبر من المعلمة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عينة مكونة من 4 قيم وسطها الحسابي 10، ثم أُضيفت قيمة خامسة هي 20. ما الوسط الحسابي للعينة الجديدة؟",
+       "options": [
+        "10",
+        "12",
+        "13",
+        "15"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "عينة مكونة من 5 قيم وسطها الحسابي 8. إذا حُذفت منها قيمة، فأصبح الوسط الحسابي للقيم الأربع المتبقية 7، فما القيمة المحذوفة؟",
+       "options": [
+        "7",
+        "8",
+        "12",
+        "10"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التباديل والتوافيق",
+     "titleEn": "Permutations and Combinations",
+     "questions": [
+      {
+       "text": "ما قيمة 5!؟",
+       "options": [
+        "25",
+        "60",
+        "120",
+        "100"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد الطرق لاختيار رئيس ونائب للرئيس من بين 5 طلاب؟",
+       "options": [
+        "10",
+        "25",
+        "120",
+        "20"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد الطرق لتشكيل لجنة من طالبين من بين 5 طلاب؟",
+       "options": [
+        "10",
+        "5",
+        "20",
+        "25"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الفرق الأساسي بين التباديل والتوافيق؟",
+       "options": [
+        "ترتيب العناصر لا يهم في التباديل ويهم في التوافيق",
+        "ترتيب العناصر مهم في التباديل ولا يهم في التوافيق",
+        "التباديل تُستخدم للأعداد الحقيقية فقط",
+        "لا فرق بينهما إلا في الرموز"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بكم طريقة يمكن ترتيب الأحرف A، B، C، D في صف واحد؟",
+       "options": [
+        "4",
+        "12",
+        "24",
+        "16"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بكم طريقة يمكن اختيار 3 كتب من بين 6 كتب دون مراعاة الترتيب؟",
+       "options": [
+        "18",
+        "36",
+        "120",
+        "20"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بكم طريقة يمكن أن يحصل 3 متسابقين من بين 6 متسابقين على المراكز الأول والثاني والثالث؟",
+       "options": [
+        "120",
+        "20",
+        "60",
+        "216"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بكم طريقة يمكن اختيار قائد من بين 5 طلاب، ثم اختيار عضوين من بين الطلاب الأربعة الباقين (الترتيب بين العضوين لا يهم)؟",
+       "options": [
+        "20",
+        "30",
+        "60",
+        "10"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "إذا كانت C(n، 2) = 15، فما قيمة n؟",
+       "options": [
+        "5",
+        "7",
+        "6",
+        "15"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "يراد تشكيل فريق من 5 لاعبين من بين 8 لاعبين. كم عدد الطرق لاختيار الفريق؟",
+       "options": [
+        "40",
+        "120",
+        "336",
+        "56"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "احتمالات الحوادث المركبة",
+     "titleEn": "Probability of Compound Events",
+     "questions": [
+      {
+       "text": "احتمال وقوع حادث هو 0.3. ما احتمال الحادث المتمم له؟",
+       "options": [
+        "0.3",
+        "1.3",
+        "0.03",
+        "0.7"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أُلقيت قطعة نقود متزنة مرة واحدة. ما احتمال ظهور الصورة؟",
+       "options": [
+        "1/2",
+        "1/4",
+        "1/3",
+        "1"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "رُمي حجر نرد متزن (6 أوجه) مرة واحدة. ما احتمال ظهور عدد زوجي؟",
+       "options": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "1/6"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "احتمال أن تمطر غدا هو 0.4، واحتمال أن يذهب أحمد إلى المدرسة هو 0.9، والحدثان مستقلان. ما احتمال حدوثهما معا؟",
+       "options": [
+        "0.04",
+        "0.5",
+        "0.36",
+        "1.3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان الحدثان A وB متنافيين، وكان P(A) = 0.2 و P(B) = 0.5، فما قيمة P(A ∪ B)؟",
+       "options": [
+        "0.1",
+        "0.3",
+        "1",
+        "0.7"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان P(A) = 0.6 و P(B) = 0.5 و P(A ∩ B) = 0.3، فما قيمة P(A ∪ B)؟",
+       "options": [
+        "0.8",
+        "0.3",
+        "0.6",
+        "1.1"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "يحتوي كيس على 3 كرات حمراء و2 زرقاء، سُحبت منه كرتان الواحدة تلو الأخرى دون إرجاع. ما احتمال أن تكونا حمراوين؟",
+       "options": [
+        "9/25",
+        "3/10",
+        "3/5",
+        "1/10"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "رُمي حجرا نرد متزنان. ما احتمال أن يكون مجموع العددين الظاهرين يساوي 7؟",
+       "options": [
+        "1/12",
+        "7/36",
+        "1/6",
+        "1/36"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "رُميت قطعة نقود متزنة ثلاث مرات. ما احتمال ظهور الصورة مرة واحدة على الأقل؟",
+       "options": [
+        "3/8",
+        "1/8",
+        "1/2",
+        "7/8"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "احتمال نجاح طالب في الامتحان الأول هو 0.8، واحتمال نجاحه في الامتحان الثاني هو 0.6، والحدثان مستقلان. ما احتمال نجاحه في الامتحان الأول فقط؟",
+       "options": [
+        "0.32",
+        "0.48",
+        "0.14",
+        "0.92"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6947 @@
+{
+ "id": "english",
+ "nameAr": "اللغة الإنجليزية",
+ "nameEn": "English",
+ "units": [
+  {
+   "titleAr": "صباح الخير",
+   "titleEn": "Good Morning!",
+   "lessons": [
+    {
+     "titleAr": "التحية والوداع",
+     "titleEn": "Greet people and say goodbye",
+     "questions": [
+      {
+       "text": "Which greeting is used in the morning?",
+       "options": [
+        "Good morning",
+        "Good night",
+        "Goodbye",
+        "Good evening"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you say when you leave someone?",
+       "options": [
+        "Hello",
+        "Goodbye",
+        "Thank you",
+        "Sorry"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the best reply to 'How are you?'",
+       "options": [
+        "Good night.",
+        "My name is Sara.",
+        "I am fine, thank you.",
+        "See you tomorrow."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Good ___, teacher!' (said at 10 a.m.)",
+       "options": [
+        "night",
+        "bye",
+        "evening",
+        "morning"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which phrase is used to say goodbye to a friend?",
+       "options": [
+        "See you later",
+        "Nice to meet you",
+        "How do you do",
+        "Good luck"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the usual reply to 'Good morning'?",
+       "options": [
+        "Good night",
+        "Good morning",
+        "Goodbye",
+        "Thank you"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do you say when you go to bed at night?",
+       "options": [
+        "Good morning",
+        "Good afternoon",
+        "Good night",
+        "Hello there"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you answer 'Thank you'?",
+       "options": [
+        "Good night",
+        "What is your name?",
+        "Goodbye",
+        "You're welcome"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which greeting is the most formal one for a man named Mr. Ali?",
+       "options": [
+        "Good afternoon, Mr. Ali",
+        "Hey",
+        "Yo",
+        "Hi, dude"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence says goodbye?",
+       "options": [
+        "Nice to meet you",
+        "Take care, see you soon",
+        "How do you do?",
+        "Good to see you"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تقديم نفسك والآخرين",
+     "titleEn": "Introduce yourself and others",
+     "questions": [
+      {
+       "text": "Complete: 'My ___ is Layla.'",
+       "options": [
+        "age",
+        "book",
+        "name",
+        "school"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks for someone's name?",
+       "options": [
+        "Where is your name?",
+        "How is your name?",
+        "Who your name?",
+        "What is your name?"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'This is my brother. ___ name is Omar.'",
+       "options": [
+        "His",
+        "Her",
+        "Its",
+        "Our"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'She ___ Amal.'",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the best reply to 'Nice to meet you.'",
+       "options": [
+        "Good night.",
+        "I am sorry.",
+        "Nice to meet you, too.",
+        "Goodbye."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'We ___ classmates.'",
+       "options": [
+        "am",
+        "is",
+        "be",
+        "are"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence introduces yourself correctly?",
+       "options": [
+        "I am Fatima.",
+        "Me is Fatima.",
+        "I is Fatima.",
+        "Am I Fatima."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'What is ___ name?' (asking about a boy named Ali)",
+       "options": [
+        "her",
+        "his",
+        "my",
+        "our"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence introduces your teacher correctly?",
+       "options": [
+        "This am my teacher, Mrs. Noura.",
+        "This is my teacher, Mrs. Noura is.",
+        "This is my teacher, Mrs. Noura.",
+        "Is this my teacher Mrs. Noura."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the short form of 'I am'?",
+       "options": [
+        "I's",
+        "Im's",
+        "I'am",
+        "I'm"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأدوات المدرسية",
+     "titleEn": "School supplies",
+     "questions": [
+      {
+       "text": "What do you use to write on paper?",
+       "options": [
+        "a pen",
+        "a window",
+        "a door",
+        "a chair"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which item do you use to draw a straight line?",
+       "options": [
+        "eraser",
+        "ruler",
+        "sharpener",
+        "glue"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you use to remove pencil marks?",
+       "options": [
+        "ruler",
+        "scissors",
+        "eraser",
+        "backpack"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you use to cut paper?",
+       "options": [
+        "pencil",
+        "book",
+        "bag",
+        "scissors"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which item is used to make a pencil sharp?",
+       "options": [
+        "sharpener",
+        "eraser",
+        "glue",
+        "crayon"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which item keeps your loose papers together?",
+       "options": [
+        "pencil",
+        "folder",
+        "eraser",
+        "scissors"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which supply helps you do quick math?",
+       "options": [
+        "notebook",
+        "marker",
+        "calculator",
+        "folder"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'pencil'?",
+       "options": [
+        "pencilies",
+        "pencilses",
+        "pencille",
+        "pencils"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "I need a ruler and two pencils.",
+        "I needs a ruler and two pencil.",
+        "I need a rulers and two pencil.",
+        "I needs rulers and two pencils."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do you carry your books in to school?",
+       "options": [
+        "ruler",
+        "backpack",
+        "eraser",
+        "marker"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ما هو اليوم؟",
+   "titleEn": "What Day Is Today?",
+   "lessons": [
+    {
+     "titleAr": "الأيام والشهور",
+     "titleEn": "Days and months",
+     "questions": [
+      {
+       "text": "How many days are in a week?",
+       "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What day comes after Monday?",
+       "options": [
+        "Sunday",
+        "Friday",
+        "Wednesday",
+        "Tuesday"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which month is the first month of the year?",
+       "options": [
+        "January",
+        "December",
+        "March",
+        "June"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which month comes after February?",
+       "options": [
+        "January",
+        "March",
+        "April",
+        "May"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How many months are in a year?",
+       "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which day comes before Thursday?",
+       "options": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Wednesday"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the seventh month of the year?",
+       "options": [
+        "July",
+        "June",
+        "August",
+        "May"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which spelling is correct?",
+       "options": [
+        "Wensday",
+        "Wednesday",
+        "Wedneday",
+        "Wendsday"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which day is between Monday and Wednesday?",
+       "options": [
+        "Thursday",
+        "Sunday",
+        "Tuesday",
+        "Friday"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "My birthday is on September.",
+        "My birthday is at September.",
+        "My birthday is September in.",
+        "My birthday is in September."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأعداد والأعداد الترتيبية",
+     "titleEn": "Numbers 1 to 1,000 and ordinal numbers",
+     "questions": [
+      {
+       "text": "What is 25 + 17?",
+       "options": [
+        "42",
+        "32",
+        "52",
+        "41"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you write 300 in words?",
+       "options": [
+        "thirty hundred",
+        "three hundred",
+        "hundred and three",
+        "three thousand"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the ordinal number for 2?",
+       "options": [
+        "two",
+        "twice",
+        "second",
+        "twoth"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the ordinal number for 5?",
+       "options": [
+        "fiveth",
+        "five",
+        "fives",
+        "fifth"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which number is 'one thousand'?",
+       "options": [
+        "1000",
+        "100",
+        "10000",
+        "1100"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is 500 + 250?",
+       "options": [
+        "650",
+        "750",
+        "850",
+        "700"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the ordinal number for 21?",
+       "options": [
+        "twenty-one",
+        "twentieth",
+        "twenty-first",
+        "twenty-second"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which number is 'eight hundred and forty'?",
+       "options": [
+        "804",
+        "8040",
+        "480",
+        "840"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is 1000 - 375?",
+       "options": [
+        "625",
+        "575",
+        "635",
+        "675"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the correct ordinal number for 'twelve'?",
+       "options": [
+        "twelveth",
+        "twelfth",
+        "twelvth",
+        "twelvefth"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الحديث عن العمر",
+     "titleEn": "Talk about your age",
+     "questions": [
+      {
+       "text": "Complete: 'I ___ twelve years old.'",
+       "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you ask someone's age?",
+       "options": [
+        "How are you old?",
+        "What old you are?",
+        "How many you are?",
+        "How old are you?"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'She ___ thirteen.' (talking about age)",
+       "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A student is 12 now. How old will he be next year?",
+       "options": [
+        "12",
+        "13",
+        "14",
+        "11"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "They is eleven years old.",
+        "They am eleven years old.",
+        "They are eleven years old.",
+        "They are eleven year old."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "My brother is 15 and I am 12. How much older is my brother?",
+       "options": [
+        "2 years",
+        "4 years",
+        "5 years",
+        "3 years"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the question: '___ old is your sister?'",
+       "options": [
+        "How",
+        "What",
+        "Who",
+        "Where"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'My birthday is ___ March 5th.'",
+       "options": [
+        "in",
+        "on",
+        "at",
+        "from"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which number is 'fourteen'?",
+       "options": [
+        "40",
+        "4",
+        "14",
+        "41"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you answer 'How old are you?' if you are 13?",
+       "options": [
+        "I have thirteen.",
+        "I am thirteen old years.",
+        "I thirteen am.",
+        "I am thirteen years old."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "تعليمات الصف",
+     "titleEn": "Classroom instructions",
+     "questions": [
+      {
+       "text": "Which instruction asks students to stop talking?",
+       "options": [
+        "Be quiet, please.",
+        "Sit down, please.",
+        "Stand up, please.",
+        "Open your bag."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which instruction means you should sit?",
+       "options": [
+        "Stand up.",
+        "Sit down, please.",
+        "Come here.",
+        "Look at the board."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the instruction that asks students to listen.",
+       "options": [
+        "Lunch is ready.",
+        "Good morning, class.",
+        "Listen carefully.",
+        "Where is the bag?"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: '___ your hand if you know the answer.'",
+       "options": [
+        "Rise",
+        "Razor",
+        "Rose",
+        "Raise"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'Please ___ the door.'",
+       "options": [
+        "close",
+        "closed",
+        "closing",
+        "closes"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which instruction tells students to come to the board?",
+       "options": [
+        "Went to the board.",
+        "Come to the board.",
+        "Coming to the board.",
+        "Comes to the board."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'Pass me the pen' mean?",
+       "options": [
+        "Break the pen",
+        "Lose the pen",
+        "Give me the pen",
+        "Hide the pen"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is a negative instruction?",
+       "options": [
+        "Talk during the test.",
+        "You talk during the test.",
+        "Talking during the test is good.",
+        "Do not talk during the test."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'Please ___ your homework on the desk.'",
+       "options": [
+        "put",
+        "puts",
+        "putting",
+        "putted"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which instruction asks students to open their books?",
+       "options": [
+        "Opens your books.",
+        "Open your books.",
+        "Opening your books.",
+        "Your books open."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ما هذا؟",
+   "titleEn": "What's That?",
+   "lessons": [
+    {
+     "titleAr": "الأوامر والتعليمات",
+     "titleEn": "Commands and instructions",
+     "questions": [
+      {
+       "text": "Which is the correct command form of 'read'?",
+       "options": [
+        "Reads the sentence.",
+        "Reading the sentence.",
+        "Read the sentence.",
+        "Readed the sentence."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Let's ___ to the park.'",
+       "options": [
+        "goes",
+        "going",
+        "went",
+        "go"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is a negative command?",
+       "options": [
+        "Don't run in the hall.",
+        "Not run in the hall.",
+        "Doesn't run in the hall.",
+        "Run not in the hall."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'Please ___ the window.' (so the room gets air)",
+       "options": [
+        "opens",
+        "open",
+        "opening",
+        "opened"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which command means 'go forward'?",
+       "options": [
+        "Turn left.",
+        "Go back.",
+        "Go straight ahead.",
+        "Stop."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: '___ me the salt, please.'",
+       "options": [
+        "Passes",
+        "Passed",
+        "Passing",
+        "Pass"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is a command?",
+       "options": [
+        "Close the door.",
+        "The door is closed.",
+        "Are you close the door?",
+        "Closing the door."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is a correct suggestion with 'Let's'?",
+       "options": [
+        "Let play football after school.",
+        "Let's play football after school.",
+        "Lets plays football after school.",
+        "Let us to play football after school."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence gives a correct health rule?",
+       "options": [
+        "Washing your hands before eating.",
+        "Washes your hands before eating.",
+        "Wash your hands before eating.",
+        "Wash hands your before eating."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct command for 'do your homework'.",
+       "options": [
+        "Does your homework.",
+        "Doing your homework.",
+        "Done your homework.",
+        "Do your homework."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "السؤال عن الأشياء",
+     "titleEn": "Ask for identification of things",
+     "questions": [
+      {
+       "text": "How do you ask what something is?",
+       "options": [
+        "What is this?",
+        "Who is this?",
+        "Where is this?",
+        "When is this?"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'What is ___?' (pointing at a pen far away from you)",
+       "options": [
+        "this",
+        "that",
+        "those",
+        "them"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the answer: 'What is this? - It is ___.' (a book)",
+       "options": [
+        "books",
+        "the books",
+        "a book",
+        "a books"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks about a nearby group of objects?",
+       "options": [
+        "What is these?",
+        "What these are?",
+        "Who are these?",
+        "What are these?"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'What ___ those?' - 'They are chairs.'",
+       "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question asks for the name of a person far away?",
+       "options": [
+        "What is that?",
+        "Who is that?",
+        "Where is that?",
+        "When is that?"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'Is this a pen? - Yes, ___ is.'",
+       "options": [
+        "they",
+        "he",
+        "it",
+        "we"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'What are those? - ___ are chairs.'",
+       "options": [
+        "It",
+        "This",
+        "He",
+        "They"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the answer to 'What is this?' if you see a book?",
+       "options": [
+        "It is a book.",
+        "This is book.",
+        "It book is.",
+        "Is a book."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the answer: 'What is that? - It is ___ umbrella.'",
+       "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أسماء الإشارة",
+     "titleEn": "This, that, these, those",
+     "questions": [
+      {
+       "text": "Complete: '___ is my bag.' (near me)",
+       "options": [
+        "That",
+        "These",
+        "This",
+        "Those"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: '___ are my friends.' (near me)",
+       "options": [
+        "This",
+        "That",
+        "Those",
+        "These"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: '___ over there is my school.' (far away)",
+       "options": [
+        "That",
+        "This",
+        "These",
+        "Those"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: '___ are your shoes?' (far away, plural)",
+       "options": [
+        "This",
+        "Those",
+        "That",
+        "These"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is plural and far away?",
+       "options": [
+        "this",
+        "these",
+        "those",
+        "that"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Is ___ your car over there?' (far away)",
+       "options": [
+        "this",
+        "these",
+        "those",
+        "that"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'Who is ___ boy near me?'",
+       "options": [
+        "this",
+        "these",
+        "those",
+        "it"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "This books are new.",
+        "These books are new.",
+        "These book is new.",
+        "This book are new."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence about pens far away is correct?",
+       "options": [
+        "That pens over there are blue.",
+        "Those pen over there is blue.",
+        "Those pens over there are blue.",
+        "Those pens over there is blue."
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word is used for one thing near you?",
+       "options": [
+        "that",
+        "these",
+        "those",
+        "this"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "أدوات التعريف والتنكير",
+     "titleEn": "Articles: a/an, the",
+     "questions": [
+      {
+       "text": "Complete: 'I have ___ apple.'",
+       "options": [
+        "an",
+        "a",
+        "the",
+        "some"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'She is ___ teacher.'",
+       "options": [
+        "an",
+        "a",
+        "the",
+        "some"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: '___ sun is hot.'",
+       "options": [
+        "A",
+        "An",
+        "The",
+        "Some"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'He has ___ umbrella.'",
+       "options": [
+        "a",
+        "the",
+        "one",
+        "an"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'We live in ___ house near the park.'",
+       "options": [
+        "a",
+        "an",
+        "the",
+        "one"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'She wants ___ hour of rest.'",
+       "options": [
+        "a",
+        "an",
+        "the",
+        "one"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'Look at ___ moon tonight.'",
+       "options": [
+        "a",
+        "an",
+        "the",
+        "some"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "It is a orange.",
+        "It is an oranges.",
+        "It is oranges an.",
+        "It is an orange."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'My brother is ___ engineer.'",
+       "options": [
+        "an",
+        "a",
+        "the",
+        "one"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: '___ Nile is a long river.'",
+       "options": [
+        "A",
+        "The",
+        "An",
+        "Some"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "حول العالم",
+   "titleEn": "Around the World",
+   "lessons": [
+    {
+     "titleAr": "الدول والجنسيات",
+     "titleEn": "Countries and nationalities",
+     "questions": [
+      {
+       "text": "What is the nationality of a person from Japan?",
+       "options": [
+        "Japanese",
+        "Japan",
+        "Japanish",
+        "Japanian"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A person from Brazil is called a Brazil-what? Choose the correct nationality.",
+       "options": [
+        "Brazil",
+        "Brazilian",
+        "Brazilese",
+        "Brazilish"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a nationality?",
+       "options": [
+        "Egypt",
+        "Cairo",
+        "Egyptian",
+        "Nile"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which country do Saudis come from?",
+       "options": [
+        "Sudan",
+        "Syria",
+        "Jordan",
+        "Saudi Arabia"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Maria comes from Mexico. She is ____.",
+       "options": [
+        "Mexican",
+        "Mexico",
+        "Mexese",
+        "Mexi"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a country, not a nationality?",
+       "options": [
+        "Canadian",
+        "Canada",
+        "Chinese",
+        "Dutch"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ahmed is from Jordan. What is his nationality?",
+       "options": [
+        "Jordan",
+        "Jordanese",
+        "Jordanian",
+        "Jordanish"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "People from Turkey are called ____.",
+       "options": [
+        "Turkey",
+        "Turkian",
+        "Turkese",
+        "Turkish"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Lina is from Kuwait. Which sentence is correct?",
+       "options": [
+        "Lina is Kuwaiti.",
+        "Lina is Kuwait.",
+        "Lina is Kuwaitian.",
+        "Lina is Kuwaitese."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence about nationality is correct?",
+       "options": [
+        "She is from Spain, so she is Spainish.",
+        "She is from Spain, so she is Spanish.",
+        "She is from Spain, so she is Spanian.",
+        "She is from Spain, so she is Spain."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أسئلة نعم/لا وأداة where",
+     "titleEn": "Yes/no questions and where",
+     "questions": [
+      {
+       "text": "Choose the correct question: ___ you like pizza?",
+       "options": [
+        "Does",
+        "Are",
+        "Do",
+        "Is"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct question: ___ he play football?",
+       "options": [
+        "Do",
+        "Is",
+        "Are",
+        "Does"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the question: Where ___ she live?",
+       "options": [
+        "does",
+        "do",
+        "is",
+        "are"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Are you tired? Choose the correct short answer.",
+       "options": [
+        "Yes, I do.",
+        "Yes, I am.",
+        "Yes, I does.",
+        "Yes, I is."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Is there a supermarket near here? Choose the correct answer.",
+       "options": [
+        "Yes, there are.",
+        "Yes, it is.",
+        "Yes, there is.",
+        "Yes, I am."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the question: Where ___ the bookshop?",
+       "options": [
+        "are",
+        "do",
+        "does",
+        "is"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the question: Where ___ your parents?",
+       "options": [
+        "are",
+        "is",
+        "do",
+        "does"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question word asks about a place?",
+       "options": [
+        "When",
+        "Where",
+        "Who",
+        "Why"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: Does she ___ to school by bus?",
+       "options": [
+        "goes",
+        "going",
+        "go",
+        "went"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "'Is he at home?' Choose the correct answer.",
+       "options": [
+        "No, he doesn't.",
+        "No, he don't.",
+        "No, he not.",
+        "No, he isn't."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "معلومات شخصية أساسية",
+     "titleEn": "Basic personal information",
+     "questions": [
+      {
+       "text": "How ___ are you?",
+       "options": [
+        "old",
+        "young",
+        "tall",
+        "many"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: My birthday ___ on May 5th.",
+       "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means the place where you live?",
+       "options": [
+        "subject",
+        "birthday",
+        "address",
+        "uniform"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: My phone ___ is written in numbers.",
+       "options": [
+        "name",
+        "age",
+        "country",
+        "number"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: I ___ twelve years old.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: She ___ from Riyadh.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do we call the day a person was born?",
+       "options": [
+        "holiday",
+        "weekend",
+        "birthday",
+        "homework"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which item is personal information?",
+       "options": [
+        "weather",
+        "lesson",
+        "playground",
+        "date of birth"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the question: 'Where ___ you from?'",
+       "options": [
+        "are",
+        "is",
+        "do",
+        "am"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which answer is correct for 'What is your surname?'",
+       "options": [
+        "My surname is twelve.",
+        "My surname is Al-Harbi.",
+        "My surname is Riyadh.",
+        "My surname is blue."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الطلبات والعروض",
+     "titleEn": "Requests and offers with can/will",
+     "questions": [
+      {
+       "text": "Complete the request: 'Can you ___ the door, please?'",
+       "options": [
+        "opens",
+        "opened",
+        "open",
+        "opening"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the offer: 'I ___ help you with your bag.'",
+       "options": [
+        "am",
+        "do",
+        "have",
+        "will"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is a polite request?",
+       "options": [
+        "Can you help me, please?",
+        "You help me now.",
+        "Help me, I want.",
+        "Give me the pen."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the question: Can he ___ English?",
+       "options": [
+        "speaks",
+        "speak",
+        "speaking",
+        "spoke"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She ___ play the piano. (She knows how to do it.)",
+       "options": [
+        "will",
+        "is",
+        "can",
+        "does"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "'Would you like some tea?' Choose the correct reply.",
+       "options": [
+        "Yes, I am.",
+        "Yes, I do.",
+        "Yes, it is.",
+        "Yes, please."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the promise: 'We ___ meet you at the station tomorrow.'",
+       "options": [
+        "will",
+        "can",
+        "are",
+        "do"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses 'can' correctly?",
+       "options": [
+        "I can rides a bike.",
+        "I can ride a bike.",
+        "I can to ride a bike.",
+        "I cans ride a bike."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the correct negative? 'He ___ swim.'",
+       "options": [
+        "doesn't can",
+        "cans not",
+        "can't",
+        "not can"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which request with 'can' is correct?",
+       "options": [
+        "Can I to borrow your pen?",
+        "Can I borrows your pen?",
+        "Can I borrowing your pen?",
+        "Can I borrow your pen?"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "العائلات",
+   "titleEn": "Families, Families",
+   "lessons": [
+    {
+     "titleAr": "أفراد العائلة",
+     "titleEn": "Family members",
+     "questions": [
+      {
+       "text": "Your father's sister is your ____.",
+       "options": [
+        "aunt",
+        "uncle",
+        "cousin",
+        "niece"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Your mother's brother is your ____.",
+       "options": [
+        "aunt",
+        "uncle",
+        "nephew",
+        "grandfather"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The mother of your mother is your ____.",
+       "options": [
+        "grandfather",
+        "aunt",
+        "grandmother",
+        "sister"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The son of your uncle is your ____.",
+       "options": [
+        "brother",
+        "nephew",
+        "father",
+        "cousin"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Your brother's son is your ____.",
+       "options": [
+        "nephew",
+        "niece",
+        "cousin",
+        "uncle"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Your father's father is your ____.",
+       "options": [
+        "grandmother",
+        "grandfather",
+        "uncle",
+        "nephew"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which family member is your mother's husband?",
+       "options": [
+        "uncle",
+        "brother",
+        "father",
+        "cousin"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Your aunt's daughter is your ____.",
+       "options": [
+        "niece",
+        "sister",
+        "nephew",
+        "cousin"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do you call your sister's daughter?",
+       "options": [
+        "niece",
+        "cousin",
+        "aunt",
+        "grandmother"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which person is your sibling?",
+       "options": [
+        "your aunt",
+        "your sister",
+        "your mother",
+        "your grandmother"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وصف العائلات",
+     "titleEn": "Describe families",
+     "questions": [
+      {
+       "text": "Complete the sentence: My family ___ five people.",
+       "options": [
+        "have",
+        "am",
+        "has",
+        "do"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: My brothers ___ tall.",
+       "options": [
+        "is",
+        "am",
+        "has",
+        "are"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which adjective means 'not old'?",
+       "options": [
+        "young",
+        "tall",
+        "short",
+        "thin"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "My grandfather is ___ than my father.",
+       "options": [
+        "younger",
+        "older",
+        "more young",
+        "youngest"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "My sister is 6 and my brother is 10. My sister is ___ than my brother.",
+       "options": [
+        "older",
+        "tall",
+        "younger",
+        "oldest"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: My uncle has ___ children.",
+       "options": [
+        "threes",
+        "third",
+        "a three",
+        "three"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct word: My cousins are ___ and funny.",
+       "options": [
+        "kind",
+        "kindness",
+        "kindly",
+        "kinder"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In 'we are close', what does 'close' mean?",
+       "options": [
+        "we live far away",
+        "we like each other a lot",
+        "we are angry",
+        "we are sleeping"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "My parents is doctors.",
+        "My parents are both doctor.",
+        "My parents are both doctors.",
+        "My parent are both doctors."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word describes someone who is very old?",
+       "options": [
+        "newborn",
+        "teenage",
+        "childish",
+        "elderly"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الملكية وأسئلة how many/who",
+     "titleEn": "Possessives and how many/who",
+     "questions": [
+      {
+       "text": "Complete the sentence: This book is ___. (The book belongs to me.)",
+       "options": [
+        "mine",
+        "my",
+        "me",
+        "I"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the question: ___ is your brother?",
+       "options": [
+        "When",
+        "Who",
+        "Where",
+        "How"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the question: ___ brothers do you have?",
+       "options": [
+        "How much",
+        "How old",
+        "How many",
+        "What"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Whose pen is this? Complete the answer: It is ___ pen. (a girl named Sara)",
+       "options": [
+        "hers",
+        "she",
+        "him",
+        "her"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct? 'The dog wagged ___ tail.'",
+       "options": [
+        "its",
+        "it's",
+        "it",
+        "itself"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: My ___ bag is big. (my brother's bag)",
+       "options": [
+        "brothers",
+        "brother's",
+        "brothers'",
+        "brother"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the question: How ___ people are in your family?",
+       "options": [
+        "much",
+        "old",
+        "many",
+        "tall"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the question: How ___ water is in the bottle?",
+       "options": [
+        "many",
+        "more",
+        "any",
+        "much"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question asks about a person's name or identity?",
+       "options": [
+        "Who is she?",
+        "Where is she?",
+        "How is she?",
+        "When is she?"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the question: '___ that boy?' 'He is my cousin.'",
+       "options": [
+        "Who are",
+        "Who is",
+        "Who do",
+        "Who am"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "صيغ الجمع",
+     "titleEn": "Regular and irregular plural nouns",
+     "questions": [
+      {
+       "text": "What is the plural of 'box'?",
+       "options": [
+        "boxs",
+        "boxies",
+        "boxes",
+        "box's"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the plural of 'child'?",
+       "options": [
+        "childs",
+        "childrens",
+        "childes",
+        "children"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the plural of 'city'?",
+       "options": [
+        "cities",
+        "citys",
+        "citties",
+        "cityes"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'man'?",
+       "options": [
+        "mans",
+        "men",
+        "manes",
+        "mens"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the plural of 'tooth'?",
+       "options": [
+        "tooths",
+        "teeths",
+        "teeth",
+        "toothes"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'bus'?",
+       "options": [
+        "buss",
+        "busies",
+        "bussis",
+        "buses"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'knife'?",
+       "options": [
+        "knives",
+        "knifes",
+        "knifies",
+        "kniffes"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'mouse'?",
+       "options": [
+        "mouses",
+        "mice",
+        "mouse",
+        "mices"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'sheep'?",
+       "options": [
+        "sheeps",
+        "sheepes",
+        "sheep",
+        "sheeper"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Complete the sentence: My feet have ten ___ in total.",
+       "options": [
+        "toe's",
+        "toees",
+        "toeses",
+        "toes"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "هل هناك إطلالة؟",
+   "titleEn": "Is There a View?",
+   "lessons": [
+    {
+     "titleAr": "غرف البيت وما فيها",
+     "titleEn": "Rooms in a house and objects",
+     "questions": [
+      {
+       "text": "Where do you cook food?",
+       "options": [
+        "kitchen",
+        "bedroom",
+        "bathroom",
+        "garage"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you sleep?",
+       "options": [
+        "kitchen",
+        "bedroom",
+        "living room",
+        "garden"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you take a shower?",
+       "options": [
+        "dining room",
+        "bedroom",
+        "bathroom",
+        "hall"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you sit on in the living room?",
+       "options": [
+        "oven",
+        "fridge",
+        "bed",
+        "sofa"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What keeps food cold in the kitchen?",
+       "options": [
+        "fridge",
+        "wardrobe",
+        "bookshelf",
+        "sink"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you eat dinner?",
+       "options": [
+        "bathroom",
+        "dining room",
+        "bedroom",
+        "garage"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do you keep your clothes in?",
+       "options": [
+        "fridge",
+        "oven",
+        "wardrobe",
+        "sofa"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which object is in a bathroom?",
+       "options": [
+        "oven",
+        "sofa",
+        "bookshelf",
+        "bathtub"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which room has a bed and a wardrobe?",
+       "options": [
+        "bedroom",
+        "kitchen",
+        "garage",
+        "hallway"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In which room do people keep their cars?",
+       "options": [
+        "attic",
+        "garage",
+        "balcony",
+        "basement"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "موقع الأشياء",
+     "titleEn": "Location of objects",
+     "questions": [
+      {
+       "text": "The book is ___ the table.",
+       "options": [
+        "in",
+        "under",
+        "on",
+        "at"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The cat is ___ the box.",
+       "options": [
+        "on",
+        "under",
+        "above",
+        "in"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The shoes are ___ the bed.",
+       "options": [
+        "under",
+        "in",
+        "on",
+        "between"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The mirror is ___ the sink.",
+       "options": [
+        "under",
+        "above",
+        "in",
+        "behind"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The keys are ___ the bag.",
+       "options": [
+        "at",
+        "of",
+        "in",
+        "to"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The ball is ___ the chair and the table.",
+       "options": [
+        "among",
+        "inside",
+        "under",
+        "between"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The bag is ___ the door.",
+       "options": [
+        "next to",
+        "inside",
+        "on top of",
+        "under"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase means 'at the front of'?",
+       "options": [
+        "behind",
+        "in front of",
+        "under",
+        "between"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means 'at the back of'?",
+       "options": [
+        "in front of",
+        "above",
+        "behind",
+        "beside"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The picture is hanging ___ the wall above the sofa.",
+       "options": [
+        "in",
+        "under",
+        "behind",
+        "on"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "there is / there are",
+     "titleEn": "There is / there are",
+     "questions": [
+      {
+       "text": "___ a book on the desk.",
+       "options": [
+        "There is",
+        "There are",
+        "It is",
+        "They is"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "___ two chairs in the room.",
+       "options": [
+        "There is",
+        "There are",
+        "There has",
+        "There am"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Is there ___ milk in the fridge?",
+       "options": [
+        "a",
+        "an",
+        "any",
+        "two"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "There ___ no windows in this room.",
+       "options": [
+        "is",
+        "be",
+        "am",
+        "are"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "___ any students in the class?",
+       "options": [
+        "Are there",
+        "Is there",
+        "There are",
+        "There is"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "There is ___ apple on the table.",
+       "options": [
+        "a",
+        "an",
+        "some",
+        "two"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many rooms ___ in the house?",
+       "options": [
+        "is there",
+        "there are",
+        "are there",
+        "there is"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "'Is there a bathroom?' Choose the correct answer.",
+       "options": [
+        "Yes, there are.",
+        "Yes, it is there.",
+        "Yes, is there.",
+        "Yes, there is."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "There ___ some books on the shelf.",
+       "options": [
+        "are",
+        "is",
+        "be",
+        "was"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "There are a sofa and two armchairs.",
+        "There is a sofa and two armchairs.",
+        "There be a sofa and two armchairs.",
+        "There am a sofa and two armchairs."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وصف البيوت",
+     "titleEn": "Describe houses",
+     "questions": [
+      {
+       "text": "Our house has three ___.",
+       "options": [
+        "bedroom",
+        "bedroomes",
+        "bedrooms",
+        "bedroomys"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The house is big. Which word is its opposite?",
+       "options": [
+        "tall",
+        "short",
+        "new",
+        "small"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means 'not old'?",
+       "options": [
+        "new",
+        "ancient",
+        "old-fashioned",
+        "broken"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Our house is ___ than the flat next door.",
+       "options": [
+        "big",
+        "bigger",
+        "biggest",
+        "more bigs"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence describes a house?",
+       "options": [
+        "The house eats a red roof.",
+        "The house is running a big garden.",
+        "The house has a red roof and a big garden.",
+        "The house has a red sleep."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word describes a house that is very old?",
+       "options": [
+        "modern",
+        "bright",
+        "cheap",
+        "ancient"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which adjective describes a room with a lot of light?",
+       "options": [
+        "bright",
+        "dark",
+        "damp",
+        "cold"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: The flat is ___ than the villa.",
+       "options": [
+        "small",
+        "smaller",
+        "smallest",
+        "more small"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is the opposite of 'clean'?",
+       "options": [
+        "new",
+        "tidy",
+        "dirty",
+        "empty"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence describes a modern house?",
+       "options": [
+        "It has cracked walls and no windows.",
+        "It is made of straw and mud.",
+        "It has a roof of leaves.",
+        "It has new furniture and big windows."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "أين تعيش؟",
+   "titleEn": "Where Do You Live?",
+   "lessons": [
+    {
+     "titleAr": "أماكن في المدينة",
+     "titleEn": "Places in a city",
+     "questions": [
+      {
+       "text": "Where do you buy bread?",
+       "options": [
+        "At a bakery",
+        "At a library",
+        "At a hospital",
+        "At a stadium"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you go when you are sick?",
+       "options": [
+        "To the cinema",
+        "To the hospital",
+        "To the market",
+        "To the park"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where can you borrow books?",
+       "options": [
+        "At the bank",
+        "At the post office",
+        "At the library",
+        "At the airport"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you go to watch a film?",
+       "options": [
+        "To the bakery",
+        "To the pharmacy",
+        "To the factory",
+        "To the cinema"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you post a letter?",
+       "options": [
+        "At the post office",
+        "At the supermarket",
+        "At the museum",
+        "At the school gate"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where can you see old objects from history?",
+       "options": [
+        "At a garage",
+        "At a museum",
+        "At a tailor's",
+        "At a car wash"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Where do you buy medicine?",
+       "options": [
+        "At a stadium",
+        "At a museum",
+        "At a pharmacy",
+        "At a bus station"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the place where you wait for a bus called?",
+       "options": [
+        "A bank",
+        "A pharmacy",
+        "A library",
+        "A bus stop"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Where can you take money out of your account?",
+       "options": [
+        "At the bank",
+        "At the zoo",
+        "At the stadium",
+        "At the factory"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which place has many animals such as lions and monkeys?",
+       "options": [
+        "A bakery",
+        "A zoo",
+        "A post office",
+        "A pharmacy"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وصف الموقع",
+     "titleEn": "Describe location",
+     "questions": [
+      {
+       "text": "The ball is ___ the box. (It is inside the box.)",
+       "options": [
+        "in",
+        "on",
+        "under",
+        "next to"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means 'on the other side of the road from'?",
+       "options": [
+        "next to",
+        "under",
+        "opposite",
+        "inside"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which phrase means 'very close to'?",
+       "options": [
+        "far from",
+        "next to",
+        "under",
+        "inside"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which preposition is used for something in the middle of two places?",
+       "options": [
+        "above",
+        "under",
+        "inside",
+        "between"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "There are a park in front of my house.",
+        "There is parks in front of my house.",
+        "There is a park in front of my house.",
+        "There am a park in front of my house."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the opposite of 'behind'?",
+       "options": [
+        "in front of",
+        "next to",
+        "under",
+        "far from"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means the opposite of 'near'?",
+       "options": [
+        "close",
+        "far",
+        "beside",
+        "next"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes something that is higher than something else?",
+       "options": [
+        "above",
+        "under",
+        "behind",
+        "beside"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Ali's house is on the right of the mosque. Where is the mosque?",
+       "options": [
+        "On the right of Ali's house.",
+        "In front of Ali's house.",
+        "Behind Ali's house.",
+        "On the left of Ali's house."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses a preposition of place correctly?",
+       "options": [
+        "She is in home now.",
+        "She is to home now.",
+        "She is at home now.",
+        "She is on home now."
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "طلب الاتجاهات وإعطاؤها",
+     "titleEn": "Ask for and give directions",
+     "questions": [
+      {
+       "text": "What does 'turn right' mean?",
+       "options": [
+        "Change direction to the left",
+        "Walk backwards",
+        "Change direction to the right",
+        "Stop walking"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'go straight' mean?",
+       "options": [
+        "Keep going in the same direction",
+        "Turn to the left",
+        "Go back to where you started",
+        "Stop at the first street"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which phrase asks for directions politely?",
+       "options": [
+        "Give me the station now!",
+        "Station where?",
+        "Move aside, station!",
+        "Excuse me, could you tell me the way to the station?"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Someone asks: 'Where is the post office?' Which answer is correct?",
+       "options": [
+        "Yes, please.",
+        "It is next to the bank.",
+        "I am fine, thanks.",
+        "Ten minutes ago."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A map shows the bank at the top and the park at the bottom. How do you go from the park to the bank?",
+       "options": [
+        "Go down",
+        "Go up",
+        "Go left",
+        "Go away"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'Take the first street on the left' mean?",
+       "options": [
+        "Turn right at the second street",
+        "Walk straight for one kilometre",
+        "Take the bus to the station",
+        "Turn left at the first street"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is a correct question to ask for directions?",
+       "options": [
+        "How can I get to the museum?",
+        "Museum how get me?",
+        "I want museum go.",
+        "Where museum is you?"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Someone says: 'It's across from the hospital.' Where is it?",
+       "options": [
+        "Inside the hospital",
+        "Under the hospital",
+        "Opposite the hospital",
+        "Behind the library"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is a good reply to 'Thank you for the directions'?",
+       "options": [
+        "Good morning.",
+        "You're welcome.",
+        "Sorry, I am late.",
+        "Goodbye, my name is Sara."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "'Go straight, turn right at the bank, and the school is on your left.' Which turn do you make at the bank?",
+       "options": [
+        "Left",
+        "Back",
+        "Straight",
+        "Right"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "صفات المقارنة والتفضيل",
+     "titleEn": "Comparative and superlative adjectives",
+     "questions": [
+      {
+       "text": "What is the comparative of 'big'?",
+       "options": [
+        "bigger",
+        "biggest",
+        "more big",
+        "bigy"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the superlative of 'tall'?",
+       "options": [
+        "taller",
+        "more tall",
+        "the most tall",
+        "the tallest"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the comparative of 'good'?",
+       "options": [
+        "gooder",
+        "more good",
+        "better",
+        "goodest"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "This bag is ___ than that one. (heavy)",
+       "options": [
+        "heaviest",
+        "heavier",
+        "more heavy",
+        "heavy"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the correct superlative of 'funny'?",
+       "options": [
+        "the funniest",
+        "the funnier",
+        "the more funny",
+        "the funny"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ali gets the highest marks in the class. He is ___ student in the class.",
+       "options": [
+        "the better",
+        "the good",
+        "the best",
+        "the goodest"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is the comparative of 'hot'?",
+       "options": [
+        "hotter",
+        "hoter",
+        "more hot",
+        "hottest"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "Maha is intelligenter than her brother.",
+        "Maha is more intelligenter than her brother.",
+        "Maha is intelligent than her brother.",
+        "Maha is more intelligent than her brother."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the superlative of 'bad'?",
+       "options": [
+        "the badest",
+        "the worst",
+        "the more bad",
+        "the worser"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'This is ___ book I have ever read.' (interesting)",
+       "options": [
+        "the more interesting",
+        "interestingest",
+        "the most interesting",
+        "the interestingest"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ماذا تفعل؟",
+   "titleEn": "What Are You Doing?",
+   "lessons": [
+    {
+     "titleAr": "ما يفعله الناس",
+     "titleEn": "What people are doing",
+     "questions": [
+      {
+       "text": "Look! The girls ___ football.",
+       "options": [
+        "play",
+        "plays",
+        "are playing",
+        "is play"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the boy doing? He ___ a book.",
+       "options": [
+        "reads",
+        "is reading",
+        "read",
+        "reading"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "My father ___ TV now.",
+       "options": [
+        "is watching",
+        "watch",
+        "watches",
+        "watching"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "They ___ lunch at the moment.",
+       "options": [
+        "eat",
+        "is eating",
+        "eats",
+        "are eating"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She is ___ a letter to her friend.",
+       "options": [
+        "write",
+        "writes",
+        "writing",
+        "wrote"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "I am cooking dinner now.",
+        "I cooking dinner now.",
+        "I am cook dinner now.",
+        "I cooks dinner now."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is the -ing form of 'swim'?",
+       "options": [
+        "swiming",
+        "swimming",
+        "swimed",
+        "swims"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct negative sentence.",
+       "options": [
+        "She not is sleeping now.",
+        "She does not sleeping now.",
+        "She is not sleeping now.",
+        "She is no sleeping now."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'They ___ at the bus stop.' (wait)",
+       "options": [
+        "wait",
+        "is waiting",
+        "are wait",
+        "are waiting"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question is correct?",
+       "options": [
+        "Do you are doing your homework now?",
+        "Are you doing your homework now?",
+        "Is you doing your homework now?",
+        "Are you do your homework now?"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المضارع المستمر",
+     "titleEn": "Present progressive tense",
+     "questions": [
+      {
+       "text": "The present progressive is formed with ___ + the -ing verb.",
+       "options": [
+        "do / does",
+        "will",
+        "am / is / are",
+        "have"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'We ___ to the park right now.' (go)",
+       "options": [
+        "go",
+        "are going",
+        "goes",
+        "going"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the -ing form of 'make'?",
+       "options": [
+        "makeing",
+        "makking",
+        "makng",
+        "making"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the -ing form of 'run'?",
+       "options": [
+        "running",
+        "runing",
+        "runnig",
+        "runned"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "She sleeping is in the bed now.",
+        "She is sleep in the bed now.",
+        "She is sleeping in the bed now.",
+        "She sleeps is in the bed now."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "When do we use the present progressive?",
+       "options": [
+        "for daily habits",
+        "for actions happening now",
+        "for past events finished yesterday",
+        "for facts that never change"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which time word often goes with the present progressive?",
+       "options": [
+        "now",
+        "yesterday",
+        "every day",
+        "last year"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Look! It ___ outside. (rain)",
+       "options": [
+        "rains",
+        "is raining",
+        "rain",
+        "raining"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question is correct?",
+       "options": [
+        "What you are doing?",
+        "What do you doing?",
+        "What are you doing?",
+        "What is you doing?"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the -ing form of 'lie' (as in 'lie down')?",
+       "options": [
+        "lieing",
+        "laying",
+        "lied",
+        "lying"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "would like و would like to",
+     "titleEn": "Would like and would like to",
+     "questions": [
+      {
+       "text": "Complete: 'I ___ a glass of water, please.'",
+       "options": [
+        "would like",
+        "would likes",
+        "like would",
+        "would liked"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'She would like ___ a doctor.' (see)",
+       "options": [
+        "see",
+        "seeing",
+        "sees",
+        "to see"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is the most polite way to ask what someone wants to eat?",
+       "options": [
+        "What do you want eat?",
+        "What would you like to eat?",
+        "Eat what you want?",
+        "You want what to eat?"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'I would like ___ to the cinema tonight.' (go)",
+       "options": [
+        "go",
+        "going",
+        "to go",
+        "goes"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct form: 'They would ___ to play football.'",
+       "options": [
+        "likes",
+        "like",
+        "liked",
+        "liking"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the short form of 'I would'?",
+       "options": [
+        "I'll",
+        "I'm",
+        "I've",
+        "I'd"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Would you ___ a sandwich?'",
+       "options": [
+        "likes",
+        "liking",
+        "like",
+        "liked"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'Would you like a drink?' mean?",
+       "options": [
+        "Do you want a drink?",
+        "Did you have a drink yesterday?",
+        "Can you buy a drink?",
+        "Have you finished your drink?"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which answer accepts an offer politely?",
+       "options": [
+        "No, thanks.",
+        "Yes, please.",
+        "I don't know.",
+        "Go away."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence means 'I want to go to the beach'?",
+       "options": [
+        "I would liked to go to the beach.",
+        "I would likes to go to the beach.",
+        "I like would go to the beach.",
+        "I would like to go to the beach."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ماذا تعمل؟",
+   "titleEn": "What Do You Do?",
+   "lessons": [
+    {
+     "titleAr": "أسئلة عن الوظائف",
+     "titleEn": "Questions about jobs",
+     "questions": [
+      {
+       "text": "What does a teacher do?",
+       "options": [
+        "A teacher teaches students.",
+        "A teacher cooks food.",
+        "A teacher flies planes.",
+        "A teacher fixes cars."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does a doctor do?",
+       "options": [
+        "A doctor drives buses.",
+        "A doctor sells bread.",
+        "A doctor treats sick people.",
+        "A doctor paints houses."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'What ___ your father do?'",
+       "options": [
+        "is",
+        "do",
+        "did",
+        "does"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you ask someone about their job?",
+       "options": [
+        "Where do you live?",
+        "What do you do?",
+        "How old are you?",
+        "What time is it?"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which job helps sick people in a hospital?",
+       "options": [
+        "farmer",
+        "pilot",
+        "nurse",
+        "chef"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which job is done by a person who flies planes?",
+       "options": [
+        "driver",
+        "baker",
+        "tailor",
+        "pilot"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does a chef do?",
+       "options": [
+        "A chef repairs computers.",
+        "A chef cooks food in a restaurant.",
+        "A chef takes photos.",
+        "A chef grows vegetables on a farm."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which job takes care of your teeth?",
+       "options": [
+        "pharmacist",
+        "engineer",
+        "dentist",
+        "soldier"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question asks where someone works?",
+       "options": [
+        "Where do you live?",
+        "What do you want?",
+        "Where do you work?",
+        "When do you work?"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which job title is for a person who designs buildings?",
+       "options": [
+        "architect",
+        "mechanic",
+        "gardener",
+        "librarian"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وصف أعمال الوظائف",
+     "titleEn": "Describe job activities",
+     "questions": [
+      {
+       "text": "Which activity does a farmer do?",
+       "options": [
+        "A farmer flies a plane.",
+        "A farmer cuts hair.",
+        "A farmer writes news stories.",
+        "A farmer grows crops and feeds animals."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'A pilot ___ planes.'",
+       "options": [
+        "drives",
+        "flies",
+        "cooks",
+        "repairs"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'A hairdresser ___ hair.'",
+       "options": [
+        "cuts",
+        "fixes",
+        "paints",
+        "drives"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which job activity is correct for a police officer?",
+       "options": [
+        "A police officer bakes bread for customers.",
+        "A police officer sells clothes in a shop.",
+        "A police officer protects people and catches thieves.",
+        "A police officer grows vegetables."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "A waiter serve food to customers.",
+        "A waiter serving food to customers.",
+        "A waiter is serve food to customers.",
+        "A waiter serves food to customers."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'A postman ___ letters.'",
+       "options": [
+        "delivers",
+        "writes",
+        "sells",
+        "paints"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'A driver ___ a bus or a taxi.'",
+       "options": [
+        "flies",
+        "drives",
+        "cooks",
+        "teaches"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct about a teacher?",
+       "options": [
+        "A teacher explain lessons to students.",
+        "A teacher explaining lessons to students.",
+        "A teacher explains lessons to students.",
+        "A teacher is explain lessons to students."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'A builder ___ houses and buildings.'",
+       "options": [
+        "buys",
+        "breaks",
+        "bakes",
+        "builds"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses the present simple correctly?",
+       "options": [
+        "My uncle repairs cars every day.",
+        "My uncle repair cars every day.",
+        "My uncle is repairs cars every day.",
+        "My uncle repairing cars every day."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "why و because",
+     "titleEn": "Why and because",
+     "questions": [
+      {
+       "text": "Complete: 'Why are you happy? ___ I passed my test.'",
+       "options": [
+        "Because",
+        "Where",
+        "When",
+        "What"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'I am tired ___ I stayed up late.'",
+       "options": [
+        "why",
+        "because",
+        "when",
+        "where"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks for a reason?",
+       "options": [
+        "Where did you go home early?",
+        "When did you go home early?",
+        "Who went home early?",
+        "Why did you go home early?"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "I went home why it was raining.",
+        "I went home because is raining.",
+        "I went home why was raining.",
+        "I went home because it was raining."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which answer is correct? 'Why do you study hard?'",
+       "options": [
+        "Because want to pass the exam.",
+        "Because I want to pass the exam.",
+        "Pass the exam because.",
+        "I want to pass exam because."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the best reason: 'Why do people drink water?'",
+       "options": [
+        "Because they are sleeping.",
+        "Because they are at school.",
+        "Because they are thirsty.",
+        "Because they are late."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Ahmed is absent ___ he is sick.'",
+       "options": [
+        "because",
+        "but",
+        "or",
+        "so"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does the word 'because' introduce?",
+       "options": [
+        "a question",
+        "a place",
+        "a time",
+        "a reason"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which answer fits 'Why are you going to the pharmacy?'",
+       "options": [
+        "Because I need medicine for my cough.",
+        "Because I need to buy bread.",
+        "Because the bakery is on the left.",
+        "Because my friend likes football."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'I was late ___ the traffic was very bad.'",
+       "options": [
+        "although",
+        "so that",
+        "because",
+        "which"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "كيف هي المدرسة؟",
+   "titleEn": "What's School Like?",
+   "lessons": [
+    {
+     "titleAr": "المواد الدراسية",
+     "titleEn": "School subjects",
+     "questions": [
+      {
+       "text": "Which subject do you study to solve problems with numbers?",
+       "options": [
+        "Math",
+        "Art",
+        "History",
+        "Music"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which subject teaches you about plants and animals?",
+       "options": [
+        "Geography",
+        "Science",
+        "Drama",
+        "Computer"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which subject helps you learn about maps, cities and countries?",
+       "options": [
+        "Math",
+        "Art",
+        "Geography",
+        "Physical Education"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which subject is about events in the past, such as old kings and wars?",
+       "options": [
+        "Science",
+        "Music",
+        "Geography",
+        "History"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which subject is about moving your body and playing sports?",
+       "options": [
+        "Physical Education",
+        "Art",
+        "Science",
+        "English"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Layla says, \"I love drawing and painting.\" Which subject does she like?",
+       "options": [
+        "Math",
+        "Art",
+        "Physics",
+        "Chemistry"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which subject studies force, motion and energy?",
+       "options": [
+        "Biology",
+        "Art",
+        "Physics",
+        "History"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which subject studies chemicals and how they react?",
+       "options": [
+        "Geography",
+        "Music",
+        "Physical Education",
+        "Chemistry"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Ahmed studies Arabic poems and grammar. Which subject is he in?",
+       "options": [
+        "Arabic",
+        "Biology",
+        "Computer",
+        "Physics"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which subject would you study to learn how the human heart works?",
+       "options": [
+        "Art",
+        "Biology",
+        "Music",
+        "Geography"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وصف الصفات الجسدية",
+     "titleEn": "Describe people's physical traits",
+     "questions": [
+      {
+       "text": "Which word means the opposite of \"curly\" when we talk about hair?",
+       "options": [
+        "straight",
+        "short",
+        "bald",
+        "long"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes someone who is very tall?",
+       "options": [
+        "young",
+        "tall",
+        "heavy",
+        "old"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes someone who has no hair on their head?",
+       "options": [
+        "curly",
+        "young",
+        "bald",
+        "thin"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes someone who weighs a lot?",
+       "options": [
+        "short",
+        "tall",
+        "young",
+        "heavy"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence correctly describes a girl with long black hair and brown eyes?",
+       "options": [
+        "She has long black hair and brown eyes.",
+        "She is long black hair and brown eyes.",
+        "She has long black hairs and brown eye.",
+        "She have long black hair and brown eyes."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct word: \"My brother ___ glasses.\"",
+       "options": [
+        "wear",
+        "wears",
+        "wearing",
+        "is wear"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means the color of snow?",
+       "options": [
+        "black",
+        "yellow",
+        "white",
+        "green"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of \"child\"?",
+       "options": [
+        "childs",
+        "childes",
+        "child",
+        "children"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "He is taller than his father.",
+        "He is more tall than his father.",
+        "He is tallest than his father.",
+        "He is tall than his father."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Choose the best word: \"Sara has ___ eyes.\"",
+       "options": [
+        "darkly",
+        "dark",
+        "darker",
+        "darkness"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وصف الشخصية",
+     "titleEn": "Describe people's personality",
+     "questions": [
+      {
+       "text": "Which word describes someone who is always happy and smiling?",
+       "options": [
+        "cheerful",
+        "lazy",
+        "rude",
+        "angry"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes someone who likes to help other people?",
+       "options": [
+        "selfish",
+        "helpful",
+        "lazy",
+        "rude"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the opposite of \"kind\"?",
+       "options": [
+        "kindness",
+        "kindly",
+        "unkind",
+        "kinder"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes someone who does not like to work hard?",
+       "options": [
+        "honest",
+        "funny",
+        "shy",
+        "lazy"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ali never tells lies. Which word describes him?",
+       "options": [
+        "honest",
+        "rude",
+        "nervous",
+        "greedy"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word describes someone who feels uneasy speaking in front of people?",
+       "options": [
+        "brave",
+        "shy",
+        "confident",
+        "funny"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word describes someone who makes other people laugh?",
+       "options": [
+        "serious",
+        "quiet",
+        "funny",
+        "grumpy"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"My teacher is very ___; she always answers our questions with patience.\"",
+       "options": [
+        "impatient",
+        "patiently",
+        "patience",
+        "patient"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word describes someone who wants everything for himself and does not share?",
+       "options": [
+        "selfish",
+        "generous",
+        "polite",
+        "humble"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word best describes someone who is very polite and respectful?",
+       "options": [
+        "careless",
+        "well-mannered",
+        "bossy",
+        "stubborn"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الميول وعدمها",
+     "titleEn": "Likes and dislikes",
+     "questions": [
+      {
+       "text": "Complete the sentence: \"I ___ playing football.\"",
+       "options": [
+        "like",
+        "likes",
+        "liking",
+        "to likes"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"She ___ spinach. She does not enjoy it.\"",
+       "options": [
+        "don't like",
+        "doesn't like",
+        "isn't like",
+        "not likes"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the opposite of \"I love\"?",
+       "options": [
+        "I hates",
+        "I like",
+        "I hate",
+        "I enjoy"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which expression shows a strong like?",
+       "options": [
+        "I dislike swimming",
+        "I don't mind swimming",
+        "I hate swimming",
+        "I adore swimming"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which answer is a polite way to say you do not like music?",
+       "options": [
+        "I'm not really into music.",
+        "I hate music!",
+        "Music is terrible!",
+        "Music is boring for everyone."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question asks about someone's likes?",
+       "options": [
+        "Do you like?",
+        "What do you like doing?",
+        "What you like do?",
+        "Are you like doing?"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"They ___ watching TV in the evening.\"",
+       "options": [
+        "enjoys",
+        "enjoying",
+        "enjoy",
+        "enjoyed"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"He ___ vegetables. He eats them every day.\"",
+       "options": [
+        "like",
+        "liking",
+        "is like",
+        "likes"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "I'm fond of cooking.",
+        "I'm fond for cooking.",
+        "I'm fond to cooking.",
+        "I'm fond of to cooking."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word means the feeling of not liking something?",
+       "options": [
+        "unlike",
+        "dislike",
+        "alike",
+        "likeable"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "متى تستيقظ؟",
+   "titleEn": "What Time Do You Get Up?",
+   "lessons": [
+    {
+     "titleAr": "الأنشطة والروتين اليومي",
+     "titleEn": "Daily activities and routines",
+     "questions": [
+      {
+       "text": "Which sentence describes a daily routine?",
+       "options": [
+        "I brush my teeth every morning.",
+        "Yesterday I bought a new bag.",
+        "Next year I will travel.",
+        "Last night I saw a movie."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"I ___ up at six o'clock every day.\"",
+       "options": [
+        "gets",
+        "get",
+        "getting",
+        "got"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"After school, I ___ my homework.\"",
+       "options": [
+        "does",
+        "doing",
+        "do",
+        "did"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which meal do you usually eat in the evening?",
+       "options": [
+        "breakfast",
+        "lunch",
+        "snack",
+        "dinner"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses the correct verb form?",
+       "options": [
+        "She takes a shower every day.",
+        "She take a shower every day.",
+        "She taking a shower every day.",
+        "She is take a shower every day."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"Ali ___ to school by bus.\"",
+       "options": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase means \"to wash your body with water\"?",
+       "options": [
+        "take a photo",
+        "make a bed",
+        "take a shower",
+        "do the dishes"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means a small meal between the main meals?",
+       "options": [
+        "dinner",
+        "lunch",
+        "breakfast",
+        "snack"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "I usually do my homework after dinner.",
+        "I usually doing my homework after dinner.",
+        "I usually does my homework after dinner.",
+        "I usual do my homework after dinner."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Choose the best verb: \"We ___ our room on Fridays.\"",
+       "options": [
+        "cleans",
+        "clean",
+        "cleaned",
+        "cleaning"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التعبير عن الوقت",
+     "titleEn": "Express time",
+     "questions": [
+      {
+       "text": "How do you say 3:00 in English?",
+       "options": [
+        "It's three o'clock.",
+        "It's three minutes.",
+        "It's three hour.",
+        "It's three on clock."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is \"half past seven\" in numbers?",
+       "options": [
+        "7:15",
+        "7:30",
+        "7:45",
+        "8:30"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What time is \"a quarter past four\"?",
+       "options": [
+        "4:45",
+        "4:00",
+        "4:15",
+        "3:15"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What time is 10:45 in words?",
+       "options": [
+        "a quarter past ten",
+        "half past ten",
+        "eleven fifteen",
+        "a quarter to eleven"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How do you say 9:50 in English?",
+       "options": [
+        "ten to ten",
+        "ten past nine",
+        "half past nine",
+        "ten to nine"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question asks for the time?",
+       "options": [
+        "How is time?",
+        "What time is it?",
+        "What hour are you?",
+        "Time it is what?"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct word: \"The class starts ___ eight o'clock.\"",
+       "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do we call 12:00 at night?",
+       "options": [
+        "noon",
+        "dawn",
+        "dusk",
+        "midnight"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "A movie starts at 8:20 and lasts 2 hours. What time does it end?",
+       "options": [
+        "10:20",
+        "10:00",
+        "9:20",
+        "11:20"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "It is 11:55 now. What time will it be in 10 minutes?",
+       "options": [
+        "12:15",
+        "12:05",
+        "12:00",
+        "11:05"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "ظروف التكرار",
+     "titleEn": "Adverbs of frequency",
+     "questions": [
+      {
+       "text": "Which adverb means \"every single time\"?",
+       "options": [
+        "always",
+        "never",
+        "sometimes",
+        "rarely"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which adverb means \"not at any time\"?",
+       "options": [
+        "always",
+        "never",
+        "usually",
+        "often"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means \"many times, but not every time\"?",
+       "options": [
+        "never",
+        "always",
+        "often",
+        "once"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where does the adverb go? Choose the correct sentence.",
+       "options": [
+        "I usually eats breakfast.",
+        "Usually I eats breakfast.",
+        "I eat usually breakfast.",
+        "I usually eat breakfast."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Where does the adverb go? Choose the correct sentence about being late.",
+       "options": [
+        "He is never late.",
+        "He late never is.",
+        "He is late never.",
+        "He is never lates."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which adverb means \"almost never\"?",
+       "options": [
+        "always",
+        "rarely",
+        "usually",
+        "often"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "My cousin ___ forgets her homework. It happens about half the time.",
+       "options": [
+        "never",
+        "always",
+        "sometimes",
+        "usually"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses \"sometimes\" correctly?",
+       "options": [
+        "Sometimes walk I to school.",
+        "I walks sometimes to school.",
+        "I sometimes am walk to school.",
+        "Sometimes I walk to school."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which adverb is the most frequent of these: rarely, sometimes, usually?",
+       "options": [
+        "usually",
+        "rarely",
+        "sometimes",
+        "never"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Ahmed ___ watches TV on Thursday nights. He does it every week.",
+       "options": [
+        "sometimes",
+        "always",
+        "rarely",
+        "never"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المضارع البسيط والمستمر",
+     "titleEn": "Simple present versus present progressive",
+     "questions": [
+      {
+       "text": "Complete the sentence: \"I ___ my homework right now.\"",
+       "options": [
+        "am doing",
+        "do",
+        "does",
+        "did"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"She ___ to school every day.\"",
+       "options": [
+        "going",
+        "goes",
+        "go",
+        "is go"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"They ___ football now.\"",
+       "options": [
+        "play",
+        "plays",
+        "are playing",
+        "playing"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence uses the present progressive?",
+       "options": [
+        "He reads a book every day.",
+        "He read a book yesterday.",
+        "He will read a book.",
+        "He is reading a book now."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"Water ___ at 100 degrees Celsius.\"",
+       "options": [
+        "boils",
+        "is boiling",
+        "boiling",
+        "boil"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"Listen! Someone ___ at the door.\"",
+       "options": [
+        "knocks",
+        "is knocking",
+        "knock",
+        "knocked"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"Dad ___ coffee every morning.\"",
+       "options": [
+        "is drinking",
+        "drinking",
+        "drinks",
+        "drink"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"Right now, we ___ a movie.\"",
+       "options": [
+        "watch",
+        "watches",
+        "watched",
+        "are watching"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence correctly uses the present progressive for an action happening now?",
+       "options": [
+        "The students are sitting quietly.",
+        "The students are sit quietly.",
+        "The students sitting quietly.",
+        "The students is sitting quietly."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Complete the sentence: \"Ali ___ his lunch at noon every day.\"",
+       "options": [
+        "is eating",
+        "eats",
+        "eat",
+        "ate"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ماذا تستطيع أن تفعل هناك؟",
+   "titleEn": "What Can You Do There?",
+   "lessons": [
+    {
+     "titleAr": "الأماكن والأنشطة",
+     "titleEn": "Places and activities",
+     "questions": [
+      {
+       "text": "Where do people buy bread?",
+       "options": [
+        "bakery",
+        "library",
+        "hospital",
+        "stadium"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you go to borrow books?",
+       "options": [
+        "bakery",
+        "library",
+        "market",
+        "cinema"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where can you watch a film?",
+       "options": [
+        "library",
+        "hospital",
+        "cinema",
+        "farm"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do sick people go to get treatment?",
+       "options": [
+        "airport",
+        "park",
+        "bakery",
+        "hospital"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which place is best for playing football?",
+       "options": [
+        "stadium",
+        "museum",
+        "bank",
+        "pharmacy"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What can you do at a museum?",
+       "options": [
+        "buy medicine",
+        "see old objects and art",
+        "catch a plane",
+        "watch a football match"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do you do at an airport?",
+       "options": [
+        "buy bread",
+        "borrow books",
+        "catch a plane",
+        "see a doctor"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Where do you go to get medicine?",
+       "options": [
+        "zoo",
+        "bakery",
+        "beach",
+        "pharmacy"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "We went to the zoo to see the lions.",
+        "We went to the zoo for see the lions.",
+        "We went the zoo to see the lions.",
+        "We go to the zoo yesterday."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which place is a large open area with grass and trees where families relax?",
+       "options": [
+        "bank",
+        "park",
+        "factory",
+        "library"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التعبير عن القدرة",
+     "titleEn": "Express ability with can",
+     "questions": [
+      {
+       "text": "Complete the sentence: \"I ___ swim very well.\"",
+       "options": [
+        "can",
+        "cans",
+        "to can",
+        "canning"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"She ___ speak three languages.\"",
+       "options": [
+        "is can",
+        "can",
+        "cans",
+        "can to"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the negative form of \"I can swim\"?",
+       "options": [
+        "I can not to swim.",
+        "I don't can swim.",
+        "I can't swim.",
+        "I cans not swim."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks about ability?",
+       "options": [
+        "Do you can play the piano?",
+        "Can you to play the piano?",
+        "Are you can play piano?",
+        "Can you play the piano?"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"Can you ___ me the way to the station?\"",
+       "options": [
+        "tell",
+        "telling",
+        "to tell",
+        "tells"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence correctly describes what a bird can do?",
+       "options": [
+        "The bird cans fly.",
+        "The bird can fly.",
+        "The bird can flying.",
+        "The bird can to fly."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which answer means yes to \"Can you help me?\"",
+       "options": [
+        "Yes, I do.",
+        "Yes, I cans.",
+        "Yes, I can.",
+        "Yes, I am can."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase means \"to have the skill to\"?",
+       "options": [
+        "be going to",
+        "have to",
+        "want to",
+        "be able to"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence correctly talks about past ability?",
+       "options": [
+        "I could swim when I was five.",
+        "I can swim when I was five.",
+        "I cans swim when I was five.",
+        "I can swam when I was five."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence correctly gives a reason for not coming?",
+       "options": [
+        "She can't to come to the party because she is sick.",
+        "She can't come to the party because she is sick.",
+        "She can comes to the party because she is sick.",
+        "She cannot comes to the party because she is sick."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الميول وعدمها",
+     "titleEn": "Likes and dislikes",
+     "questions": [
+      {
+       "text": "Which answer means \"Yes, I do\" to \"Do you like pizza?\"",
+       "options": [
+        "Yes, I do.",
+        "Yes, I am.",
+        "Yes, I don't.",
+        "Yes, I does."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Answer \"no\" to \"Does she like coffee?\"",
+       "options": [
+        "No, she isn't.",
+        "No, she doesn't.",
+        "No, she don't.",
+        "No, she not."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means \"not like at all\"?",
+       "options": [
+        "adore",
+        "enjoy",
+        "hate",
+        "love"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"My brother is ___ of spiders.\" He is scared of them.",
+       "options": [
+        "fond",
+        "keen",
+        "good",
+        "afraid"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"They are ___ of dancing.\" They like it a lot.",
+       "options": [
+        "fond",
+        "afraid",
+        "bored",
+        "tired"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence means the same as \"I don't like cats\"?",
+       "options": [
+        "Cats are my favorite animal.",
+        "Cats are not my favorite animal.",
+        "I love cats very much.",
+        "Cats are my best friends."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"I ___ the taste of lemon.\" I really like it.",
+       "options": [
+        "dislike",
+        "hate",
+        "enjoy",
+        "refuse"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"He ___ getting up early.\" He does not like it.",
+       "options": [
+        "don't like",
+        "isn't like",
+        "not like",
+        "doesn't like"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "I would like a glass of water, please.",
+        "I would likes a glass of water, please.",
+        "I would like to a glass of water, please.",
+        "I would liking a glass of water, please."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word means \"to like one thing more than another\"?",
+       "options": [
+        "regret",
+        "prefer",
+        "mention",
+        "suppose"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المصدر والمصدر المنكّر بعد الأفعال",
+     "titleEn": "Gerunds and infinitives",
+     "questions": [
+      {
+       "text": "Complete the sentence: \"I enjoy ___ books.\"",
+       "options": [
+        "reading",
+        "to read",
+        "read",
+        "reads"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"She wants ___ a doctor.\"",
+       "options": [
+        "being",
+        "to be",
+        "be",
+        "is"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"They finished ___ their homework.\"",
+       "options": [
+        "to do",
+        "do",
+        "doing",
+        "does"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: \"We decided ___ to the beach.\"",
+       "options": [
+        "going",
+        "go",
+        "went",
+        "to go"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"He is good at ___ football.\"",
+       "options": [
+        "playing",
+        "to play",
+        "play",
+        "plays"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"I stopped ___ sugar in my tea.\" I no longer put sugar.",
+       "options": [
+        "to put",
+        "putting",
+        "put",
+        "puts"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: \"My sister promised ___ me with my homework.\"",
+       "options": [
+        "helping",
+        "help",
+        "to help",
+        "helps"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which verb is followed by a gerund (verb + -ing)?",
+       "options": [
+        "want",
+        "decide",
+        "hope",
+        "enjoy"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which verb is normally followed by the infinitive?",
+       "options": [
+        "plan",
+        "mind",
+        "avoid",
+        "finish"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "Do you mind to open the window?",
+        "Do you mind opening the window?",
+        "Do you mind open the window?",
+        "Do you minds opening the window?"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ماذا سترتدي هناك؟",
+   "titleEn": "What Are You Going to Wear There?",
+   "lessons": [
+    {
+     "titleAr": "الملابس والألوان",
+     "titleEn": "Clothing and colors",
+     "questions": [
+      {
+       "text": "What do you wear on your feet?",
+       "options": [
+        "a hat",
+        "shoes",
+        "a belt",
+        "a scarf"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What color is the sky on a clear day?",
+       "options": [
+        "green",
+        "yellow",
+        "blue",
+        "red"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a type of clothing?",
+       "options": [
+        "jacket",
+        "pencil",
+        "window",
+        "river"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you wear around your neck in cold weather?",
+       "options": [
+        "a scarf",
+        "socks",
+        "gloves",
+        "shorts"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which color do you get when you mix red and yellow?",
+       "options": [
+        "purple",
+        "orange",
+        "green",
+        "brown"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which clothes keep you warm in winter?",
+       "options": [
+        "a swimsuit",
+        "sunglasses",
+        "flip-flops",
+        "a sweater"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which color is the opposite of dark?",
+       "options": [
+        "heavy",
+        "light",
+        "thick",
+        "loud"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What color is snow?",
+       "options": [
+        "black",
+        "white",
+        "pink",
+        "blue"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is NOT a color?",
+       "options": [
+        "silver",
+        "gold",
+        "purple",
+        "jacket"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What do you wear on your head to protect you from the sun?",
+       "options": [
+        "a belt",
+        "a glove",
+        "a sock",
+        "a hat"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الخطط المستقبلية",
+     "titleEn": "Future plans with be going to",
+     "questions": [
+      {
+       "text": "Complete: I ___ going to visit my grandmother tomorrow.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: She ___ going to study English tonight.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: They ___ going to play football after school.",
+       "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "We going to travel next summer.",
+        "We are going to travel next summer.",
+        "We are go to travel next summer.",
+        "We going travel next summer."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is the negative of 'He is going to call you'?",
+       "options": [
+        "He isn't going to call you.",
+        "He not going to call you.",
+        "He doesn't going to call you.",
+        "He is not go to call you."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct question: ___ you going to watch the match tonight?",
+       "options": [
+        "Are",
+        "Is",
+        "Do",
+        "Does"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'be going to' show?",
+       "options": [
+        "a plan or intention for the future",
+        "something that happened yesterday",
+        "a rule that is always true",
+        "a request for help"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which time expression fits? 'I am going to paint my room ___.'",
+       "options": [
+        "yesterday",
+        "next week",
+        "last year",
+        "ago"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: We ___ going to have a party on Friday.",
+       "options": [
+        "is",
+        "am",
+        "are",
+        "was"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence talks about a future plan?",
+       "options": [
+        "I went to the market yesterday.",
+        "I go to the market every day.",
+        "I was at the market.",
+        "I am going to the market on Thursday."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تقديم الاقتراحات",
+     "titleEn": "Make suggestions",
+     "questions": [
+      {
+       "text": "Which sentence is a suggestion?",
+       "options": [
+        "Let's go to the park.",
+        "I went to the park.",
+        "I am at the park.",
+        "The park is big."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which reply accepts a suggestion?",
+       "options": [
+        "Sorry, I can't. I'm busy.",
+        "That was yesterday.",
+        "Good idea, let's go!",
+        "I don't like the color."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which suggestion uses 'Why don't we'?",
+       "options": [
+        "Why don't we eat out tonight?",
+        "Why do we eat out?",
+        "We don't eat out.",
+        "Why we eat?"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: How ___ going to the cinema?",
+       "options": [
+        "about",
+        "of",
+        "for",
+        "with"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the best reply to 'Shall we study together?'",
+       "options": [
+        "I studied yesterday.",
+        "My name is Sara.",
+        "Yes, that's a great idea.",
+        "The book is red."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase is used to make a suggestion?",
+       "options": [
+        "What is a picnic?",
+        "What about a picnic?",
+        "I like picnics.",
+        "Picnics were fun."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "It is raining heavily. Which suggestion is the most sensible?",
+       "options": [
+        "Let's stay inside and read a book.",
+        "Let's go swimming outside now.",
+        "Let's go for a long walk in the storm.",
+        "Let's sit on the roof."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct form: Let's ___ a picnic on Saturday.",
+       "options": [
+        "to have",
+        "have",
+        "having",
+        "had"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: Why ___ we visit the museum?",
+       "options": [
+        "doesn't",
+        "aren't",
+        "don't",
+        "isn't"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which is the most polite way to make an invitation or suggestion?",
+       "options": [
+        "You must join us now!",
+        "Join us, I command.",
+        "Would you like to join us for lunch?",
+        "Shut up and come."
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "لنحتفل",
+   "titleEn": "Let's Celebrate",
+   "lessons": [
+    {
+     "titleAr": "الأعياد والاحتفالات الوطنية",
+     "titleEn": "National holidays and celebrations",
+     "questions": [
+      {
+       "text": "In which month is Saudi Arabia's National Day celebrated?",
+       "options": [
+        "February",
+        "September",
+        "March",
+        "December"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which holiday marks the end of Ramadan?",
+       "options": [
+        "Eid al-Fitr",
+        "Eid al-Adha",
+        "National Day",
+        "Founding Day"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In which month is Founding Day celebrated in Saudi Arabia?",
+       "options": [
+        "June",
+        "October",
+        "February",
+        "April"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do people usually do during Eid?",
+       "options": [
+        "study for hours",
+        "visit family and friends",
+        "wait for the bus",
+        "write a math exam"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A celebration is an event where people ___.",
+       "options": [
+        "work all day",
+        "sleep late",
+        "celebrate a special day",
+        "take exams"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which one is a national holiday?",
+       "options": [
+        "Monday",
+        "my cousin's birthday",
+        "Sunday morning",
+        "National Day"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Eid al-Adha is also called the Feast of ___.",
+       "options": [
+        "Fasting",
+        "Dates",
+        "Sacrifice",
+        "Lanterns"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: On National Day, we ___ the flag.",
+       "options": [
+        "raised",
+        "raises",
+        "raise",
+        "raising"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means 'a special event with music, food and fun'?",
+       "options": [
+        "exam",
+        "injury",
+        "homework",
+        "celebration"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What is a good greeting for Eid?",
+       "options": [
+        "Good night!",
+        "See you later!",
+        "Happy Monday!",
+        "Eid Mubarak!"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الرغبات والاحتياجات",
+     "titleEn": "Wants and needs",
+     "questions": [
+      {
+       "text": "Which is a need?",
+       "options": [
+        "water",
+        "a new video game",
+        "a toy car",
+        "a designer bag"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: I ___ a new pencil case.",
+       "options": [
+        "wants",
+        "wanting",
+        "wanted",
+        "want"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: She ___ a new bicycle.",
+       "options": [
+        "want",
+        "wants",
+        "wanted",
+        "wanting"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "We needs to buy bread.",
+        "We need buy bread.",
+        "We need to buy bread.",
+        "We needing bread buy."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: They ___ new shoes because their old ones are broken.",
+       "options": [
+        "need",
+        "needs",
+        "needed",
+        "needing"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the difference between a want and a need?",
+       "options": [
+        "They mean exactly the same thing.",
+        "A want is essential; a need is nice to have.",
+        "A need is always a toy.",
+        "A need is essential; a want is nice to have."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the correct negative of 'I need a ruler'?",
+       "options": [
+        "I no need a ruler.",
+        "I not need a ruler.",
+        "I doesn't need a ruler.",
+        "I don't need a ruler."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct question: ___ you want some tea?",
+       "options": [
+        "Does",
+        "Are",
+        "Do",
+        "Is"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is a want rather than a need?",
+       "options": [
+        "food to eat",
+        "warm clothes in winter",
+        "a new phone",
+        "medicine when you are sick"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Complete: She ___ to go to the doctor because she is sick.",
+       "options": [
+        "wants",
+        "wanting",
+        "needs",
+        "wanted"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الاقتراحات والدعوات",
+     "titleEn": "Suggestions and invitations: let's, must, should",
+     "questions": [
+      {
+       "text": "Which word completes the invitation: ___ go to the library after school.",
+       "options": [
+        "Let's",
+        "Let",
+        "Lets",
+        "Let is"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct word: You ___ stop at a red light.",
+       "options": [
+        "shoulds",
+        "musts",
+        "let's",
+        "must"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is advice, not a strict rule?",
+       "options": [
+        "You must stop now.",
+        "You must not run in class.",
+        "You should drink more water.",
+        "You must wear a uniform."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which modal verb is best for giving advice?",
+       "options": [
+        "musts",
+        "let's",
+        "should",
+        "mustn't"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is an invitation starting with Let's?",
+       "options": [
+        "Let us meeting at park.",
+        "Let's meet at the park.",
+        "Let's to meet park.",
+        "Let's meets at park."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is an invitation?",
+       "options": [
+        "I went to a party.",
+        "My party was big.",
+        "Parties are fun.",
+        "Would you like to come to my party?"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word shows something is necessary? Everyone ___ wear a seatbelt in the car.",
+       "options": [
+        "might",
+        "can",
+        "must",
+        "would"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Reply to 'Would you like to join us for dinner?' by politely accepting:",
+       "options": [
+        "Dinner was yesterday.",
+        "Yes, I'd love to. Thank you!",
+        "I like soup.",
+        "No dinner in my house."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase correctly uses 'should'?",
+       "options": [
+        "You should rested.",
+        "You should resting.",
+        "You should to rest.",
+        "You should get some rest."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Complete: Let's ___ to the beach on Friday.",
+       "options": [
+        "went",
+        "gone",
+        "going",
+        "go"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ثم والآن",
+   "titleEn": "Then and Now",
+   "lessons": [
+    {
+     "titleAr": "الحديث عن الماضي",
+     "titleEn": "Talk about the past",
+     "questions": [
+      {
+       "text": "Which is the past tense of 'play'?",
+       "options": [
+        "played",
+        "plaied",
+        "plays",
+        "playing"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: Yesterday I ___ to school by bus.",
+       "options": [
+        "go",
+        "went",
+        "goes",
+        "going"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the past simple of 'eat'?",
+       "options": [
+        "eated",
+        "eaten",
+        "eats",
+        "ate"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which time expression refers to the past?",
+       "options": [
+        "last week",
+        "tomorrow",
+        "next year",
+        "in two days"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "She watch a movie last night.",
+        "She watches a movie last night.",
+        "She watched a movie last night.",
+        "She watching a movie last night."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the past of 'write'?",
+       "options": [
+        "writed",
+        "written",
+        "writes",
+        "wrote"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is the negative of 'They played football yesterday'?",
+       "options": [
+        "They didn't played football yesterday.",
+        "They not played football yesterday.",
+        "They didn't play football yesterday.",
+        "They don't play football yesterday."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the question: ___ you visit the zoo last weekend?",
+       "options": [
+        "Are",
+        "Do",
+        "Did",
+        "Does"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which verb is irregular in the past?",
+       "options": [
+        "walk",
+        "see",
+        "play",
+        "open"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Choose the past of 'buy'.",
+       "options": [
+        "buyed",
+        "buys",
+        "buying",
+        "bought"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الماضي البسيط للفعل be",
+     "titleEn": "Simple past tense of be",
+     "questions": [
+      {
+       "text": "I ___ at home yesterday.",
+       "options": [
+        "is",
+        "are",
+        "am",
+        "was"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "They ___ in the park last Friday.",
+       "options": [
+        "was",
+        "be",
+        "were",
+        "are"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She ___ very tired after the match.",
+       "options": [
+        "is",
+        "were",
+        "are",
+        "was"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the negative of 'We were late'?",
+       "options": [
+        "We wasn't late.",
+        "We didn't late.",
+        "We weren't late.",
+        "We not were late."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the question: ___ you happy yesterday?",
+       "options": [
+        "Did",
+        "Were",
+        "Are",
+        "Was"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the past simple of 'is'?",
+       "options": [
+        "were",
+        "be",
+        "was",
+        "been"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "It were cold last night.",
+        "It is cold last night.",
+        "It be cold last night.",
+        "It was cold last night."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "My brothers ___ at school yesterday.",
+       "options": [
+        "were",
+        "was",
+        "is",
+        "are"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: The books ___ on the table this morning.",
+       "options": [
+        "was",
+        "were",
+        "be",
+        "been"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence uses the past simple of 'be' correctly?",
+       "options": [
+        "Last year, we was in Jeddah.",
+        "Last year, we be in Jeddah.",
+        "Last year, we were in Jeddah.",
+        "Last year, we are in Jeddah."
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "there was / there were",
+     "titleEn": "There was / there were",
+     "questions": [
+      {
+       "text": "There ___ a cat under the table.",
+       "options": [
+        "was",
+        "were",
+        "is",
+        "are"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "There ___ three students in the room.",
+       "options": [
+        "was",
+        "were",
+        "is",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: ___ there many people at the match?",
+       "options": [
+        "Was",
+        "Were",
+        "Is",
+        "Are"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the negative of 'There was a test yesterday'?",
+       "options": [
+        "There weren't a test yesterday.",
+        "There didn't was a test.",
+        "There wasn't a test yesterday.",
+        "There was not a tests yesterday."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "There ___ a big storm last night.",
+       "options": [
+        "were",
+        "was",
+        "are",
+        "has"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is correct: 'There were lots of ___ in the park.'",
+       "options": [
+        "a child",
+        "child",
+        "childs",
+        "children"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "There ___ no water in the bottle.",
+       "options": [
+        "are",
+        "is",
+        "was",
+        "were"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence describes the past?",
+       "options": [
+        "There is a castle here now.",
+        "There are castles in books.",
+        "There will be a castle here.",
+        "There was a castle here long ago."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: There ___ a lot of cars on the road yesterday.",
+       "options": [
+        "is",
+        "be",
+        "was",
+        "were"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Short answer: 'Was there a bus stop here?' 'Yes, ___.'",
+       "options": [
+        "there were",
+        "it is",
+        "there was",
+        "it was"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وصف الأماكن والأشخاص في الماضي",
+     "titleEn": "Describe places and people in the past",
+     "questions": [
+      {
+       "text": "Which word describes a person's height?",
+       "options": [
+        "tall",
+        "blue",
+        "round",
+        "loud"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: My grandmother ___ very kind when she was young.",
+       "options": [
+        "was",
+        "is",
+        "are",
+        "were"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: The house ___ big and had a large garden.",
+       "options": [
+        "are",
+        "were",
+        "was",
+        "is"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which adjective describes a place far from the city center?",
+       "options": [
+        "tiny",
+        "remote",
+        "soft",
+        "hungry"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence describes a person in the past?",
+       "options": [
+        "He was a funny teacher.",
+        "He is a funny teacher.",
+        "He will be a funny teacher.",
+        "He be a funny teacher."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the opposite of 'new' for an old building?",
+       "options": [
+        "fresh",
+        "young",
+        "old",
+        "blue"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: The village ___ quiet and peaceful in the past.",
+       "options": [
+        "be",
+        "was",
+        "were",
+        "is"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which adjective describes a person who is always smiling and happy?",
+       "options": [
+        "angry",
+        "cheerful",
+        "sleepy",
+        "hungry"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: The students ___ noisy in class yesterday.",
+       "options": [
+        "is",
+        "be",
+        "were",
+        "was"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence describes a place in the past?",
+       "options": [
+        "The market is crowded now.",
+        "The market will be crowded.",
+        "The market are crowded.",
+        "The market was crowded and full of colors."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ماذا فعلت الأسبوع الماضي؟",
+   "titleEn": "What Did You Do Last Week?",
+   "lessons": [
+    {
+     "titleAr": "الحديث عن الأنشطة الماضية",
+     "titleEn": "Talk about past activities",
+     "questions": [
+      {
+       "text": "Which word means a time in the past?",
+       "options": [
+        "yesterday",
+        "tomorrow",
+        "tonight",
+        "next week"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the question: 'Did you ___ TV last night?'",
+       "options": [
+        "watched",
+        "watch",
+        "watches",
+        "watching"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the correct short answer to 'Did you visit your grandmother last week?'",
+       "options": [
+        "Yes, I do.",
+        "Yes, I am.",
+        "Yes, I did.",
+        "Yes, I will."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Sara asks: 'What ___ you do last Friday?'",
+       "options": [
+        "do",
+        "does",
+        "are",
+        "did"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase means 'two days before today'?",
+       "options": [
+        "two days ago",
+        "in two days",
+        "two days later",
+        "two days from now"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'We went to the park three days ___.'",
+       "options": [
+        "before",
+        "ago",
+        "after",
+        "then"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question asks about a past activity?",
+       "options": [
+        "What do you do every morning?",
+        "What are you doing now?",
+        "What did you do on Sunday?",
+        "What will you do tomorrow?"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'Omar cleaned his room on Saturday.' When did Omar clean his room?",
+       "options": [
+        "On Monday.",
+        "Every day.",
+        "Tomorrow.",
+        "On Saturday."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which reply best answers 'What did you do on the weekend?'",
+       "options": [
+        "I went to my cousin's farm.",
+        "I am going to the beach tomorrow.",
+        "I usually go to school.",
+        "I will be happy."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is a correct question about last week?",
+       "options": [
+        "Did you went to the market last week?",
+        "Did you go to the market last week?",
+        "You did go to the market last week?",
+        "Do you went to the market last week?"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأفعال المنتظمة في الماضي",
+     "titleEn": "Regular past tense verbs",
+     "questions": [
+      {
+       "text": "Complete the sentence: 'Yesterday I ___ my hands before lunch.'",
+       "options": [
+        "washed",
+        "wash",
+        "washing",
+        "washes"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'She ___ the door when she left the room.'",
+       "options": [
+        "close",
+        "closed",
+        "closing",
+        "closes"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'They ___ soccer after school.'",
+       "options": [
+        "play",
+        "playing",
+        "played",
+        "plays"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'We ___ for the test last night.'",
+       "options": [
+        "study",
+        "studying",
+        "studyed",
+        "studied"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: 'The bus ___ at the station for five minutes.'",
+       "options": [
+        "stopped",
+        "stoped",
+        "stop",
+        "stopping"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the past tense of 'try'?",
+       "options": [
+        "tryed",
+        "tried",
+        "trying",
+        "tries"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: 'Maha ___ her homework before dinner.'",
+       "options": [
+        "finish",
+        "finishing",
+        "finished",
+        "finishes"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is in the past tense correctly?",
+       "options": [
+        "The children enjoys the picnic.",
+        "The children enjoying the picnic.",
+        "The children enjoies the picnic.",
+        "The children enjoyed the picnic."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which is the past tense of 'carry'?",
+       "options": [
+        "carried",
+        "carryed",
+        "carrys",
+        "carrying"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which is the past tense of 'plan'?",
+       "options": [
+        "planed",
+        "planned",
+        "plane",
+        "planning"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأفعال الشاذة في الماضي",
+     "titleEn": "Irregular past tense verbs",
+     "questions": [
+      {
+       "text": "Complete the sentence: 'Yesterday we ___ to the zoo.'",
+       "options": [
+        "went",
+        "goed",
+        "go",
+        "going"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'I ___ an apple for breakfast.'",
+       "options": [
+        "eated",
+        "ate",
+        "eat",
+        "eating"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'She ___ a new dress last week.'",
+       "options": [
+        "buyed",
+        "buy",
+        "bought",
+        "buying"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'They ___ a funny movie last night.'",
+       "options": [
+        "seed",
+        "seen",
+        "see",
+        "saw"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: 'He ___ a letter to his grandfather.'",
+       "options": [
+        "wrote",
+        "writed",
+        "write",
+        "written"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: 'We ___ many photos at the party.'",
+       "options": [
+        "taked",
+        "took",
+        "take",
+        "taken"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: 'We ___ a great time at the camp.'",
+       "options": [
+        "haved",
+        "has",
+        "had",
+        "having"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the past tense of 'come'?",
+       "options": [
+        "comed",
+        "come",
+        "coming",
+        "came"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "Last year, my father made a cake for my birthday.",
+        "Last year, my father make a cake for my birthday.",
+        "Last year, my father maked a cake for my birthday.",
+        "Last year, my father making a cake for my birthday."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which verb is irregular in the past tense?",
+       "options": [
+        "play",
+        "get",
+        "walk",
+        "stop"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "المضارع البسيط والماضي البسيط",
+     "titleEn": "Simple present versus simple past",
+     "questions": [
+      {
+       "text": "Complete the sentence: 'Every day, Sara ___ breakfast at seven o'clock.'",
+       "options": [
+        "eats",
+        "ate",
+        "eating",
+        "eaten"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'Last Monday, Sara ___ breakfast late.'",
+       "options": [
+        "eats",
+        "ate",
+        "eating",
+        "eaten"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'Tom ___ football on Fridays.'",
+       "options": [
+        "played",
+        "playing",
+        "plays",
+        "play"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'I ___ my grandmother last weekend.'",
+       "options": [
+        "visit",
+        "visits",
+        "visiting",
+        "visited"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which time expression goes with the simple past?",
+       "options": [
+        "last night",
+        "every day",
+        "usually",
+        "on Mondays"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which time expression goes with the simple present?",
+       "options": [
+        "yesterday",
+        "every morning",
+        "last year",
+        "two days ago"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: 'We ___ to the cinema last Friday.'",
+       "options": [
+        "go",
+        "goes",
+        "went",
+        "going"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence about something that happened yesterday.",
+       "options": [
+        "She walks to school yesterday.",
+        "She walking to school yesterday.",
+        "She walk to school yesterday.",
+        "She walked to school yesterday."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Complete the sentence: 'Ahmed ___ his room every day, but he ___ it yesterday.'",
+       "options": [
+        "cleans / cleaned",
+        "cleaned / cleans",
+        "clean / cleaned",
+        "cleans / cleans"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Choose the correct sentence that contrasts last year with now.",
+       "options": [
+        "Last year we live in Jeddah, but now we lived in Riyadh.",
+        "Last year we lived in Jeddah, but now we live in Riyadh.",
+        "Last year we lives in Jeddah, but now we live in Riyadh.",
+        "Last year we lived in Jeddah, but now we lived in Riyadh."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
