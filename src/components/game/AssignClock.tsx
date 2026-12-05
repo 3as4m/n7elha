@@ -1,14 +1,15 @@
-// The frame around a game played at home (see src/lib/assign.ts). It runs the
-// student's own clock as a small chip over the game, and when that clock runs
-// out (or the teacher closes the assignment, or the due date passes) it takes
-// the game off the screen and shows where they landed in the class.
+// The frame around a game played at home (see src/lib/assign.ts). For a timed
+// mode it runs the student's own clock as a small chip over the game; Classic
+// has no clock and is over once every question is answered. When it's over (or
+// the teacher closes the assignment, or the due date passes) it takes the game
+// off the screen and shows where they landed in the class.
 
 import { useEffect, useState } from "react";
 import { Timer } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { Avatar } from "@/components/Avatar";
 import { ShapeField } from "@/components/site/Buddy";
-import { assignmentClosed, assignScore, assignScoreLabel, personalEndsAt, rankAssignment } from "@/lib/assign";
+import { assignmentClosed, assignScore, assignTimed, assignScoreLabel, personalEndsAt, rankAssignment } from "@/lib/assign";
 import { playGameOver } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 
@@ -29,10 +30,21 @@ export const AssignClock = ({ session, studentId, children }: {
   const [me, setMe] = useState<any>(null);
   const [now, setNow] = useState(Date.now());
   const [board, setBoard] = useState<any[] | null>(null);
+  const timed = assignTimed(mode);
+  const [total, setTotal] = useState(0); // questions in the quiz, for an untimed run
 
   useEffect(() => {
     supabase.from("game_students").select("*").eq("id", studentId).maybeSingle().then(({ data }) => setMe(data));
-  }, [studentId]);
+    if (timed) return;
+    supabase.from("questions").select("id", { count: "exact", head: true }).eq("quiz_id", session.quiz_id)
+      .then(({ count }) => setTotal(count ?? 0));
+    // follow our own row: the run is over when its answer count reaches the quiz length
+    const ch = supabase.channel(`assign-me-${studentId}`)
+      .on("postgres_changes", { event: "UPDATE", schema: "public", table: "game_students", filter: `id=eq.${studentId}` },
+        (p: any) => setMe((prev: any) => ({ ...prev, ...p.new })))
+      .subscribe();
+    return () => { supabase.removeChannel(ch); };
+  }, [studentId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 500);
@@ -40,7 +52,8 @@ export const AssignClock = ({ session, studentId, children }: {
   }, []);
 
   const endsAt = personalEndsAt(me, session.settings);
-  const over = assignmentClosed(session, now) || (endsAt !== null && now >= endsAt);
+  const allAnswered = !timed && total > 0 && (me?.total_answers ?? 0) >= total;
+  const over = assignmentClosed(session, now) || (endsAt !== null && now >= endsAt) || allAnswered;
 
   // Once over, read the class back for the leaderboard. A short wait first so
   // the game's last write (a height, a score) lands before we read it.
@@ -57,7 +70,8 @@ export const AssignClock = ({ session, studentId, children }: {
   if (!me) return null;
 
   if (!over) {
-    const left = endsAt! - now;
+    if (endsAt === null) return <>{children}</>;
+    const left = endsAt - now;
     return (
       <>
         {children}
@@ -82,7 +96,7 @@ export const AssignClock = ({ session, studentId, children }: {
       <div className="relative z-10 mx-auto flex min-h-full w-full max-w-sm flex-col items-center px-6 py-10 text-center">
         <Avatar name={me.name} colorIndex={me.avatar_color} faceIndex={me.avatar_face} size={96} />
         <h1 className="mt-4 text-[30px] leading-tight" style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>
-          {ar ? "خلص وقتك!" : "Time's up!"}
+          {allAnswered ? (ar ? "خلّصت!" : "All done!") : (ar ? "خلص وقتك!" : "Time's up!")}
         </h1>
         <div className="mt-2 text-[56px] font-extrabold leading-none tabular-nums" dir="ltr" style={{ fontFamily: "'Outfit', system-ui, sans-serif" }}>
           {assignScore(mine, mode)}<span className="ms-1 text-[22px] opacity-50">{unit}</span>

@@ -4,10 +4,13 @@
 // session of one of the modes below with `settings.assign = true`, created
 // already `running` so the link works the moment it is shared.
 //
-// There is no shared clock: every student gets their own `settings.minutes`,
-// counted from the moment they joined (`game_students.joined_at`). Closing the
-// tab doesn't stop it, so a student gets one go, not one go per reload. The
-// class leaderboard fills in over the days as students play.
+// There is no shared clock. Classic homework has no clock at all: each student
+// answers every question of the quiz once (a reload carries on where they
+// stopped) and is done. Don't Look Down keeps one, since its climb is sized to
+// the play time: every student gets their own `settings.minutes`, counted from
+// the moment they joined (`game_students.joined_at`), and closing the tab
+// doesn't stop it. Either way a student gets one go. The class leaderboard
+// fills in over the days as students play.
 //
 // Only modes a student can play alone qualify: Don't Look Down is a solo climb
 // and Classic a solo score race. The rest need a projector (Lava Floor) or
@@ -29,9 +32,12 @@ export const assignmentClosed = (session: any, now = Date.now()) => {
   return !!due && now > new Date(due).getTime();
 };
 
-/** When this student's own play time runs out. */
+/** Whether an assignment of this mode runs on a play-time clock (else: every question once). */
+export const assignTimed = (mode: string | null | undefined) => mode === "dontlookdown";
+
+/** When this student's own play time runs out (null: no clock). */
 export const personalEndsAt = (student: { joined_at?: string | null } | null, settings: any) => {
-  if (!student?.joined_at) return null;
+  if (!student?.joined_at || !assignTimed(settings?.mode)) return null;
   const mins = Number(settings?.minutes) || 5;
   return new Date(student.joined_at).getTime() + mins * 60_000;
 };

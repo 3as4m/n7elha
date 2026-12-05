@@ -98,6 +98,9 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
   const [qSeed,    setQSeed]    = useState(0);
   const startedAtRef = useRef<number>(0);
   const askedCount   = useRef(0);
+  // Homework (settings.assign): every question once, in a random order, picking
+  // up after a reload from what this student has already answered.
+  const answeredIds  = useRef<Set<string>>(new Set());
   const studentsRef  = useRef<any[]>([]);
   const submitRef     = useRef<(idx: number) => void>(() => {});
 
@@ -120,6 +123,11 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
       if (s?.quiz_id) {
         const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
         setQuestions((qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] })));
+      }
+      if ((s?.settings as any)?.assign && studentId) {
+        const { data: rs } = await supabase.from("question_responses").select("question_id").eq("session_id", sessionId).eq("student_id", studentId);
+        answeredIds.current = new Set((rs ?? []).map((r: any) => r.question_id));
+        askedCount.current = answeredIds.current.size;
       }
       const { data: ss } = await supabase.from("game_students").select("*").eq("session_id", sessionId).order("crypto", { ascending: false });
       setStudents(ss ?? []);
@@ -167,7 +175,9 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
   // pick question
   useEffect(() => {
     if (phase !== "question" || questions.length === 0) return;
-    const next = questions[Math.floor(Math.random() * questions.length)];
+    const pool = session?.settings?.assign ? questions.filter(q => !answeredIds.current.has(q.id)) : questions;
+    if (!pool.length) { setCurrentQ(null); return; } // homework finished: AssignClock shows the board
+    const next = pool[Math.floor(Math.random() * pool.length)];
     setCurrentQ(next);
     setPicked(null);
     askedCount.current += 1;
@@ -184,6 +194,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
     if (picked !== null || !currentQ || !me || !sessionId) return;
     playSelect();
     setPicked(idx);
+    answeredIds.current.add(currentQ.id);
     const correct = idx === currentQ.correct_index;
     const elapsed = (Date.now() - startedAtRef.current) / 1000;
     const timeFrac = Math.max(0, Math.min(1, 1 - elapsed / duration));

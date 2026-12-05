@@ -13,7 +13,7 @@ import { Copy, Check, Square, Users, Percent, Clock } from "lucide-react";
 import { useConfirmDialog } from "@/hooks/use-confirm-dialog";
 import { Avatar } from "@/components/Avatar";
 import { modeName } from "@/lib/modeLabels";
-import { assignmentClosed, assignScore, assignScoreLabel, personalEndsAt, rankAssignment } from "@/lib/assign";
+import { assignmentClosed, assignScore, assignScoreLabel, assignTimed, personalEndsAt, rankAssignment } from "@/lib/assign";
 
 const SLATE = "#3F5A63";
 const NB = "border-2 border-[hsl(var(--nb-border))] shadow-[3px_3px_0_0_hsl(var(--nb-border))]";
@@ -26,11 +26,16 @@ const AssignmentMonitor = () => {
   const [students, setStudents] = useState<any[]>([]);
   const [copied, setCopied] = useState(false);
   const [now, setNow] = useState(Date.now());
+  const [qCount, setQCount] = useState(0); // an untimed (Classic) homework is one pass through the quiz
 
   useEffect(() => {
     if (!sessionId) return;
     const loadSession = () => supabase.from("game_sessions").select("*, quizzes(title)").eq("id", sessionId).maybeSingle()
-      .then(({ data }) => setSession(data));
+      .then(({ data }) => {
+        setSession(data);
+        if (data?.quiz_id) supabase.from("questions").select("id", { count: "exact", head: true }).eq("quiz_id", data.quiz_id)
+          .then(({ count }) => setQCount(count ?? 0));
+      });
     const loadStudents = () => supabase.from("game_students").select("*").eq("session_id", sessionId)
       .then(({ data }) => setStudents(data ?? []));
     loadSession(); loadStudents();
@@ -49,9 +54,12 @@ const AssignmentMonitor = () => {
   const ranked = useMemo(() => rankAssignment(students, mode), [students, mode]);
   const unit = assignScoreLabel(mode, ar);
 
+  const timed = assignTimed(mode);
   const playing = (s: any) => {
+    if (closed) return false;
+    if (!timed) return qCount > 0 && (s.total_answers ?? 0) < qCount;
     const end = personalEndsAt(s, session?.settings);
-    return !closed && end !== null && now < end;
+    return end !== null && now < end;
   };
   const accuracy = (s: any) => (s.total_answers ? Math.round(((s.correct_answers ?? 0) / s.total_answers) * 100) : null);
   const avgAcc = useMemo(() => {
@@ -103,7 +111,9 @@ const AssignmentMonitor = () => {
                 ? (ar ? `مفتوح حتى نهاية ${dueLabel}` : `Open until the end of ${dueLabel}`)
                 : (ar ? "مفتوح حتى تقفله" : "Open until you close it")}
             {" · "}
-            {ar ? `وقت كل طالب ${session.settings?.minutes ?? 5} د` : `${session.settings?.minutes ?? 5} minutes per student`}
+            {timed
+              ? (ar ? `وقت كل طالب ${session.settings?.minutes ?? 5} د` : `${session.settings?.minutes ?? 5} minutes per student`)
+              : (ar ? `كل طالب يجاوب على ${qCount} ${qCount >= 3 && qCount <= 10 ? "أسئلة" : "سؤالًا"}` : `Each student answers all ${qCount} questions`)}
           </p>
         </div>
 
@@ -125,7 +135,7 @@ const AssignmentMonitor = () => {
         {/* numbers */}
         <div className="flex flex-wrap gap-x-10 gap-y-3 border-y-2 border-[hsl(var(--nb-border))] py-4" style={{ color: SLATE }}>
           <span className="flex items-center gap-2"><Users className="h-4 w-4 opacity-50" /><b className="text-xl tabular-nums">{students.length}</b><span className="text-sm text-black/50">{ar ? "لعبوا" : "played"}</span></span>
-          <span className="flex items-center gap-2"><Clock className="h-4 w-4 opacity-50" /><b className="text-xl tabular-nums">{students.filter(playing).length}</b><span className="text-sm text-black/50">{ar ? "يلعبون الحين" : "playing now"}</span></span>
+          <span className="flex items-center gap-2"><Clock className="h-4 w-4 opacity-50" /><b className="text-xl tabular-nums">{students.filter(playing).length}</b><span className="text-sm text-black/50">{timed ? (ar ? "يلعبون الحين" : "playing now") : (ar ? "لسه ما خلّصوا" : "not finished yet")}</span></span>
           {avgAcc !== null && (
             <span className="flex items-center gap-2"><Percent className="h-4 w-4 opacity-50" /><b className="text-xl tabular-nums">{avgAcc}%</b><span className="text-sm text-black/50">{ar ? "متوسط الإجابات الصحيحة" : "average correct"}</span></span>
           )}
@@ -148,7 +158,8 @@ const AssignmentMonitor = () => {
                     <div dir="auto" className="font-bold truncate" style={{ color: SLATE }}>{s.name}</div>
                     <div className="text-xs text-black/45">
                       {playing(s)
-                        ? <span className="font-bold text-[#5E8A1E]">{ar ? "يلعب الحين" : "Playing now"}</span>
+                        ? <span className="font-bold text-[#5E8A1E]">{timed ? (ar ? "يلعب الحين" : "Playing now")
+                            : (ar ? `جاوب ${s.total_answers ?? 0} من ${qCount}` : `${s.total_answers ?? 0} of ${qCount} answered`)}</span>
                         : (acc !== null ? (ar ? `${s.correct_answers ?? 0} من ${s.total_answers} صح (${acc}%)` : `${s.correct_answers ?? 0} of ${s.total_answers} right (${acc}%)`) : (ar ? "ما جاوب" : "No answers"))}
                     </div>
                   </div>

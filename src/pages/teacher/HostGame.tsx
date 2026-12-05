@@ -11,7 +11,7 @@ import { LF_MODES, LAVA_START, MIN_RATE, type LfMode } from "@/lib/lavaFloor";
 import { toast } from "@/components/ui/sonner";
 import { readSettings } from "@/lib/sessionSettings";
 import { PlayerRow } from "@/components/teacher/PlayerManager";
-import { isAssignable } from "@/lib/assign";
+import { assignTimed, isAssignable } from "@/lib/assign";
 
 const genCode = () => {
   const c = "0123456789";
@@ -413,7 +413,9 @@ const HostGame = () => {
   const startAssign = async () => {
     if (!user || !quizId || !mode) return;
     try {
-      const settings: any = { mode, assign: true, minutes, timePerQ: secsPerQ, lang: i18n.language, maxStudents: 200 };
+      // homework has no per-question timer; only a timed mode keeps a play time
+      const settings: any = { mode, assign: true, timePerQ: null, lang: i18n.language, maxStudents: 200 };
+      if (assignTimed(mode)) settings.minutes = minutes;
       // Stored as an ISO instant so every client compares against the same
       // moment regardless of the device's timezone.
       if (dueDate) settings.dueAt = new Date(`${dueDate}T23:59:59`).toISOString();
@@ -567,7 +569,7 @@ const HostGame = () => {
   // ── Settings + lobby ──────────────────────────────────────────────────────
   const selectedAccent = selectedMode!.accent;
   const assigning = delivery === "assign";
-  const needsTimer = mode !== "physical";
+  const needsTimer = mode !== "physical" && (!assigning || assignTimed(mode));
 
   return (
     <div className="min-h-full p-6 md:p-10" style={{ background: "hsl(var(--background))" }}>
@@ -617,7 +619,9 @@ const HostGame = () => {
                   </p>
                   <div className="flex items-center gap-2 text-black/45">
                     <Trophy className="h-4 w-4 shrink-0" style={{ color: selectedAccent }} />
-                    <span>{ar ? "أعلى نقاط عند انتهاء الوقت يفوز" : "Highest points when time runs out wins"}</span>
+                    <span>{assigning
+                      ? (ar ? "كل طالب يجاوب على كل الأسئلة مرة، وأعلى نقاط يتصدر" : "Every student answers each question once; most points leads")
+                      : (ar ? "أعلى نقاط عند انتهاء الوقت يفوز" : "Highest points when time runs out wins")}</span>
                   </div>
                 </>
               )}
@@ -732,7 +736,7 @@ const HostGame = () => {
               </div>
             )}
 
-            {mode !== "physical" && (
+            {mode !== "physical" && !assigning && (
               <QuestionTimerControl ar={ar} value={secsPerQ} onChange={setSecsPerQ} />
             )}
 
