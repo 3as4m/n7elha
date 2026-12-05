@@ -736,6 +736,7 @@ export type Database = {
           difficulty: string
           id: string
           image_url: string | null
+          nafs_level: string | null
           options: Json
           position: number
           quiz_id: string
@@ -747,6 +748,7 @@ export type Database = {
           difficulty?: string
           id?: string
           image_url?: string | null
+          nafs_level?: string | null
           options: Json
           position?: number
           quiz_id: string
@@ -758,6 +760,7 @@ export type Database = {
           difficulty?: string
           id?: string
           image_url?: string | null
+          nafs_level?: string | null
           options?: Json
           position?: number
           quiz_id?: string

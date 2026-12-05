@@ -13,6 +13,7 @@ import { Copy, Check, Square, Users, Percent, Clock } from "lucide-react";
 import { useConfirmDialog } from "@/hooks/use-confirm-dialog";
 import { Avatar } from "@/components/Avatar";
 import { modeName } from "@/lib/modeLabels";
+import { NafsPanel } from "@/components/teacher/NafsPanel";
 import { assignmentClosed, assignScore, assignScoreLabel, assignTimed, personalEndsAt, rankAssignment } from "@/lib/assign";
 
 const SLATE = "#3F5A63";
@@ -27,17 +28,22 @@ const AssignmentMonitor = () => {
   const [copied, setCopied] = useState(false);
   const [now, setNow] = useState(Date.now());
   const [qCount, setQCount] = useState(0); // an untimed (Classic) homework is one pass through the quiz
+  const [nafsQs, setNafsQs] = useState<any[]>([]); // questions tagged with a Nafs level, if any
+  const [responses, setResponses] = useState<any[]>([]);
 
   useEffect(() => {
     if (!sessionId) return;
     const loadSession = () => supabase.from("game_sessions").select("*, quizzes(title)").eq("id", sessionId).maybeSingle()
       .then(({ data }) => {
         setSession(data);
-        if (data?.quiz_id) supabase.from("questions").select("id", { count: "exact", head: true }).eq("quiz_id", data.quiz_id)
-          .then(({ count }) => setQCount(count ?? 0));
+        if (data?.quiz_id) supabase.from("questions").select("id, nafs_level").eq("quiz_id", data.quiz_id)
+          .then(({ data: qs }) => { setQCount(qs?.length ?? 0); setNafsQs((qs ?? []).filter(q => q.nafs_level)); });
       });
-    const loadStudents = () => supabase.from("game_students").select("*").eq("session_id", sessionId)
-      .then(({ data }) => setStudents(data ?? []));
+    const loadStudents = () => {
+      supabase.from("game_students").select("*").eq("session_id", sessionId).then(({ data }) => setStudents(data ?? []));
+      supabase.from("question_responses").select("student_id, question_id, is_correct").eq("session_id", sessionId)
+        .then(({ data }) => setResponses(data ?? []));
+    };
     loadSession(); loadStudents();
     const ch = supabase.channel(`assign-${sessionId}`)
       .on("postgres_changes", { event: "*", schema: "public", table: "game_sessions", filter: `id=eq.${sessionId}` }, loadSession)
@@ -140,6 +146,10 @@ const AssignmentMonitor = () => {
             <span className="flex items-center gap-2"><Percent className="h-4 w-4 opacity-50" /><b className="text-xl tabular-nums">{avgAcc}%</b><span className="text-sm text-black/50">{ar ? "متوسط الإجابات الصحيحة" : "average correct"}</span></span>
           )}
         </div>
+
+        {nafsQs.length > 0 && (
+          <div className="mb-6"><NafsPanel questions={nafsQs} responses={responses} students={students} ar={ar} /></div>
+        )}
 
         {/* class board */}
         {ranked.length === 0 ? (

@@ -6,11 +6,11 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ChevronDown, Play } from "lucide-react";
+import { ChevronDown, Loader2, Play } from "lucide-react";
 import { toast } from "@/components/ui/sonner";
 import { useAuth } from "@/lib/auth";
 import { Buddy } from "@/components/site/Buddy";
-import { GRADES, NAFS_GRADES, copyLesson, gradeName, gradeShort, lessonCount, loadGrade, loadNafs, look as lookOf, type LibLesson, type LibSubject, type LibUnit } from "@/lib/library";
+import { GRADES, NAFS_GRADES, copyLesson, copyNafsUnit, gradeName, gradeShort, lessonCount, loadGrade, loadNafs, look as lookOf, type LibLesson, type LibSubject, type LibUnit } from "@/lib/library";
 import { cn } from "@/lib/utils";
 
 const INK = "#14282D";
@@ -75,6 +75,17 @@ const Library = () => {
     setBusy(key);
     try {
       nav(`/app/host/${await copyLesson(user.id, grade === "nafs" ? subject!.grade ?? 0 : grade, subject!, lesson, ar, unit)}`);
+    } catch (e: any) {
+      toast.error(e.message || "Error");
+      setBusy(null);
+    }
+  };
+
+  const playAll = async (unit: LibUnit, key: string) => {
+    if (!user) { toast.error(ar ? "سجّل دخولك أولاً" : "Sign in first"); return; }
+    setBusy(key);
+    try {
+      nav(`/app/host/${await copyNafsUnit(user.id, subject!, unit, ar)}`);
     } catch (e: any) {
       toast.error(e.message || "Error");
       setBusy(null);
@@ -171,7 +182,15 @@ const Library = () => {
                 <header className="flex items-center gap-3 px-4 sm:px-5 py-3 border-b-2 border-[hsl(var(--nb-border))]" style={{ background: look.color + "22" }}>
                   <span className="h-8 w-8 shrink-0 grid place-items-center rounded-lg text-sm font-black text-white" style={{ background: look.color }}>{ui + 1}</span>
                   <h3 className="flex-1 text-[17px] font-black">{ar ? u.titleAr : u.titleEn}</h3>
-                  <span className="text-xs font-bold text-black/45">{ar ? `${u.lessons.length} دروس` : `${u.lessons.length} lessons`}</span>
+                  {isNafs ? (
+                    <button type="button" onClick={() => playAll(u, `all-${ui}`)} disabled={busy !== null}
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-1.5 text-[13px] font-black border-2 border-[hsl(var(--nb-border))] shadow-[2px_2px_0_0_hsl(var(--nb-border))] disabled:opacity-50">
+                      {busy === `all-${ui}` ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Play className="h-3.5 w-3.5 fill-current" />}
+                      {ar ? "العب كل المستويات" : "Play all levels"}
+                    </button>
+                  ) : (
+                    <span className="text-xs font-bold text-black/45">{ar ? `${u.lessons.length} دروس` : `${u.lessons.length} lessons`}</span>
+                  )}
                 </header>
                 <ul className="divide-y-2 divide-black/[0.06]">
                   {u.lessons.map((l, li) => {

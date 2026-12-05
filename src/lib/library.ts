@@ -112,8 +112,26 @@ export const copyLesson = async (userId: string, grade: number, subject: LibSubj
   if (error) throw error;
   const rows = lesson.questions.map((q, i) => ({
     quiz_id: quiz.id, position: i, text: q.text, options: q.options,
-    correct_index: q.correct_index, difficulty: q.difficulty,
+    correct_index: q.correct_index, difficulty: q.difficulty, nafs_level: nafs ? lesson.level ?? null : null,
   }));
+  const { error: qErr } = await supabase.from("questions").insert(rows);
+  if (qErr) throw qErr;
+  return quiz.id;
+};
+
+/** A whole Nafs subject (all four levels) as one quiz: every question keeps its
+ *  level, so the results can place each student on a level (src/lib/nafs.ts). */
+export const copyNafsUnit = async (userId: string, subject: LibSubject, unit: LibUnit, ar: boolean): Promise<string> => {
+  const title = `${ar ? "نافس" : "Nafs"} ${ar ? subject.nameAr : subject.nameEn}: ${ar ? unit.titleAr : unit.titleEn} - ${ar ? "كل المستويات" : "all levels"}`;
+  const { data: quiz, error } = await supabase.from("quizzes")
+    .insert({ created_by: userId, title, subject: ar ? "نافس" : "Nafs", grade_level: String(subject.grade ?? ""), source: "manual" })
+    .select("id").single();
+  if (error) throw error;
+  const rows = unit.lessons.flatMap(l => l.questions.map(q => ({ q, level: l.level ?? null })))
+    .map(({ q, level }, i) => ({
+      quiz_id: quiz.id, position: i, text: q.text, options: q.options,
+      correct_index: q.correct_index, difficulty: q.difficulty, nafs_level: level,
+    }));
   const { error: qErr } = await supabase.from("questions").insert(rows);
   if (qErr) throw qErr;
   return quiz.id;

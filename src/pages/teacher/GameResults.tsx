@@ -12,6 +12,7 @@ import { Avatar } from "@/components/Avatar";
 import { readSettings } from "@/lib/sessionSettings";
 import { rankStudents, resultsCsv } from "@/lib/results";
 import { toMetres } from "@/lib/dontLookDown";
+import { NafsPanel } from "@/components/teacher/NafsPanel";
 
 const fmt = (n: number) => n.toLocaleString();
 const pct = (n: number) => `${n.toFixed(0)}%`;
@@ -337,6 +338,10 @@ const GameResults = () => {
             </div>
           );
         })()}
+
+        {questions.some(q => q.nafs_level) && (
+          <NafsPanel questions={questions} responses={responses} students={students} ar={ar} />
+        )}
 
         {/* ── Tabs ── */}
         <div>

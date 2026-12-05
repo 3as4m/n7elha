@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { NAFS_LEVELS } from "@/lib/nafs";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { toast } from "@/components/ui/sonner";
@@ -19,8 +20,8 @@ import catDoodle from "@/assets/doodles/cool-cat.png";
 import { Avatar } from "@/components/Avatar";
 import MissedReview from "@/components/game/MissedReview";
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; position: number; image_url?: string };
-type Phase = "waiting" | "question" | "answered" | "done";
+type Q = { id: string; text: string; options: string[]; correct_index: number; position: number; image_url?: string; nafs_level?: string | null };
+type Phase = "waiting" | "question" | "answered" | "finished" | "done";
 
 const fmt = (n: number) => n.toLocaleString();
 
@@ -98,8 +99,9 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
   const [qSeed,    setQSeed]    = useState(0);
   const startedAtRef = useRef<number>(0);
   const askedCount   = useRef(0);
-  // Homework (settings.assign): every question once, in a random order, picking
-  // up after a reload from what this student has already answered.
+  // Homework (settings.assign) and Nafs practice: every question once (Nafs in
+  // level order, homework at random), picking up after a reload from what this
+  // student has already answered.
   const answeredIds  = useRef<Set<string>>(new Set());
   const studentsRef  = useRef<any[]>([]);
   const submitRef     = useRef<(idx: number) => void>(() => {});
@@ -124,7 +126,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
         const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
         setQuestions((qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] })));
       }
-      if ((s?.settings as any)?.assign && studentId) {
+      if (studentId) {
         const { data: rs } = await supabase.from("question_responses").select("question_id").eq("session_id", sessionId).eq("student_id", studentId);
         answeredIds.current = new Set((rs ?? []).map((r: any) => r.question_id));
         askedCount.current = answeredIds.current.size;
@@ -172,12 +174,24 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
     if (phase === "done") playGameOver();
   }, [phase]);
 
+  // a Nafs quiz (questions tagged with a level) is a placement test: one pass, easiest level first
+  const nafsRun = questions.some(q => q.nafs_level);
+  const oneEach = !!session?.settings?.assign || nafsRun;
+  const levelRank = (q: Q) => (NAFS_LEVELS as readonly string[]).indexOf(q.nafs_level ?? "");
+
   // pick question
   useEffect(() => {
     if (phase !== "question" || questions.length === 0) return;
-    const pool = session?.settings?.assign ? questions.filter(q => !answeredIds.current.has(q.id)) : questions;
-    if (!pool.length) { setCurrentQ(null); return; } // homework finished: AssignClock shows the board
-    const next = pool[Math.floor(Math.random() * pool.length)];
+    const pool = oneEach ? questions.filter(q => !answeredIds.current.has(q.id)) : questions;
+    if (!pool.length) {
+      // homework: AssignClock takes over with the board; live Nafs: show the student their result
+      setCurrentQ(null);
+      if (!session?.settings?.assign) setPhase("finished");
+      return;
+    }
+    const next = nafsRun
+      ? [...pool].sort((a, b) => levelRank(a) - levelRank(b) || a.position - b.position)[0]
+      : pool[Math.floor(Math.random() * pool.length)];
     setCurrentQ(next);
     setPicked(null);
     askedCount.current += 1;
@@ -230,7 +244,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
   // auto-advance after reveal
   useEffect(() => {
     if (phase !== "answered") return;
-    const t = setTimeout(() => { setQSeed(s => s + 1); setPhase("question"); }, 1600);
+    const t = setTimeout(() => { setQSeed(s => s + 1); setPhase(p => (p === "answered" ? "question" : p)); }, 1600);
     return () => clearTimeout(t);
   }, [phase]);
 
@@ -351,6 +365,13 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
         )}
 
         {/* DONE ─────────────────────────────────────────────────────────────── */}
+        {phase === "finished" && (
+          <div className="flex-1 max-w-md mx-auto w-full py-6 flex flex-col items-center gap-4 text-center">
+            <h1 className="text-2xl font-black" style={{ color: "#3F5A63" }}>{ar ? "خلّصت كل الأسئلة!" : "You answered them all!"}</h1>
+            <p className="text-sm font-bold opacity-60" style={{ color: "#3F5A63" }}>{ar ? "انتظر لين يخلص الباقين" : "Wait for the others to finish"}</p>
+          </div>
+        )}
+
         {phase === "done" && (() => {
           const ranked = [...students].sort((a, b) => (b.crypto ?? 0) - (a.crypto ?? 0));
           const myRank = ranked.findIndex(s => s.id === studentId) + 1 || 1;
