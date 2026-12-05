@@ -82,8 +82,8 @@ const Landing = () => {
         boardKicker: "بدون أجهزة",
         boardTitleA: "لعبة على",
         boardTitleB: "الطاولة",
-        boardSub: "لوحة مطبوعة وجوال واحد مع المعلم. الطلاب يلعبون بأيديهم، والأسئلة من نفلها.",
-        boardSteps: ["اطبع اللوحة وحطها على الطاولة", "تحرّكوا على المربعات بالدور", "وقفت على رمز؟ امسحه وجاوب السؤال"],
+        boardSub: "لوحة نفلها توصلك منّا، وجوال واحد مع المعلم يكفي. تنفع لكل مادة ولكل صف: الطلاب يلعبون بأيديهم، والأسئلة من اختبارك.",
+        boardSteps: ["توصلك اللوحة منّا، حطها على الطاولة", "تحرّكوا على المربعات بالدور", "وقفت على رمز؟ امسحه وجاوب السؤال"],
         vidKicker: "شوف بنفسك",
         vidTitleA: "نظرة سريعة",
         vidTitleB: "على الألعاب",
@@ -94,6 +94,7 @@ const Landing = () => {
         phonesKicker: "على جوال الطالب",
         phonesTitle: "نفس السؤال، عوالم مختلفة",
         phonesSub: "الطالب يدخل برمز من أربعة أرقام، ثم يلعب. كل نمط يغيّر الشكل والإحساس بالكامل، فنفس أسئلتك تصير تجربة جديدة كل حصة.",
+        beliefs: ["الطالب يبي يكون هنا", "اللعب جدّ، والتعلّم هو الهدف", "المعلم قلب الحصة"],
         phoneJoinCap: "يدخل بالرمز",
         phoneClassicCap: "الوضع الكلاسيكي",
         phoneCryptoCap: "سباق التشفير",
@@ -155,8 +156,8 @@ const Landing = () => {
         boardKicker: "NO DEVICES NEEDED",
         boardTitleA: "A game on",
         boardTitleB: "the table",
-        boardSub: "A printed board and one phone with the teacher. Students play with their hands, the questions come from nefelha.",
-        boardSteps: ["Print the board and lay it on the table", "Take turns moving along the squares", "Land on a code? Scan it and answer the question"],
+        boardSub: "We send you the nefelha board, and one phone with the teacher is all it takes. It works for every subject and every grade: students play with their hands, the questions come from your quiz.",
+        boardSteps: ["Get the board from us and lay it on the table", "Take turns moving along the squares", "Land on a code? Scan it and answer the question"],
         vidKicker: "SEE IT",
         vidTitleA: "A quick look",
         vidTitleB: "at the games",
@@ -167,6 +168,7 @@ const Landing = () => {
         phonesKicker: "ON THE STUDENT'S PHONE",
         phonesTitle: "The same question, different worlds",
         phonesSub: "A student joins with a four-digit code, then plays. Each mode changes the look and the feel completely, so the questions you already wrote become a new experience every lesson.",
+        beliefs: ["Students want to be there", "Play is serious, learning is the goal", "The teacher is the heart of the lesson"],
         phoneJoinCap: "Joins with a code",
         phoneClassicCap: "Classic",
         phoneCryptoCap: "Crypto Rush",
@@ -361,9 +363,9 @@ const Landing = () => {
               <p className="mt-6 max-w-xl text-[16px] sm:text-[18px] leading-relaxed text-black/70">{t.feelBody}</p>
               <ul className="mt-8 space-y-3">
                 {([
-                  ["pebble", TEAL, "smile", t.phoneJoinCap],
-                  ["splash", LIME, "grin", t.phoneClassicCap],
-                  ["coral", CORAL, "wink", t.phoneCryptoCap],
+                  ["pebble", TEAL, "smile", t.beliefs[0]],
+                  ["splash", LIME, "grin", t.beliefs[1]],
+                  ["coral", CORAL, "wink", t.beliefs[2]],
                 ] as const).map(([shape, color, mood, cap]) => (
                   <li key={cap} className="flex items-center gap-3">
                     <Buddy shape={shape} color={color} mood={mood} faceColor={color === TEAL ? CREAM : undefined} className="w-10 h-10 shrink-0" />

@@ -1,6 +1,5 @@
 import { useTranslation } from "react-i18next";
 import saudiMap from "@/assets/saudi-map-light.svg";
-import storyBoy from "@/assets/story/boy.webp";
 import { LIME, SAND, TEAL } from "@/components/teacher/DashboardAccents";
 import { SiteNav } from "@/components/site/SiteNav";
 import { PageShapes } from "@/components/site/PageShapes";
@@ -21,14 +20,6 @@ const About = () => {
         sub2: "جلسنا سنين في آخر الصف نعدّ الدقايق، ونعرف بالضبط وش يطفّي الطالب ووش يشعله. اليوم نبني الشي اللي تمنينا يكون موجود وقتها: حصة يدخلها الطالب متحمس، ويطلع منها فاهم.",
         motto: ["نلعب", "نتعلّم", "نتغيّر"],
 
-        storyKicker: "قصتنا",
-        quote: "ما كنت أحب المدرسة. كل يوم فيها كان ثقيل... لين جا يوم، أستاذ قرر يحوّل الدرس إلى لعبة. المنهج ما تغير. أنا اللي تغيرت، وكل الفصل بعد.",
-        quoteBy: "مؤسس نفلها",
-        chapters: [
-          ["الحصة كما نعرفها", "الطالب موجود، بس عقله مو موجود. عيونه على الساعة والجوال، يستنى الجرس. مو لأنه ما فهم، بس لأن الطريقة ما تعطيه سبب يهتم."],
-          ["المعلم لحاله", "يحارب معركة خاسرة على الانتباه، ينافس شاشات صعب يغلبها. والمنصات الجاهزة مبنية بلغة وذهنية ثانية، والعربي فيها مجرد ترجمة."],
-          ["ليش نفلها", "تجربة تخلي الطالب يبي يتعلّم ما كانت موجودة في الفصول العربية. قررنا نكون أول من يبنيها، من مكان نعرفه زين: آخر الصف."],
-        ],
 
 
         missionTitle: "طموحنا يبدأ من الخليج",
@@ -50,14 +41,6 @@ const About = () => {
         sub2: "We spent years in the back row counting the minutes, and we know exactly what switches a student off and what lights them up. Today we are building what we wished existed back then: a lesson students walk into excited and leave understanding.",
         motto: ["We play", "We learn", "We change"],
 
-        storyKicker: "OUR STORY",
-        quote: "I didn't like school. Every day there felt heavy... until one day a teacher decided to turn the lesson into a game. The curriculum didn't change. I did, and so did the whole class.",
-        quoteBy: "nefelha's founder",
-        chapters: [
-          ["Class as we know it", "The student is there, but their mind isn't. Eyes on the clock and the phone, waiting for the bell. Not because they don't understand, but because the way we teach gives them no reason to care."],
-          ["The teacher, alone", "Fighting a losing battle over attention, against screens that are hard to beat. And the ready-made platforms were built in another language and mindset, with Arabic as a translation."],
-          ["Why nefelha", "An experience that makes students want to learn didn't exist in Arabic classrooms. We decided to build it first, from a place we know well: the back row."],
-        ],
 
 
         missionTitle: "Our ambition starts with the Gulf",
@@ -114,77 +97,6 @@ const About = () => {
             </span>
           ))}
         </p>
-      </section>
-
-      {/* ---------------- ORIGIN STORY ---------------- */}
-      {/* A poster: the boy looking up on one side (his orbit lines and
-          sparkles are in the photo), the founder's quote on the other with a
-          few sparkles and shapes. No lines of our own: they ran through the text. The band takes the
-          photo's own paper color so the picture has no edge. */}
-      <section className="relative z-10">
-        <svg aria-hidden viewBox="0 0 1440 72" preserveAspectRatio="none" className="relative block w-full h-[48px] sm:h-[64px] -mb-px">
-          <path fill={PAPER} d="M0 44C220 6 470 64 760 30C1010 2 1240 8 1440 26V72H0Z" />
-        </svg>
-        <div className="relative isolate overflow-hidden" style={{ background: PAPER }}>
-
-          <div dir="ltr" className="wrap relative grid grid-cols-1 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] items-center gap-6 lg:gap-4 px-5 sm:px-8 md:px-14 pt-6 lg:pt-0 lg:min-h-[600px]">
-            {/* the photo has empty paper on its right, so on wide screens it
-                spreads under the quote side and the paper just continues */}
-            <div className="relative h-[340px] sm:h-[440px] lg:h-auto lg:self-stretch">
-              <img
-                src={storyBoy}
-                alt={isAr ? "طالب ينظر للأعلى" : "A student looking up"}
-                className="absolute inset-y-0 left-0 h-full w-full lg:w-[150%] max-w-none object-cover object-left select-none"
-                style={{
-                  WebkitMaskImage: "linear-gradient(to right, #000 75%, transparent 100%), linear-gradient(to bottom, #000 62%, transparent 100%)",
-                  WebkitMaskComposite: "source-in",
-                  maskImage: "linear-gradient(to right, #000 75%, transparent 100%), linear-gradient(to bottom, #000 62%, transparent 100%)",
-                  maskComposite: "intersect",
-                }}
-              />
-            </div>
-
-            <div dir={isAr ? "rtl" : "ltr"} className="relative py-10 lg:py-20">
-              <span className="absolute top-[38%] -start-3 h-4 w-4 rounded-full" style={{ background: SAND }} />
-              <svg viewBox="0 0 20 20" className="absolute bottom-[22%] end-[2%] w-5 rotate-12"><path d="M2 18L10 2L18 18Z" fill={SAND} /></svg>
-
-              <span className={`text-[14px] font-bold ${isAr ? "tracking-normal" : "tracking-[0.25em]"}`} style={{ color: TEAL }}>{t.storyKicker}</span>
-              <blockquote
-                className="mt-4 text-[26px] sm:text-[34px] lg:text-[38px] font-extrabold leading-[1.45]"
-                style={{ color: INKBROWN, fontFamily: "'Almarai', 'Outfit', sans-serif" }}
-              >
-                <span style={{ color: TEAL }}>{isAr ? "”" : "“"}</span>{t.quote}<span style={{ color: TEAL }}>{isAr ? "“" : "”"}</span>
-              </blockquote>
-              <p className="mt-6 text-[20px] sm:text-[24px] font-extrabold" style={{ color: INKBROWN, fontFamily: "'Almarai', 'Outfit', sans-serif" }}>
-                <span style={{ color: LIME }}>—</span> {t.quoteBy}
-              </p>
-            </div>
-          </div>
-
-          {/* the story itself, as three short chapters under the poster */}
-          <div className="wrap relative isolate px-5 sm:px-8 md:px-14 pb-20 sm:pb-24 pt-2">
-            {/* our own shapes around the chapters, so the band is more than the photo */}
-            <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-              <Buddy shape="pebble" color={SAND} mood="smile" className="absolute w-[110px] bottom-0 -start-16 hidden xl:block" />
-              <Buddy shape="pinwheel" color={LIME} mood="wink" className="absolute w-[70px] md:w-[90px] bottom-2 end-[2%] rotate-12" />
-              <svg viewBox="0 0 240 140" className="absolute w-[150px] bottom-0 end-[12%] hidden md:block">
-                <ellipse cx="120" cy="70" rx="112" ry="52" transform="rotate(-16 120 70)" fill="none" stroke="#12262B" strokeWidth="1.5" opacity="0.35" />
-              </svg>
-            </div>
-            <ol className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
-              {t.chapters.map(([head, body], i) => (
-                <li key={head} className="pt-6">
-                  <span className="text-[13px] font-bold" style={{ color: TEAL }}>{isAr ? ["١", "٢", "٣"][i] : `0${i + 1}`}</span>
-                  <h3 className="mt-2 text-[19px] sm:text-[21px] font-extrabold" style={{ color: INKBROWN, fontFamily: "'Almarai', 'Outfit', sans-serif" }}>{head}</h3>
-                  <p className="mt-2 text-[15px] leading-relaxed" style={{ color: "rgba(43,33,28,0.72)" }}>{body}</p>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </div>
-        <svg aria-hidden viewBox="0 0 1440 72" preserveAspectRatio="none" className="relative block w-full h-[48px] sm:h-[64px] -mt-px">
-          <path fill={PAPER} d="M0 0H1440V36C1200 70 960 14 690 46C430 74 200 64 0 30Z" />
-        </svg>
       </section>
 
       {/* ---------------- MISSION ---------------- */}
@@ -262,12 +174,6 @@ const About = () => {
   );
 };
 
-/* ---------- story poster pieces ---------- */
-
 const NAVY = "#2B3F45";  // the mission sheet, the dark slate of the footer and the nav buttons
-const PAPER = "#F4F2E5";     // the photo's own paper color
-const INKBROWN = "#2B211C";  // quote text, as on the poster
-
-
 
 export default About;
