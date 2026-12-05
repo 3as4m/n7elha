@@ -1,0 +1,3547 @@
+{
+ "id": "english",
+ "nameAr": "اللغة الإنجليزية",
+ "nameEn": "English",
+ "units": [
+  {
+   "titleAr": "الوحدة 1: أصدقائي",
+   "titleEn": "Unit 1: My Friends",
+   "lessons": [
+    {
+     "titleAr": "التحيات والتعارف",
+     "titleEn": "Hello, Hi, What's your name?",
+     "questions": [
+      {
+       "text": "Someone asks, \"What's your name?\" What do you answer?",
+       "options": [
+        "My name is Sara.",
+        "I am ten.",
+        "I am fine.",
+        "Goodbye."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a greeting?",
+       "options": [
+        "Table",
+        "Hello",
+        "Chair",
+        "Window"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: \"Good ___!\" (said in the morning)",
+       "options": [
+        "pencil",
+        "red",
+        "morning",
+        "dog"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: \"My ___ is Omar.\"",
+       "options": [
+        "age",
+        "color",
+        "book",
+        "name"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is a question?",
+       "options": [
+        "What is your name?",
+        "My name is Sam.",
+        "Hello.",
+        "I am happy."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means \"Goodbye\"?",
+       "options": [
+        "Hi",
+        "Bye",
+        "Name",
+        "Please"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ahmed says, \"Hello!\" What is a polite reply?",
+       "options": [
+        "Red!",
+        "Two!",
+        "Hello!",
+        "Go away!"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: \"Hi, I'm Lina. What's ___ name?\"",
+       "options": [
+        "my",
+        "you",
+        "our",
+        "your"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word completes: \"Good ___, teacher!\" (said in the afternoon)",
+       "options": [
+        "afternoon",
+        "table",
+        "red",
+        "two"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which greeting do you say when you go to sleep at night?",
+       "options": [
+        "Good morning",
+        "Good night",
+        "Hello",
+        "My name"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الألوان",
+     "titleEn": "What's this color?",
+     "questions": [
+      {
+       "text": "What color is the sky on a sunny day?",
+       "options": [
+        "red",
+        "green",
+        "pink",
+        "blue"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What color is a banana?",
+       "options": [
+        "yellow",
+        "blue",
+        "black",
+        "purple"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What color is grass?",
+       "options": [
+        "white",
+        "green",
+        "orange",
+        "red"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What color is a tomato?",
+       "options": [
+        "brown",
+        "blue",
+        "red",
+        "green"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What color is snow?",
+       "options": [
+        "black",
+        "yellow",
+        "pink",
+        "white"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What color is the night sky?",
+       "options": [
+        "black",
+        "orange",
+        "white",
+        "yellow"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What color do you get when you mix red and yellow?",
+       "options": [
+        "purple",
+        "orange",
+        "green",
+        "brown"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What color do you get when you mix blue and yellow?",
+       "options": [
+        "purple",
+        "orange",
+        "green",
+        "pink"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What color is chocolate?",
+       "options": [
+        "pink",
+        "white",
+        "blue",
+        "brown"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What color do you get when you mix red and white?",
+       "options": [
+        "pink",
+        "purple",
+        "black",
+        "yellow"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأبجدية الكبيرة A إلى Z",
+     "titleEn": "Alphabet A to Z: Big letters",
+     "questions": [
+      {
+       "text": "Which letter comes after A?",
+       "options": [
+        "C",
+        "Z",
+        "B",
+        "D"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which letter comes before C?",
+       "options": [
+        "D",
+        "A",
+        "E",
+        "B"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the first letter of the alphabet?",
+       "options": [
+        "A",
+        "B",
+        "Z",
+        "M"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the last letter of the alphabet?",
+       "options": [
+        "Y",
+        "Z",
+        "A",
+        "X"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which letter comes after M?",
+       "options": [
+        "L",
+        "O",
+        "N",
+        "P"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which letter comes before S?",
+       "options": [
+        "T",
+        "Q",
+        "U",
+        "R"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many letters are in the English alphabet?",
+       "options": [
+        "26",
+        "24",
+        "25",
+        "27"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which letter is the 5th letter of the alphabet?",
+       "options": [
+        "D",
+        "E",
+        "F",
+        "G"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which letter comes between J and L?",
+       "options": [
+        "M",
+        "I",
+        "K",
+        "N"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which letter is the 20th letter of the alphabet?",
+       "options": [
+        "S",
+        "U",
+        "R",
+        "T"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 2: جسمي",
+   "titleEn": "Unit 2: My Body",
+   "lessons": [
+    {
+     "titleAr": "أجزاء الجسم: الرأس والأكتاف والركبتان",
+     "titleEn": "Head, Shoulders, Knees, and Toes",
+     "questions": [
+      {
+       "text": "Which body part do you use to see?",
+       "options": [
+        "ears",
+        "eyes",
+        "nose",
+        "knees"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which body part do you use to hear?",
+       "options": [
+        "eyes",
+        "toes",
+        "ears",
+        "hands"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which body part do you use to smell?",
+       "options": [
+        "mouth",
+        "shoulders",
+        "feet",
+        "nose"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which body part is at the top of your body?",
+       "options": [
+        "head",
+        "toes",
+        "knees",
+        "feet"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which body part do you walk on?",
+       "options": [
+        "hands",
+        "feet",
+        "shoulders",
+        "ears"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How many hands do you have?",
+       "options": [
+        "one",
+        "three",
+        "two",
+        "four"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How many legs do you have?",
+       "options": [
+        "four",
+        "one",
+        "three",
+        "two"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which body part do you use to eat?",
+       "options": [
+        "mouth",
+        "knees",
+        "shoulders",
+        "toes"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many toes are on one foot?",
+       "options": [
+        "four",
+        "five",
+        "six",
+        "ten"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many fingers do you have on both hands?",
+       "options": [
+        "five",
+        "twenty",
+        "ten",
+        "eight"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أوامر الصف: قف، تعال، اجلس",
+     "titleEn": "Classroom instructions: Stand up, Come to the front, Sit down",
+     "questions": [
+      {
+       "text": "The teacher says, \"Sit down.\" What should you do?",
+       "options": [
+        "Sit in your chair",
+        "Stand up",
+        "Go outside",
+        "Jump"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The teacher says, \"Stand up.\" What should you do?",
+       "options": [
+        "Lie on the floor",
+        "Get up on your feet",
+        "Close your eyes",
+        "Sit down"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The teacher says, \"Come to the front.\" Where do you go?",
+       "options": [
+        "To the back",
+        "Out of the room",
+        "To the front of the class",
+        "Under the desk"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which of these is a classroom instruction?",
+       "options": [
+        "I like apples",
+        "What is your name?",
+        "Good morning",
+        "Come to the front"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the opposite of \"stand up\"?",
+       "options": [
+        "sit down",
+        "run",
+        "come",
+        "jump"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the opposite of \"come\"?",
+       "options": [
+        "sit",
+        "go",
+        "stand",
+        "wait"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Sara is standing. The teacher says, \"Sit down.\" What does Sara do?",
+       "options": [
+        "Keeps standing",
+        "Runs out",
+        "Sits down",
+        "Jumps up"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word tells you to get up from your chair?",
+       "options": [
+        "Sit",
+        "Come",
+        "Look",
+        "Stand"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which pair of words are opposites?",
+       "options": [
+        "up / down",
+        "red / blue",
+        "dog / cat",
+        "one / two"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What should you do when the teacher says \"Sit down\" and you are already sitting?",
+       "options": [
+        "Stand up",
+        "Stay seated",
+        "Run to the door",
+        "Go to the board"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأبجدية الصغيرة a إلى z",
+     "titleEn": "Alphabet a to z: Small letters",
+     "questions": [
+      {
+       "text": "What is the small form of the letter \"B\"?",
+       "options": [
+        "d",
+        "p",
+        "q",
+        "b"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the small form of the letter \"M\"?",
+       "options": [
+        "m",
+        "n",
+        "w",
+        "h"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which small letter comes after \"d\"?",
+       "options": [
+        "c",
+        "e",
+        "f",
+        "b"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which small letter is the first letter of the alphabet?",
+       "options": [
+        "b",
+        "c",
+        "a",
+        "d"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which small letter comes before \"k\"?",
+       "options": [
+        "l",
+        "i",
+        "m",
+        "j"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which small letter is the 7th letter?",
+       "options": [
+        "g",
+        "f",
+        "h",
+        "e"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the small form of \"Q\"?",
+       "options": [
+        "p",
+        "q",
+        "g",
+        "d"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which small letter comes between \"r\" and \"t\"?",
+       "options": [
+        "u",
+        "q",
+        "s",
+        "v"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which small letter is the 18th letter?",
+       "options": [
+        "q",
+        "s",
+        "t",
+        "r"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which small letter is the 26th letter?",
+       "options": [
+        "z",
+        "y",
+        "x",
+        "w"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 3: عائلتي",
+   "titleEn": "Unit 3: My Family",
+   "lessons": [
+    {
+     "titleAr": "أفراد العائلة",
+     "titleEn": "Mom, Dad, Grandma, Grandpa, brother, sister",
+     "questions": [
+      {
+       "text": "Which family member is a boy?",
+       "options": [
+        "sister",
+        "mom",
+        "brother",
+        "grandma"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which family member is a girl?",
+       "options": [
+        "dad",
+        "grandpa",
+        "brother",
+        "sister"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which family member is a man and a parent?",
+       "options": [
+        "dad",
+        "grandma",
+        "sister",
+        "brother"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which family member is a woman and a parent?",
+       "options": [
+        "grandpa",
+        "mom",
+        "brother",
+        "dad"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Your mom's mom is your...",
+       "options": [
+        "sister",
+        "dad",
+        "grandma",
+        "brother"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Your dad's dad is your...",
+       "options": [
+        "mom",
+        "brother",
+        "sister",
+        "grandpa"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means both your mom and your dad?",
+       "options": [
+        "parents",
+        "cousins",
+        "friends",
+        "teachers"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which of these is NOT a family member?",
+       "options": [
+        "mom",
+        "teacher",
+        "dad",
+        "sister"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Omar says, \"My brother's mom is my ___.\" Which word fits?",
+       "options": [
+        "sister",
+        "grandma",
+        "mom",
+        "dad"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What is the word for your parents' parents?",
+       "options": [
+        "parents",
+        "teachers",
+        "sisters",
+        "grandparents"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تقديم الأصدقاء والعائلة",
+     "titleEn": "This is my brother. Nice to meet you.",
+     "questions": [
+      {
+       "text": "What do you say when you meet someone for the first time?",
+       "options": [
+        "Goodbye",
+        "Nice to meet you",
+        "Sorry",
+        "Good night"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: \"This is my ___.\" (you show your sister)",
+       "options": [
+        "pencil",
+        "two",
+        "sister",
+        "red"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the polite reply to \"Thank you\"?",
+       "options": [
+        "Goodbye",
+        "What is your name?",
+        "Sorry",
+        "You're welcome"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word do you say to ask for something politely?",
+       "options": [
+        "Please",
+        "Go",
+        "Hey",
+        "Sorry"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence introduces your dad?",
+       "options": [
+        "I am nine.",
+        "This is my dad.",
+        "Good morning, teacher.",
+        "What is your name?"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Fill in the blank: \"Nice to ___ you.\"",
+       "options": [
+        "name",
+        "eat",
+        "meet",
+        "red"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "This are my friend.",
+        "This my is friend.",
+        "Is this friend my.",
+        "This is my friend."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Fill in the blank: \"This is ___ brother.\" (you talk about your own brother)",
+       "options": [
+        "my",
+        "your",
+        "me",
+        "I"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Maha says, \"Hi, I am Maha.\" What is the best reply?",
+       "options": [
+        "Red is my color.",
+        "Nice to meet you, Maha.",
+        "I am seven apples.",
+        "Goodbye, Maha."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence says you are happy to see someone again?",
+       "options": [
+        "Goodbye for now.",
+        "Sorry for you.",
+        "Nice to see you.",
+        "Thank you for the red."
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات الحروف A إلى E",
+     "titleEn": "Sounds A, B, C, D, E",
+     "questions": [
+      {
+       "text": "Which word starts with the sound of \"B\"?",
+       "options": [
+        "ball",
+        "apple",
+        "cat",
+        "egg"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"A\"?",
+       "options": [
+        "dog",
+        "apple",
+        "cat",
+        "egg"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"D\"?",
+       "options": [
+        "ball",
+        "egg",
+        "dog",
+        "apple"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"E\"?",
+       "options": [
+        "cat",
+        "dog",
+        "ball",
+        "egg"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"C\"?",
+       "options": [
+        "cat",
+        "apple",
+        "ball",
+        "egg"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which letter makes the word \"_gg\"?",
+       "options": [
+        "D",
+        "E",
+        "B",
+        "A"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which letter makes the word \"_pple\"?",
+       "options": [
+        "B",
+        "D",
+        "A",
+        "E"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word ends with the letter \"t\"?",
+       "options": [
+        "dog",
+        "egg",
+        "ball",
+        "cat"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which two words start with the same letter?",
+       "options": [
+        "dog and door",
+        "ball and cat",
+        "apple and egg",
+        "cat and egg"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word starts with \"B\" and is an animal?",
+       "options": [
+        "apple",
+        "bear",
+        "dog",
+        "egg"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 4: كم عمرك؟",
+   "titleEn": "Unit 4: How Old Are You?",
+   "lessons": [
+    {
+     "titleAr": "السؤال عن العمر",
+     "titleEn": "How old are you? I'm nine years old.",
+     "questions": [
+      {
+       "text": "Sara is six years old. Which sentence is correct?",
+       "options": [
+        "I am six red.",
+        "I is six years old.",
+        "Six I am years.",
+        "I am six years old."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you ask someone their age?",
+       "options": [
+        "How old are you?",
+        "What is your name?",
+        "Where are you?",
+        "How are you?"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Ali says, \"I am seven years old.\" How old is Ali?",
+       "options": [
+        "six",
+        "seven",
+        "eight",
+        "nine"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means the number of years you have lived?",
+       "options": [
+        "name",
+        "color",
+        "age",
+        "family"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: \"I am nine ___ old.\"",
+       "options": [
+        "red",
+        "name",
+        "dogs",
+        "years"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Omar is 9 and Lina is 7. Who is older?",
+       "options": [
+        "Omar",
+        "Lina",
+        "both",
+        "neither"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Sara is 6 and Ali is 9. How much older is Ali?",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Nora is 5. In one year she will be...",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Yousef was 7 last year. How old is he now (one more year)?",
+       "options": [
+        "6",
+        "7",
+        "9",
+        "8"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Hind is 10. Her cousin is 2 years younger. How old is the cousin?",
+       "options": [
+        "8",
+        "9",
+        "12",
+        "7"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأعداد من 1 إلى 10",
+     "titleEn": "Numbers 1 to 10",
+     "questions": [
+      {
+       "text": "What number comes after 3?",
+       "options": [
+        "2",
+        "6",
+        "4",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What number comes before 7?",
+       "options": [
+        "8",
+        "5",
+        "9",
+        "6"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which number is \"nine\" in digits?",
+       "options": [
+        "9",
+        "7",
+        "6",
+        "10"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is 2 + 3?",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is 4 + 4?",
+       "options": [
+        "7",
+        "9",
+        "8",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is 10 - 1?",
+       "options": [
+        "8",
+        "10",
+        "7",
+        "9"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which number is between 5 and 7?",
+       "options": [
+        "6",
+        "4",
+        "8",
+        "9"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is 3 + 6?",
+       "options": [
+        "8",
+        "9",
+        "10",
+        "7"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which number comes after 8?",
+       "options": [
+        "7",
+        "10",
+        "9",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What number is \"two\" in digits?",
+       "options": [
+        "1",
+        "3",
+        "5",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 5: ما هذا؟ وما ذاك؟",
+   "titleEn": "Unit 5: What's This? What's That?",
+   "lessons": [
+    {
+     "titleAr": "ما هذا؟ وما ذاك؟",
+     "titleEn": "What's this? What's that?",
+     "questions": [
+      {
+       "text": "A child points at a pen in her hand. Which question does she ask?",
+       "options": [
+        "What's this?",
+        "What's those?",
+        "What're that?",
+        "Where's this?"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A bird is high in the sky, far away. Which question do you ask?",
+       "options": [
+        "What's this?",
+        "What's these?",
+        "What's that?",
+        "What are this?"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A child points at a cat right next to them. Answer the question 'What's this?'",
+       "options": [
+        "It's a cats.",
+        "It's a cat.",
+        "It are a cat.",
+        "Is a cat."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: What's ____? It's a chair. (the chair is right next to you)",
+       "options": [
+        "these",
+        "they",
+        "those",
+        "this"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means one thing that is far away?",
+       "options": [
+        "this",
+        "these",
+        "that",
+        "those"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Answer the question. What are these? A: ___",
+       "options": [
+        "It is pencils.",
+        "It's a pencils.",
+        "This are pencil.",
+        "They are pencils."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct for a bag in your hand?",
+       "options": [
+        "These is my bag.",
+        "This are my bag.",
+        "Thats my bag.",
+        "This is my bag."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the right answer to 'What's that?' when a plane is far away in the sky?",
+       "options": [
+        "It's a plane.",
+        "It's the plane's.",
+        "What's plane.",
+        "Plane that is."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: ____ are my shoes. (you point at two shoes near you)",
+       "options": [
+        "These",
+        "This",
+        "That",
+        "It"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence asks about one thing near you?",
+       "options": [
+        "What's those?",
+        "What's that?",
+        "What are this?",
+        "What's this?"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "ضمائر الفاعل وفعل الكينونة",
+     "titleEn": "I am, You are, He/She is, We are, They are",
+     "questions": [
+      {
+       "text": "Complete: I ___ a student.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: You ___ my friend.",
+       "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: He ___ my brother.",
+       "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: We ___ happy.",
+       "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: They ___ teachers.",
+       "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: She ___ in the garden.",
+       "options": [
+        "am",
+        "are",
+        "be",
+        "is"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence about being hungry is correct?",
+       "options": [
+        "I is hungry.",
+        "I am hungry.",
+        "I are hungry.",
+        "I be hungry."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence about friends is correct?",
+       "options": [
+        "We is friends.",
+        "They am friends.",
+        "He are friends.",
+        "You are friends."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: My mom and dad ___ at home.",
+       "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which pronoun goes with 'is'?",
+       "options": [
+        "I",
+        "We",
+        "He",
+        "They"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 1 (الجزء الثاني): الألعاب والأشياء",
+   "titleEn": "Unit 1: Toys and Things",
+   "lessons": [
+    {
+     "titleAr": "الألعاب",
+     "titleEn": "Toys: robot, puzzle, football, puppet",
+     "questions": [
+      {
+       "text": "Which toy do you kick on the grass?",
+       "options": [
+        "football",
+        "puppet",
+        "robot",
+        "puzzle"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which toy do you put on your hand so its mouth moves?",
+       "options": [
+        "robot",
+        "puzzle",
+        "puppet",
+        "football"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A puzzle is made of many small ___.",
+       "options": [
+        "shoes",
+        "pieces",
+        "bread",
+        "toys"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct spelling of the toy.",
+       "options": [
+        "robut",
+        "robot",
+        "robbot",
+        "robbt"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a toy?",
+       "options": [
+        "red",
+        "apple",
+        "fast",
+        "puzzle"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: Ali has ___ robot.",
+       "options": [
+        "a",
+        "an",
+        "some",
+        "is"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is NOT a toy?",
+       "options": [
+        "robot",
+        "puppet",
+        "table",
+        "puzzle"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Sara has a football and a puzzle. How many toys does Sara have?",
+       "options": [
+        "one",
+        "two",
+        "three",
+        "four"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'toy'?",
+       "options": [
+        "toies",
+        "toys",
+        "toyes",
+        "toy's"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which toy word has the most letters?",
+       "options": [
+        "robot",
+        "football",
+        "puzzle",
+        "puppet"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الملابس والأشياء",
+     "titleEn": "Clothes: T-shirt, shirt, shoes, skirt, trousers",
+     "questions": [
+      {
+       "text": "You wear ___ on your feet.",
+       "options": [
+        "shoes",
+        "shirt",
+        "skirt",
+        "trousers"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which clothes has buttons and covers the top of the body?",
+       "options": [
+        "shoes",
+        "skirt",
+        "shirt",
+        "trousers"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the plural of 'shoe'?",
+       "options": [
+        "shoe",
+        "shoes",
+        "shoies",
+        "shoos"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "trauser",
+        "trowsers",
+        "trousrs",
+        "trousers"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which clothes is a short top with short sleeves?",
+       "options": [
+        "skirt",
+        "trousers",
+        "shoes",
+        "T-shirt"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is NOT clothes?",
+       "options": [
+        "apple",
+        "skirt",
+        "shirt",
+        "shoes"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "I wears a shirt.",
+        "I wear a shirts.",
+        "I wear a shirt.",
+        "I wearing shirt."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which pair of words are both clothes?",
+       "options": [
+        "shirt and table",
+        "skirt and trousers",
+        "robot and shoes",
+        "apple and skirt"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many shoes are in a pair?",
+       "options": [
+        "one",
+        "three",
+        "four",
+        "two"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which clothes have two legs?",
+       "options": [
+        "trousers",
+        "skirt",
+        "shirt",
+        "shoes"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "كم لديك؟",
+     "titleEn": "How many do you have? I have one.",
+     "questions": [
+      {
+       "text": "Complete: 'How many cars do you have?' 'I have ___ car.'",
+       "options": [
+        "one",
+        "two",
+        "three",
+        "four"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is the number 3?",
+       "options": [
+        "two",
+        "four",
+        "three",
+        "five"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which number comes after two?",
+       "options": [
+        "one",
+        "three",
+        "four",
+        "five"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What number comes before four?",
+       "options": [
+        "five",
+        "two",
+        "six",
+        "three"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is a number word?",
+       "options": [
+        "ten",
+        "red",
+        "book",
+        "run"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Sara has 2 red balls and 1 blue ball. How many balls does Sara have?",
+       "options": [
+        "two",
+        "four",
+        "three",
+        "one"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ahmed has 5 stickers. He gives 2 to his friend. How many does he have now?",
+       "options": [
+        "two",
+        "three",
+        "four",
+        "five"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "I have four apples. I eat one. How many apples do I have now?",
+       "options": [
+        "one",
+        "two",
+        "four",
+        "three"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question asks how many things someone has?",
+       "options": [
+        "How many do you have?",
+        "Where do you have?",
+        "Do you how many?",
+        "How you many?"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'How many pencils do you have?' 'I have ___ pencils.' (six pencils)",
+       "options": [
+        "six pencil",
+        "sixes",
+        "six",
+        "sixth"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات الحروف K L M N",
+     "titleEn": "Sounds K, L, M, N",
+     "questions": [
+      {
+       "text": "Which word starts with the sound of K, as in 'kite'?",
+       "options": [
+        "kite",
+        "ball",
+        "sun",
+        "hat"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with L?",
+       "options": [
+        "moon",
+        "nest",
+        "lamp",
+        "pen"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with M?",
+       "options": [
+        "sun",
+        "moon",
+        "desk",
+        "ball"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with N?",
+       "options": [
+        "bag",
+        "cup",
+        "dog",
+        "nose"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the letter N in the middle?",
+       "options": [
+        "dog",
+        "hat",
+        "sunny",
+        "bed"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word ends with K?",
+       "options": [
+        "lamp",
+        "milk",
+        "sun",
+        "nest"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word ends with L?",
+       "options": [
+        "ball",
+        "milk",
+        "door",
+        "top"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word starts with M and is a food or drink?",
+       "options": [
+        "pen",
+        "sun",
+        "milk",
+        "cup"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word starts with the same letter as 'mouse'?",
+       "options": [
+        "lamp",
+        "nut",
+        "mop",
+        "kite"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word ends with N?",
+       "options": [
+        "lamp",
+        "sun",
+        "cake",
+        "milk"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 2: الطعام",
+   "titleEn": "Unit 2: Food",
+   "lessons": [
+    {
+     "titleAr": "الأطعمة المفضلة",
+     "titleEn": "Food words: pizza, salad, rice, soup, kabsa",
+     "questions": [
+      {
+       "text": "Which food is a rice dish from Saudi Arabia?",
+       "options": [
+        "kabsa",
+        "pizza",
+        "soup",
+        "salad"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which food is made of lettuce and tomato?",
+       "options": [
+        "rice",
+        "soup",
+        "salad",
+        "pizza"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which food is hot, and you eat it with a spoon from a bowl?",
+       "options": [
+        "pizza",
+        "soup",
+        "rice",
+        "salad"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which food is round, with cheese on top?",
+       "options": [
+        "rice",
+        "soup",
+        "salad",
+        "pizza"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which food is made of small white grains?",
+       "options": [
+        "rice",
+        "bread",
+        "meat",
+        "juice"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which of these is NOT a food?",
+       "options": [
+        "pizza",
+        "rice",
+        "chair",
+        "soup"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the right sentence.",
+       "options": [
+        "I like pizza.",
+        "I likes pizza.",
+        "I like a pizzas.",
+        "I lik pizza."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ahmed eats pizza and rice. Which two foods does Ahmed eat?",
+       "options": [
+        "soup and salad",
+        "pizza and rice",
+        "kabsa and soup",
+        "rice and salad"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "pizzza",
+        "pitza",
+        "pizza",
+        "piza"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question asks about someone's favorite food?",
+       "options": [
+        "What is your name?",
+        "How old are you?",
+        "What food do you like?",
+        "Where is the bag?"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الفواكه والخضروات",
+     "titleEn": "Fruit and vegetables: apple, banana, carrots, potatoes",
+     "questions": [
+      {
+       "text": "Which fruit is red or green, and crunchy?",
+       "options": [
+        "apple",
+        "carrot",
+        "potato",
+        "rice"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which fruit is yellow and long?",
+       "options": [
+        "apple",
+        "carrot",
+        "banana",
+        "potato"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which vegetable is orange and long?",
+       "options": [
+        "banana",
+        "carrot",
+        "apple",
+        "soup"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which vegetable is round and brown, and grows under the ground?",
+       "options": [
+        "banana",
+        "apple",
+        "carrot",
+        "potato"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "bannana",
+        "banna",
+        "banana",
+        "bananaa"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is NOT a fruit?",
+       "options": [
+        "apple",
+        "banana",
+        "carrot",
+        "pear"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ali eats two apples and one banana. How many fruits does Ali eat?",
+       "options": [
+        "two",
+        "three",
+        "four",
+        "five"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the plural of 'potato'?",
+       "options": [
+        "potatos",
+        "potatoe",
+        "potatoes",
+        "potatoies"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which two words are both vegetables?",
+       "options": [
+        "carrots and potatoes",
+        "apples and bananas",
+        "pizza and soup",
+        "rice and salad"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the letter P two times?",
+       "options": [
+        "banana",
+        "apple",
+        "carrot",
+        "potato"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "هل تحب البيتزا؟",
+     "titleEn": "Do you like pizza? Yes, I like. No, I don't like.",
+     "questions": [
+      {
+       "text": "Complete: 'Do you like pizza?' 'Yes, I ___.'",
+       "options": [
+        "do",
+        "am",
+        "is",
+        "are"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Do you like soup?' 'No, I ___.'",
+       "options": [
+        "am not",
+        "do",
+        "don't",
+        "is not"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks if someone likes rice?",
+       "options": [
+        "Are you like rice?",
+        "Do you like rice?",
+        "You like rice do?",
+        "Rice do you like?"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which answer means yes to 'Do you like salad?'",
+       "options": [
+        "No, I don't.",
+        "No, I am.",
+        "Yes, I am sad.",
+        "Yes, I do."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which answer means no to 'Do you like pizza?'",
+       "options": [
+        "No, I don't.",
+        "No, I do.",
+        "Yes, I don't.",
+        "No, I is."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Ali says: 'I don't like carrots.' What does Ali NOT like?",
+       "options": [
+        "apples",
+        "pizza",
+        "rice",
+        "carrots"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the question: '___ you like kabsa?'",
+       "options": [
+        "Is",
+        "Do",
+        "Am",
+        "Are"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is missing? 'Do you ___ pizza?'",
+       "options": [
+        "likes",
+        "liking",
+        "liked",
+        "like"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question has the right word order?",
+       "options": [
+        "Do you like pizza?",
+        "You like do pizza?",
+        "Like you do pizza?",
+        "Pizza do like you?"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which of these is a yes-or-no question?",
+       "options": [
+        "What is your name?",
+        "Where do you live?",
+        "Do you like soup?",
+        "Who is that?"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات الحروف O P Q R",
+     "titleEn": "Sounds O, P, Q, R",
+     "questions": [
+      {
+       "text": "Which word starts with O?",
+       "options": [
+        "orange",
+        "ball",
+        "pen",
+        "sun"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with P?",
+       "options": [
+        "cat",
+        "bus",
+        "pen",
+        "tree"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with R?",
+       "options": [
+        "milk",
+        "rabbit",
+        "desk",
+        "hat"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with Q?",
+       "options": [
+        "kite",
+        "chair",
+        "cup",
+        "queen"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word ends with P?",
+       "options": [
+        "cup",
+        "cat",
+        "dog",
+        "bag"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the letter O in the middle?",
+       "options": [
+        "cat",
+        "sun",
+        "dog",
+        "pen"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word starts with the same letter as 'paper'?",
+       "options": [
+        "rain",
+        "pencil",
+        "book",
+        "mouse"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word begins with R and is an animal?",
+       "options": [
+        "ring",
+        "run",
+        "rope",
+        "rabbit"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which letter comes after O in the alphabet?",
+       "options": [
+        "N",
+        "P",
+        "Q",
+        "R"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which letter is missing? '_ose' (a flower)",
+       "options": [
+        "P",
+        "O",
+        "R",
+        "Q"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 3: الحيوانات",
+   "titleEn": "Unit 3: Animals",
+   "lessons": [
+    {
+     "titleAr": "الحيوانات الأليفة",
+     "titleEn": "Pets: cat, fish, turtle, rabbit",
+     "questions": [
+      {
+       "text": "Which pet has no legs?",
+       "options": [
+        "fish",
+        "cat",
+        "rabbit",
+        "turtle"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does a cat say?",
+       "options": [
+        "Woof",
+        "Meow",
+        "Moo",
+        "Quack"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which pet has a shell on its back?",
+       "options": [
+        "cat",
+        "rabbit",
+        "turtle",
+        "fish"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which pet has long ears?",
+       "options": [
+        "fish",
+        "turtle",
+        "cat",
+        "rabbit"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you spell the word for a pet that says meow?",
+       "options": [
+        "cat",
+        "kat",
+        "ctt",
+        "tac"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How many letters are in the word 'fish'?",
+       "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How many legs does a cat have?",
+       "options": [
+        "2",
+        "6",
+        "4",
+        "3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Where does a fish live?",
+       "options": [
+        "in a tree",
+        "in a box",
+        "in the sky",
+        "in water"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is NOT a pet from this lesson?",
+       "options": [
+        "horse",
+        "cat",
+        "fish",
+        "turtle"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which spelling is correct for the pet with long ears?",
+       "options": [
+        "rabit",
+        "rabbit",
+        "rabbitt",
+        "rabbt"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حيوانات المزرعة والحيوانات الأخرى",
+     "titleEn": "Animals: horse, lion, zebra, cow, sheep, duck",
+     "questions": [
+      {
+       "text": "Which animal says 'moo'?",
+       "options": [
+        "horse",
+        "sheep",
+        "cow",
+        "duck"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal says 'quack'?",
+       "options": [
+        "zebra",
+        "lion",
+        "cow",
+        "duck"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal has black and white stripes?",
+       "options": [
+        "zebra",
+        "horse",
+        "sheep",
+        "lion"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal is the king of the jungle?",
+       "options": [
+        "cow",
+        "lion",
+        "duck",
+        "horse"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal gives us wool?",
+       "options": [
+        "cow",
+        "horse",
+        "sheep",
+        "duck"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal do people ride?",
+       "options": [
+        "lion",
+        "duck",
+        "zebra",
+        "horse"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What sound does a sheep make?",
+       "options": [
+        "Baa",
+        "Moo",
+        "Quack",
+        "Roar"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal roars?",
+       "options": [
+        "sheep",
+        "lion",
+        "duck",
+        "zebra"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many legs does a horse have?",
+       "options": [
+        "2",
+        "6",
+        "4",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which animal can swim and has webbed feet?",
+       "options": [
+        "cow",
+        "horse",
+        "sheep",
+        "duck"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "هل لديك حيوان أليف؟",
+     "titleEn": "Do you have a pet? Yes, I do. No, I don't.",
+     "questions": [
+      {
+       "text": "Complete: Do you have a cat? Yes, I ___.",
+       "options": [
+        "do",
+        "am",
+        "is",
+        "have"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: Do you have a dog? No, I ___.",
+       "options": [
+        "am",
+        "don't",
+        "do",
+        "is"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: I ___ a rabbit.",
+       "options": [
+        "has",
+        "is",
+        "have",
+        "am"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts a question? '___ you have a pet?'",
+       "options": [
+        "Yes",
+        "I",
+        "No",
+        "Do"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'Yes, I do' tell us?",
+       "options": [
+        "I have a pet.",
+        "I have no pet.",
+        "I am hungry.",
+        "I am a teacher."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question is correct?",
+       "options": [
+        "Have you pet do?",
+        "Do you have a pet?",
+        "You do have pet?",
+        "Pet have you?"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many words are in 'No, I don't'?",
+       "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is a short form of 'do not'?",
+       "options": [
+        "doesn't",
+        "isn't",
+        "won't",
+        "don't"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the answer to 'Do you have a fish?' if you have one?",
+       "options": [
+        "Yes, I do.",
+        "No, I am.",
+        "Yes, I am.",
+        "No, I is."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the question: 'Do you ___ a pet?'",
+       "options": [
+        "has",
+        "have",
+        "is",
+        "am"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأعداد من 11 إلى 30",
+     "titleEn": "Numbers 11 to 20 and 20 to 30",
+     "questions": [
+      {
+       "text": "What number comes after 12?",
+       "options": [
+        "11",
+        "14",
+        "13",
+        "10"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you write 11 in words?",
+       "options": [
+        "twelve",
+        "ten",
+        "eighteen",
+        "eleven"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What number is 'fifteen'?",
+       "options": [
+        "15",
+        "50",
+        "5",
+        "16"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you spell 20?",
+       "options": [
+        "twelve",
+        "twenty",
+        "thirty",
+        "forty"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What number comes before 25?",
+       "options": [
+        "26",
+        "23",
+        "24",
+        "22"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which number is 'thirty'?",
+       "options": [
+        "13",
+        "3",
+        "33",
+        "30"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is 10 plus 4?",
+       "options": [
+        "14",
+        "13",
+        "15",
+        "12"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which number comes after 19?",
+       "options": [
+        "18",
+        "20",
+        "21",
+        "10"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which number is between 13 and 15?",
+       "options": [
+        "16",
+        "12",
+        "14",
+        "11"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many tens are in 30?",
+       "options": [
+        "1",
+        "2",
+        "10",
+        "3"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 4: الأيام والطقس",
+   "titleEn": "Unit 4: Days and Weather",
+   "lessons": [
+    {
+     "titleAr": "أيام الأسبوع",
+     "titleEn": "Days of the Week",
+     "questions": [
+      {
+       "text": "What day comes after Monday?",
+       "options": [
+        "Tuesday",
+        "Sunday",
+        "Friday",
+        "Wednesday"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What day comes before Friday?",
+       "options": [
+        "Saturday",
+        "Thursday",
+        "Wednesday",
+        "Sunday"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which day is the first day of the school week in Saudi Arabia?",
+       "options": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Monday"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What day comes after Sunday?",
+       "options": [
+        "Friday",
+        "Saturday",
+        "Thursday",
+        "Monday"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which two days are the weekend in Saudi Arabia?",
+       "options": [
+        "Friday and Saturday",
+        "Sunday and Monday",
+        "Monday and Tuesday",
+        "Wednesday and Thursday"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many days are in a week?",
+       "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which day starts with the letter W?",
+       "options": [
+        "Monday",
+        "Thursday",
+        "Wednesday",
+        "Friday"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How do you spell 'Tuesday'?",
+       "options": [
+        "Tusday",
+        "Tuesdy",
+        "Teusday",
+        "Tuesday"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which day comes after Saturday in a week that starts on Sunday?",
+       "options": [
+        "Sunday",
+        "Friday",
+        "Monday",
+        "Thursday"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which day is between Tuesday and Thursday?",
+       "options": [
+        "Saturday",
+        "Wednesday",
+        "Friday",
+        "Monday"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أي يوم تحب؟",
+     "titleEn": "What day do you like? I like Wednesday.",
+     "questions": [
+      {
+       "text": "Complete: What day do you like? I ___ Wednesday.",
+       "options": [
+        "likes",
+        "liking",
+        "like",
+        "is"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the correct question?",
+       "options": [
+        "What day you like do?",
+        "Do what day you like?",
+        "What you like day?",
+        "What day do you like?"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which answer fits 'What day do you like?'",
+       "options": [
+        "I like Friday.",
+        "I am thirsty.",
+        "I have a cat.",
+        "No, I don't."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What day comes after Thursday?",
+       "options": [
+        "Sunday",
+        "Friday",
+        "Saturday",
+        "Wednesday"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which day do Muslims pray together at the mosque?",
+       "options": [
+        "Monday",
+        "Sunday",
+        "Friday",
+        "Saturday"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is a day of the week?",
+       "options": [
+        "Happy",
+        "Cat",
+        "Pink",
+        "Sunday"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'What day ___ you like?'",
+       "options": [
+        "do",
+        "does",
+        "is",
+        "are"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How do you spell 'Thursday'?",
+       "options": [
+        "Thusday",
+        "Thursday",
+        "Thersday",
+        "Thrusday"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which day comes before Monday?",
+       "options": [
+        "Tuesday",
+        "Saturday",
+        "Sunday",
+        "Friday"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "I likes Wednesday.",
+        "I like wednesday.",
+        "I liking Wednesday.",
+        "I like Wednesday."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 5: المشاعر والأشياء",
+   "titleEn": "Unit 5: Feelings and Things",
+   "lessons": [
+    {
+     "titleAr": "المشاعر",
+     "titleEn": "Are you happy? Yes, I am.",
+     "questions": [
+      {
+       "text": "Complete: Are you happy? Yes, I ___.",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "do"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'happy' mean?",
+       "options": [
+        "sad",
+        "feeling good",
+        "hungry",
+        "sleepy"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the opposite of 'happy'?",
+       "options": [
+        "glad",
+        "funny",
+        "sad",
+        "tall"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a feeling?",
+       "options": [
+        "table",
+        "book",
+        "chair",
+        "tired"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: Are you sad? No, I ___.",
+       "options": [
+        "am not",
+        "is not",
+        "are not",
+        "do not"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which answer means you are happy?",
+       "options": [
+        "I am sad.",
+        "I am happy.",
+        "I am angry.",
+        "I am tired."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the short form of 'I am'?",
+       "options": [
+        "Im am",
+        "I'a",
+        "I'm",
+        "I'is"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the right spelling of the feeling word.",
+       "options": [
+        "hapy",
+        "happi",
+        "happyy",
+        "happy"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "If you are not happy, what do you say to 'Are you happy?'",
+       "options": [
+        "No, I'm not.",
+        "Yes, I am.",
+        "Yes, I do.",
+        "No, I do."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is a question?",
+       "options": [
+        "I am happy.",
+        "Are you happy?",
+        "Yes, I am.",
+        "I happy am."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "ما الأمر؟ جائع وعطشان",
+     "titleEn": "What's the matter? I'm thirsty. I'm hungry.",
+     "questions": [
+      {
+       "text": "Which sentence means you want a drink?",
+       "options": [
+        "I'm hungry.",
+        "I'm tired.",
+        "I'm thirsty.",
+        "I'm happy."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence means you want food?",
+       "options": [
+        "I'm thirsty.",
+        "I'm sleepy.",
+        "I'm sad.",
+        "I'm hungry."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'thirsty' mean?",
+       "options": [
+        "You want a drink.",
+        "You want food.",
+        "You feel sleepy.",
+        "You feel happy."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks what is wrong?",
+       "options": [
+        "What's your name?",
+        "What's the matter?",
+        "How old are you?",
+        "What day is it?"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How do you spell 'hungry'?",
+       "options": [
+        "hunrgy",
+        "hungy",
+        "hungry",
+        "hungri"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Ali has not eaten all day and his stomach feels empty. What is he?",
+       "options": [
+        "thirsty",
+        "happy",
+        "sleepy",
+        "hungry"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Sara ran in the sun and wants water. What is she?",
+       "options": [
+        "thirsty",
+        "hungry",
+        "sad",
+        "tired"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the correct answer to 'What's the matter?'",
+       "options": [
+        "My name is Sara.",
+        "I'm hungry.",
+        "It is Monday.",
+        "I am six."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the most letters?",
+       "options": [
+        "hungry",
+        "happy",
+        "thirsty",
+        "sad"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Complete the sentence: I am ___ and I want water.",
+       "options": [
+        "hungry",
+        "happy",
+        "sad",
+        "thirsty"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات الحروف S T U V",
+     "titleEn": "Sounds S, T, U, V",
+     "questions": [
+      {
+       "text": "Which word starts with the sound /s/?",
+       "options": [
+        "sun",
+        "cat",
+        "dog",
+        "hat"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with the sound /t/?",
+       "options": [
+        "sun",
+        "table",
+        "egg",
+        "fish"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with the sound /v/?",
+       "options": [
+        "bus",
+        "car",
+        "van",
+        "cup"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with the letter U?",
+       "options": [
+        "sun",
+        "tree",
+        "van",
+        "umbrella"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which letter comes after R?",
+       "options": [
+        "S",
+        "Q",
+        "T",
+        "U"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which letter comes before U?",
+       "options": [
+        "V",
+        "T",
+        "S",
+        "W"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which letter comes after U?",
+       "options": [
+        "T",
+        "W",
+        "V",
+        "X"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many letters are in the word 'sun'?",
+       "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word rhymes with 'sun'?",
+       "options": [
+        "fun",
+        "cat",
+        "dog",
+        "pen"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the letter U in the middle?",
+       "options": [
+        "sea",
+        "cup",
+        "dog",
+        "pen"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

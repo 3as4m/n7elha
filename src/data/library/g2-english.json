@@ -1,0 +1,2741 @@
+{
+ "id": "english",
+ "nameAr": "اللغة الإنجليزية",
+ "nameEn": "English",
+ "units": [
+  {
+   "titleAr": "مقدمة: الإنجليزية في الصف",
+   "titleEn": "Introduction: Classroom English",
+   "lessons": [
+    {
+     "titleAr": "عبارات الصف",
+     "titleEn": "Classroom English",
+     "questions": [
+      {
+       "text": "Which means 'come here'?",
+       "options": [
+        "Go away",
+        "Come here",
+        "Be quiet",
+        "Sit down"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Your teacher says 'Be quiet, please.' What should you do?",
+       "options": [
+        "Shout",
+        "Sing loudly",
+        "Stop talking",
+        "Run around"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'Listen' mean?",
+       "options": [
+        "Write fast",
+        "Look at the sky",
+        "Jump",
+        "Hear carefully"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Your teacher says 'Raise your hand.' What do you do?",
+       "options": [
+        "Lift your hand up",
+        "Put your hand in your bag",
+        "Hide your hands",
+        "Clap your feet"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which phrase asks the teacher to repeat something?",
+       "options": [
+        "Good morning",
+        "Thank you",
+        "Goodbye",
+        "Say it again, please"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means you are grateful?",
+       "options": [
+        "Sorry",
+        "Thanks",
+        "Hello",
+        "Bye"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Your teacher says 'Take out your pencil.' What do you do?",
+       "options": [
+        "Put it away",
+        "Break it",
+        "Take out your pencil",
+        "Throw it"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'Line up' mean?",
+       "options": [
+        "Stand in a row",
+        "Lie on the floor",
+        "Lift the chair",
+        "Stay in bed"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'Work in pairs' mean?",
+       "options": [
+        "Work alone",
+        "Work with a partner",
+        "Work with a teacher only",
+        "Work outside"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase means 'Finish your work'?",
+       "options": [
+        "Start later",
+        "Stop writing",
+        "Finish your work",
+        "Put it on the desk"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 1: المشاعر",
+   "titleEn": "Unit 1: Feelings",
+   "lessons": [
+    {
+     "titleAr": "التحيات والتعارف",
+     "titleEn": "Hello, nice to meet you",
+     "questions": [
+      {
+       "text": "How do you greet someone in the morning?",
+       "options": [
+        "Good night",
+        "Good morning",
+        "Goodbye",
+        "Sorry"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Your new friend says 'Nice to meet you.' What do you reply?",
+       "options": [
+        "Goodbye",
+        "Good night",
+        "Sorry",
+        "Nice to meet you too"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A new classmate asks 'What's your name?' Which is the right answer?",
+       "options": [
+        "I'm fine.",
+        "I'm Sara.",
+        "Good night.",
+        "Sit down."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is a good answer to 'How are you?'",
+       "options": [
+        "My name is Ali.",
+        "Goodbye.",
+        "Yes, please.",
+        "I'm fine, thank you."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a greeting?",
+       "options": [
+        "Table",
+        "Blue",
+        "Hello",
+        "Run"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'My name ___ Omar.'",
+       "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'I ___ seven years old.'",
+       "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase says goodbye?",
+       "options": [
+        "Good evening",
+        "See you later",
+        "Good morning",
+        "How are you"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: 'Nice to ___ you.'",
+       "options": [
+        "meet",
+        "eat",
+        "sit",
+        "run"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which reply is correct to 'Good evening'?",
+       "options": [
+        "Yes",
+        "Thank you",
+        "Sorry",
+        "Good evening"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "ما الأمر؟ جائع، عطشان، حار، بارد",
+     "titleEn": "What's the matter? Hungry, thirsty, hot, cold, sleepy, scared",
+     "questions": [
+      {
+       "text": "Your friend says 'I am hungry.' What does hungry mean?",
+       "options": [
+        "Wants to eat",
+        "Wants to sleep",
+        "Feels cold",
+        "Feels happy"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means you want a drink?",
+       "options": [
+        "Hungry",
+        "Sleepy",
+        "Thirsty",
+        "Scared"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means you want to rest your eyes?",
+       "options": [
+        "Cold",
+        "Hot",
+        "Thirsty",
+        "Sleepy"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means you feel afraid?",
+       "options": [
+        "Happy",
+        "Hungry",
+        "Scared",
+        "Cold"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The sun is very bright. You feel ___.",
+       "options": [
+        "cold",
+        "hot",
+        "sleepy",
+        "thirsty"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'What's the matter?' ask?",
+       "options": [
+        "Your name",
+        "Your age",
+        "Your favorite food",
+        "Your problem or feeling"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is the opposite of hot?",
+       "options": [
+        "Cold",
+        "Scared",
+        "Sleepy",
+        "Hungry"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A child is shivering with no coat. What does the child say?",
+       "options": [
+        "I'm hot.",
+        "I'm hungry.",
+        "I'm cold.",
+        "I'm sleepy."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Your friend says 'I'm scared of the dark.' What is a kind reply?",
+       "options": [
+        "Do you want a sandwich?",
+        "Don't worry, I'm here.",
+        "Go to sleep now.",
+        "It is hot."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is NOT a feeling from this lesson?",
+       "options": [
+        "Hungry",
+        "Thirsty",
+        "Sleepy",
+        "Table"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات الحروف C و L وa وi",
+     "titleEn": "Phonics: C, L, Cl, Long/short a and i",
+     "questions": [
+      {
+       "text": "Which word starts with the letter C?",
+       "options": [
+        "cat",
+        "dog",
+        "sun",
+        "fish"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with the letter L?",
+       "options": [
+        "sun",
+        "lamp",
+        "bed",
+        "pen"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with 'cl'?",
+       "options": [
+        "blue",
+        "plate",
+        "clock",
+        "frog"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the short 'a' sound, as in 'cat'?",
+       "options": [
+        "cake",
+        "rain",
+        "bike",
+        "bag"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the long 'a' sound, as in 'cake'?",
+       "options": [
+        "hat",
+        "map",
+        "lake",
+        "sit"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the short 'i' sound, as in 'sit'?",
+       "options": [
+        "pig",
+        "bite",
+        "kite",
+        "ride"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the long 'i' sound, as in 'bike'?",
+       "options": [
+        "hit",
+        "kite",
+        "ship",
+        "pin"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the letter 'c' making the /k/ sound, as in 'cat'?",
+       "options": [
+        "city",
+        "cell",
+        "cup",
+        "cent"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the first sound of the word 'lion'?",
+       "options": [
+        "c sound",
+        "l sound",
+        "b sound",
+        "d sound"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word starts with L and has the short 'i' sound?",
+       "options": [
+        "lake",
+        "light",
+        "line",
+        "lip"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 2: ما نرتديه",
+   "titleEn": "Unit 2: Things We Wear",
+   "lessons": [
+    {
+     "titleAr": "الملابس: أنا أرتدي",
+     "titleEn": "I'm wearing a T-shirt, a jacket, a cap, jeans, a skirt",
+     "questions": [
+      {
+       "text": "Which clothing do you wear on your head, with a peak in front?",
+       "options": [
+        "cap",
+        "jeans",
+        "skirt",
+        "jacket"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which item is made of denim?",
+       "options": [
+        "cap",
+        "T-shirt",
+        "skirt",
+        "jeans"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a T-shirt?",
+       "options": [
+        "A kind of hat",
+        "A pair of shoes",
+        "A shirt with short sleeves",
+        "A long coat"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which clothing is best for a cold day?",
+       "options": [
+        "a swimsuit",
+        "sandals",
+        "a jacket",
+        "sunglasses"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which of these is NOT clothing?",
+       "options": [
+        "jeans",
+        "cap",
+        "apple",
+        "skirt"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: 'He is wearing ___ T-shirt.'",
+       "options": [
+        "a",
+        "an",
+        "the",
+        "is"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "I wearing a cap.",
+        "I am wear a cap.",
+        "I wearing caps.",
+        "I am wearing a cap."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ahmed is cold outside. Which should he wear?",
+       "options": [
+        "a skirt",
+        "a jacket",
+        "a swimsuit",
+        "sunglasses"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Lina wears jeans and a T-shirt. Which two clothes are in this sentence?",
+       "options": [
+        "a cap and a jacket",
+        "jeans and a skirt",
+        "a T-shirt and a cap",
+        "a jacket and a T-shirt"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do you call the clothes you wear on your feet?",
+       "options": [
+        "jacket",
+        "shoes",
+        "cap",
+        "skirt"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "لمن هذا؟ هو لي",
+     "titleEn": "Whose hat is this? It's mine",
+     "questions": [
+      {
+       "text": "Whose hat is it, if it belongs to you? What do you say?",
+       "options": [
+        "It's mine.",
+        "It's yours.",
+        "It's his.",
+        "It's hers."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word shows that something belongs to you?",
+       "options": [
+        "mine",
+        "his",
+        "yours",
+        "hers"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Whose bag is this? It's ___.' (the bag belongs to Sara)",
+       "options": [
+        "hers",
+        "his",
+        "its",
+        "mine"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Ali points to a book that is his. What does he say?",
+       "options": [
+        "It's hers.",
+        "It's his.",
+        "It's mine.",
+        "It's yours."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Whose bone is this? It's ___.' (the bone belongs to a dog)",
+       "options": [
+        "hers",
+        "mine",
+        "its",
+        "his"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks who owns something?",
+       "options": [
+        "Whose is this?",
+        "What is this?",
+        "Where is it?",
+        "How are you?"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Whose pencil is this? It's ___.' (the pencil belongs to Omar)",
+       "options": [
+        "hers",
+        "mine",
+        "yours",
+        "his"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Whose hat is it? It belongs to Lina. Which answer is correct?",
+       "options": [
+        "It's his.",
+        "It's hers.",
+        "It's mine.",
+        "It's ours."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Whose shoes are these? They belong to all of us. Which answer is correct?",
+       "options": [
+        "hers",
+        "his",
+        "ours",
+        "mine"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is NOT a possessive word from this lesson?",
+       "options": [
+        "mine",
+        "yours",
+        "hers",
+        "jacket"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات الحروف P وB وpl وbl وgr",
+     "titleEn": "Phonics: P, B, pl, bl, gr, wh",
+     "questions": [
+      {
+       "text": "Which word starts with P?",
+       "options": [
+        "pen",
+        "bat",
+        "sun",
+        "hat"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with B?",
+       "options": [
+        "pig",
+        "box",
+        "dog",
+        "cup"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with 'pl'?",
+       "options": [
+        "grape",
+        "bread",
+        "plate",
+        "wing"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with 'bl'?",
+       "options": [
+        "green",
+        "pink",
+        "red",
+        "blue"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with 'gr'?",
+       "options": [
+        "plum",
+        "grape",
+        "bell",
+        "sun"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with 'wh'?",
+       "options": [
+        "yellow",
+        "sky",
+        "cake",
+        "white"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with the same sound as 'boat'?",
+       "options": [
+        "cat",
+        "ball",
+        "pen",
+        "sun"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question word starts with 'wh'?",
+       "options": [
+        "how",
+        "go",
+        "yes",
+        "where"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word starts with the letter W?",
+       "options": [
+        "sun",
+        "wet",
+        "pen",
+        "bell"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which pair starts with the same sound?",
+       "options": [
+        "ball and sun",
+        "pen and pig",
+        "bat and sun",
+        "fish and sun"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 3: ما نفعله",
+   "titleEn": "Unit 3: Things We Do",
+   "lessons": [
+    {
+     "titleAr": "ماذا تفعل؟ أنا أشاهد التلفاز",
+     "titleEn": "What are you doing? I'm watching TV",
+     "questions": [
+      {
+       "text": "Which sentence asks what someone is doing?",
+       "options": [
+        "What are you doing?",
+        "What is your name?",
+        "Where is the bag?",
+        "How old are you?"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which answer means 'I am reading a book'?",
+       "options": [
+        "I'm eat a book.",
+        "I reading book.",
+        "I'm reading a book.",
+        "I am read book."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'She is ___ TV.'",
+       "options": [
+        "sitting",
+        "playing",
+        "reads",
+        "watching"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which action is 'swimming'?",
+       "options": [
+        "sleeping in bed",
+        "going into water to swim",
+        "eating lunch",
+        "drawing a picture"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'I am ___ my homework.'",
+       "options": [
+        "do",
+        "does",
+        "doing",
+        "done"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'They are ___ in the park.'",
+       "options": [
+        "plays",
+        "playing",
+        "play",
+        "played"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question is correct?",
+       "options": [
+        "What you are doing?",
+        "What doing you are?",
+        "You doing what?",
+        "What are you doing?"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A friend asks 'What are you doing?' You are drawing. Which answer fits?",
+       "options": [
+        "I'm draw.",
+        "I'm drawing.",
+        "I drawing.",
+        "You're drawing me."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is in the present continuous form?",
+       "options": [
+        "He ran yesterday.",
+        "He will run.",
+        "He is running.",
+        "He runs fast now."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word ends with -ing?",
+       "options": [
+        "watching",
+        "watch",
+        "watched",
+        "watches"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المكالمة الهاتفية",
+     "titleEn": "Can I speak to Joe?",
+     "questions": [
+      {
+       "text": "What do you say when you call and want to talk to someone?",
+       "options": [
+        "Joe is my name.",
+        "Can I speak to Joe, please?",
+        "Goodbye Joe.",
+        "Joe, eat."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "When you answer the phone, what do you say?",
+       "options": [
+        "Goodbye",
+        "Sorry",
+        "Hello?",
+        "Good night"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Hold ___, please.' (on the phone)",
+       "options": [
+        "the",
+        "on",
+        "in",
+        "at"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is 'Who is calling?' asking?",
+       "options": [
+        "Where is the book",
+        "What time is it",
+        "How old is she",
+        "Who is on the phone"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence means the person is not available?",
+       "options": [
+        "He's here now.",
+        "Come in please.",
+        "He's not here.",
+        "Sit down."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'Can I speak ___ Mona?'",
+       "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the correct reply to 'Please wait a minute.'",
+       "options": [
+        "Goodbye, Joe.",
+        "OK, I will wait.",
+        "Sit down.",
+        "Good night."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase ends a phone call politely?",
+       "options": [
+        "Goodbye, thank you.",
+        "Bye, Joe, eat now.",
+        "Give me the phone.",
+        "Stop talking!"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What should you say if you can't hear the caller?",
+       "options": [
+        "I'm eating lunch.",
+        "Sorry, can you say that again?",
+        "Joe is my brother.",
+        "Good night."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is a polite way to start a phone call?",
+       "options": [
+        "Hey you!",
+        "Joe!",
+        "What?",
+        "Hello, this is Sara speaking."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات الحروف T وD وph وing",
+     "titleEn": "Phonics: T, D, ph, -ing, tr, dr",
+     "questions": [
+      {
+       "text": "Which word starts with T?",
+       "options": [
+        "door",
+        "sun",
+        "table",
+        "pen"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with D?",
+       "options": [
+        "tree",
+        "cat",
+        "sun",
+        "dog"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with 'ph'?",
+       "options": [
+        "fish",
+        "phone",
+        "frog",
+        "flag"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word ends with -ing?",
+       "options": [
+        "sings",
+        "sang",
+        "sing",
+        "singing"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with 'tr'?",
+       "options": [
+        "bee",
+        "drum",
+        "tree",
+        "fish"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with 'dr'?",
+       "options": [
+        "train",
+        "drum",
+        "tree",
+        "door"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with the same sound as 'tiger'?",
+       "options": [
+        "table",
+        "sun",
+        "dog",
+        "pen"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is spelled with ph?",
+       "options": [
+        "phone",
+        "fox",
+        "fan",
+        "file"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the 'd' sound at the end?",
+       "options": [
+        "bee",
+        "bat",
+        "bed",
+        "cap"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is a vehicle that runs on tracks?",
+       "options": [
+        "tree",
+        "drum",
+        "table",
+        "train"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 4: الطبيعة الجميلة",
+   "titleEn": "Unit 4: Beautiful Nature",
+   "lessons": [
+    {
+     "titleAr": "الطبيعة الجميلة",
+     "titleEn": "Beautiful Nature",
+     "questions": [
+      {
+       "text": "What is the bright thing in the sky during the day?",
+       "options": [
+        "moon",
+        "sun",
+        "star",
+        "cloud"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What grows on a tree and is green?",
+       "options": [
+        "rock",
+        "sand",
+        "leaf",
+        "snow"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which place is a river?",
+       "options": [
+        "desert",
+        "mountain",
+        "field",
+        "river"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What falls from clouds when it is wet outside?",
+       "options": [
+        "sand",
+        "rain",
+        "stone",
+        "grass"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is very high and made of rock?",
+       "options": [
+        "mountain",
+        "river",
+        "grass",
+        "sky"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means a large area of sand with very little water?",
+       "options": [
+        "forest",
+        "sea",
+        "desert",
+        "city"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal lives in the sea?",
+       "options": [
+        "cow",
+        "fish",
+        "horse",
+        "cat"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What color is the sky on a clear day?",
+       "options": [
+        "black",
+        "brown",
+        "pink",
+        "blue"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is the opposite of tall?",
+       "options": [
+        "long",
+        "big",
+        "short",
+        "wide"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do we call the green covering of land?",
+       "options": [
+        "grass",
+        "sand",
+        "snow",
+        "rock"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 5: الأصدقاء والأفعال والأشياء",
+   "titleEn": "Unit 5: Friends, Actions, Things",
+   "lessons": [
+    {
+     "titleAr": "الأصدقاء والأفعال والأشياء",
+     "titleEn": "Friends, Actions, Things",
+     "questions": [
+      {
+       "text": "Which word means someone you play with?",
+       "options": [
+        "desk",
+        "book",
+        "chair",
+        "friend"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is an action?",
+       "options": [
+        "table",
+        "run",
+        "red",
+        "blue"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a thing in a classroom?",
+       "options": [
+        "jump",
+        "happy",
+        "chair",
+        "fast"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you do with a ball?",
+       "options": [
+        "eat it",
+        "read it",
+        "drink it",
+        "throw it"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'My friend ___ a book.'",
+       "options": [
+        "read",
+        "reads",
+        "reading",
+        "readed"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is a thing you can open?",
+       "options": [
+        "jump",
+        "door",
+        "sing",
+        "run"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: 'We ___ together.' (friends play)",
+       "options": [
+        "plays",
+        "playing",
+        "play",
+        "played"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses a thing correctly?",
+       "options": [
+        "I sit on the pencil.",
+        "I write with a cat.",
+        "I drink the chair.",
+        "I write with a pencil."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete: 'I have many ___.'",
+       "options": [
+        "friend",
+        "friendly",
+        "friends",
+        "friendship"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is NOT a thing?",
+       "options": [
+        "run",
+        "desk",
+        "book",
+        "bag"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 1: الحيوانات البرية",
+   "titleEn": "Unit 1: Wild Animals",
+   "lessons": [
+    {
+     "titleAr": "الحيوانات البرية: كبيرة، مخيفة، ذكية",
+     "titleEn": "Elephants are big; zebras have stripes",
+     "questions": [
+      {
+       "text": "Which animal has a long trunk?",
+       "options": [
+        "Elephant",
+        "Lion",
+        "Zebra",
+        "Rabbit"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means the opposite of \"big\"?",
+       "options": [
+        "Tall",
+        "Small",
+        "Long",
+        "Heavy"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal has black and white stripes?",
+       "options": [
+        "Lion",
+        "Cow",
+        "Zebra",
+        "Giraffe"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal has a very long neck?",
+       "options": [
+        "Snake",
+        "Frog",
+        "Monkey",
+        "Giraffe"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the opposite of \"fast\"?",
+       "options": [
+        "Slow",
+        "Happy",
+        "Hot",
+        "Tall"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What sound does a lion make?",
+       "options": [
+        "Moo",
+        "Roar",
+        "Quack",
+        "Oink"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means \"clever\"?",
+       "options": [
+        "Sleepy",
+        "Hungry",
+        "Smart",
+        "Angry"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many legs does a lion have?",
+       "options": [
+        "Two",
+        "Six",
+        "Eight",
+        "Four"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal is the fastest on land?",
+       "options": [
+        "Cheetah",
+        "Turtle",
+        "Snail",
+        "Sloth"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which animal has a long tail and climbs trees?",
+       "options": [
+        "Cow",
+        "Monkey",
+        "Fish",
+        "Duck"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "أين الأسد؟ إنه هناك",
+     "titleEn": "Where's the lion? It's over there",
+     "questions": [
+      {
+       "text": "Where's the lion? ___ over there.",
+       "options": [
+        "Is",
+        "Am",
+        "It's",
+        "Are"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the opposite of \"here\"?",
+       "options": [
+        "Now",
+        "Near",
+        "Yes",
+        "There"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where are the children? ___ over there.",
+       "options": [
+        "They're",
+        "It's",
+        "I'm",
+        "He's"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means \"close to you\"?",
+       "options": [
+        "There",
+        "Here",
+        "Far",
+        "Away"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks where the zoo is?",
+       "options": [
+        "Who is the zoo?",
+        "When is the zoo?",
+        "Where is the zoo?",
+        "What is the zoo?"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The lion is ___ the grass.",
+       "options": [
+        "to",
+        "from",
+        "of",
+        "in"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means \"not near\"?",
+       "options": [
+        "Far",
+        "Here",
+        "Close",
+        "Inside"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The dog sleeps ___ the bed.",
+       "options": [
+        "to",
+        "on",
+        "from",
+        "at"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "Where lion is the?",
+        "Is where the lion?",
+        "Where is the lion?",
+        "The lion where is?"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Your friend asks, \"Where is the park?\" The park is far away. Which answer is correct?",
+       "options": [
+        "It's right here.",
+        "It's in my bag.",
+        "It's on the desk.",
+        "It's over there."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات o وu وoo وea ونهاية s",
+     "titleEn": "Phonics: long/short o and u, oo, ea, final s",
+     "questions": [
+      {
+       "text": "Which word rhymes with \"hot\"?",
+       "options": [
+        "pot",
+        "hit",
+        "cup",
+        "bee"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the \"oo\" sound as in \"moon\"?",
+       "options": [
+        "cup",
+        "soon",
+        "cat",
+        "rope"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the \"ea\" sound as in \"eat\"?",
+       "options": [
+        "cat",
+        "hot",
+        "tea",
+        "cup"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has a long \"u\" sound as in \"cube\"?",
+       "options": [
+        "cup",
+        "cat",
+        "hot",
+        "cute"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of \"dog\"?",
+       "options": [
+        "dogs",
+        "doges",
+        "dogg",
+        "dogz"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the short \"u\" sound as in \"cup\"?",
+       "options": [
+        "bone",
+        "bus",
+        "bike",
+        "boat"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has a long \"o\" sound as in \"rope\"?",
+       "options": [
+        "hop",
+        "hot",
+        "boat",
+        "mop"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the \"oo\" sound as in \"book\"?",
+       "options": [
+        "lake",
+        "lamp",
+        "lid",
+        "look"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word rhymes with \"soon\"?",
+       "options": [
+        "moon",
+        "sun",
+        "sign",
+        "sad"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the short \"o\" sound as in \"dog\"?",
+       "options": [
+        "lake",
+        "log",
+        "lean",
+        "leaf"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 2: من هنا إلى هناك",
+   "titleEn": "Unit 2: From Here to There",
+   "lessons": [
+    {
+     "titleAr": "وسائل النقل",
+     "titleEn": "Watch out! It's a truck, bus, train, taxi",
+     "questions": [
+      {
+       "text": "Which vehicle carries many people on the road?",
+       "options": [
+        "Boat",
+        "Plane",
+        "Bus",
+        "Bike"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which vehicle runs on railway tracks?",
+       "options": [
+        "Taxi",
+        "Truck",
+        "Bike",
+        "Train"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which vehicle flies in the sky?",
+       "options": [
+        "Plane",
+        "Boat",
+        "Truck",
+        "Train"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which vehicle floats on water?",
+       "options": [
+        "Bus",
+        "Boat",
+        "Taxi",
+        "Bike"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which vehicle carries heavy things?",
+       "options": [
+        "Taxi",
+        "Plane",
+        "Truck",
+        "Bike"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which vehicle can you call to take you somewhere for money?",
+       "options": [
+        "Bike",
+        "Boat",
+        "Train",
+        "Taxi"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many wheels does a bike have?",
+       "options": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "It's an bus.",
+        "It's a bus.",
+        "Bus it's a.",
+        "It a's bus."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do you say to warn someone about danger?",
+       "options": [
+        "Good night!",
+        "Thank you!",
+        "Watch out!",
+        "Hello!"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of \"bus\"?",
+       "options": [
+        "Bus's",
+        "Busy",
+        "Bussy",
+        "Buses"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأماكن والاتجاهات",
+     "titleEn": "Where's the train station? Walk straight and turn left",
+     "questions": [
+      {
+       "text": "What is the opposite of \"left\"?",
+       "options": [
+        "Right",
+        "Straight",
+        "Up",
+        "Back"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means \"without turning\"?",
+       "options": [
+        "Left",
+        "Straight",
+        "Right",
+        "Back"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete: Walk straight and turn ___.",
+       "options": [
+        "blue",
+        "fast",
+        "left",
+        "sleep"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do we catch a train?",
+       "options": [
+        "Bakery",
+        "School",
+        "Zoo",
+        "Train station"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you go to buy bread?",
+       "options": [
+        "Bakery",
+        "Zoo",
+        "Hospital",
+        "Park"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you go to see lions and elephants?",
+       "options": [
+        "Bakery",
+        "Zoo",
+        "School",
+        "Hospital"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you go to learn with your teacher?",
+       "options": [
+        "Zoo",
+        "Bakery",
+        "School",
+        "Station"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do you go when you are sick?",
+       "options": [
+        "Park",
+        "Bakery",
+        "Station",
+        "Hospital"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means \"not far\"?",
+       "options": [
+        "Near",
+        "Far",
+        "Under",
+        "Late"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question is correct?",
+       "options": [
+        "Where the train station is?",
+        "Where is the train station?",
+        "Is where train station?",
+        "Train station where is?"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات st وsl وcl وsh وch",
+     "titleEn": "Phonics: st, sl, bl, cl, fl, sh, ch",
+     "questions": [
+      {
+       "text": "Which word starts with \"st\"?",
+       "options": [
+        "Sun",
+        "Red",
+        "Stop",
+        "Dog"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"sl\"?",
+       "options": [
+        "Flag",
+        "Cat",
+        "Bird",
+        "Slide"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"bl\"?",
+       "options": [
+        "Blue",
+        "Sun",
+        "Dog",
+        "Red"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"cl\"?",
+       "options": [
+        "Bed",
+        "Clock",
+        "Pen",
+        "Hat"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"fl\"?",
+       "options": [
+        "Cake",
+        "Tree",
+        "Flower",
+        "Book"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"sh\"?",
+       "options": [
+        "Chair",
+        "Bag",
+        "Tree",
+        "Shoe"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word starts with \"ch\"?",
+       "options": [
+        "Chair",
+        "Ship",
+        "Sock",
+        "Lamp"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word ends with \"ch\"?",
+       "options": [
+        "Lamp",
+        "Lunch",
+        "Lip",
+        "Lid"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word starts with \"st\" and shines in the sky at night?",
+       "options": [
+        "Sand",
+        "Tree",
+        "Star",
+        "Cup"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word starts with \"sh\" and is a big boat?",
+       "options": [
+        "Bus",
+        "Train",
+        "Plane",
+        "Ship"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 3: بيتي",
+   "titleEn": "Unit 3: My House",
+   "lessons": [
+    {
+     "titleAr": "غرف البيت",
+     "titleEn": "Welcome to our house: rooms",
+     "questions": [
+      {
+       "text": "Where do we cook food?",
+       "options": [
+        "Kitchen",
+        "Bedroom",
+        "Bathroom",
+        "Garage"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do we sleep at night?",
+       "options": [
+        "Kitchen",
+        "Bedroom",
+        "Garden",
+        "Garage"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which room has a bath and a sink?",
+       "options": [
+        "Living room",
+        "Kitchen",
+        "Bathroom",
+        "Bedroom"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where does the family watch TV together?",
+       "options": [
+        "Garage",
+        "Bathroom",
+        "Kitchen",
+        "Living room"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means a place where a family lives?",
+       "options": [
+        "House",
+        "Room",
+        "Door",
+        "Roof"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Where do we eat dinner together?",
+       "options": [
+        "Garage",
+        "Dining room",
+        "Bathroom",
+        "Garden"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Where do we keep the car?",
+       "options": [
+        "Bedroom",
+        "Kitchen",
+        "Garage",
+        "Living room"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which room do we use to wash our clothes?",
+       "options": [
+        "Kitchen",
+        "Bedroom",
+        "Garden",
+        "Laundry room"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Complete: Our house has three ___.",
+       "options": [
+        "bedrooms",
+        "bedroom",
+        "bed",
+        "kitchen"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which place has plants and flowers outside the house?",
+       "options": [
+        "Kitchen",
+        "Garden",
+        "Bedroom",
+        "Bathroom"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "أين الفأر؟ على، في، تحت",
+     "titleEn": "The mouse is on, in, under, next to, behind",
+     "questions": [
+      {
+       "text": "The ball is ___ the box.",
+       "options": [
+        "on",
+        "under",
+        "in",
+        "behind"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The mouse hides ___ the bed.",
+       "options": [
+        "on",
+        "above",
+        "into",
+        "under"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The cup is ___ the table.",
+       "options": [
+        "on",
+        "under",
+        "in",
+        "behind"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The girl stands ___ her mother.",
+       "options": [
+        "under",
+        "next to",
+        "in",
+        "on"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The boy hides ___ the door.",
+       "options": [
+        "under",
+        "on",
+        "behind",
+        "in"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "The mouse on is the box.",
+        "The mouse is onn box.",
+        "The mouse is the on box.",
+        "The mouse is on the box."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is the opposite of \"in\"?",
+       "options": [
+        "Out",
+        "Under",
+        "Behind",
+        "Near"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is the opposite of \"behind\"?",
+       "options": [
+        "Next to",
+        "In front",
+        "Under",
+        "Inside"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Where is the book? It is ___ the shelf.",
+       "options": [
+        "under",
+        "behind",
+        "on",
+        "in"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means \"below\"?",
+       "options": [
+        "Behind",
+        "Over",
+        "Inside",
+        "Under"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "أصوات pr وfr وou وo وu",
+     "titleEn": "Phonics: pr, fr, ou, short o and u",
+     "questions": [
+      {
+       "text": "Which word starts with \"pr\"?",
+       "options": [
+        "Print",
+        "Cake",
+        "Fish",
+        "Tree"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"fr\"?",
+       "options": [
+        "Cat",
+        "Frog",
+        "Sun",
+        "Pig"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"fr\" and is a kind of food?",
+       "options": [
+        "Pen",
+        "Ball",
+        "Fruit",
+        "Desk"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word has the \"ou\" sound as in \"cloud\"?",
+       "options": [
+        "Cake",
+        "Cold",
+        "Cool",
+        "Mouse"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the \"ou\" sound as in \"house\"?",
+       "options": [
+        "Couch",
+        "Cake",
+        "Cup",
+        "Cool"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the short \"o\" sound as in \"fox\"?",
+       "options": [
+        "Bag",
+        "Box",
+        "Boat",
+        "Bee"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has the short \"u\" sound as in \"sun\"?",
+       "options": [
+        "Bake",
+        "Bite",
+        "Bug",
+        "Bone"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word rhymes with \"frog\"?",
+       "options": [
+        "Cup",
+        "Cake",
+        "Bed",
+        "Dog"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word starts with \"pr\" and is a gift?",
+       "options": [
+        "Present",
+        "Pencil",
+        "Pig",
+        "Pan"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word rhymes with \"sun\"?",
+       "options": [
+        "Cup",
+        "Fun",
+        "Sad",
+        "Bed"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 4: أشيائي",
+   "titleEn": "Unit 4: My Things",
+   "lessons": [
+    {
+     "titleAr": "أشيائي",
+     "titleEn": "My Things",
+     "questions": [
+      {
+       "text": "Which thing do we use to write?",
+       "options": [
+        "Bag",
+        "Ruler",
+        "Pencil",
+        "Shoe"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you carry your books in?",
+       "options": [
+        "Cup",
+        "Spoon",
+        "Bed",
+        "Bag"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which thing do we use to measure a line?",
+       "options": [
+        "Ruler",
+        "Eraser",
+        "Scissors",
+        "Book"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means \"belonging to me\"?",
+       "options": [
+        "Your",
+        "My",
+        "Her",
+        "Their"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "Me book is red.",
+        "I book is red.",
+        "My book is red.",
+        "Mine book is red."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means \"belonging to you\"?",
+       "options": [
+        "My",
+        "Her",
+        "Its",
+        "Your"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which thing do we use to erase pencil marks?",
+       "options": [
+        "Eraser",
+        "Ruler",
+        "Bag",
+        "Pencil"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Is this ___ pencil? Yes, it is.",
+       "options": [
+        "you",
+        "your",
+        "yours",
+        "you're"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which thing do we use to cut paper?",
+       "options": [
+        "Pencil",
+        "Spoon",
+        "Scissors",
+        "Shoe"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means a thing with pages to read?",
+       "options": [
+        "Bed",
+        "Bus",
+        "Bag",
+        "Book"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 5: يومي والحيوانات والأماكن",
+   "titleEn": "Unit 5: My Day, Animals, Places",
+   "lessons": [
+    {
+     "titleAr": "يومي والحيوانات والأماكن",
+     "titleEn": "My Day, Animals, Places",
+     "questions": [
+      {
+       "text": "What do you do first in the morning?",
+       "options": [
+        "Wake up",
+        "Go to bed",
+        "Go to sleep",
+        "Eat dinner"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which meal do we eat in the morning?",
+       "options": [
+        "Dinner",
+        "Breakfast",
+        "Bedtime",
+        "Playtime"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do fish live?",
+       "options": [
+        "In a nest",
+        "In a tree",
+        "In the water",
+        "In the sky"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do birds live?",
+       "options": [
+        "In the oven",
+        "Under the bed",
+        "In the bathtub",
+        "In a nest"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal gives us milk and says \"moo\"?",
+       "options": [
+        "Cow",
+        "Duck",
+        "Frog",
+        "Lion"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which place do we go to learn every day?",
+       "options": [
+        "Zoo",
+        "School",
+        "Bakery",
+        "Park"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you do before you go to bed?",
+       "options": [
+        "Go to school",
+        "Wake up",
+        "Brush your teeth",
+        "Take a bus"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which meal do we eat at night?",
+       "options": [
+        "Breakfast",
+        "Playtime",
+        "Morning",
+        "Dinner"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal lives in the desert and has a hump?",
+       "options": [
+        "Camel",
+        "Duck",
+        "Fish",
+        "Frog"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which animal says \"quack\"?",
+       "options": [
+        "Cow",
+        "Duck",
+        "Lion",
+        "Pig"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
