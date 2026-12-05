@@ -1,4 +1,5 @@
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
+import { FIGURE_PROMPT } from "../_shared/figurePrompt.ts";
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -9,7 +10,7 @@ serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: corsHeaders });
 
   try {
-    const { content, images = [], numQuestions = 10, difficulty = "medium", topics = "", language = "ar", creativity = "balanced" } = await req.json();
+    const { content, images = [], numQuestions = 10, difficulty = "medium", topics = "", language = "ar", creativity = "balanced", figures = false } = await req.json();
     const OPENROUTER_API_KEY = Deno.env.get("OPENROUTER_API_KEY");
     const GOOGLE_API_KEY = Deno.env.get("GOOGLE_API_KEY");
     if (!OPENROUTER_API_KEY && !GOOGLE_API_KEY) throw new Error("OPENROUTER_API_KEY missing");
@@ -27,7 +28,7 @@ serve(async (req) => {
       ? "Difficulty: MIXED. Spread the questions as evenly as possible across easy, medium, and hard (roughly a third each) and set each question's own \"difficulty\" field to match what you actually wrote."
       : `Difficulty: ${difficulty}. Set every question's "difficulty" field to "${difficulty}".`;
 
-    const systemPrompt = `You are an expert quiz generator for teachers. Generate exactly ${n} multiple-choice questions in ${lang}. Each question has exactly 4 distinct plausible options and ONE correct answer. ${difficultyRule} ${topics ? `Teacher's request / focus: ${topics}.` : ""} ${creativityRule} You MUST respond with valid JSON only, matching this exact schema: {"title": string, "questions": [{"text": string, "options": [string, string, string, string], "correct_index": 0|1|2|3, "difficulty": "easy"|"medium"|"hard"}]}. No markdown, no explanation, just JSON.`;
+    const systemPrompt = `You are an expert quiz generator for teachers. Generate exactly ${n} multiple-choice questions in ${lang}. Each question has exactly 4 distinct plausible options and ONE correct answer. ${difficultyRule} ${topics ? `Teacher's request / focus: ${topics}.` : ""} ${creativityRule} You MUST respond with valid JSON only, matching this exact schema: {"title": string, "questions": [{"text": string, "options": [string, string, string, string], "correct_index": 0|1|2|3, "difficulty": "easy"|"medium"|"hard"${figures ? ', "figure"?: object' : ""}}]}. No markdown, no explanation, just JSON. Write math as plain readable text (x² - 4x + 3, √2, 3/4), never LaTeX or $ signs.${figures ? `\n\n${FIGURE_PROMPT}` : ""}`;
 
     // Photos (a textbook page, a worksheet, the board) arrive as data URLs.
     // The OpenRouter free models are text-only, so with photos we go straight
