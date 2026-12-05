@@ -1,0 +1,3767 @@
+{
+ "id": "english",
+ "nameAr": "اللغة الإنجليزية",
+ "nameEn": "English",
+ "units": [
+  {
+   "titleAr": "الوحدة 1: مناسبات عائلية",
+   "titleEn": "Unit 1: Family Events",
+   "lessons": [
+    {
+     "titleAr": "المفردات",
+     "titleEn": "Vocabulary",
+     "questions": [
+      {
+       "text": "What do we blow out on a birthday cake?",
+       "options": [
+        "candles",
+        "keys",
+        "shoes",
+        "books"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "When two people get married, we call the party a ___.",
+       "options": [
+        "haircut",
+        "wedding",
+        "picnic",
+        "museum"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means a person who is invited to your party?",
+       "options": [
+        "doctor",
+        "pilot",
+        "guest",
+        "farmer"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you give to someone on their birthday?",
+       "options": [
+        "a ladder",
+        "a broom",
+        "a puddle",
+        "a gift"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means to have fun on a special day?",
+       "options": [
+        "celebrate",
+        "sleep",
+        "sweep",
+        "forget"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A meal eaten outside in a park or garden is called a ___.",
+       "options": [
+        "wedding",
+        "picnic",
+        "lesson",
+        "market"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Your mother's mother is your ___.",
+       "options": [
+        "cousin",
+        "neighbor",
+        "grandmother",
+        "teacher"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Your uncle's children are your ___.",
+       "options": [
+        "classmates",
+        "neighbors",
+        "guests",
+        "cousins"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which food is made with flour, eggs and sugar and is often served at a party?",
+       "options": [
+        "cake",
+        "soup",
+        "rice",
+        "salad"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means the day you were born, celebrated every year?",
+       "options": [
+        "weekend",
+        "birthday",
+        "kitchen",
+        "garden"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "القواعد",
+     "titleEn": "Grammar",
+     "questions": [
+      {
+       "text": "Yesterday, my mother ___ a cake for my cousin.",
+       "options": [
+        "bake",
+        "baked",
+        "bakes",
+        "baking"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Last night, we ___ a family movie together.",
+       "options": [
+        "watch",
+        "watches",
+        "watched",
+        "watching"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is in the past tense?",
+       "options": [
+        "We invite our cousins every day.",
+        "We are inviting our cousins now.",
+        "We will invite our cousins tomorrow.",
+        "We invited our cousins yesterday."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The past form of 'play' is ___.",
+       "options": [
+        "played",
+        "plaied",
+        "playd",
+        "plays"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The past form of 'celebrate' is ___.",
+       "options": [
+        "celebrates",
+        "celebrated",
+        "celebrateing",
+        "celebrating"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Last Friday, Sara ___ a picnic in the park.",
+       "options": [
+        "have",
+        "has",
+        "had",
+        "having"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Yesterday, the guests ___ at six o'clock.",
+       "options": [
+        "arrives",
+        "arriving",
+        "arrive",
+        "arrived"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ahmed ___ a card to his grandmother last week.",
+       "options": [
+        "sent",
+        "send",
+        "sends",
+        "sending"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "We ___ the house for Eid yesterday.",
+       "options": [
+        "clean",
+        "cleaned",
+        "cleans",
+        "cleaning"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence has a past verb?",
+       "options": [
+        "They dance at the wedding.",
+        "They are dancing at the wedding.",
+        "They danced at the wedding.",
+        "They will dance at the wedding."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "قصة القراءة",
+     "titleEn": "Reading Story",
+     "questions": [
+      {
+       "text": "Read: 'Lina's grandmother came to visit. They baked cookies together.' Who came to visit?",
+       "options": [
+        "Lina's teacher",
+        "Lina's dog",
+        "Lina's grandmother",
+        "Lina's neighbor"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'Omar opened his gift and smiled. It was a blue ball.' What was in the gift?",
+       "options": [
+        "a red bike",
+        "a book",
+        "a hat",
+        "a blue ball"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'The whole family met at Uncle Saad's house for Eid. Everyone wore new clothes.' Where did the family meet?",
+       "options": [
+        "Uncle Saad's house",
+        "the school",
+        "the market",
+        "the park"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'Reem was nervous before her speech, but her mother smiled and said, You can do it.' How did Reem feel?",
+       "options": [
+        "angry",
+        "nervous",
+        "sleepy",
+        "bored"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'Yousef made a card for his cousin. He drew a big heart and wrote Happy Birthday.' What did Yousef make?",
+       "options": [
+        "a cake",
+        "a kite",
+        "a card",
+        "a puzzle"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In a story, the events usually happen in this order: beginning, middle, end. Which part comes last?",
+       "options": [
+        "the beginning",
+        "the middle",
+        "the title",
+        "the end"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'When the guests arrived, the children ran to the garden. The adults sat in the living room.' Where did the children go?",
+       "options": [
+        "the garden",
+        "the kitchen",
+        "the bedroom",
+        "the car"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'Everyone sang Happy Birthday. Then Layla blew out the candles.' What happened right after the singing?",
+       "options": [
+        "Layla went to bed.",
+        "Layla blew out the candles.",
+        "Layla opened a gift.",
+        "Layla left the party."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'Dad's family came from Jeddah. They drove for six hours to reach the party.' How long did they drive?",
+       "options": [
+        "one hour",
+        "two days",
+        "six hours",
+        "ten minutes"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the main idea of a story about a family celebration?",
+       "options": [
+        "A car breaks down on the road.",
+        "Fish live in the sea.",
+        "Rain falls in the winter.",
+        "The family enjoys spending time together."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكتابة وبناء الكلمات",
+     "titleEn": "Word Work and Writing",
+     "questions": [
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "birthdey",
+        "birthdae",
+        "bithday",
+        "birthday"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the plural of 'child'?",
+       "options": [
+        "children",
+        "childs",
+        "childes",
+        "childrens"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'family'?",
+       "options": [
+        "familys",
+        "families",
+        "familyes",
+        "familees"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence ends with the correct punctuation?",
+       "options": [
+        "Are you coming to the party.",
+        "Are you coming to the party,",
+        "Are you coming to the party?",
+        "Are you coming to the party"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word rhymes with 'cake'?",
+       "options": [
+        "cookie",
+        "candle",
+        "party",
+        "make"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a compound word, made of two smaller words joined together?",
+       "options": [
+        "birthday",
+        "guest",
+        "gift",
+        "celebrate"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is a complete sentence?",
+       "options": [
+        "Went to the beach.",
+        "My family went to the beach.",
+        "My family at the beach.",
+        "Under the big tree."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means the opposite of 'big'?",
+       "options": [
+        "tall",
+        "long",
+        "small",
+        "wide"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Put the words in order to make a sentence: 'cake / ate / we / the'.",
+       "options": [
+        "Cake the ate we.",
+        "Ate cake the we.",
+        "The we cake ate.",
+        "We ate the cake."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "We write a ___ to say thank you to our friend.",
+       "options": [
+        "letter",
+        "ladder",
+        "sandwich",
+        "window"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 2: الأعمال المنزلية",
+   "titleEn": "Unit 2: Chores",
+   "lessons": [
+    {
+     "titleAr": "المفردات",
+     "titleEn": "Vocabulary",
+     "questions": [
+      {
+       "text": "Which chore means cleaning the floor with a broom?",
+       "options": [
+        "sing",
+        "sweep",
+        "swim",
+        "sleep"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you do to clothes to remove the wrinkles?",
+       "options": [
+        "paint",
+        "climb",
+        "iron",
+        "drink"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which chore means washing plates, cups and forks with soap and water?",
+       "options": [
+        "make the bed",
+        "feed the fish",
+        "take out the trash",
+        "wash the dishes"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which chore means arranging your bed sheets and blanket neatly?",
+       "options": [
+        "make the bed",
+        "sweep the floor",
+        "water the plants",
+        "walk the dog"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the chore of carrying the garbage bags outside?",
+       "options": [
+        "set the table",
+        "take out the trash",
+        "dust the shelves",
+        "wipe the windows"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means to remove dust from furniture with a cloth?",
+       "options": [
+        "sweep",
+        "mop",
+        "dust",
+        "pour"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which chore means putting plates, forks and cups on the table before a meal?",
+       "options": [
+        "make the bed",
+        "water the plants",
+        "feed the cat",
+        "set the table"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a vacuum cleaner used for?",
+       "options": [
+        "cleaning carpets",
+        "cooking rice",
+        "cutting grass",
+        "writing letters"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means giving food to a pet or animal?",
+       "options": [
+        "sweep",
+        "feed",
+        "iron",
+        "wipe"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which chore do you do with a mop?",
+       "options": [
+        "ironing shirts",
+        "making the bed",
+        "mopping the floor",
+        "watering plants"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "القواعد",
+     "titleEn": "Grammar",
+     "questions": [
+      {
+       "text": "She ___ the dishes every night.",
+       "options": [
+        "wash",
+        "washs",
+        "washes",
+        "washing"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "He ___ his room on Fridays.",
+       "options": [
+        "clean",
+        "cleanes",
+        "cleaning",
+        "cleans"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "My brother ___ the trash every evening.",
+       "options": [
+        "takes out",
+        "take out",
+        "takes outs",
+        "taking out"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "My sister make her bed.",
+        "My sister makes her bed.",
+        "My sister making her bed.",
+        "My sister is make her bed."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Nora ___ breakfast for her family.",
+       "options": [
+        "cook",
+        "cooking",
+        "cooks",
+        "cookes"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "My mother ___ the floor with a mop.",
+       "options": [
+        "mop",
+        "mopping",
+        "mopes",
+        "mops"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is negative?",
+       "options": [
+        "He doesn't like cleaning the kitchen.",
+        "He likes cleaning the kitchen.",
+        "He cleans the kitchen.",
+        "He is cleaning the kitchen."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question is correct?",
+       "options": [
+        "Do your brother feed the cat?",
+        "Does your brother feed the cat?",
+        "Does your brother feeds the cat?",
+        "Is your brother feeds the cat?"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "They ___ their rooms every weekend.",
+       "options": [
+        "cleans",
+        "cleaning",
+        "clean",
+        "cleaned"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Ali ___ the garden every morning.",
+       "options": [
+        "water",
+        "watering",
+        "watery",
+        "waters"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "قصة القراءة",
+     "titleEn": "Reading Story",
+     "questions": [
+      {
+       "text": "Read: 'Hana helps her mom every day. She sweeps the kitchen and sets the table.' What does Hana sweep?",
+       "options": [
+        "the car",
+        "the garden",
+        "the roof",
+        "the kitchen"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'Tariq does not like cleaning his room. He puts his toys in the box after dinner.' When does Tariq put his toys away?",
+       "options": [
+        "after dinner",
+        "before school",
+        "in the morning",
+        "on Sundays"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'Mona feeds the cat in the morning and gives it water.' What does Mona give the cat?",
+       "options": [
+        "a bath",
+        "food and water",
+        "a book",
+        "a new toy"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'Our family has a chore chart on the fridge. Each person has a job each week.' Where is the chore chart?",
+       "options": [
+        "in the car",
+        "under the bed",
+        "on the fridge",
+        "in the garden"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'Yusuf was tired, but he finished washing the dishes before his favorite show started.' How did Yusuf feel?",
+       "options": [
+        "excited",
+        "scared",
+        "hungry",
+        "tired"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'Nada vacuumed the living room. Then she dusted the shelves.' What did Nada do first?",
+       "options": [
+        "vacuumed the living room",
+        "dusted the shelves",
+        "washed the car",
+        "fed the fish"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'Every Friday the family cleans the house together. Dad takes out the trash, and the kids make their beds.' What job does Dad do?",
+       "options": [
+        "makes the beds",
+        "takes out the trash",
+        "cooks dinner",
+        "feeds the dog"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the main idea of a story about a family cleaning the house together?",
+       "options": [
+        "Cleaning is always boring.",
+        "Houses never need cleaning.",
+        "Working together makes chores easier.",
+        "Only dogs can help at home."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'Sami forgot to water the plants. The next day, the plants looked sad.' What happened because Sami forgot?",
+       "options": [
+        "The plants grew very tall.",
+        "The plants were moved to a new room.",
+        "The plants turned into trees.",
+        "The plants looked sad."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'Lama makes her bed every morning. Her room always looks neat.' What does 'neat' mean?",
+       "options": [
+        "tidy",
+        "dirty",
+        "noisy",
+        "broken"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكتابة وبناء الكلمات",
+     "titleEn": "Word Work and Writing",
+     "questions": [
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "vacuum",
+        "vaccum",
+        "vacume",
+        "vakuum"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'dish'?",
+       "options": [
+        "dishs",
+        "dishes",
+        "dishies",
+        "dishess"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'box'?",
+       "options": [
+        "boxs",
+        "boxies",
+        "boxes",
+        "boxess"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is a verb in the sentence 'Please sweep the floor.'?",
+       "options": [
+        "please",
+        "floor",
+        "the",
+        "sweep"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence starts with a capital letter and ends with a full stop?",
+       "options": [
+        "My brother takes out the trash.",
+        "my brother takes out the trash.",
+        "My brother takes out the trash",
+        "my brother takes out the trash"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is the opposite of 'clean'?",
+       "options": [
+        "tidy",
+        "dirty",
+        "new",
+        "bright"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes a room where everything is in order?",
+       "options": [
+        "sticky",
+        "muddy",
+        "tidy",
+        "smelly"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the chore list: 'First, ___ the dishes.'",
+       "options": [
+        "sing",
+        "climb",
+        "paint",
+        "wash"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word completes the sentence? 'Please ___ the table before we eat.'",
+       "options": [
+        "set",
+        "sleep",
+        "sing",
+        "swim"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word shows the order of two chores? 'I cleaned my room, ___ I washed the car.'",
+       "options": [
+        "under",
+        "then",
+        "happy",
+        "blue"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 3: القصص",
+   "titleEn": "Unit 3: Stories",
+   "lessons": [
+    {
+     "titleAr": "المفردات",
+     "titleEn": "Vocabulary",
+     "questions": [
+      {
+       "text": "What do we call the people or animals in a story?",
+       "options": [
+        "settings",
+        "titles",
+        "characters",
+        "pages"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where and when a story happens is called the ___.",
+       "options": [
+        "plot",
+        "hero",
+        "ending",
+        "setting"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The sequence of events in a story is called the ___.",
+       "options": [
+        "plot",
+        "setting",
+        "title",
+        "author"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The brave character who helps others in a story is the ___.",
+       "options": [
+        "villain",
+        "hero",
+        "illustrator",
+        "neighbor"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The character who causes trouble in a story is the ___.",
+       "options": [
+        "hero",
+        "pilot",
+        "villain",
+        "friend"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Who writes a book?",
+       "options": [
+        "illustrator",
+        "reader",
+        "librarian",
+        "author"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The problem a character faces in a story is called the ___.",
+       "options": [
+        "conflict",
+        "setting",
+        "author",
+        "illustration"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means a picture drawn in a book?",
+       "options": [
+        "author",
+        "illustration",
+        "chapter",
+        "index"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a fable?",
+       "options": [
+        "a long math problem",
+        "a kind of recipe",
+        "a short story with a lesson, often with animals",
+        "a letter to a friend"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What is the lesson at the end of a fable called?",
+       "options": [
+        "villain",
+        "setting",
+        "chapter",
+        "moral"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "القواعد",
+     "titleEn": "Grammar",
+     "questions": [
+      {
+       "text": "Yesterday, the girl ___ to the library.",
+       "options": [
+        "go",
+        "goes",
+        "going",
+        "went"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Last summer we ___ a big fish at the lake.",
+       "options": [
+        "caught",
+        "catch",
+        "catches",
+        "catching"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Last night, the boy ___ a story to his sister.",
+       "options": [
+        "tell",
+        "told",
+        "tells",
+        "telling"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Sara ___ a rainbow after the rain.",
+       "options": [
+        "seed",
+        "seen",
+        "saw",
+        "sees"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence uses the past tense correctly?",
+       "options": [
+        "The wolf runs into the forest yesterday.",
+        "The wolf running into the forest.",
+        "The wolf will ran into the forest.",
+        "The wolf ran into the forest."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The past form of 'eat' is ___.",
+       "options": [
+        "ate",
+        "eated",
+        "eats",
+        "eating"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The old man ___ a beautiful song.",
+       "options": [
+        "sing",
+        "sang",
+        "sings",
+        "singing"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The rabbit ___ very fast in the race.",
+       "options": [
+        "run",
+        "runs",
+        "ran",
+        "running"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The princess ___ a golden crown.",
+       "options": [
+        "haved",
+        "has",
+        "having",
+        "had"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The fox ___ the cheese and ran away.",
+       "options": [
+        "took",
+        "taked",
+        "takes",
+        "taking"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "قصة القراءة",
+     "titleEn": "Reading Story",
+     "questions": [
+      {
+       "text": "Read: 'Once upon a time, a little mouse lived in a big house. One day, the mouse found a piece of cheese.' Where did the mouse live?",
+       "options": [
+        "in a big house",
+        "in a tree",
+        "under the sea",
+        "on the moon"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'The turtle was slow, but he never gave up. He won the race because he kept going.' What is the turtle like?",
+       "options": [
+        "lazy",
+        "determined",
+        "angry",
+        "afraid"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'A boy found a lost puppy in the park. He took the puppy home and called its owner.' What did the boy do with the puppy?",
+       "options": [
+        "left it in the park",
+        "sold it",
+        "took it home",
+        "ignored it"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: 'In the morning, the sun rose. Then the girl went to school.' What happened first?",
+       "options": [
+        "the girl went to school",
+        "the girl went to bed",
+        "the girl ate dinner",
+        "the sun rose"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'The king was sad because he lost his crown. A clever cat found it under the bed.' Who found the crown?",
+       "options": [
+        "a clever cat",
+        "the king",
+        "a farmer",
+        "the queen"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In a story, what is the ending?",
+       "options": [
+        "the first sentence of the story",
+        "how the story finishes",
+        "the list of characters",
+        "the cover of the book"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'Ali wanted a bike, so he saved his money for six months.' How did Ali get a bike?",
+       "options": [
+        "He borrowed a car.",
+        "He found a bike in the park.",
+        "He saved his money.",
+        "He asked a friend to buy it."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: 'The villain tried to steal the treasure, but the hero stopped him.' Who stopped the villain?",
+       "options": [
+        "the villain",
+        "the author",
+        "the reader",
+        "the hero"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence from a story shows a problem?",
+       "options": [
+        "The bridge broke, and the children could not cross.",
+        "The children played happily in the sun.",
+        "Everyone ate ice cream together.",
+        "The sky was blue and calm."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Read: 'Hind wrote a story about a brave fox. The fox saved the forest from a fire.' Who wrote the story?",
+       "options": [
+        "the fox",
+        "Hind",
+        "the forest",
+        "the fire"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكتابة وبناء الكلمات",
+     "titleEn": "Word Work and Writing",
+     "questions": [
+      {
+       "text": "Which word is an adjective in the sentence 'The tree is tall.'?",
+       "options": [
+        "tree",
+        "tall",
+        "is",
+        "the"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "beginnning",
+        "biginning",
+        "beginning",
+        "begining"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the correct order of the parts of a story?",
+       "options": [
+        "end, middle, beginning",
+        "middle, beginning, end",
+        "beginning, end, middle",
+        "beginning, middle, end"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the best opening for a story?",
+       "options": [
+        "Once upon a time",
+        "Goodbye forever",
+        "Please pass the salt",
+        "Turn left here"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is a good title for a story about a lost cat finding its way home?",
+       "options": [
+        "Math Homework",
+        "The Cat Who Came Home",
+        "Ten Red Apples",
+        "How to Make Tea"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is a synonym (same meaning) of 'big'?",
+       "options": [
+        "tiny",
+        "quiet",
+        "large",
+        "fast"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is an antonym (opposite) of 'happy'?",
+       "options": [
+        "glad",
+        "joyful",
+        "cheerful",
+        "sad"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses capital letters correctly?",
+       "options": [
+        "Yesterday, Sara found a shiny coin.",
+        "yesterday, Sara found a shiny coin.",
+        "Yesterday, sara found a shiny coin.",
+        "Yesterday, Sara found a Shiny coin."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word best completes the sentence? 'The hero was brave, so he ___ the children.'",
+       "options": [
+        "forgot",
+        "saved",
+        "missed",
+        "broke"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What should the ending of a story do?",
+       "options": [
+        "start the story",
+        "list the characters",
+        "finish the story and show what happened",
+        "repeat the title"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 4: مرح بعد المدرسة",
+   "titleEn": "Unit 4: After-School Fun",
+   "lessons": [
+    {
+     "titleAr": "المفردات",
+     "titleEn": "Vocabulary",
+     "questions": [
+      {
+       "text": "Which activity is a sport?",
+       "options": [
+        "drawing",
+        "football",
+        "singing",
+        "cooking"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means to move your body to music?",
+       "options": [
+        "dance",
+        "swim",
+        "read",
+        "paint"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where can you borrow books for free?",
+       "options": [
+        "kitchen",
+        "garden",
+        "library",
+        "bathroom"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which of these is a hobby?",
+       "options": [
+        "homework",
+        "bedtime",
+        "breakfast",
+        "painting"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a club?",
+       "options": [
+        "a kind of food",
+        "a group of people who do an activity together",
+        "a type of shoe",
+        "a place to sleep"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means to move through water using your arms and legs?",
+       "options": [
+        "swim",
+        "jump",
+        "climb",
+        "sit"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Who teaches the players in a sports team?",
+       "options": [
+        "baker",
+        "farmer",
+        "coach",
+        "pilot"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the opposite of start?",
+       "options": [
+        "finish",
+        "open",
+        "run",
+        "sing"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which one is a musical instrument?",
+       "options": [
+        "pillow",
+        "pencil",
+        "puzzle",
+        "piano"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which game is played with a racket and a small ball over a net?",
+       "options": [
+        "chess",
+        "tag",
+        "tennis",
+        "hide and seek"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "القواعد",
+     "titleEn": "Grammar",
+     "questions": [
+      {
+       "text": "She ___ playing football now.",
+       "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "They ___ swimming at the pool today.",
+       "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Mona ___ swim very well.",
+       "options": [
+        "is",
+        "does",
+        "can",
+        "are"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "We like playing in the park.",
+        "We like play in the park.",
+        "We likes playing in the park.",
+        "We like plays in the park."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: Let's ___ to the park.",
+       "options": [
+        "going",
+        "goes",
+        "gone",
+        "go"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Ahmed ___ basketball every Friday.",
+       "options": [
+        "play",
+        "playing",
+        "plays",
+        "played"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is the verb in 'Sara paints a picture'?",
+       "options": [
+        "Sara",
+        "paints",
+        "a",
+        "picture"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the correct question?",
+       "options": [
+        "You do like swimming?",
+        "Are you like swimming?",
+        "Does you like swimming?",
+        "Do you like swimming?"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "He ___ his homework after school.",
+       "options": [
+        "does",
+        "do",
+        "is",
+        "are"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence uses can't correctly?",
+       "options": [
+        "I can't to climb that tree.",
+        "I can't climb that tree.",
+        "I can't climbing that tree.",
+        "I no can climb that tree."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "قصة القراءة",
+     "titleEn": "Reading Story",
+     "questions": [
+      {
+       "text": "Read: \"Omar goes to the park after school. He rides his bike with his brother.\" Where does Omar go after school?",
+       "options": [
+        "the park",
+        "the library",
+        "the market",
+        "the pool"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Noura and her friends built a sandcastle at the beach. It took them two hours.\" What did they build?",
+       "options": [
+        "a kite",
+        "a snowman",
+        "a sandcastle",
+        "a cake"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Every Thursday, Faisal goes to art club. He paints pictures of animals.\" What does Faisal paint?",
+       "options": [
+        "cars",
+        "houses",
+        "flowers",
+        "pictures of animals"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Layla joined the swimming club. Her coach says she is getting faster every week.\" How is Layla doing?",
+       "options": [
+        "She is getting faster.",
+        "She is quitting the club.",
+        "She is sleeping in class.",
+        "She is not going anymore."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Yousef and his sister flew a kite on a windy day. The kite went high above the trees.\" What was the weather like?",
+       "options": [
+        "snowy",
+        "foggy",
+        "windy",
+        "rainy"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Hana wanted to read in the garden, but it started to rain. She went inside and read on the sofa.\" Why did Hana go inside?",
+       "options": [
+        "she was hungry",
+        "it started to rain",
+        "she was tired",
+        "her book was finished"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Most children in our class enjoy outdoor games. Ali likes football, Maha likes jump rope, and Saleh likes hide and seek.\" What is the main idea?",
+       "options": [
+        "Children should stay at home.",
+        "Children enjoy playing outdoor games.",
+        "Football is the only sport.",
+        "Maha does not like games."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Read: \"First, Reem packed her lunch. Then she put on her shoes. Finally, she went to the playground.\" What did Reem do first?",
+       "options": [
+        "She went to the playground.",
+        "She put on her shoes.",
+        "She went to bed.",
+        "She packed her lunch."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Tariq has a soccer game on Saturday at 9 o'clock. He must wear his green shirt.\" What day is Tariq's game?",
+       "options": [
+        "Saturday",
+        "Monday",
+        "Sunday",
+        "Thursday"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Mona's shoes are wet and muddy. She has been outside in the rain.\" What has Mona probably been doing?",
+       "options": [
+        "sleeping in bed",
+        "reading in the library",
+        "playing outside in the rain",
+        "cooking dinner"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكتابة وبناء الكلمات",
+     "titleEn": "Word Work and Writing",
+     "questions": [
+      {
+       "text": "What is the plural of bench?",
+       "options": [
+        "benches",
+        "benchs",
+        "benchies",
+        "bench's"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which two words make the word playground?",
+       "options": [
+        "plan and ground",
+        "play and round",
+        "play and ground",
+        "lay and ground"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence has the correct capital letters?",
+       "options": [
+        "yousef visits Jeddah in July.",
+        "Yousef visits jeddah in July.",
+        "Yousef visits Jeddah in July.",
+        "Yousef Visits Jeddah in july."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence ends with the correct punctuation to ask a question?",
+       "options": [
+        "Where is my ball.",
+        "Where is my ball!",
+        "Where is my ball,",
+        "Where is my ball?"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the correct spelling of the -ing form of swim?",
+       "options": [
+        "swiming",
+        "swimming",
+        "swimmed",
+        "swimmming"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word describes a day when the sun is shining?",
+       "options": [
+        "sunny",
+        "stormy",
+        "icy",
+        "foggy"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which group of words is a complete sentence?",
+       "options": [
+        "Went to the park.",
+        "To the park with my friends.",
+        "We went to the park.",
+        "My friends and the park."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means the opposite of slow?",
+       "options": [
+        "tall",
+        "soft",
+        "old",
+        "fast"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word best completes the sentence? \"First we ate lunch. ____ we played outside.\"",
+       "options": [
+        "Blue",
+        "Then",
+        "Under",
+        "Happy"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word has three syllables?",
+       "options": [
+        "cat",
+        "ball",
+        "banana",
+        "sun"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 5: المرح في الهواء الطلق",
+   "titleEn": "Unit 5: Outdoor Fun",
+   "lessons": [
+    {
+     "titleAr": "المفردات",
+     "titleEn": "Vocabulary",
+     "questions": [
+      {
+       "text": "What do you fly on a windy day?",
+       "options": [
+        "kite",
+        "spoon",
+        "sock",
+        "shelf"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word names a place with swings and slides?",
+       "options": [
+        "library",
+        "playground",
+        "bakery",
+        "classroom"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you sleep in when you go camping?",
+       "options": [
+        "sofa",
+        "carpet",
+        "tent",
+        "kettle"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which activity means walking a long way in nature?",
+       "options": [
+        "hiking",
+        "baking",
+        "painting",
+        "sleeping"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a picnic?",
+       "options": [
+        "a type of bicycle",
+        "a long train trip",
+        "sleeping in a bed",
+        "eating a meal outdoors"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes weather when water falls from the clouds?",
+       "options": [
+        "sunny",
+        "windy",
+        "rainy",
+        "dry"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you ride on two wheels?",
+       "options": [
+        "bicycle",
+        "boat",
+        "train",
+        "airplane"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which thing is part of a playground?",
+       "options": [
+        "refrigerator",
+        "oven",
+        "television",
+        "slide"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Where do wild animals live?",
+       "options": [
+        "kitchen",
+        "forest",
+        "bank",
+        "hospital"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does it mean to climb?",
+       "options": [
+        "to go up a tree or a hill",
+        "to swim across a lake",
+        "to sit on a chair",
+        "to sing a song"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "القواعد",
+     "titleEn": "Grammar",
+     "questions": [
+      {
+       "text": "The kite is ___ the sky.",
+       "options": [
+        "in",
+        "under",
+        "behind",
+        "beside"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The ball rolled ___ the car.",
+       "options": [
+        "on",
+        "under",
+        "in",
+        "at"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "There ___ three trees in the park.",
+       "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "There ___ a lake near our camp.",
+       "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "My brother ___ ride a bike very fast.",
+       "options": [
+        "is",
+        "does",
+        "can",
+        "are"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "The children plays outside every day.",
+        "The children playing outside every day.",
+        "The children play outside every day.",
+        "The children play outside every days."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Our house is ___ the park.",
+       "options": [
+        "under",
+        "next to",
+        "inside",
+        "above"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "There ___ two ducks in the pond.",
+       "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Sara likes to ___ in the lake in summer.",
+       "options": [
+        "write",
+        "sleep",
+        "sing",
+        "swim"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which question is correct?",
+       "options": [
+        "Can you flies a kite?",
+        "You can fly a kite?",
+        "Can you fly a kite?",
+        "Are can you fly a kite?"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "قصة القراءة",
+     "titleEn": "Reading Story",
+     "questions": [
+      {
+       "text": "Read: \"On Saturday, the family went camping. They set up a green tent near the lake.\" What color was the tent?",
+       "options": [
+        "blue",
+        "red",
+        "green",
+        "yellow"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Ibrahim flew his kite over the field. The wind was strong, and the kite flew high.\" What helped the kite fly high?",
+       "options": [
+        "the wind",
+        "the rain",
+        "the sand",
+        "the snow"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"At the picnic, we ate sandwiches and fruit on a blanket under a big tree.\" Where did they eat?",
+       "options": [
+        "in a car",
+        "at school",
+        "in a kitchen",
+        "on a blanket under a big tree"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Mariam hiked in the hills for two hours. She saw many birds.\" How long did Mariam hike?",
+       "options": [
+        "two days",
+        "two hours",
+        "ten minutes",
+        "one week"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Hamad and his friends played tag on the playground. Hamad caught someone first.\" What game did they play?",
+       "options": [
+        "tag",
+        "chess",
+        "soccer",
+        "basketball"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Many animals live in the forest. Bears, deer, and owls all make their homes there.\" What is the main idea?",
+       "options": [
+        "Forests are always cold.",
+        "Owls cannot fly.",
+        "Many animals live in the forest.",
+        "Bears live in the city."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"First, we set up the tent. Then, we made a fire. Last, we told stories.\" What did they do last?",
+       "options": [
+        "set up the tent",
+        "made a fire",
+        "went swimming",
+        "told stories"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"The picnic basket is empty, and the blanket has crumbs on it.\" What probably happened?",
+       "options": [
+        "They forgot to pack food.",
+        "They ate all the food.",
+        "They never opened the basket.",
+        "They cleaned the blanket."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Read: \"Nora's bike has a flat tire. She walked her bike to the shop to get it fixed.\" Why did Nora walk her bike?",
+       "options": [
+        "She was lost.",
+        "Her bike was too small.",
+        "Because the tire was flat.",
+        "She wanted exercise."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"The sun is very bright today, so everyone wore sunglasses at the beach.\" What is the weather probably like?",
+       "options": [
+        "snowy",
+        "stormy",
+        "icy",
+        "sunny"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكتابة وبناء الكلمات",
+     "titleEn": "Word Work and Writing",
+     "questions": [
+      {
+       "text": "Which two words make sunshine?",
+       "options": [
+        "sum and shine",
+        "sun and shine",
+        "sun and shin",
+        "son and shine"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is made from rain and bow?",
+       "options": [
+        "rainbow",
+        "rainfall",
+        "bowrain",
+        "rainy"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of child?",
+       "options": [
+        "childs",
+        "childes",
+        "childrens",
+        "children"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of city?",
+       "options": [
+        "citys",
+        "citie",
+        "cities",
+        "cityes"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How many syllables are in the word picnic?",
+       "options": [
+        "one",
+        "two",
+        "three",
+        "four"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word correctly compares two things? The tree is ___ than the bush.",
+       "options": [
+        "taller",
+        "tallest",
+        "more tallest",
+        "tall"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence describes a park best?",
+       "options": [
+        "The park has big green trees and a bright playground.",
+        "Yesterday I ate pizza.",
+        "My dog likes to sleep.",
+        "We walked to school."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "playgrownd",
+        "playgound",
+        "playground",
+        "plaiground"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence should end with an exclamation mark?",
+       "options": [
+        "What a beautiful sunny day?",
+        "Is it a sunny day.",
+        "It is a sunny day,",
+        "What a beautiful sunny day!"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In 'The kids jumped over the puddle,' which word is a verb?",
+       "options": [
+        "kids",
+        "jumped",
+        "puddle",
+        "over"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 6: حوادث المنزل",
+   "titleEn": "Unit 6: House Accidents",
+   "lessons": [
+    {
+     "titleAr": "المفردات",
+     "titleEn": "Vocabulary",
+     "questions": [
+      {
+       "text": "What do you use to clean a floor?",
+       "options": [
+        "fork",
+        "pillow",
+        "mop",
+        "spoon"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you use to cut paper?",
+       "options": [
+        "spoon",
+        "scissors",
+        "sock",
+        "cup"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do you put on a small cut to protect it?",
+       "options": [
+        "blanket",
+        "candle",
+        "toothbrush",
+        "bandage"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a spill?",
+       "options": [
+        "a type of bread",
+        "a loud sound",
+        "liquid that falls out of a container by accident",
+        "a bedroom"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means to hurt your skin so that it bleeds?",
+       "options": [
+        "sleep",
+        "cut",
+        "dance",
+        "paint"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the opposite of safe?",
+       "options": [
+        "helpful",
+        "clean",
+        "quiet",
+        "dangerous"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do you use to sweep dust from the floor?",
+       "options": [
+        "broom",
+        "oven",
+        "towel",
+        "kettle"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which room has a stove and a fridge?",
+       "options": [
+        "bathroom",
+        "garage",
+        "kitchen",
+        "bedroom"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is first aid?",
+       "options": [
+        "a type of stove",
+        "help given to someone who is hurt, before a doctor arrives",
+        "a dance step",
+        "a ball game"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What does careful mean?",
+       "options": [
+        "moving very fast",
+        "being very loud",
+        "feeling very sleepy",
+        "paying attention to avoid harm or mistakes"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "القواعد",
+     "titleEn": "Grammar",
+     "questions": [
+      {
+       "text": "Yesterday, Sami ___ a plate.",
+       "options": [
+        "break",
+        "breaks",
+        "broke",
+        "breaking"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She ___ on the wet floor and hurt her knee.",
+       "options": [
+        "fell",
+        "falls",
+        "fall",
+        "falling"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "They ___ in the kitchen when the glass broke.",
+       "options": [
+        "was",
+        "were",
+        "are",
+        "be"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Mona ___ her finger while she was cutting bread.",
+       "options": [
+        "cuts",
+        "cutting",
+        "cuted",
+        "cut"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is in the past tense?",
+       "options": [
+        "I hurt my hand yesterday.",
+        "I hurt my hand every day.",
+        "I am hurting my hand now.",
+        "I will hurt my hand tomorrow."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "He ___ a bandage from the drawer.",
+       "options": [
+        "gets",
+        "getting",
+        "got",
+        "will get"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the past tense of run?",
+       "options": [
+        "runned",
+        "ran",
+        "runs",
+        "running"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Yesterday, the boys ___ football in the yard.",
+       "options": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which negative sentence is correct?",
+       "options": [
+        "I did not broke the vase.",
+        "I didn't broke the vase.",
+        "I did not break the vase.",
+        "I not did break the vase."
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence uses was correctly?",
+       "options": [
+        "The floor were wet after the spill.",
+        "The floor was wet after the spill.",
+        "The floor are wet after the spill.",
+        "The floor be wet after the spill."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "قصة القراءة",
+     "titleEn": "Reading Story",
+     "questions": [
+      {
+       "text": "Read: \"Rania was cooking pasta. She left the pot on the stove and went to answer the phone. The water boiled over.\" Why did the water boil over?",
+       "options": [
+        "Rania left the pot on the stove.",
+        "Rania turned off the stove.",
+        "Rania used a cold pot.",
+        "The phone rang twice."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Khalid ran into the hall and slipped on the shiny floor. He fell, but he was not hurt.\" What happened to Khalid?",
+       "options": [
+        "He was hit by a ball.",
+        "He won a race.",
+        "He slipped and fell.",
+        "He cut his hand."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Lama spilled juice on the table. She got a towel and wiped it up quickly.\" What did Lama use to clean?",
+       "options": [
+        "a mop",
+        "a bandage",
+        "a spoon",
+        "a towel"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Omar cut his finger with a knife. His mother put a bandage on it.\" Who put the bandage on Omar's finger?",
+       "options": [
+        "his mother",
+        "his teacher",
+        "his friend",
+        "his brother"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"After the accident, the family cleaned the kitchen. First they swept the glass, then they mopped the floor.\" What did they do first?",
+       "options": [
+        "They mopped the floor.",
+        "They swept the glass.",
+        "They cooked dinner.",
+        "They went to bed."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Dad's vase fell off the shelf and broke. Everyone was sad, but Dad said accidents happen.\" What did Dad say?",
+       "options": [
+        "Never touch the shelf.",
+        "Buy a new house.",
+        "Accidents happen.",
+        "Throw away the broom."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"Noor was careful when she carried the hot soup. She did not spill any.\" Why did Noor not spill the soup?",
+       "options": [
+        "She was very tired.",
+        "The soup was cold.",
+        "She used a big bowl.",
+        "She was careful."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Read: \"Accidents can happen at home. That is why we keep knives away from children and clean up spills quickly.\" What is the main idea?",
+       "options": [
+        "Home safety helps prevent accidents.",
+        "Knives are toys.",
+        "Spills are fun to clean.",
+        "Children never fall."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Read: \"Yara fell off her bike and scraped her knee. Her dad cleaned the cut and put on a bandage.\" How did Yara's dad help her?",
+       "options": [
+        "He took her to the park.",
+        "He cleaned the cut and put a bandage on it.",
+        "He gave her a new bike.",
+        "He painted her knee."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Read: \"The stove is still hot. Do not touch it until it cools down.\" What should you do?",
+       "options": [
+        "Touch it quickly to test it.",
+        "Put a towel on it and leave.",
+        "Cover it with a sheet of paper.",
+        "Wait until it cools down before touching it."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكتابة وبناء الكلمات",
+     "titleEn": "Word Work and Writing",
+     "questions": [
+      {
+       "text": "What is the opposite of careful?",
+       "options": [
+        "cheerful",
+        "helpful",
+        "careless",
+        "painful"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means \"full of care\"?",
+       "options": [
+        "careless",
+        "careful",
+        "carefree",
+        "cared"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does \"harmless\" mean?",
+       "options": [
+        "full of harm",
+        "very harmful",
+        "without harm",
+        "hurting badly"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of knife?",
+       "options": [
+        "knifes",
+        "knives",
+        "knife's",
+        "knivs"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "accident",
+        "acident",
+        "accidnet",
+        "acsident"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is made from bath and room?",
+       "options": [
+        "roombath",
+        "bathtub",
+        "bathroom",
+        "bathing"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In \"She walked slowly to the kitchen,\" which word tells how she walked?",
+       "options": [
+        "kitchen",
+        "She",
+        "walked",
+        "slowly"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word completes the sentence? \"First we swept. Then we mopped. ____ we put the mop away.\"",
+       "options": [
+        "Yesterday",
+        "Finally",
+        "Under",
+        "Happy"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is a warning?",
+       "options": [
+        "The floor is very shiny.",
+        "Be careful, the floor is wet!",
+        "I like the new mop.",
+        "We cleaned the kitchen today."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word rhymes with cut?",
+       "options": [
+        "cap",
+        "bed",
+        "cold",
+        "hut"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 7: الحياة البرية",
+   "titleEn": "Unit 7: Wildlife",
+   "lessons": [
+    {
+     "titleAr": "المفردات",
+     "titleEn": "Vocabulary",
+     "questions": [
+      {
+       "text": "Which animal is the tallest animal in the world?",
+       "options": [
+        "Elephant",
+        "Giraffe",
+        "Camel",
+        "Zebra"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal has black and white stripes?",
+       "options": [
+        "Zebra",
+        "Camel",
+        "Penguin",
+        "Dolphin"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does a camel have on its back?",
+       "options": [
+        "Wings",
+        "Shells",
+        "Humps",
+        "Spots"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal lives in the sea and breathes air?",
+       "options": [
+        "Shark",
+        "Crab",
+        "Octopus",
+        "Dolphin"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which bird cannot fly?",
+       "options": [
+        "Eagle",
+        "Penguin",
+        "Owl",
+        "Parrot"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which animal has no legs?",
+       "options": [
+        "Snake",
+        "Frog",
+        "Lizard",
+        "Crab"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which of these is an insect?",
+       "options": [
+        "Spider",
+        "Lizard",
+        "Ant",
+        "Frog"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a group of lions called?",
+       "options": [
+        "A herd",
+        "A flock",
+        "A school",
+        "A pride"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which animal is a carnivore?",
+       "options": [
+        "Lion",
+        "Zebra",
+        "Camel",
+        "Giraffe"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which animal is the largest animal on land?",
+       "options": [
+        "Giraffe",
+        "Elephant",
+        "Hippo",
+        "Rhino"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "القواعد",
+     "titleEn": "Grammar",
+     "questions": [
+      {
+       "text": "Choose the correct word: A fish ___ swim.",
+       "options": [
+        "cans",
+        "is",
+        "can",
+        "do"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct word: A penguin ___ fly.",
+       "options": [
+        "can't",
+        "can",
+        "cans",
+        "is"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct word: The giraffe ___ a long neck.",
+       "options": [
+        "have",
+        "is",
+        "are",
+        "has"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct word: Zebras ___ grass.",
+       "options": [
+        "eats",
+        "eat",
+        "ate",
+        "eating"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Does a rabbit eat meat?",
+       "options": [
+        "Yes, it does.",
+        "Yes, it is.",
+        "No, it does not.",
+        "No, it is not."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct word: ___ owls hunt at night?",
+       "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "A monkey live in trees.",
+        "A monkeys lives in trees.",
+        "A monkey lives in tree.",
+        "A monkey lives in trees."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct words: Snakes ___ legs.",
+       "options": [
+        "does not have",
+        "do not have",
+        "have",
+        "has"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct word: There ___ two camels in the desert.",
+       "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct word: The monkeys ___ bananas.",
+       "options": [
+        "likes",
+        "like",
+        "liking",
+        "liked"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "قصة القراءة",
+     "titleEn": "Reading Story",
+     "questions": [
+      {
+       "text": "What is a character in a story?",
+       "options": [
+        "The place where the story happens",
+        "The last page of the book",
+        "A person or animal in the story",
+        "A word that means the same thing"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the setting of a story?",
+       "options": [
+        "Where and when the story happens",
+        "The main idea of the story",
+        "The name of the author",
+        "The lesson at the end"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the main idea of a paragraph?",
+       "options": [
+        "The first word of the paragraph",
+        "The number of sentences",
+        "The name of the book",
+        "The most important idea of the paragraph"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word shows the order of events?",
+       "options": [
+        "Blue",
+        "First",
+        "Quickly",
+        "Under"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a fact?",
+       "options": [
+        "An idea that only the writer likes",
+        "A question the writer asks",
+        "Something that is true and can be checked",
+        "A title of a chapter"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is an opinion?",
+       "options": [
+        "Lions have four legs.",
+        "Lions are the most beautiful animals.",
+        "Lions eat meat.",
+        "A lion is a big cat."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'predict' mean when you read?",
+       "options": [
+        "To read very fast",
+        "To say the last word",
+        "To close a book",
+        "To guess what will happen next"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What helps you understand a new word in a story?",
+       "options": [
+        "The sentences around the word",
+        "The page number",
+        "The cover of the book",
+        "The author's name"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does the title of a story tell you?",
+       "options": [
+        "How many pages it has",
+        "What the story is mainly about",
+        "Who printed it",
+        "The price of the book"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the problem in a story?",
+       "options": [
+        "The place where the story happens",
+        "The final page of the book",
+        "The trouble the main character must solve",
+        "A word the reader does not know"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكتابة وبناء الكلمات",
+     "titleEn": "Word Work and Writing",
+     "questions": [
+      {
+       "text": "What is the plural of 'mouse'?",
+       "options": [
+        "mice",
+        "mouses",
+        "mices",
+        "mousies"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'wolf'?",
+       "options": [
+        "wolfs",
+        "wolfes",
+        "wolve",
+        "wolves"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'sheep'?",
+       "options": [
+        "sheeps",
+        "sheep",
+        "sheepes",
+        "sheeples"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means 'not happy'?",
+       "options": [
+        "rehappy",
+        "happily",
+        "unhappy",
+        "happyful"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In the word 'reread', what does 're-' mean?",
+       "options": [
+        "again",
+        "not",
+        "before",
+        "very"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which name is written correctly?",
+       "options": [
+        "saudi arabia",
+        "Saudi arabia",
+        "saudi Arabia",
+        "Saudi Arabia"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence has correct punctuation?",
+       "options": [
+        "The owl sleeps all day",
+        "The owl sleeps all day.",
+        "The owl sleeps all day?",
+        "The owl, sleeps all day."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means 'full of care'?",
+       "options": [
+        "careless",
+        "carefree",
+        "careful",
+        "carefully"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word is a compound word?",
+       "options": [
+        "butterfly",
+        "happy",
+        "animal",
+        "zebras"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What mark ends a sentence that tells something?",
+       "options": [
+        "A comma",
+        "A question mark",
+        "An apostrophe",
+        "A full stop"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة 8: الطقس",
+   "titleEn": "Unit 8: Weather",
+   "lessons": [
+    {
+     "titleAr": "المفردات",
+     "titleEn": "Vocabulary",
+     "questions": [
+      {
+       "text": "Which word describes weather when rain is falling?",
+       "options": [
+        "rainy",
+        "sunny",
+        "windy",
+        "snowy"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes weather when the sky has no clouds and the sun shines?",
+       "options": [
+        "cloudy",
+        "foggy",
+        "sunny",
+        "stormy"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes weather when the wind blows strongly?",
+       "options": [
+        "snowy",
+        "windy",
+        "sunny",
+        "rainy"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word describes weather when snow falls from the sky?",
+       "options": [
+        "foggy",
+        "windy",
+        "cloudy",
+        "snowy"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is fog?",
+       "options": [
+        "A thick cloud near the ground that makes it hard to see",
+        "Very hot air",
+        "A strong wind",
+        "Water falling from the sky"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a thunderstorm?",
+       "options": [
+        "A hot sunny day",
+        "A day with no clouds",
+        "A cold morning with frost",
+        "A storm with rain, thunder and lightning"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which season is usually the hottest in Saudi Arabia?",
+       "options": [
+        "Winter",
+        "Summer",
+        "Spring",
+        "Autumn"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means the opposite of 'hot'?",
+       "options": [
+        "cold",
+        "warm",
+        "sunny",
+        "windy"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What do we use to measure temperature?",
+       "options": [
+        "A ruler",
+        "A clock",
+        "A thermometer",
+        "A compass"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is hail?",
+       "options": [
+        "Warm rain",
+        "A strong wind",
+        "A bright rainbow",
+        "Small balls of ice falling from clouds"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "القواعد",
+     "titleEn": "Grammar",
+     "questions": [
+      {
+       "text": "Choose the correct word: It ___ raining now.",
+       "options": [
+        "are",
+        "am",
+        "is",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct word: The children ___ playing outside.",
+       "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct word: I ___ wearing a jacket because it is cold.",
+       "options": [
+        "is",
+        "are",
+        "be",
+        "am"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which question asks about the weather?",
+       "options": [
+        "What is your name?",
+        "What is the weather like today?",
+        "Where do you live?",
+        "How old are you?"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct word: ___ it windy today?",
+       "options": [
+        "Is",
+        "Are",
+        "Does",
+        "Do"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct words: Look! Ahmed ___ an umbrella.",
+       "options": [
+        "holds",
+        "hold",
+        "is holding",
+        "holding"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "It are sunny today.",
+        "It is sunny today.",
+        "It sunny is today.",
+        "It is sunnys today."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct word: There ___ clouds in the sky.",
+       "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct word: Right now, the sun ___ shining.",
+       "options": [
+        "are",
+        "was",
+        "is",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is in the present continuous?",
+       "options": [
+        "The wind blows every day.",
+        "The wind blew yesterday.",
+        "The wind will blow tomorrow.",
+        "The wind is blowing."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "قصة القراءة",
+     "titleEn": "Reading Story",
+     "questions": [
+      {
+       "text": "Which word shows that the story is ending?",
+       "options": [
+        "Under",
+        "Happy",
+        "Because",
+        "Finally"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the climax of a story?",
+       "options": [
+        "The most exciting part",
+        "The first page",
+        "The author's name",
+        "The last word of the title"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What is the conclusion of a story?",
+       "options": [
+        "Who wrote the story",
+        "What the cover looks like",
+        "How the story ends",
+        "The name of the publisher"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A story says: 'the sky was grey and the wind was strong.' What is the weather most likely?",
+       "options": [
+        "Very hot and sunny",
+        "Cloudy and windy",
+        "A clear blue sky",
+        "Calm and warm"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the sequence of a story?",
+       "options": [
+        "The order in which events happen",
+        "The name of the main character",
+        "The place where the story happens",
+        "The meaning of a new word"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A story says: 'First, it rained. Then, the streets were wet.' Which event happened first?",
+       "options": [
+        "The streets were wet.",
+        "The sun came out.",
+        "It rained.",
+        "The wind stopped."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a summary?",
+       "options": [
+        "A long list of every word",
+        "A short description of the main points",
+        "A question at the end of the story",
+        "A picture on the cover"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What is dialogue in a story?",
+       "options": [
+        "The description of the weather",
+        "The title of each chapter",
+        "The name of the author",
+        "The words spoken by the characters"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What should a reader do when they see a word they do not know?",
+       "options": [
+        "Use the sentence to guess the meaning",
+        "Skip the whole story",
+        "Close the book",
+        "Ask for the page number"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which of these is a fact?",
+       "options": [
+        "Rainy days are the most boring.",
+        "Snow is the best weather of all.",
+        "Sunny days are much nicer than rainy days.",
+        "Rain falls from clouds."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكتابة وبناء الكلمات",
+     "titleEn": "Word Work and Writing",
+     "questions": [
+      {
+       "text": "What is the plural of 'child'?",
+       "options": [
+        "children",
+        "childs",
+        "childes",
+        "childrens"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which two words make the word 'sunflower'?",
+       "options": [
+        "sun + fly",
+        "sun + flower",
+        "son + flower",
+        "suns + lower"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is a noun?",
+       "options": [
+        "cloudy",
+        "windy",
+        "sunny",
+        "thunder"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Add '-y' to 'rain'. What word do you get?",
+       "options": [
+        "raining",
+        "rainful",
+        "rainy",
+        "rainer"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which day is written correctly?",
+       "options": [
+        "Friday",
+        "friday",
+        "Fryday",
+        "Frday"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is written correctly?",
+       "options": [
+        "it is cold in winter.",
+        "It is cold in winter.",
+        "It is cold in winter",
+        "It is cold in Winter."
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the best opening sentence for a weather report?",
+       "options": [
+        "My favorite food is pizza.",
+        "I like my bicycle a lot.",
+        "Today is sunny and warm in Riyadh.",
+        "Cats have soft fur."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the plural of 'city'?",
+       "options": [
+        "citys",
+        "citie",
+        "cityes",
+        "cities"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is a verb?",
+       "options": [
+        "rainbow",
+        "blow",
+        "snowy",
+        "sunny"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is spelled correctly?",
+       "options": [
+        "thermometer",
+        "thermomiter",
+        "termometer",
+        "thermomater"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

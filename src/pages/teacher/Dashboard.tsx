@@ -15,7 +15,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { toast } from "@/components/ui/sonner";
 import { TryGameButton } from "@/components/TryGameButton";
 import { Buddy } from "@/components/site/Buddy";
-import { GRADE6, LOOK } from "@/lib/library";
+import { SHELF, look } from "@/lib/library";
 import { Library as LibraryIcon } from "lucide-react";
 import { shrinkPhoto, MAX_PHOTOS } from "@/lib/photo";
 
@@ -545,12 +545,12 @@ const Dashboard = () => {
           <Link to="/app/library" className="text-sm font-semibold text-primary/70 hover:text-accent">{ar ? "افتح المكتبة" : "Open the library"} →</Link>
         </div>
         <p className="mt-1 mb-5 text-sm text-muted-foreground">
-          {ar ? "دروس الصف السادس جاهزة للعب، وتدريب نافس بمستوياته." : "Grade 6 lessons ready to play, and Nafs practice by level."}
+          {ar ? "دروس جاهزة للعب من المنهج، من الصف الأول إلى الثالث الثانوي، وتدريب نافس بمستوياته." : "Ready-to-play lessons from the curriculum, grade 1 to 12, and Nafs practice by level."}
         </p>
         <div className="grid grid-cols-4 sm:grid-cols-8 gap-x-2 gap-y-4">
-          {GRADE6.map(s => (
+          {SHELF.map(s => (
             <Link key={s.id} to={`/app/library?s=${s.id}`} className="group flex flex-col items-center gap-2 text-center">
-              <Buddy shape={LOOK[s.id].shape} color={LOOK[s.id].color} mood="smile"
+              <Buddy shape={look(s.id).shape} color={look(s.id).color} mood="smile"
                 className="w-12 sm:w-14 transition-transform group-hover:-translate-y-1 group-hover:scale-110" />
               <span className="text-[12px] font-semibold leading-tight text-foreground/75 group-hover:text-foreground">{ar ? s.nameAr : s.nameEn}</span>
             </Link>

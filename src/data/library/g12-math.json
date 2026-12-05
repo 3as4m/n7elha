@@ -1,0 +1,1307 @@
+{
+ "id": "math",
+ "nameAr": "الرياضيات",
+ "nameEn": "Math",
+ "units": [
+  {
+   "titleAr": "تحليل الدوال",
+   "titleEn": "Analyzing Functions",
+   "lessons": [
+    {
+     "titleAr": "الدوال وتمثيلاتها",
+     "titleEn": "Functions and their graphs",
+     "questions": [
+      {
+       "text": "إذا كانت f(x) = 2x + 3 فما قيمة f(4)؟",
+       "options": [
+        "11",
+        "9",
+        "13",
+        "7"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مجال الدالة f(x) = 1/(x - 2)؟",
+       "options": [
+        "جميع الأعداد الحقيقية ما عدا -2",
+        "جميع الأعداد الحقيقية ما عدا 2",
+        "جميع الأعداد الحقيقية ما عدا 0",
+        "[2, ∞)"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مدى الدالة f(x) = x² على مجموعة الأعداد الحقيقية؟",
+       "options": [
+        "(0, ∞)",
+        "ℝ",
+        "[0, ∞)",
+        "(-∞, 0]"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي العبارات التالية تعني أن الدالة زوجية؟",
+       "options": [
+        "f(-x) = -f(x) لكل x في المجال",
+        "f(0) = 1",
+        "f(x) = x",
+        "f(-x) = f(x) لكل x في المجال"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما نوع الدالة f(x) = x³ من حيث التماثل؟",
+       "options": [
+        "دالة فردية",
+        "دالة زوجية",
+        "دالة ثابتة",
+        "ليست لها أي تماثل"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا قطع الخط الرأسي منحنى في أكثر من نقطة، فماذا يعني ذلك؟",
+       "options": [
+        "المنحنى يمثل دالة زوجية",
+        "المنحنى لا يمثل دالة",
+        "المنحنى يمثل دالة ثابتة",
+        "المنحنى يمثل دالة فردية"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجال الدالة f(x) = √(x - 1)؟",
+       "options": [
+        "(1, ∞)",
+        "(-∞, 1]",
+        "[1, ∞)",
+        "ℝ"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت f(x) = |x - 3| فما قيمة f(1)؟",
+       "options": [
+        "-2",
+        "4",
+        "0",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مجال الدالة f(x) = √(4 - x²)؟",
+       "options": [
+        "[-2, 2]",
+        "(-∞, -2] ∪ [2, ∞)",
+        "[0, 2]",
+        "ℝ"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "إذا كانت f(x) = (x² - 4)/(x - 2) حيث x ≠ 2، فما قيمة f(3)؟",
+       "options": [
+        "1",
+        "5",
+        "7",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "تحويلات الدوال",
+     "titleEn": "Function transformations",
+     "questions": [
+      {
+       "text": "الدالة g(x) = f(x) + 3 تنقل منحنى f بمقدار:",
+       "options": [
+        "3 وحدات لأسفل",
+        "3 وحدات لليمين",
+        "3 وحدات لأعلى",
+        "3 وحدات لليسار"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "الدالة g(x) = f(x - 2) تنقل منحنى f بمقدار:",
+       "options": [
+        "وحدتين لليسار",
+        "وحدتين لأعلى",
+        "وحدتين لأسفل",
+        "وحدتين لليمين"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "الدالة g(x) = -f(x) تمثل انعكاس منحنى f حول:",
+       "options": [
+        "محور x",
+        "محور y",
+        "نقطة الأصل",
+        "المستقيم y = x"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "الدالة g(x) = 2f(x) تمثل تمدداً رأسياً عامله:",
+       "options": [
+        "1/2",
+        "2",
+        "-2",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كانت f(x) = x² و g(x) = f(x + 1) - 4، فما رأس منحنى g؟",
+       "options": [
+        "(1, -4)",
+        "(-1, 4)",
+        "(-1, -4)",
+        "(1, 4)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما رأس منحنى الدالة g(x) = |x - 5| + 2؟",
+       "options": [
+        "(-5, 2)",
+        "(5, -2)",
+        "(2, 5)",
+        "(5, 2)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "الدالة g(x) = f(-x) تمثل انعكاس منحنى f حول:",
+       "options": [
+        "محور y",
+        "محور x",
+        "نقطة الأصل",
+        "المستقيم y = x"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كانت f(x) = x²، فما معادلة الدالة الناتجة عن إزاحة f 3 وحدات لليمين ثم انعكاسها حول محور x؟",
+       "options": [
+        "y = (x - 3)²",
+        "y = -(x - 3)²",
+        "y = -(x + 3)²",
+        "y = (x + 3)²"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما أصغر قيمة للدالة f(x) = (x - 1)² + 2؟",
+       "options": [
+        "1",
+        "-1",
+        "2",
+        "0"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مدى الدالة g(x) = √x - 4؟",
+       "options": [
+        "[4, ∞)",
+        "(-∞, -4]",
+        "[0, ∞)",
+        "[-4, ∞)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "النهايات",
+     "titleEn": "Limits",
+     "questions": [
+      {
+       "text": "ما قيمة lim(x→2) (3x + 1)؟",
+       "options": [
+        "7",
+        "5",
+        "6",
+        "9"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة lim(x→3) (x² - 9)/(x - 3)؟",
+       "options": [
+        "0",
+        "6",
+        "3",
+        "غير موجودة"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة lim(x→∞) 1/x؟",
+       "options": [
+        "1",
+        "∞",
+        "0",
+        "-1"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة lim(x→∞) (2x² + 1)/(x² - 3)؟",
+       "options": [
+        "0",
+        "∞",
+        "1/3",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة lim(x→0) (sin x)/x؟",
+       "options": [
+        "1",
+        "0",
+        "∞",
+        "غير موجودة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة lim(x→1⁻) |x - 1|/(x - 1)؟",
+       "options": [
+        "1",
+        "-1",
+        "0",
+        "غير موجودة"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة lim(x→-2) (x² - 4)/(x + 2)؟",
+       "options": [
+        "4",
+        "0",
+        "-4",
+        "2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "تكون الدالة f متصلة عند x = a إذا:",
+       "options": [
+        "كان f(a) = 0 فقط",
+        "كانت النهاية عند a غير موجودة",
+        "كانت f غير معرّفة عند a",
+        "كانت النهاية عند a موجودة وتساوي f(a)"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة lim(x→2) (x³ - 8)/(x - 2)؟",
+       "options": [
+        "12",
+        "8",
+        "4",
+        "0"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة lim(x→4) √x؟",
+       "options": [
+        "4",
+        "2",
+        "16",
+        "-2"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الدوال الأسية واللوغاريتمية",
+   "titleEn": "Exponential and Logarithmic Functions",
+   "lessons": [
+    {
+     "titleAr": "الدوال الأسية",
+     "titleEn": "Exponential functions",
+     "questions": [
+      {
+       "text": "ما قيمة 2³؟",
+       "options": [
+        "6",
+        "9",
+        "8",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة 3⁰؟",
+       "options": [
+        "0",
+        "3",
+        "غير معرّفة",
+        "1"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "الدالة f(x) = (1/2)^x:",
+       "options": [
+        "متناقصة",
+        "متزايدة",
+        "ثابتة",
+        "زوجية"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مجال الدالة الأسية y = a^x حيث a > 0 و a ≠ 1؟",
+       "options": [
+        "(0, ∞)",
+        "ℝ",
+        "[0, ∞)",
+        "(1, ∞)"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مدى الدالة y = 2^x؟",
+       "options": [
+        "ℝ",
+        "[0, ∞)",
+        "(0, ∞)",
+        "(1, ∞)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما نقطة تقاطع منحنى y = 5^x مع المحور y؟",
+       "options": [
+        "(1, 0)",
+        "(0, 5)",
+        "(5, 0)",
+        "(0, 1)"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة x التي تحقق 2^x = 16؟",
+       "options": [
+        "4",
+        "2",
+        "8",
+        "16"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة x التي تحقق 3^(x+1) = 27؟",
+       "options": [
+        "3",
+        "2",
+        "1",
+        "26"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "يتزايد عدد سكان مدينة بمعدل 5% سنوياً، وعدده الحالي 1000 نسمة. وفق النموذج N = 1000 · (1.05)^t، كم يكون العدد بعد سنتين؟",
+       "options": [
+        "1100",
+        "1050",
+        "1102.5",
+        "1200"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "تتناقص كتلة مادة مشعة إلى النصف كل 3 سنوات، وكتلتها الابتدائية 100 غرام. وفق N = 100 · (1/2)^(t/3)، ما كتلتها بعد 6 سنوات؟",
+       "options": [
+        "50",
+        "12.5",
+        "33.3",
+        "25"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الدوال اللوغاريتمية",
+     "titleEn": "Logarithmic functions",
+     "questions": [
+      {
+       "text": "ما قيمة log₂ 8؟",
+       "options": [
+        "3",
+        "4",
+        "2",
+        "8"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة log₁₀ 0.01؟",
+       "options": [
+        "2",
+        "-2",
+        "-1",
+        "0.01"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة log₅ 1؟",
+       "options": [
+        "1",
+        "5",
+        "0",
+        "غير معرّفة"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة log₃ (1/9)؟",
+       "options": [
+        "2",
+        "-9",
+        "1/2",
+        "-2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجال الدالة f(x) = log x؟",
+       "options": [
+        "(0, ∞)",
+        "ℝ",
+        "[0, ∞)",
+        "(-∞, 0)"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "الدالة اللوغاريتمية هي معكوس الدالة:",
+       "options": [
+        "الخطية",
+        "الأسية",
+        "التربيعية",
+        "الثابتة"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة log₂ 12 - log₂ 3؟",
+       "options": [
+        "4",
+        "3",
+        "2",
+        "9"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة log 20 + log 5 (الأساس 10)؟",
+       "options": [
+        "1",
+        "3",
+        "100",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجال الدالة f(x) = log₂(x - 3)؟",
+       "options": [
+        "(3, ∞)",
+        "[3, ∞)",
+        "(-∞, 3)",
+        "ℝ"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة log₄ 2؟",
+       "options": [
+        "2",
+        "1/2",
+        "4",
+        "1/4"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المعادلات الأسية واللوغاريتمية",
+     "titleEn": "Exponential and logarithmic equations",
+     "questions": [
+      {
+       "text": "ما قيمة x التي تحقق 5^(2x - 1) = 125؟",
+       "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة x التي تحقق log₃ x = 2؟",
+       "options": [
+        "6",
+        "5",
+        "8",
+        "9"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة x التي تحقق log₂(x + 1) = 3؟",
+       "options": [
+        "7",
+        "8",
+        "5",
+        "4"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة x التي تحقق 4^x = 2^(x+2)؟",
+       "options": [
+        "4",
+        "2",
+        "1",
+        "-2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل المعادلة log₂ x + log₂(x - 2) = 3؟",
+       "options": [
+        "2",
+        "-2",
+        "4",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حل المعادلة 3^x = 10؟",
+       "options": [
+        "x = 10/3",
+        "x = log₁₀ 3",
+        "x = 3 · 10",
+        "x = log₃ 10"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة x التي تحقق 2 · 5^x = 50؟",
+       "options": [
+        "2",
+        "1",
+        "5",
+        "25"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما شرط وجود الدالة log₂(x - 4)؟",
+       "options": [
+        "x ≥ 4",
+        "x > 4",
+        "x < 4",
+        "x ≠ 4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حلول المعادلة 2^(2x) - 5 · 2^x + 4 = 0؟",
+       "options": [
+        "x = 1 أو x = 2",
+        "x = -1 أو x = 2",
+        "x = 0 أو x = 2",
+        "x = 0 أو x = 4"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة x التي تحقق log₅ x - log₅ 2 = 1؟",
+       "options": [
+        "2",
+        "5",
+        "7",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "المتطابقات والمعادلات المثلثية",
+   "titleEn": "Trigonometric Identities and Equations",
+   "lessons": [
+    {
+     "titleAr": "المتطابقات المثلثية",
+     "titleEn": "Trigonometric identities",
+     "questions": [
+      {
+       "text": "ما قيمة sin²θ + cos²θ؟",
+       "options": [
+        "1",
+        "0",
+        "2",
+        "sin 2θ"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الصيغة الصحيحة لـ tan θ؟",
+       "options": [
+        "cos θ / sin θ",
+        "sin θ / cos θ",
+        "sin θ · cos θ",
+        "1 / sin θ"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العبارة المساوية لـ 1 + tan²θ؟",
+       "options": [
+        "csc²θ",
+        "cot²θ",
+        "sec²θ",
+        "sin²θ"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان sin θ = 3/5 وكانت θ في الربع الأول، فما قيمة cos θ؟",
+       "options": [
+        "3/4",
+        "-4/5",
+        "5/3",
+        "4/5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العبارة المساوية لـ 1 - cos²θ؟",
+       "options": [
+        "sin²θ",
+        "cos²θ",
+        "1 + sin²θ",
+        "tan²θ"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما صيغة sin 2θ؟",
+       "options": [
+        "sin²θ + cos²θ",
+        "2 sin θ cos θ",
+        "2 sin θ",
+        "2 cos θ"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية ليست صيغة لـ cos 2θ؟",
+       "options": [
+        "cos²θ - sin²θ",
+        "2cos²θ - 1",
+        "2 sin θ cos θ",
+        "1 - 2sin²θ"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة (1 - cos²θ)/sin θ؟",
+       "options": [
+        "cos θ",
+        "1",
+        "tan θ",
+        "sin θ"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان cos θ = -1/2 وكانت θ في الربع الثالث، فما قيمة sin θ؟",
+       "options": [
+        "-√3/2",
+        "√3/2",
+        "-1/2",
+        "1/2"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما العبارة المساوية لـ (sin θ + cos θ)²؟",
+       "options": [
+        "1 - sin 2θ",
+        "1 + sin 2θ",
+        "2",
+        "sin²θ"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حل المعادلات المثلثية",
+     "titleEn": "Solving trigonometric equations",
+     "questions": [
+      {
+       "text": "ما الحل الأصغر لـ sin x = 1/2 في الفترة [0, 2π)؟",
+       "options": [
+        "π/3",
+        "π/4",
+        "π/6",
+        "π/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما حلول cos x = 0 في الفترة [0, 2π)؟",
+       "options": [
+        "π/3 و 5π/3",
+        "0 و π",
+        "π/4 و 3π/4",
+        "π/2 و 3π/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل tan x = 1 في الفترة [0, π)؟",
+       "options": [
+        "π/4",
+        "π/3",
+        "π/6",
+        "π/2"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حلول sin x = -√2/2 في الفترة [0, 2π)؟",
+       "options": [
+        "3π/4 و 5π/4",
+        "5π/4 و 7π/4",
+        "π/4 و 3π/4",
+        "π/6 و 5π/6"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حلول المعادلة 2cos x - 1 = 0 في الفترة [0, 2π)؟",
+       "options": [
+        "π/6 و 11π/6",
+        "π/3 و 2π/3",
+        "π/3 و 5π/3",
+        "π/2 و 3π/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم عدد حلول المعادلة sin²x = 1/4 في الفترة [0, 2π)؟",
+       "options": [
+        "2",
+        "3",
+        "6",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما الحل العام للمعادلة sin x = 0؟",
+       "options": [
+        "x = nπ",
+        "x = 2nπ",
+        "x = nπ/2",
+        "x = 2nπ + π/2"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد حلول المعادلة 2sin²x + sin x - 1 = 0 في الفترة [0, 2π)؟",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما حلول المعادلة cos 2x = 0 في الفترة [0, π)؟",
+       "options": [
+        "π/4 فقط",
+        "π/3 و 2π/3",
+        "π/4 و 3π/4",
+        "π/2 فقط"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حل tan x = √3 في الفترة [0, π)؟",
+       "options": [
+        "π/6",
+        "π/4",
+        "2π/3",
+        "π/3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "القطوع المخروطية",
+   "titleEn": "Conic Sections",
+   "lessons": [
+    {
+     "titleAr": "القطع المكافئ",
+     "titleEn": "Parabolas",
+     "questions": [
+      {
+       "text": "ما بؤرة القطع المكافئ y² = 8x؟",
+       "options": [
+        "(2, 0)",
+        "(8, 0)",
+        "(0, 2)",
+        "(4, 0)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة الدليل للقطع المكافئ y² = 8x؟",
+       "options": [
+        "x = 2",
+        "x = -2",
+        "y = -2",
+        "x = -8"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما بؤرة القطع المكافئ x² = 12y؟",
+       "options": [
+        "(3, 0)",
+        "(0, 12)",
+        "(0, 3)",
+        "(0, -3)"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما رأس القطع المكافئ (x - 1)² = 4(y + 2)؟",
+       "options": [
+        "(-1, 2)",
+        "(1, 2)",
+        "(-1, -2)",
+        "(1, -2)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إلى أي اتجاه يفتح القطع المكافئ y² = -4x؟",
+       "options": [
+        "نحو اليسار",
+        "نحو اليمين",
+        "نحو الأعلى",
+        "نحو الأسفل"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما بؤرة القطع المكافئ y = x²؟",
+       "options": [
+        "(1/4, 0)",
+        "(0, 1/4)",
+        "(0, 4)",
+        "(1, 0)"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما محور تماثل القطع المكافئ x² = -8y؟",
+       "options": [
+        "المحور x",
+        "المستقيم y = 2",
+        "المحور y",
+        "المستقيم x = 2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما طول الوتر البؤري (الضلع المستقيم) للقطع المكافئ y² = 4x؟",
+       "options": [
+        "2",
+        "1",
+        "8",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما إحداثيا النقطتين على القطع المكافئ y² = 4x عندما x = 9؟",
+       "options": [
+        "(9, 6) و (9, -6)",
+        "(9, 3) و (9, -3)",
+        "(9, 9) و (9, -9)",
+        "(9, 4) و (9, -4)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة القطع المكافئ الذي بؤرته (0, -2)؟",
+       "options": [
+        "x² = 8y",
+        "x² = -8y",
+        "y² = -8x",
+        "x² = -2y"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "القطع الناقص",
+     "titleEn": "Ellipses",
+     "questions": [
+      {
+       "text": "ما طول المحور الأكبر للقطع الناقص x²/25 + y²/9 = 1؟",
+       "options": [
+        "6",
+        "5",
+        "10",
+        "3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما بؤرتا القطع الناقص x²/25 + y²/9 = 1؟",
+       "options": [
+        "(±3, 0)",
+        "(0, ±4)",
+        "(±5, 0)",
+        "(±4, 0)"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما مركز القطع الناقص (x - 2)²/16 + (y + 1)²/4 = 1؟",
+       "options": [
+        "(2, -1)",
+        "(-2, 1)",
+        "(2, 1)",
+        "(-1, 2)"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان a > b في القطع الناقص x²/a² + y²/b² = 1، فالمحور الأكبر يقع على:",
+       "options": [
+        "محور y",
+        "محور x",
+        "المستقيم y = x",
+        "نقطة الأصل"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان a = 13 و b = 12، فما قيمة c في القطع الناقص؟",
+       "options": [
+        "c = 1",
+        "c = 7",
+        "c = 5",
+        "c = 25"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما رأسا القطع الناقص x²/36 + y²/4 = 1 على المحور الأكبر؟",
+       "options": [
+        "(0, ±6)",
+        "(±2, 0)",
+        "(±4, 0)",
+        "(±6, 0)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الاختلاف المركزي e للقطع الناقص الذي فيه a = 5 و c = 3؟",
+       "options": [
+        "3/5",
+        "4/5",
+        "5/3",
+        "3/4"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما طول المحور الأصغر للقطع الناقص x²/16 + y²/9 = 1؟",
+       "options": [
+        "8",
+        "6",
+        "4",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي نقطة تقع على القطع الناقص x²/16 + y²/9 = 1؟",
+       "options": [
+        "(3, 3)",
+        "(2, 2)",
+        "(4, 0)",
+        "(0, 4)"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما معادلة القطع الناقص الذي بؤرتاه (±3, 0) و a = 5؟",
+       "options": [
+        "x²/16 + y²/25 = 1",
+        "x²/25 + y²/4 = 1",
+        "x²/9 + y²/25 = 1",
+        "x²/25 + y²/16 = 1"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "القطع الزائد والدائرة",
+     "titleEn": "Hyperbolas and circles",
+     "questions": [
+      {
+       "text": "ما معادلتا خطي التقارب للقطع الزائد x²/9 - y²/16 = 1؟",
+       "options": [
+        "y = ±(4/3)x",
+        "y = ±(3/4)x",
+        "y = ±(16/9)x",
+        "y = ±(9/16)x"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في القطع الزائد x²/a² - y²/b² = 1 يقع المحور المستعرض على:",
+       "options": [
+        "محور y",
+        "محور x",
+        "المستقيم y = x",
+        "لا يوجد محور مستعرض"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة c في القطع الزائد الذي فيه a = 3 و b = 4؟",
+       "options": [
+        "7",
+        "1",
+        "5",
+        "√7"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما نصف قطر الدائرة (x - 3)² + (y + 2)² = 16؟",
+       "options": [
+        "16",
+        "8",
+        "2",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مركز الدائرة x² + y² - 6x + 4y - 3 = 0؟",
+       "options": [
+        "(3, -2)",
+        "(-3, 2)",
+        "(3, 2)",
+        "(-6, 4)"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما معادلة الدائرة التي مركزها نقطة الأصل ونصف قطرها 5؟",
+       "options": [
+        "x² + y² = 5",
+        "x² + y² = 25",
+        "x + y = 25",
+        "x² - y² = 25"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما رأسا القطع الزائد x²/4 - y²/9 = 1؟",
+       "options": [
+        "(0, ±2)",
+        "(±3, 0)",
+        "(±2, 0)",
+        "(±4, 0)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي نقطة تقع على الدائرة x² + y² = 2؟",
+       "options": [
+        "(1, 0)",
+        "(2, 0)",
+        "(0, 0)",
+        "(1, 1)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "الاختلاف المركزي للقطع الزائد:",
+       "options": [
+        "أكبر من 1",
+        "أقل من 1",
+        "يساوي 1",
+        "يساوي 0"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معادلة القطع الزائد الذي بؤرتاه (±5, 0) و a = 3؟",
+       "options": [
+        "x²/16 - y²/9 = 1",
+        "x²/9 - y²/16 = 1",
+        "x²/9 + y²/16 = 1",
+        "x²/25 - y²/9 = 1"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

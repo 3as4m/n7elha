@@ -1,0 +1,4707 @@
+{
+ "id": "math",
+ "nameAr": "الرياضيات",
+ "nameEn": "Math",
+ "units": [
+  {
+   "titleAr": "القيمة المنزلية",
+   "titleEn": "Place Value",
+   "lessons": [
+    {
+     "titleAr": "القيمة المنزلية ضمن البلايين",
+     "titleEn": "Place value to billions",
+     "questions": [
+      {
+       "text": "في العدد 5,280,000,000 ما قيمة الرقم 5؟",
+       "options": [
+        "5 مليارات",
+        "5 ملايين",
+        "5 آلاف",
+        "5 مئات"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم مليوناً في المليار الواحد؟",
+       "options": [
+        "100",
+        "1000",
+        "10,000",
+        "1,000,000"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العدد المكتوب بالأرقام: ثلاثة مليارات وأربعمائة وخمسة ملايين وستة آلاف؟",
+       "options": [
+        "3,405,600,000",
+        "3,450,006,000",
+        "3,405,006,000",
+        "3,405,060,000"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في العدد 9,000,052,000 ما قيمة الرقم 5؟",
+       "options": [
+        "5,000",
+        "500,000",
+        "5,000,000",
+        "50,000"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم منزلة في العدد 1,000,000,000؟",
+       "options": [
+        "10 منازل",
+        "9 منازل",
+        "12 منزلة",
+        "3 منازل"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اكتب بالأرقام: 4 مليارات و25 مليوناً",
+       "options": [
+        "4,250,000,000",
+        "4,025,000,000",
+        "4,025,000",
+        "402,500,000"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الكلمة المكتوبة للعدد 12,000,000؟",
+       "options": [
+        "اثنان وعشرون مليوناً",
+        "اثنا عشر ألفاً",
+        "اثنا عشر مليوناً",
+        "اثنا عشر ملياراً"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في العدد 1,234,567,890 ما الرقم الذي يقع في منزلة عشرات الملايين؟",
+       "options": [
+        "2",
+        "4",
+        "1",
+        "3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أيهما أكبر: 6 مليارات أم 600 مليون؟",
+       "options": [
+        "6 مليارات",
+        "600 مليون",
+        "يتساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في العدد 2,040,000,000 ما اسم منزلة الرقم 4؟",
+       "options": [
+        "مئات الملايين",
+        "عشرات الملايين",
+        "مئات الآلاف",
+        "الملايين"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المقارنة بين الأعداد",
+     "titleEn": "Comparing numbers",
+     "questions": [
+      {
+       "text": "أيهما أكبر: 4,562 أم 4,625؟",
+       "options": [
+        "4,625",
+        "4,562",
+        "يتساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "رتّب الأعداد من الأصغر إلى الأكبر: 1,205 ، 1,052 ، 1,520 ، 1,250",
+       "options": [
+        "1,205 ، 1,052 ، 1,250 ، 1,520",
+        "1,052 ، 1,205 ، 1,250 ، 1,520",
+        "1,520 ، 1,250 ، 1,205 ، 1,052",
+        "1,052 ، 1,250 ، 1,205 ، 1,520"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أكمل بالرمز المناسب: 7,308 ___ 7,380",
+       "options": [
+        ">",
+        "=",
+        "<",
+        "لا يمكن تحديد ذلك"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي عدد يقع بين 45,670 و45,680؟",
+       "options": [
+        "45,690",
+        "45,665",
+        "45,700",
+        "45,675"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أكبر عدد من بين: 2,999,999 ، 3,000,000 ، 2,999,998 ، 2,900,000",
+       "options": [
+        "3,000,000",
+        "2,999,999",
+        "2,999,998",
+        "2,900,000"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أكمل بالرمز المناسب: 60,000 + 800 ___ 60,800",
+       "options": [
+        ">",
+        "=",
+        "<",
+        "لا يمكن تحديد ذلك"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما أصغر عدد مكوّن من الأرقام 0 و3 و5 و7 (كل رقم مرة واحدة)؟",
+       "options": [
+        "3,075",
+        "3,507",
+        "3,057",
+        "3,705"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أيهما أكبر: 7,000,500 أم 7,005,000؟",
+       "options": [
+        "7,000,500",
+        "يتساويان",
+        "لا يمكن المقارنة",
+        "7,005,000"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في مكتبة 18,450 كتاباً، وفي أخرى 18,054 كتاباً. أيهما فيها كتب أكثر؟",
+       "options": [
+        "المكتبة الأولى",
+        "المكتبة الثانية",
+        "متساويتان",
+        "لا يمكن معرفة ذلك"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "320,000 > 329,000",
+        "320,000 < 329,000",
+        "320,000 = 329,000",
+        "329,000 < 320,000"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تمثيل الكسور العشرية والقيمة المنزلية ضمن أجزاء الألف",
+     "titleEn": "Representing decimals and place value to thousandths",
+     "questions": [
+      {
+       "text": "ما قيمة الرقم 7 في العدد 3.479؟",
+       "options": [
+        "0.07",
+        "0.7",
+        "7",
+        "0.007"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العدد العشري الذي يمثل ثلاثة أجزاء من الألف؟",
+       "options": [
+        "0.3",
+        "0.003",
+        "0.03",
+        "0.0003"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كيف نقرأ العدد 4.25؟",
+       "options": [
+        "أربعة وخمسة أعشار",
+        "خمسة وأربعة وعشرون جزءاً من المئة",
+        "أربعة وخمسة وعشرون جزءاً من المئة",
+        "أربعة وخمسة وعشرون جزءاً من الألف"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العدد الذي يساوي 2 + 0.6 + 0.09؟",
+       "options": [
+        "2.609",
+        "2.96",
+        "2.069",
+        "2.69"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما القيمة المنزلية للرقم 8 في العدد 12.083؟",
+       "options": [
+        "0.08",
+        "0.8",
+        "0.008",
+        "8"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم جزءاً من الألف في العدد 0.125؟",
+       "options": [
+        "12.5",
+        "125",
+        "1250",
+        "1.25"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "0.5 = 0.05",
+        "0.5 = 0.005",
+        "0.5 = 0.500",
+        "0.5 = 5.000"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم جزءاً من المئة في العدد 5.6؟",
+       "options": [
+        "56",
+        "5600",
+        "506",
+        "560"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العدد الذي يساوي 3 وحدات و4 أعشار و7 أجزاء من الألف؟",
+       "options": [
+        "3.407",
+        "3.47",
+        "3.047",
+        "3.74"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في العدد 6.053 ما قيمة الرقم 5؟",
+       "options": [
+        "0.5",
+        "0.05",
+        "0.005",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "مقارنة الكسور العشرية وترتيب الأعداد",
+     "titleEn": "Comparing decimals and ordering numbers",
+     "questions": [
+      {
+       "text": "أيهما أكبر: 0.7 أم 0.65؟",
+       "options": [
+        "0.7",
+        "0.65",
+        "يتساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "رتّب الأعداد من الأكبر إلى الأصغر: 0.4 ، 0.04 ، 0.44 ، 0.404",
+       "options": [
+        "0.4 ، 0.44 ، 0.404 ، 0.04",
+        "0.44 ، 0.404 ، 0.4 ، 0.04",
+        "0.44 ، 0.4 ، 0.404 ، 0.04",
+        "0.04 ، 0.4 ، 0.404 ، 0.44"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أكمل بالرمز المناسب: 2.30 ___ 2.3",
+       "options": [
+        ">",
+        "<",
+        "=",
+        "لا يمكن تحديد ذلك"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العدد الذي يقع بين 1.2 و1.3؟",
+       "options": [
+        "1.02",
+        "1.35",
+        "1.03",
+        "1.25"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي الأعداد التالية أصغر من 0.5؟",
+       "options": [
+        "0.49",
+        "0.55",
+        "0.51",
+        "0.501"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "0.09 > 0.1",
+        "0.09 < 0.1",
+        "0.09 = 0.1",
+        "0.9 < 0.1"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "رتّب الأعداد من الأصغر إلى الأكبر: 3.5 ، 3.05 ، 3.505",
+       "options": [
+        "3.5 ، 3.05 ، 3.505",
+        "3.505 ، 3.5 ، 3.05",
+        "3.05 ، 3.5 ، 3.505",
+        "3.05 ، 3.505 ، 3.5"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الأعداد التالية هو الأكبر: 1.099 ، 1.9 ، 1.19 ، 1.009؟",
+       "options": [
+        "1.099",
+        "1.19",
+        "1.009",
+        "1.9"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي المسافتين أطول: 1.75 كم أم 1.705 كم؟",
+       "options": [
+        "1.75 كم",
+        "1.705 كم",
+        "يتساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما العدد الذي يقع بين 3.19 و3.2؟",
+       "options": [
+        "3.21",
+        "3.195",
+        "3.09",
+        "3.25"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الجمع والطرح",
+   "titleEn": "Addition and Subtraction",
+   "lessons": [
+    {
+     "titleAr": "تقريب الأعداد والكسور العشرية",
+     "titleEn": "Rounding numbers and decimals",
+     "questions": [
+      {
+       "text": "قرّب 3,482 إلى أقرب مئة.",
+       "options": [
+        "3,500",
+        "3,400",
+        "3,480",
+        "3,000"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب 56,749 إلى أقرب ألف.",
+       "options": [
+        "56,000",
+        "57,000",
+        "56,800",
+        "60,000"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب 2,345,678 إلى أقرب مليون.",
+       "options": [
+        "3,000,000",
+        "2,300,000",
+        "2,000,000",
+        "2,350,000"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب 4.678 إلى أقرب جزء من مئة.",
+       "options": [
+        "4.67",
+        "4.7",
+        "4.6",
+        "4.68"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب 0.349 إلى أقرب عُشر.",
+       "options": [
+        "0.3",
+        "0.4",
+        "0.35",
+        "0.34"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قرّب 7.5 إلى أقرب عدد صحيح.",
+       "options": [
+        "7",
+        "8",
+        "9",
+        "7.5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قرّب 375 إلى أقرب عشرة.",
+       "options": [
+        "370",
+        "375",
+        "380",
+        "400"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قرّب 19,999 إلى أقرب ألف.",
+       "options": [
+        "19,000",
+        "19,900",
+        "10,000",
+        "20,000"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما أقرب عدد صحيح إلى 12.46؟",
+       "options": [
+        "12",
+        "13",
+        "12.5",
+        "10"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي الأعداد التالية يساوي تقريبه إلى أقرب عشرة 150؟",
+       "options": [
+        "143",
+        "147",
+        "139",
+        "162"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تقدير نواتج الجمع والطرح",
+     "titleEn": "Estimating sums and differences",
+     "questions": [
+      {
+       "text": "قدّر ناتج 398 + 412 بتقريب كل عدد إلى أقرب مئة.",
+       "options": [
+        "800",
+        "700",
+        "810",
+        "900"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قدّر ناتج 287 + 312 بتقريب كل عدد إلى أقرب مئة.",
+       "options": [
+        "500",
+        "600",
+        "590",
+        "700"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قدّر ناتج 5,289 - 1,947 بتقريب كل عدد إلى أقرب ألف.",
+       "options": [
+        "4000",
+        "3500",
+        "3000",
+        "2000"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قدّر ناتج 6,725 + 3,118 بتقريب كل عدد إلى أقرب ألف.",
+       "options": [
+        "9,000",
+        "11,000",
+        "8,000",
+        "10,000"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قدّر ناتج 48,912 - 21,384 بتقريب كل عدد إلى أقرب عشرة آلاف.",
+       "options": [
+        "30,000",
+        "20,000",
+        "40,000",
+        "70,000"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قدّر ناتج 24.7 + 8.3 بتقريب كل عدد إلى أقرب عدد صحيح.",
+       "options": [
+        "32",
+        "33",
+        "34",
+        "31"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قدّر ناتج 3.91 - 1.24 بتقريب كل عدد إلى أقرب عدد صحيح.",
+       "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اشترى سامي كتاباً بسعر 38 ريالاً وقلماً بسعر 9 ريالات. ما التقدير للمبلغ الكلي بتقريب كل سعر إلى أقرب 10 ريالات؟",
+       "options": [
+        "40 ريالاً",
+        "47 ريالاً",
+        "60 ريالاً",
+        "50 ريالاً"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قدّر ناتج 9,976 + 8,023 بتقريب كل عدد إلى أقرب ألف.",
+       "options": [
+        "18,000",
+        "17,000",
+        "19,000",
+        "16,000"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "قدّر ناتج 7,412 - 2,980 بتقريب كل عدد إلى أقرب مئة.",
+       "options": [
+        "4,500",
+        "4,400",
+        "4,000",
+        "5,000"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمع الكسور العشرية وطرحها",
+     "titleEn": "Adding and subtracting decimals",
+     "questions": [
+      {
+       "text": "ما ناتج 2.5 + 1.3؟",
+       "options": [
+        "3.8",
+        "3.6",
+        "2.8",
+        "4.8"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 0.85 + 0.6؟",
+       "options": [
+        "1.35",
+        "1.45",
+        "1.55",
+        "1.25"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 7 - 2.45؟",
+       "options": [
+        "5.45",
+        "4.45",
+        "4.55",
+        "5.55"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 5.27 - 1.9؟",
+       "options": [
+        "4.37",
+        "3.27",
+        "3.83",
+        "3.37"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ركض أحمد 3.8 كم وركض خالد 2.65 كم. ما الفرق بينهما؟",
+       "options": [
+        "1.15 كم",
+        "1.25 كم",
+        "1.05 كم",
+        "6.45 كم"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "4.6 - 0.9 = 4.3",
+        "4.6 - 0.9 = 3.7",
+        "4.6 - 0.9 = 3.5",
+        "4.6 - 0.9 = 5.5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اشترت سلمى 1.25 كغم تفاح و0.75 كغم برتقال. كم كغم اشترت كلها؟",
+       "options": [
+        "1.9 كغم",
+        "2.5 كغم",
+        "2 كغم",
+        "2.1 كغم"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العدد الذي يجعل المعادلة صحيحة: 6.5 + ___ = 10؟",
+       "options": [
+        "4.5",
+        "3.4",
+        "3.6",
+        "3.5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 12.4 + 0.376؟",
+       "options": [
+        "12.776",
+        "12.476",
+        "13.776",
+        "12.736"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "إذا كان x + 0.46 = 1.1، فما قيمة x؟",
+       "options": [
+        "0.54",
+        "0.64",
+        "0.56",
+        "0.66"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "خصائص الجمع والجمع والطرح ذهنياً",
+     "titleEn": "Properties of addition and mental math",
+     "questions": [
+      {
+       "text": "ما الخاصية المستعملة في: 5 + 9 = 9 + 5؟",
+       "options": [
+        "الإبدال",
+        "التجميع",
+        "التوزيع",
+        "المحايد"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الخاصية المستعملة في: (2 + 7) + 3 = 2 + (7 + 3)؟",
+       "options": [
+        "الإبدال",
+        "التجميع",
+        "التوزيع",
+        "المحايد"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الخاصية المستعملة في: 6 + 0 = 6؟",
+       "options": [
+        "الإبدال",
+        "التجميع",
+        "المحايد",
+        "التوزيع"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "احسب ذهنياً: 48 + 25 + 52",
+       "options": [
+        "115",
+        "135",
+        "105",
+        "125"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "احسب ذهنياً: 199 + 36",
+       "options": [
+        "235",
+        "225",
+        "245",
+        "335"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "احسب ذهنياً: 1000 - 368",
+       "options": [
+        "642",
+        "632",
+        "622",
+        "668"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "احسب ذهنياً: 500 - 178",
+       "options": [
+        "332",
+        "312",
+        "322",
+        "678"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "احسب ذهنياً: 37 + 49",
+       "options": [
+        "76",
+        "96",
+        "84",
+        "86"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "احسب ذهنياً: 2.5 + 3.8 + 1.5",
+       "options": [
+        "7.8",
+        "6.8",
+        "8.8",
+        "7.3"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "احسب ذهنياً: 84 - 29",
+       "options": [
+        "65",
+        "55",
+        "45",
+        "61"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الضرب والقسمة",
+   "titleEn": "Multiplication and Division",
+   "lessons": [
+    {
+     "titleAr": "أنماط الضرب وخاصية التوزيع",
+     "titleEn": "Multiplication patterns and the distributive property",
+     "questions": [
+      {
+       "text": "ما ناتج 40 × 3؟",
+       "options": [
+        "120",
+        "112",
+        "1200",
+        "12"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 300 × 20؟",
+       "options": [
+        "600",
+        "6,000",
+        "60,000",
+        "5,000"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 700 × 90؟",
+       "options": [
+        "6,300",
+        "630,000",
+        "63,000",
+        "7,900"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 6 × 14 باستعمال خاصية التوزيع: (6 × 10) + (6 × 4)؟",
+       "options": [
+        "74",
+        "64",
+        "96",
+        "84"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 7 × (8 + 3)؟",
+       "options": [
+        "77",
+        "71",
+        "87",
+        "65"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 25 × 4؟",
+       "options": [
+        "29",
+        "100",
+        "90",
+        "110"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 12 × 50؟",
+       "options": [
+        "62",
+        "6,000",
+        "600",
+        "60"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 9 × 16؟",
+       "options": [
+        "134",
+        "154",
+        "124",
+        "144"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان 8 × 45 = 360، فما ناتج 8 × 4500؟",
+       "options": [
+        "36,000",
+        "3,600",
+        "360,000",
+        "36"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما ناتج 80 × 70؟",
+       "options": [
+        "560",
+        "5,600",
+        "56,000",
+        "1,500"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الضرب في عدد من رقم واحد ومن رقمين",
+     "titleEn": "Multiplying by one-digit and two-digit numbers",
+     "questions": [
+      {
+       "text": "ما ناتج 26 × 3؟",
+       "options": [
+        "78",
+        "68",
+        "88",
+        "76"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 123 × 5؟",
+       "options": [
+        "605",
+        "615",
+        "625",
+        "515"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 35 × 6؟",
+       "options": [
+        "200",
+        "220",
+        "210",
+        "190"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 4 × 217؟",
+       "options": [
+        "848",
+        "878",
+        "808",
+        "868"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 306 × 4؟",
+       "options": [
+        "1,224",
+        "1,214",
+        "1,234",
+        "1,124"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 14 × 12؟",
+       "options": [
+        "158",
+        "168",
+        "178",
+        "148"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 48 × 25؟",
+       "options": [
+        "1,100",
+        "1,250",
+        "1,200",
+        "1,000"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مدرسة فيها 15 فصلاً، وفي كل فصل 24 طالباً. كم طالباً في المدرسة؟",
+       "options": [
+        "340",
+        "380",
+        "320",
+        "360"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 207 × 13؟",
+       "options": [
+        "2,691",
+        "2,601",
+        "2,791",
+        "2,661"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "اشترى سعيد 16 علبة، وفي كل علبة 12 قلماً. كم قلماً اشترى؟",
+       "options": [
+        "182",
+        "192",
+        "202",
+        "172"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أنماط القسمة وتقدير نواتج القسمة",
+     "titleEn": "Division patterns and estimating quotients",
+     "questions": [
+      {
+       "text": "ما ناتج 4,800 ÷ 8؟",
+       "options": [
+        "600",
+        "60",
+        "6,000",
+        "500"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 3,200 ÷ 40؟",
+       "options": [
+        "8",
+        "80",
+        "800",
+        "16"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 630 ÷ 70؟",
+       "options": [
+        "90",
+        "900",
+        "9",
+        "0.9"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قدّر ناتج 4,812 ÷ 6 بتقريب المقسوم إلى 4,800 ثم القسمة.",
+       "options": [
+        "80",
+        "8,000",
+        "700",
+        "800"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قدّر ناتج 3,518 ÷ 7 بتقريب المقسوم إلى 3,500 ثم القسمة.",
+       "options": [
+        "500",
+        "50",
+        "5,000",
+        "400"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 5,600 ÷ 700؟",
+       "options": [
+        "80",
+        "8",
+        "0.8",
+        "800"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 96 ÷ 4؟",
+       "options": [
+        "22",
+        "26",
+        "24",
+        "28"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 2,700 ÷ 30؟",
+       "options": [
+        "9",
+        "900",
+        "81",
+        "90"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قدّر ناتج 7,924 ÷ 8 بتقريب المقسوم إلى 8,000 ثم القسمة.",
+       "options": [
+        "1,000",
+        "100",
+        "10,000",
+        "900"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما ناتج 2,100 ÷ 30؟",
+       "options": [
+        "7",
+        "70",
+        "700",
+        "63"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "القسمة على عدد من رقم واحد ورقمين وتفسير الباقي",
+     "titleEn": "Dividing by one-digit and two-digit numbers, interpreting remainders",
+     "questions": [
+      {
+       "text": "ما خارج القسمة والباقي عند قسمة 85 على 4؟",
+       "options": [
+        "21 والباقي 1",
+        "21 والباقي 3",
+        "22 والباقي 1",
+        "20 والباقي 1"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 372 ÷ 3؟",
+       "options": [
+        "134",
+        "124",
+        "114",
+        "120"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما خارج قسمة 546 على 6؟",
+       "options": [
+        "90",
+        "92",
+        "91",
+        "81"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما خارج القسمة والباقي عند قسمة 1,458 على 18؟",
+       "options": [
+        "81 والباقي 10",
+        "72 والباقي 2",
+        "91 والباقي 0",
+        "81 والباقي 0"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أراد 53 تلميذاً الركوب في حافلات يتسع كل منها لـ8 تلاميذ. كم حافلة تلزم؟",
+       "options": [
+        "7",
+        "6",
+        "8",
+        "5"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 1,000 ÷ 25؟",
+       "options": [
+        "25",
+        "40",
+        "400",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 784 ÷ 16؟",
+       "options": [
+        "48",
+        "50",
+        "49",
+        "56"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما خارج القسمة والباقي عند قسمة 955 على 12؟",
+       "options": [
+        "79 والباقي 1",
+        "74 والباقي 7",
+        "69 والباقي 7",
+        "79 والباقي 7"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قسّمت مريم 90 قطعة حلوى بالتساوي على 14 صديقة. كم تأخذ كل صديقة، وكم يبقى؟",
+       "options": [
+        "6 وتبقى 6",
+        "7 وتبقى 0",
+        "6 وتبقى 4",
+        "6 وتبقى 8"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما ناتج 4,500 ÷ 15؟",
+       "options": [
+        "30",
+        "300",
+        "3,000",
+        "350"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "العبارات الجبرية والمعادلات",
+   "titleEn": "Algebraic Expressions and Equations",
+   "lessons": [
+    {
+     "titleAr": "عبارات الجمع والطرح والضرب والقسمة الجبرية",
+     "titleEn": "Algebraic expressions for the four operations",
+     "questions": [
+      {
+       "text": "ما العبارة الجبرية التي تمثل: عدد مجهول (س) مضافا إليه 7؟",
+       "options": [
+        "س + 7",
+        "س − 7",
+        "7 ÷ س",
+        "7 × 7"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العبارة التي تمثل: عدد مجهول (ن) مطروحا منه 4؟",
+       "options": [
+        "4 − ن",
+        "ن − 4",
+        "ن × 4",
+        "ن ÷ 4"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العبارة التي تمثل: ضعف عدد مجهول (ص)؟",
+       "options": [
+        "ص + 2",
+        "ص ÷ 2",
+        "2 ص",
+        "ص − 2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العبارة التي تمثل: ناتج قسمة عدد (ع) على 3؟",
+       "options": [
+        "3 ÷ ع",
+        "ع − 3",
+        "ع ÷ 3",
+        "3 + ع"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان س = 6، فما قيمة العبارة س + 9؟",
+       "options": [
+        "13",
+        "15",
+        "54",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان ك = 8، فما قيمة 3 × ك؟",
+       "options": [
+        "11",
+        "24",
+        "5",
+        "38"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان م = 20، فما قيمة م ÷ 4؟",
+       "options": [
+        "5",
+        "16",
+        "80",
+        "24"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "إذا كان ب = 15، فما قيمة 40 − ب؟",
+       "options": [
+        "55",
+        "600",
+        "5",
+        "25"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان س = 4 و ص = 3، فما قيمة س × ص + 2؟",
+       "options": [
+        "9",
+        "24",
+        "14",
+        "20"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا كان ن = 12، فما قيمة (ن − 5) × 2؟",
+       "options": [
+        "14",
+        "22",
+        "17",
+        "24"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "جداول الدوال",
+     "titleEn": "Function tables",
+     "questions": [
+      {
+       "text": "قاعدة دالة: أضف 5 إلى المدخل. إذا كان المدخل 2، فما المخرج؟",
+       "options": [
+        "7",
+        "10",
+        "3",
+        "2"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قاعدة دالة: اضرب المدخل في 3. ما المخرج عندما يكون المدخل 4؟",
+       "options": [
+        "7",
+        "12",
+        "43",
+        "34"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قاعدة دالة: اطرح 3 من المدخل. إذا كان المخرج 9، فما المدخل؟",
+       "options": [
+        "6",
+        "27",
+        "12",
+        "3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "جدول: المدخل 1 يعطي المخرج 4، والمدخل 2 يعطي المخرج 5، والمدخل 3 يعطي المخرج 6. ما قاعدة الدالة؟",
+       "options": [
+        "اضرب في 4",
+        "أضف 3 إلى المدخل",
+        "أضف 1 إلى المدخل",
+        "اطرح 1 من المدخل"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "جدول: المدخل 2 يعطي المخرج 6، والمدخل 3 يعطي المخرج 9، والمدخل 4 يعطي المخرج 12. ما القاعدة؟",
+       "options": [
+        "أضف 4",
+        "اطرح 2",
+        "اقسم على 2",
+        "اضرب في 3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قاعدة دالة: اضرب المدخل في 2 ثم أضف 1. ما المخرج عندما يكون المدخل 5؟",
+       "options": [
+        "11",
+        "10",
+        "17",
+        "12"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قاعدة دالة: المخرج = المدخل × 5. ما المدخل الذي يعطي المخرج 35؟",
+       "options": [
+        "30",
+        "7",
+        "40",
+        "175"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "جدول: المدخل 10 يعطي المخرج 5، والمدخل 6 يعطي المخرج 1. ما قاعدة الدالة؟",
+       "options": [
+        "أضف 5",
+        "اقسم على 2",
+        "اضرب في 5",
+        "اطرح 5 من المدخل"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قاعدة دالة: المخرج = المدخل ÷ 4. إذا كان المخرج 6، فما المدخل؟",
+       "options": [
+        "10",
+        "24",
+        "2",
+        "28"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "جدول: المدخل 0 يعطي المخرج 3، والمدخل 1 يعطي المخرج 5، والمدخل 2 يعطي المخرج 7. ما المخرج عندما يكون المدخل 5؟",
+       "options": [
+        "8",
+        "10",
+        "13",
+        "15"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "ترتيب العمليات",
+     "titleEn": "Order of operations",
+     "questions": [
+      {
+       "text": "ما ناتج 3 + 4 × 2؟",
+       "options": [
+        "14",
+        "11",
+        "9",
+        "24"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 10 − 6 ÷ 2؟",
+       "options": [
+        "2",
+        "8",
+        "7",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (3 + 4) × 2؟",
+       "options": [
+        "14",
+        "11",
+        "10",
+        "24"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 20 − 2 × 5 + 1؟",
+       "options": [
+        "19",
+        "29",
+        "11",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 6 × 3 − 4 × 2؟",
+       "options": [
+        "26",
+        "36",
+        "4",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 8 + 12 ÷ 4؟",
+       "options": [
+        "11",
+        "5",
+        "48",
+        "8"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج (15 − 5) ÷ 2 + 3؟",
+       "options": [
+        "13",
+        "4",
+        "8",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 2 × (4 + 3) − 5؟",
+       "options": [
+        "3",
+        "9",
+        "19",
+        "21"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 5 × 4 + 6 ÷ 2 − 1؟",
+       "options": [
+        "15",
+        "9",
+        "26",
+        "22"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما ناتج 4 + 2 × (9 − 6) ÷ 3؟",
+       "options": [
+        "10",
+        "2",
+        "6",
+        "18"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "معادلات الجمع والطرح والضرب",
+     "titleEn": "Addition, subtraction and multiplication equations",
+     "questions": [
+      {
+       "text": "حل المعادلة: س + 5 = 12",
+       "options": [
+        "17",
+        "7",
+        "6",
+        "8"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: ص − 4 = 9",
+       "options": [
+        "5",
+        "36",
+        "13",
+        "9"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: 3 × ن = 21",
+       "options": [
+        "63",
+        "24",
+        "18",
+        "7"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: ك ÷ 4 = 6",
+       "options": [
+        "24",
+        "10",
+        "2",
+        "64"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة: 15 + م = 30",
+       "options": [
+        "45",
+        "15",
+        "30",
+        "2"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: 7 × س = 56",
+       "options": [
+        "8",
+        "49",
+        "63",
+        "7"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حل المعادلة: س − 12 = 0",
+       "options": [
+        "0",
+        "24",
+        "1",
+        "12"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي قيمة تجعل المعادلة 48 ÷ س = 6 صحيحة؟",
+       "options": [
+        "288",
+        "54",
+        "42",
+        "8"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة: ع + 36 = 100",
+       "options": [
+        "136",
+        "64",
+        "54",
+        "74"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حل المعادلة: 9 × ب = 108",
+       "options": [
+        "117",
+        "99",
+        "6",
+        "12"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الكسور الاعتيادية",
+   "titleEn": "Fractions",
+   "lessons": [
+    {
+     "titleAr": "القسمة والكسور الاعتيادية",
+     "titleEn": "Division and fractions",
+     "questions": [
+      {
+       "text": "اقسم 3 أرغفة بالتساوي على 4 أشخاص. ما نصيب كل شخص من الرغيف؟",
+       "options": [
+        "3/4",
+        "4/3",
+        "1/4",
+        "1 1/4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الكسر الذي يمثل ناتج 1 ÷ 5؟",
+       "options": [
+        "4/5",
+        "5/1",
+        "1/4",
+        "1/5"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الكسر الذي يمثل ناتج 7 ÷ 8؟",
+       "options": [
+        "1/8",
+        "8/7",
+        "7/15",
+        "7/8"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "وزعت 2 كيلوغرام من الحلوى بالتساوي على 5 أطفال. ما نصيب الطفل بالكيلوغرام؟",
+       "options": [
+        "5/2",
+        "2/7",
+        "1/5",
+        "2/5"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي عدد يساوي 6 ÷ 6؟",
+       "options": [
+        "0",
+        "6",
+        "1",
+        "36"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الكسر الذي يمثل ناتج 9 ÷ 4؟",
+       "options": [
+        "9/13",
+        "4/9",
+        "5/4",
+        "9/4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اقسم 5 أرغفة بالتساوي على شخصين. كم يأخذ كل شخص من الأرغفة؟",
+       "options": [
+        "2/5",
+        "5/2",
+        "7/2",
+        "10"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "3 ÷ 4 = 4/3",
+        "3 ÷ 4 = 1/3",
+        "3 ÷ 4 = 4/4",
+        "3 ÷ 4 = 3/4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "إذا قسمت 10 كعكات على 4 أشخاص بالتساوي، فكم كعكة يأخذ كل شخص؟",
+       "options": [
+        "2 4/10",
+        "10",
+        "2 1/2",
+        "4/10"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قسمت 4 أمتار من الحبل على 8 أطفال بالتساوي. ما طول نصيب كل طفل بالمتر؟",
+       "options": [
+        "2",
+        "1/8",
+        "3/8",
+        "1/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكسور غير الفعلية والأعداد الكسرية",
+     "titleEn": "Improper fractions and mixed numbers",
+     "questions": [
+      {
+       "text": "أي مما يلي كسر غير فعلي؟",
+       "options": [
+        "2/7",
+        "3/4",
+        "9/5",
+        "1/6"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العدد الكسري الذي يمثل 7/3؟",
+       "options": [
+        "3 1/7",
+        "2 3/7",
+        "2 1/3",
+        "1 2/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الكسر غير الفعلي الذي يساوي 2 1/4؟",
+       "options": [
+        "4/9",
+        "9/2",
+        "9/4",
+        "2/9"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حوّل العدد الكسري 3 2/5 إلى كسر غير فعلي.",
+       "options": [
+        "17/5",
+        "32/5",
+        "15/2",
+        "5/17"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي عدد كسري يساوي 11/4؟",
+       "options": [
+        "1 4/11",
+        "11 1/4",
+        "2 3/4",
+        "4 2/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكسور التالية أكبر من 1؟",
+       "options": [
+        "5/8",
+        "4/9",
+        "7/6",
+        "3/10"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما قيمة 4 1/2 مكتوبة على صورة كسر غير فعلي؟",
+       "options": [
+        "4/2",
+        "9/4",
+        "9/2",
+        "22/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم عدد أرباع الكعكة في 3 كعكات؟",
+       "options": [
+        "3",
+        "4",
+        "7",
+        "12"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العدد الكسري الذي يمثل 10/3؟",
+       "options": [
+        "10 1/3",
+        "3 1/10",
+        "1 3/10",
+        "3 1/3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العدد الكسري الذي يمثل 13/4؟",
+       "options": [
+        "3 1/4",
+        "4 1/3",
+        "1 3/4",
+        "13 1/4"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "مقارنة الكسور الاعتيادية والأعداد الكسرية",
+     "titleEn": "Comparing fractions and mixed numbers",
+     "questions": [
+      {
+       "text": "أي الرموز يكمل المقارنة: 3/4 ___ 1/4؟",
+       "options": [
+        "<",
+        "=",
+        ">",
+        "÷"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أيهما أكبر: 2/5 أم 2/7؟",
+       "options": [
+        "الاثنان متساويان",
+        "لا يمكن المقارنة",
+        "2/7",
+        "2/5"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "رتّب الكسور من الأصغر إلى الأكبر: 1/2، 1/3، 1/4",
+       "options": [
+        "1/2، 1/4، 1/3",
+        "1/3، 1/2، 1/4",
+        "1/2، 1/3، 1/4",
+        "1/4، 1/3، 1/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أيهما أكبر: 1 3/4 أم 1 2/3؟",
+       "options": [
+        "1 3/4",
+        "تساويهما",
+        "1 2/3",
+        "1 1/4"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "5/6 < 5/8",
+        "5/6 = 5/8",
+        "5/6 > 5/8",
+        "5/8 > 5/6"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الأعداد الكسرية أكبر من 2 1/2؟",
+       "options": [
+        "2 1/4",
+        "2 3/4",
+        "2 1/3",
+        "1 9/10"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الرمز المناسب: 2 1/4 ___ 9/4؟",
+       "options": [
+        "<",
+        "≠",
+        ">",
+        "="
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "رتّب الكسور من الأكبر إلى الأصغر: 3/5، 3/10، 3/4",
+       "options": [
+        "3/10، 3/5، 3/4",
+        "3/4، 3/5، 3/10",
+        "3/5، 3/4، 3/10",
+        "3/4، 3/10، 3/5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكسور التالية يقع بين 1/2 و 1؟",
+       "options": [
+        "1/4",
+        "5/4",
+        "1/8",
+        "3/4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكسرين أكبر: 7/8 أم 5/6؟",
+       "options": [
+        "7/8",
+        "5/6",
+        "تساويهما",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تقريب الكسور",
+     "titleEn": "Rounding fractions",
+     "questions": [
+      {
+       "text": "قرّب الكسر 1/4 إلى أقرب عدد صحيح.",
+       "options": [
+        "0",
+        "1",
+        "2",
+        "1/4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب الكسر 3/4 إلى أقرب عدد صحيح.",
+       "options": [
+        "0",
+        "3",
+        "1",
+        "4"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب الكسر 2/5 إلى أقرب عدد صحيح.",
+       "options": [
+        "2",
+        "5",
+        "1",
+        "0"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب العدد الكسري 3 3/4 إلى أقرب عدد صحيح.",
+       "options": [
+        "3",
+        "5",
+        "4",
+        "3 1/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب العدد الكسري 6 1/3 إلى أقرب عدد صحيح.",
+       "options": [
+        "7",
+        "6",
+        "6 1/3",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرّب العدد الكسري 4 5/8 إلى أقرب عدد صحيح.",
+       "options": [
+        "4",
+        "5",
+        "6",
+        "4 1/2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قرّب الكسر 7/10 إلى أقرب عدد صحيح.",
+       "options": [
+        "10",
+        "0",
+        "7",
+        "1"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قرب 2 1/8 إلى أقرب نصف صحيح.",
+       "options": [
+        "2 1/4",
+        "2",
+        "3",
+        "2 1/2"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قرّب العدد الكسري 5 2/3 إلى أقرب عدد صحيح.",
+       "options": [
+        "6",
+        "5 1/2",
+        "5",
+        "7"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي عدد صحيح هو الأقرب إلى 8 3/10؟",
+       "options": [
+        "9",
+        "10",
+        "8 3/10",
+        "8"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الإحصاء والاحتمال",
+   "titleEn": "Statistics and Probability",
+   "lessons": [
+    {
+     "titleAr": "المتوسط الحسابي والوسيط والمنوال",
+     "titleEn": "Mean, median and mode",
+     "questions": [
+      {
+       "text": "ما المتوسط الحسابي للأعداد 4، 6، 8؟",
+       "options": [
+        "4",
+        "6",
+        "8",
+        "18"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الوسيط للأعداد 3، 9، 5، 7، 1؟",
+       "options": [
+        "9",
+        "7",
+        "5",
+        "3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما المنوال للأعداد 2، 5، 5، 7، 9، 5؟",
+       "options": [
+        "2",
+        "7",
+        "9",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما المتوسط الحسابي للأعداد 10، 12، 14، 16؟",
+       "options": [
+        "12",
+        "14",
+        "13",
+        "52"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الوسيط للأعداد 8، 2، 6، 4؟",
+       "options": [
+        "6",
+        "10",
+        "4",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما المنوال للأعداد 3، 5، 4، 3، 6؟",
+       "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "درجات 5 طلاب: 80، 90، 70، 100، 60. ما المتوسط الحسابي لدرجاتهم؟",
+       "options": [
+        "70",
+        "80",
+        "90",
+        "400"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الوسيط للأعداد 12، 7، 9، 15، 11؟",
+       "options": [
+        "9",
+        "15",
+        "12",
+        "11"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما المتوسط الحسابي للأعداد 15، 20، 25، 30، 10؟",
+       "options": [
+        "15",
+        "25",
+        "20",
+        "100"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "مجموع 6 أعداد يساوي 84. ما متوسطها الحسابي؟",
+       "options": [
+        "504",
+        "16",
+        "12",
+        "14"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التمثيل بالأعمدة",
+     "titleEn": "Bar graphs",
+     "questions": [
+      {
+       "text": "في التمثيل بالأعمدة، ماذا يمثل ارتفاع العمود عادة؟",
+       "options": [
+        "اسم الفئة",
+        "عدد الأشياء في الفئة",
+        "لون الفئة",
+        "عنوان الرسم"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "جدول: عدد الطلاب الذين يفضلون الفاكهة: تفاح 8، موز 5، برتقال 3. أي الفواكه الأكثر تفضيلا؟",
+       "options": [
+        "موز",
+        "برتقال",
+        "تفاح",
+        "الجميع متساو"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بالبيانات السابقة (تفاح 8، موز 5، برتقال 3)، كم طالبا يفضلون الموز والبرتقال معا؟",
+       "options": [
+        "5",
+        "8",
+        "16",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "جدول: عدد الكتب في كل مكتبة: مكتبة أ 25، مكتبة ب 40، مكتبة ج 15، مكتبة د 30. كم الفرق بين أكبر مكتبة وأصغرها؟",
+       "options": [
+        "10",
+        "15",
+        "25",
+        "55"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في تمثيل بالأعمدة، يمثل كل مربع 2 طالب. إذا كان ارتفاع العمود 5 مربعات، فكم طالبا يمثل العمود؟",
+       "options": [
+        "7",
+        "2",
+        "5",
+        "10"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في تمثيل بالأعمدة لثلاث فئات قيمها 12 و20 و8، ما مجموع القيم الثلاث؟",
+       "options": [
+        "36",
+        "40",
+        "44",
+        "20"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة عن التمثيل بالأعمدة؟",
+       "options": [
+        "الأعمدة الأطول تمثل القيم الأصغر",
+        "لا يمكن قراءة القيم منه",
+        "الأعمدة الأطول تمثل القيم الأكبر",
+        "يمثل الأسماء فقط دون أعداد"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عدد الغيابات في أسبوع: الأحد 3، الاثنين 0، الثلاثاء 2، الأربعاء 3، الخميس 1. ما الفرق بين أكبر عدد غيابات وأقلها؟",
+       "options": [
+        "2",
+        "3",
+        "1",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في تمثيل بالأعمدة لعدد الكتب، عمود فئة القصص ارتفاعه ضعف عمود فئة الشعر، وعمود الشعر 9 كتب. كم كتابا في القصص؟",
+       "options": [
+        "27",
+        "9",
+        "11",
+        "18"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عدد الطلاب في 4 صفوف: 28، 30، 26، 32. ما المتوسط الحسابي لعدد الطلاب في الصف؟",
+       "options": [
+        "116",
+        "30",
+        "27",
+        "29"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الاحتمال والكسور",
+     "titleEn": "Probability and fractions",
+     "questions": [
+      {
+       "text": "في كيس 10 كرات، 3 منها حمراء. ما احتمال سحب كرة حمراء؟",
+       "options": [
+        "7/10",
+        "10/3",
+        "3/7",
+        "3/10"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "قطعة نقد عادلة، ما احتمال ظهور الصورة؟",
+       "options": [
+        "1/4",
+        "1",
+        "1/2",
+        "0"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مكعب مرقم من 1 إلى 6، ما احتمال ظهور العدد 4؟",
+       "options": [
+        "1/4",
+        "4/6",
+        "6/1",
+        "1/6"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "مكعب مرقم من 1 إلى 6، ما احتمال ظهور عدد زوجي؟",
+       "options": [
+        "1/6",
+        "2/6",
+        "3/6",
+        "6/3"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "صندوق فيه 4 كرات زرقاء و6 كرات بيضاء. ما احتمال سحب كرة زرقاء؟",
+       "options": [
+        "6/4",
+        "4/6",
+        "5/2",
+        "2/5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما احتمال حدث مستحيل؟",
+       "options": [
+        "1",
+        "1/2",
+        "0",
+        "1/10"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في كيس 12 كرة، 9 منها خضراء. ما احتمال عدم سحب كرة خضراء؟",
+       "options": [
+        "12/3",
+        "9/12",
+        "3/9",
+        "1/4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "عند رمي مكعب مرقم من 1 إلى 6، ما احتمال ظهور عدد أكبر من 4؟",
+       "options": [
+        "4/6",
+        "1/6",
+        "2/3",
+        "1/3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "يوجد 20 طالبا في الصف: 12 بنتا و8 أولاد. ما احتمال أن يكون الطالب المختار ولدا؟",
+       "options": [
+        "12/20",
+        "8/12",
+        "5/2",
+        "2/5"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "في كيس 15 قطعة حلوى، 5 منها بالنعناع. ما احتمال عدم اختيار قطعة بالنعناع؟",
+       "options": [
+        "5/15",
+        "3/2",
+        "1/3",
+        "2/3"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "تحديد النواتج الممكنة",
+     "titleEn": "Finding possible outcomes",
+     "questions": [
+      {
+       "text": "عند رمي قطعة نقد مرة واحدة، ما النواتج الممكنة؟",
+       "options": [
+        "صورة فقط",
+        "كتابة فقط",
+        "صورة أو كتابة",
+        "صورة وكتابة معا"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "عند رمي مكعب مرقم من 1 إلى 6، كم عدد النواتج الممكنة؟",
+       "options": [
+        "5",
+        "1",
+        "6",
+        "12"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما عدد النواتج الممكنة عند رمي قطعة نقد مرتين؟",
+       "options": [
+        "8",
+        "4",
+        "2",
+        "3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قميص لونه أحمر أو أزرق، وبنطال لونه أسود أو بني. كم زيا ممكنا؟",
+       "options": [
+        "3",
+        "6",
+        "2",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في سحب بطاقة مرقمة من 1 إلى 10، كم عدد النواتج التي تكون أعدادا زوجية؟",
+       "options": [
+        "10",
+        "3",
+        "5",
+        "4"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قطعة نقد ومكعب مرقم من 1 إلى 6 يُرميان معا: كم عدد النواتج الممكنة؟",
+       "options": [
+        "8",
+        "6",
+        "12",
+        "2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بطاقات مرقمة 1، 2، 3. نسحب بطاقة واحدة. أي مما يلي ليس ناتجا ممكنا؟",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في صندوق فيه كرة حمراء وكرة صفراء وكرة خضراء، نسحب كرة واحدة. كم عدد النواتج الممكنة؟",
+       "options": [
+        "4",
+        "3",
+        "1",
+        "2"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "عند رمي مكعب مرقم من 1 إلى 6، كم عدد النواتج الممكنة للحصول على عدد أولي؟",
+       "options": [
+        "4",
+        "6",
+        "2",
+        "3"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "عند رمي قطعتي نقد معا، كم عدد النواتج التي تظهر فيها صورة واحدة بالضبط؟",
+       "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "القواسم والمضاعفات",
+   "titleEn": "Factors and Multiples",
+   "lessons": [
+    {
+     "titleAr": "القواسم المشتركة",
+     "titleEn": "Common factors",
+     "questions": [
+      {
+       "text": "أي الأعداد التالية قاسم مشترك للعددين 6 و 9؟",
+       "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للعددين 4 و 8؟",
+       "options": [
+        "1",
+        "4",
+        "2",
+        "8"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للعددين 10 و 15؟",
+       "options": [
+        "2",
+        "3",
+        "5",
+        "30"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للعددين 7 و 8؟",
+       "options": [
+        "2",
+        "7",
+        "8",
+        "1"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للعددين 12 و 18؟",
+       "options": [
+        "6",
+        "2",
+        "3",
+        "36"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للعددين 16 و 24؟",
+       "options": [
+        "4",
+        "8",
+        "6",
+        "16"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما القواسم المشتركة للعددين 20 و 30؟",
+       "options": [
+        "1 و 2 و 4",
+        "2 و 3 و 5",
+        "1 و 2 و 5 و 10",
+        "5 و 10 و 20"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للعددين 9 و 27؟",
+       "options": [
+        "3",
+        "27",
+        "1",
+        "9"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما العامل المشترك الأكبر للأعداد 12 و 18 و 30؟",
+       "options": [
+        "6",
+        "2",
+        "3",
+        "12"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم عدد القواسم المشتركة للعددين 12 و 18؟",
+       "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأعداد الأولية والأعداد غير الأولية",
+     "titleEn": "Prime and composite numbers",
+     "questions": [
+      {
+       "text": "أي الأعداد التالية عدد أولي؟",
+       "options": [
+        "9",
+        "8",
+        "7",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي الأعداد التالية عدد غير أولي؟",
+       "options": [
+        "13",
+        "11",
+        "17",
+        "15"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما أصغر عدد أولي زوجي؟",
+       "options": [
+        "2",
+        "1",
+        "4",
+        "0"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد القواسم للعدد 13؟",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي الأعداد التالية أولي؟",
+       "options": [
+        "27",
+        "33",
+        "29",
+        "51"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "هل العدد 91 أولي؟",
+       "options": [
+        "نعم، لأنه عدد فردي",
+        "نعم، لأنه لا يقبل القسمة على 3",
+        "نعم، لأنه أكبر من 50",
+        "لا، لأنه يساوي 7 × 13"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم عدد القواسم للعدد 12؟",
+       "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الأعداد التالية أولي وأكبر من 20؟",
+       "options": [
+        "21",
+        "23",
+        "25",
+        "27"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما مجموع أصغر عددين أوليين مختلفين؟",
+       "options": [
+        "4",
+        "6",
+        "5",
+        "8"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "كل الأعداد الزوجية أولية",
+        "العدد 1 عدد أولي",
+        "كل الأعداد الفردية أولية",
+        "العدد 2 هو العدد الأولي الزوجي الوحيد"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكسور المتكافئة وتبسيط الكسور",
+     "titleEn": "Equivalent fractions and simplifying fractions",
+     "questions": [
+      {
+       "text": "أي الكسور التالية يكافئ 1/2؟",
+       "options": [
+        "2/4",
+        "1/3",
+        "2/3",
+        "3/5"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الكسر المكافئ لـ 3/4 بمقام 8؟",
+       "options": [
+        "3/8",
+        "6/8",
+        "4/8",
+        "9/8"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بسّط الكسر 4/8 إلى أبسط صورة.",
+       "options": [
+        "2/4",
+        "4/2",
+        "1/2",
+        "1/4"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بسّط الكسر 6/9 إلى أبسط صورة.",
+       "options": [
+        "3/2",
+        "6/3",
+        "1/3",
+        "2/3"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بسّط الكسر 12/18 إلى أبسط صورة.",
+       "options": [
+        "2/3",
+        "6/9",
+        "4/6",
+        "3/2"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة n إذا كان 2/5 = n/20؟",
+       "options": [
+        "4",
+        "8",
+        "10",
+        "6"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكسور التالية في أبسط صورة؟",
+       "options": [
+        "4/6",
+        "6/9",
+        "5/8",
+        "10/15"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الكسر المكافئ لـ 5/6 بمقام 18؟",
+       "options": [
+        "10/18",
+        "5/18",
+        "18/15",
+        "15/18"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بسّط الكسر 36/48 إلى أبسط صورة.",
+       "options": [
+        "3/4",
+        "6/8",
+        "9/12",
+        "4/3"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي الكسور التالية لا يكافئ 2/3؟",
+       "options": [
+        "4/6",
+        "4/9",
+        "6/9",
+        "8/12"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المضاعفات المشتركة ومقارنة الكسور الاعتيادية",
+     "titleEn": "Common multiples and comparing fractions",
+     "questions": [
+      {
+       "text": "ما أصغر مضاعف مشترك للعددين 2 و 3؟",
+       "options": [
+        "5",
+        "9",
+        "6",
+        "12"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما أصغر مضاعف مشترك للعددين 4 و 6؟",
+       "options": [
+        "6",
+        "8",
+        "24",
+        "12"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي الكسور أكبر: 3/4 أم 1/4؟",
+       "options": [
+        "3/4",
+        "1/4",
+        "هما متساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي الكسور أصغر: 2/5 أم 4/5؟",
+       "options": [
+        "4/5",
+        "2/5",
+        "هما متساويان",
+        "لا يمكن المقارنة"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما أصغر مضاعف مشترك للعددين 6 و 8؟",
+       "options": [
+        "12",
+        "14",
+        "24",
+        "48"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ضع الرمز المناسب: 1/2 ? 3/5",
+       "options": [
+        ">",
+        "=",
+        "+",
+        "<"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكسور التالية أكبر من 2/3؟",
+       "options": [
+        "5/6",
+        "1/2",
+        "3/5",
+        "5/9"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "رتّب الكسور من الأصغر إلى الأكبر: 1/2، 1/3، 1/4",
+       "options": [
+        "1/2، 1/3، 1/4",
+        "1/4، 1/3، 1/2",
+        "1/3، 1/2، 1/4",
+        "1/4، 1/2، 1/3"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما أصغر مضاعف مشترك للعددين 9 و 12؟",
+       "options": [
+        "18",
+        "21",
+        "36",
+        "72"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي الكسور التالية أكبر من 1/4 وأصغر من 3/8؟",
+       "options": [
+        "1/2",
+        "1/5",
+        "3/8",
+        "5/16"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "جمع الكسور وطرحها",
+   "titleEn": "Adding and Subtracting Fractions",
+   "lessons": [
+    {
+     "titleAr": "جمع الكسور المتشابهة",
+     "titleEn": "Adding like fractions",
+     "questions": [
+      {
+       "text": "ما ناتج 1/5 + 2/5؟",
+       "options": [
+        "3/5",
+        "3/10",
+        "2/5",
+        "1/5"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 2/7 + 3/7؟",
+       "options": [
+        "5/14",
+        "5/7",
+        "1/7",
+        "6/7"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 1/8 + 4/8؟",
+       "options": [
+        "5/16",
+        "3/8",
+        "5/8",
+        "2/8"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 3/10 + 4/10؟",
+       "options": [
+        "7/20",
+        "1/10",
+        "12/10",
+        "7/10"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 5/12 + 7/12 في أبسط صورة؟",
+       "options": [
+        "1",
+        "2",
+        "1/2",
+        "2/12"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 2/9 + 4/9 + 1/9؟",
+       "options": [
+        "8/9",
+        "7/9",
+        "7/27",
+        "6/9"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 1/6 + 3/6 في أبسط صورة؟",
+       "options": [
+        "4/6",
+        "4/12",
+        "2/3",
+        "1/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 3/4 + 3/4؟",
+       "options": [
+        "6/8",
+        "1/2",
+        "3/8",
+        "3/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "قرأ أحمد 2/9 من كتاب، ثم قرأ 5/9 منه في اليوم التالي. ما الجزء الذي قرأه من الكتاب؟",
+       "options": [
+        "7/9",
+        "7/18",
+        "3/9",
+        "10/9"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما قيمة n إذا كان 3/11 + n/11 = 10/11؟",
+       "options": [
+        "3",
+        "7",
+        "10",
+        "13"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "طرح الكسور المتشابهة",
+     "titleEn": "Subtracting like fractions",
+     "questions": [
+      {
+       "text": "ما ناتج 5/8 - 2/8؟",
+       "options": [
+        "3/16",
+        "7/8",
+        "3/8",
+        "2/8"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 8/11 - 3/11؟",
+       "options": [
+        "5/22",
+        "11/11",
+        "3/11",
+        "5/11"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 6/7 - 2/7؟",
+       "options": [
+        "4/7",
+        "4/14",
+        "8/7",
+        "2/7"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 1 - 3/8؟",
+       "options": [
+        "2/8",
+        "5/8",
+        "3/8",
+        "5/9"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 11/12 - 5/12 في أبسط صورة؟",
+       "options": [
+        "6/12",
+        "6/24",
+        "1/2",
+        "5/12"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كان عند ريم 7/8 لتر من العصير، شربت منه 3/8 لتر. كم لترا بقي؟",
+       "options": [
+        "3/8 لتر",
+        "10/8 لتر",
+        "1/8 لتر",
+        "1/2 لتر"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما قيمة n إذا كان 9/13 - n/13 = 4/13؟",
+       "options": [
+        "5",
+        "4",
+        "9",
+        "13"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي عملية طرح صحيحة؟",
+       "options": [
+        "3/5 - 1/5 = 4/5",
+        "2/5 - 1/5 = 1/5",
+        "4/5 - 1/5 = 1/5",
+        "6/5 - 1/5 = 7/5"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 2 - 5/6؟",
+       "options": [
+        "3/6",
+        "3/4",
+        "7/6",
+        "5/6"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما الكسر الذي يجعل العبارة صحيحة: 7/9 - ? = 2/9؟",
+       "options": [
+        "9/9",
+        "5/18",
+        "1/9",
+        "5/9"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمع الكسور غير المتشابهة",
+     "titleEn": "Adding unlike fractions",
+     "questions": [
+      {
+       "text": "ما ناتج 1/2 + 1/4؟",
+       "options": [
+        "3/4",
+        "2/6",
+        "2/4",
+        "1/6"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 1/3 + 1/6؟",
+       "options": [
+        "2/9",
+        "1/2",
+        "2/6",
+        "1/9"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 1/5 + 1/10؟",
+       "options": [
+        "2/15",
+        "2/10",
+        "3/10",
+        "1/50"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 2/3 + 1/4؟",
+       "options": [
+        "3/7",
+        "3/12",
+        "2/12",
+        "11/12"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 3/4 + 2/5؟",
+       "options": [
+        "23/20",
+        "5/9",
+        "5/20",
+        "15/8"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 1/6 + 2/9؟",
+       "options": [
+        "3/15",
+        "7/18",
+        "3/18",
+        "2/54"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 5/6 + 1/4؟",
+       "options": [
+        "6/10",
+        "6/12",
+        "13/12",
+        "5/24"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أكمل: 1/2 + ? = 5/6",
+       "options": [
+        "2/3",
+        "1/6",
+        "5/3",
+        "1/3"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 3/8 + 5/12؟",
+       "options": [
+        "19/24",
+        "8/20",
+        "8/24",
+        "15/96"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما ناتج 2/5 + 3/4 + 1/10؟",
+       "options": [
+        "6/19",
+        "5/4",
+        "6/20",
+        "4/5"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "طرح الكسور غير المتشابهة",
+     "titleEn": "Subtracting unlike fractions",
+     "questions": [
+      {
+       "text": "ما ناتج 3/4 - 1/2؟",
+       "options": [
+        "2/2",
+        "2/4",
+        "1/4",
+        "3/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 2/3 - 1/6؟",
+       "options": [
+        "1/3",
+        "1/6",
+        "2/9",
+        "1/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 1/2 - 1/5؟",
+       "options": [
+        "3/10",
+        "1/3",
+        "2/10",
+        "4/10"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما ناتج 5/6 - 1/4؟",
+       "options": [
+        "4/2",
+        "7/12",
+        "4/12",
+        "6/12"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 7/8 - 1/3؟",
+       "options": [
+        "6/5",
+        "6/24",
+        "13/24",
+        "1/2"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 3/5 - 1/10؟",
+       "options": [
+        "2/5",
+        "2/10",
+        "1/5",
+        "1/2"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 4/3 - 1/2؟",
+       "options": [
+        "5/6",
+        "3/1",
+        "3/6",
+        "1/6"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أكمل: 3/4 - ? = 1/8",
+       "options": [
+        "2/8",
+        "5/8",
+        "1/4",
+        "5/4"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 5/4 - 2/3؟",
+       "options": [
+        "3/1",
+        "3/12",
+        "7/12",
+        "1/12"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كان عند سعد 3/4 متر من الحبل، قطع منه 1/3 متر. كم مترا بقي من الحبل؟",
+       "options": [
+        "2/7 متر",
+        "1/12 متر",
+        "4/12 متر",
+        "5/12 متر"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "وحدات القياس",
+   "titleEn": "Units of Measurement",
+   "lessons": [
+    {
+     "titleAr": "وحدات الطول",
+     "titleEn": "Units of length",
+     "questions": [
+      {
+       "text": "كم سنتيمترا في المتر الواحد؟",
+       "options": [
+        "100",
+        "10",
+        "1000",
+        "50"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم مترا في الكيلومتر الواحد؟",
+       "options": [
+        "100",
+        "1000",
+        "10",
+        "10000"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي وحدة تستعمل لقياس طول القلم؟",
+       "options": [
+        "الكيلومتر",
+        "الغرام",
+        "السنتيمتر",
+        "اللتر"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الوحدة المناسبة لقياس المسافة بين مدينتين؟",
+       "options": [
+        "الملليمتر",
+        "السنتيمتر",
+        "الغرام",
+        "الكيلومتر"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حوّل 3 م إلى سنتيمتر.",
+       "options": [
+        "300 سم",
+        "30 سم",
+        "3000 سم",
+        "33 سم"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حوّل 2500 م إلى كيلومتر.",
+       "options": [
+        "25 كم",
+        "2.5 كم",
+        "0.25 كم",
+        "250 كم"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حوّل 45 سم إلى ملليمتر.",
+       "options": [
+        "45 ملم",
+        "4.5 ملم",
+        "450 ملم",
+        "4500 ملم"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 2 م + 35 سم بالسنتيمتر؟",
+       "options": [
+        "37 سم",
+        "2035 سم",
+        "2350 سم",
+        "235 سم"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "طول لوح 1.5 م، قُطع منه 40 سم. كم سنتيمترا بقي؟",
+       "options": [
+        "110 سم",
+        "190 سم",
+        "11 سم",
+        "1100 سم"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "1 كم = 100 م",
+        "1 م = 1000 ملم",
+        "1 سم = 100 ملم",
+        "1 م = 10 سم"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وحدات الكتلة",
+     "titleEn": "Units of mass",
+     "questions": [
+      {
+       "text": "كم غراما في الكيلوغرام الواحد؟",
+       "options": [
+        "100",
+        "10",
+        "1000",
+        "10000"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي وحدة تستعمل لقياس كتلة حقيبة الكتب؟",
+       "options": [
+        "المتر",
+        "اللتر",
+        "الساعة",
+        "الكيلوغرام"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي وحدات الكتلة التالية هي الأصغر؟",
+       "options": [
+        "الغرام",
+        "الكيلوغرام",
+        "الطن",
+        "المتر"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي وحدة تستعمل لقياس كتلة سيارة؟",
+       "options": [
+        "الغرام",
+        "الطن",
+        "السنتيمتر",
+        "الكيلومتر"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حوّل 4 كغ إلى غرام.",
+       "options": [
+        "400 غ",
+        "40 غ",
+        "4000 غ",
+        "4 غ"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حوّل 2500 غ إلى كيلوغرام.",
+       "options": [
+        "25 كغ",
+        "0.25 كغ",
+        "250 كغ",
+        "2.5 كغ"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حوّل 3 طن إلى كيلوغرام.",
+       "options": [
+        "3000 كغ",
+        "300 كغ",
+        "30 كغ",
+        "30000 كغ"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 1 كغ - 250 غ بالغرام؟",
+       "options": [
+        "250 غ",
+        "750 غ",
+        "1250 غ",
+        "750 كغ"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "اشترت أم 2.5 كغ من الأرز و800 غ من السكر. كم كيلوغراما اشترت في المجموع؟",
+       "options": [
+        "3.05 كغ",
+        "2.58 كغ",
+        "3.3 كغ",
+        "33 كغ"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "1 طن = 100 كغ",
+        "1 كغ = 100 غ",
+        "1000 كغ = 100 طن",
+        "1 كغ = 1000 غ"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وحدات السعة",
+     "titleEn": "Units of capacity",
+     "questions": [
+      {
+       "text": "كم ملليلترا في اللتر الواحد؟",
+       "options": [
+        "1000",
+        "100",
+        "10",
+        "10000"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي وحدة تستعمل لقياس كمية الماء في زجاجة؟",
+       "options": [
+        "الكيلوغرام",
+        "اللتر",
+        "المتر",
+        "الساعة"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي وحدة أنسب لقياس كمية الدواء في ملعقة صغيرة؟",
+       "options": [
+        "اللتر",
+        "الطن",
+        "الملليلتر",
+        "المتر"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم لترا في 5000 ملليلتر؟",
+       "options": [
+        "50 لتر",
+        "0.5 لتر",
+        "500 لتر",
+        "5 لتر"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "حوّل 3 لتر إلى ملليلتر.",
+       "options": [
+        "3000 مل",
+        "300 مل",
+        "30 مل",
+        "30000 مل"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حوّل 750 مل إلى لتر.",
+       "options": [
+        "7.5 لتر",
+        "0.75 لتر",
+        "0.075 لتر",
+        "75 لتر"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما ناتج 2 لتر + 350 مل بالملليلتر؟",
+       "options": [
+        "2035 مل",
+        "235 مل",
+        "2350 مل",
+        "23500 مل"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في علبة 1.5 لتر عصير، شرب أحمد 400 مل. كم ملليلترا بقي؟",
+       "options": [
+        "1900 مل",
+        "110 مل",
+        "1.1 مل",
+        "1100 مل"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "صبّت أسماء الماء من قارورة سعتها 2 لتر في 6 أكواب، سعة كل كوب 250 مل. كم ملليلترا بقي في القارورة؟",
+       "options": [
+        "500 مل",
+        "1500 مل",
+        "250 مل",
+        "2500 مل"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي العبارات التالية صحيحة؟",
+       "options": [
+        "1 لتر = 100 مل",
+        "1 لتر = 1000 مل",
+        "1 مل = 1 لتر",
+        "1 لتر = 10 مل"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "وحدات الزمن وحساب الزمن المنقضي",
+     "titleEn": "Units of time and elapsed time",
+     "questions": [
+      {
+       "text": "كم دقيقة في الساعة الواحدة؟",
+       "options": [
+        "100",
+        "24",
+        "60",
+        "30"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم ساعة في اليوم الواحد؟",
+       "options": [
+        "12",
+        "60",
+        "7",
+        "24"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم يوما في الأسبوع؟",
+       "options": [
+        "7",
+        "5",
+        "6",
+        "10"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم ثانية في الدقيقة الواحدة؟",
+       "options": [
+        "100",
+        "60",
+        "50",
+        "600"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بدأ درس الساعة 9:15 صباحا وانتهى الساعة 10:00 صباحا. كم دقيقة استغرق الدرس؟",
+       "options": [
+        "55 دقيقة",
+        "30 دقيقة",
+        "45 دقيقة",
+        "60 دقيقة"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بدأت رحلة الساعة 2:30 ظهرا وانتهت الساعة 5:10 مساء. كم استغرقت الرحلة؟",
+       "options": [
+        "ساعتان و30 دقيقة",
+        "ساعتان و50 دقيقة",
+        "3 ساعات و10 دقائق",
+        "ساعتان و40 دقيقة"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الزمن المنقضي من الساعة 11:45 صباحا حتى الساعة 1:15 ظهرا؟",
+       "options": [
+        "ساعة و30 دقيقة",
+        "ساعة و15 دقيقة",
+        "ساعتان و30 دقيقة",
+        "30 دقيقة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كم يوما في شهر فبراير من سنة كبيسة؟",
+       "options": [
+        "28",
+        "29",
+        "30",
+        "31"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "سافر خالد من الساعة 7:50 مساء إلى الساعة 1:20 صباحا من اليوم التالي. كم استغرقت الرحلة؟",
+       "options": [
+        "6 ساعات و30 دقيقة",
+        "4 ساعات و30 دقيقة",
+        "5 ساعات و30 دقيقة",
+        "5 ساعات و10 دقائق"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم ساعة في يومين ونصف؟",
+       "options": [
+        "48",
+        "50",
+        "72",
+        "60"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الأشكال الهندسية والمحيط والمساحة والحجم",
+   "titleEn": "Geometric Figures, Perimeter, Area and Volume",
+   "lessons": [
+    {
+     "titleAr": "المفردات الهندسية والأشكال الرباعية",
+     "titleEn": "Geometry vocabulary and quadrilaterals",
+     "questions": [
+      {
+       "text": "كم عدد أضلاع الشكل الرباعي؟",
+       "options": [
+        "4",
+        "3",
+        "5",
+        "6"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الشكل الرباعي الذي جميع أضلاعه متساوية وزواياه كلها قائمة؟",
+       "options": [
+        "المستطيل",
+        "المربع",
+        "المعين",
+        "متوازي الأضلاع"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد الزوايا القائمة في المستطيل؟",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "0"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم المضلع الذي له ثلاثة أضلاع؟",
+       "options": [
+        "المربع",
+        "الخماسي",
+        "السداسي",
+        "المثلث"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الشكل الرباعي الذي فيه زوج واحد فقط من الأضلاع المتوازية؟",
+       "options": [
+        "شبه المنحرف",
+        "متوازي الأضلاع",
+        "المربع",
+        "المعين"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الشكل الرباعي الذي تتوازى فيه كل زوج من الأضلاع المتقابلة؟",
+       "options": [
+        "شبه المنحرف",
+        "متوازي الأضلاع",
+        "المثلث",
+        "الخماسي"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الشكل الرباعي الذي جميع أضلاعه متساوية، وزواياه ليست قائمة بالضرورة؟",
+       "options": [
+        "المستطيل",
+        "شبه المنحرف",
+        "المعين",
+        "متوازي الأضلاع"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مجموع قياسات زوايا أي شكل رباعي يساوي كم درجة؟",
+       "options": [
+        "180 درجة",
+        "270 درجة",
+        "90 درجة",
+        "360 درجة"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في شكل رباعي ثلاث زوايا قياسها 90 و90 و80 درجة، فكم قياس الزاوية الرابعة؟",
+       "options": [
+        "100 درجة",
+        "90 درجة",
+        "110 درجة",
+        "80 درجة"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي عبارة صحيحة عن المستطيل؟",
+       "options": [
+        "كل أضلاعه متساوية دائماً",
+        "أضلاعه المتقابلة متساوية ومتوازية",
+        "له ثلاث زوايا قائمة فقط",
+        "عدد أضلاعه خمسة"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأزواج المرتبة والانسحاب والانعكاس والدوران",
+     "titleEn": "Ordered pairs, translation, reflection and rotation",
+     "questions": [
+      {
+       "text": "في الزوج المرتب (3، 5) ما الإحداثي الأول؟",
+       "options": [
+        "5",
+        "3",
+        "8",
+        "2"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في الزوج المرتب (4، 7) ما الإحداثي الثاني؟",
+       "options": [
+        "4",
+        "11",
+        "7",
+        "3"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "نقطة تبعد 2 وحدة إلى اليمين و3 وحدات إلى الأعلى من نقطة الأصل، ما إحداثياتها؟",
+       "options": [
+        "(3، 2)",
+        "(-2، 3)",
+        "(2، -3)",
+        "(2، 3)"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "انتقلت النقطة (1، 2) إلى اليمين بمقدار 3 وحدات بالانسحاب، فما إحداثياتها الجديدة؟",
+       "options": [
+        "(4، 2)",
+        "(1، 5)",
+        "(3، 2)",
+        "(-2، 2)"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "انعكست النقطة (3، 4) على محور السينات، فما إحداثياتها الجديدة؟",
+       "options": [
+        "(-3، 4)",
+        "(3، -4)",
+        "(-3، -4)",
+        "(4، 3)"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "انعكست النقطة (2، 5) على محور الصادات، فما إحداثياتها الجديدة؟",
+       "options": [
+        "(2، -5)",
+        "(-2، -5)",
+        "(-2، 5)",
+        "(5، 2)"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "دارت النقطة (2، 0) حول نقطة الأصل بزاوية 90 درجة عكس اتجاه عقارب الساعة، فما إحداثياتها الجديدة؟",
+       "options": [
+        "(-2، 0)",
+        "(0، -2)",
+        "(2، 0)",
+        "(0، 2)"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "نقطة إحداثياتها (1، 3) انسحبت 2 وحدة إلى اليمين و1 وحدة إلى أسفل، فما إحداثياتها الجديدة؟",
+       "options": [
+        "(3، 2)",
+        "(3، 4)",
+        "(-1، 2)",
+        "(1، 1)"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "انعكست النقطة (-4، 1) على محور الصادات ثم على محور السينات، فما إحداثياتها النهائية؟",
+       "options": [
+        "(-4، -1)",
+        "(4، -1)",
+        "(4، 1)",
+        "(-4، 1)"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "رءوس مربع هي (0، 0) و(2، 0) و(2، 2) و(0، 2). بعد انسحاب المربع 3 وحدات إلى اليمين، ما إحداثيات الرأس الذي كان (2، 2)؟",
+       "options": [
+        "(3، 2)",
+        "(2، 5)",
+        "(5، 2)",
+        "(4، 4)"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "محيط المضلع ومساحة المستطيل والمربع",
+     "titleEn": "Perimeter of polygons and area of rectangles and squares",
+     "questions": [
+      {
+       "text": "ما محيط مربع طول ضلعه 5 سم؟",
+       "options": [
+        "10 سم",
+        "15 سم",
+        "20 سم",
+        "25 سم"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مساحة مستطيل طوله 6 سم وعرضه 4 سم؟",
+       "options": [
+        "10 سم²",
+        "20 سم²",
+        "48 سم²",
+        "24 سم²"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما محيط مستطيل طوله 9 سم وعرضه 4 سم؟",
+       "options": [
+        "26 سم",
+        "13 سم",
+        "22 سم",
+        "36 سم"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما مساحة مربع طول ضلعه 9 سم؟",
+       "options": [
+        "18 سم²",
+        "81 سم²",
+        "36 سم²",
+        "72 سم²"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مستطيل مساحته 24 سم² وطوله 8 سم، فما عرضه؟",
+       "options": [
+        "16 سم",
+        "4 سم",
+        "3 سم",
+        "32 سم"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مربع محيطه 36 م، فما طول ضلعه؟",
+       "options": [
+        "6 م",
+        "12 م",
+        "144 م",
+        "9 م"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "مضلع أطوال أضلاعه 4 سم و5 سم و6 سم و3 سم، فما محيطه؟",
+       "options": [
+        "18 سم",
+        "12 سم",
+        "15 سم",
+        "20 سم"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حديقة مستطيلة طولها 12 م وعرضها 5 م، فما مساحتها؟",
+       "options": [
+        "34 م²",
+        "60 م²",
+        "17 م²",
+        "120 م²"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "حول حديقة مربعة طول ضلعها 8 م سياج، فما طول السياج؟",
+       "options": [
+        "16 م",
+        "24 م",
+        "32 م",
+        "64 م"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "قطعة أرض مستطيلة محيطها 30 م وطولها 9 م، فما عرضها؟",
+       "options": [
+        "21 م",
+        "12 م",
+        "3 م",
+        "6 م"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأشكال الثلاثية الأبعاد وحجم المنشور",
+     "titleEn": "Three-dimensional figures and volume of prisms",
+     "questions": [
+      {
+       "text": "كم عدد أوجه المكعب؟",
+       "options": [
+        "4",
+        "8",
+        "12",
+        "6"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد رءوس المكعب؟",
+       "options": [
+        "8",
+        "6",
+        "12",
+        "4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم عدد أحرف المكعب (الحواف)؟",
+       "options": [
+        "8",
+        "12",
+        "6",
+        "10"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الشكل الذي له قاعدتان متطابقتان على شكل مثلث ووجوه جانبية مستطيلة؟",
+       "options": [
+        "الأسطوانة",
+        "الكرة",
+        "المنشور المثلثي",
+        "المخروط"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما حجم المكعب الذي طول حرفه 3 سم؟",
+       "options": [
+        "9 سم³",
+        "18 سم³",
+        "81 سم³",
+        "27 سم³"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "متوازي مستطيلات أبعاده 4 سم و3 سم و2 سم، فما حجمه؟",
+       "options": [
+        "24 سم³",
+        "9 سم³",
+        "14 سم³",
+        "48 سم³"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "منشور مساحة قاعدته 10 سم² وارتفاعه 6 سم، فما حجمه؟",
+       "options": [
+        "16 سم³",
+        "60 سم³",
+        "30 سم³",
+        "120 سم³"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "حجم منشور 150 سم³ ومساحة قاعدته 25 سم²، فما ارتفاعه؟",
+       "options": [
+        "5 سم",
+        "125 سم",
+        "6 سم",
+        "175 سم"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "علبة على شكل متوازي مستطيلات أبعادها 5 سم و4 سم و10 سم، فما حجمها؟",
+       "options": [
+        "100 سم³",
+        "190 سم³",
+        "400 سم³",
+        "200 سم³"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "منشور قاعدته مربعة طول ضلعها 3 سم وارتفاعه 4 سم، فما حجمه؟",
+       "options": [
+        "36 سم³",
+        "12 سم³",
+        "24 سم³",
+        "48 سم³"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2827 @@
+{
+ "id": "arabic",
+ "nameAr": "لغتي",
+ "nameEn": "Arabic Language",
+ "units": [
+  {
+   "titleAr": "الوحدة الأولى: أسرتي",
+   "titleEn": "Unit 1: My Family",
+   "lessons": [
+    {
+     "titleAr": "حرفا الميم والباء",
+     "titleEn": "The letters Meem and Baa",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «ماما»؟",
+       "options": [
+        "الباء",
+        "الميم",
+        "اللام",
+        "الدال"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «بابا»؟",
+       "options": [
+        "الميم",
+        "النون",
+        "الباء",
+        "الراء"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الباء؟",
+       "options": [
+        "بيت",
+        "موز",
+        "نجم",
+        "شمس"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الميم؟",
+       "options": [
+        "باب",
+        "ورد",
+        "قلم",
+        "موز"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «بيت»؟",
+       "options": [
+        "2",
+        "4",
+        "5",
+        "3"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما آخر حرف في كلمة «قلم»؟",
+       "options": [
+        "ق",
+        "ل",
+        "م",
+        "ب"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الباء؟",
+       "options": [
+        "كتاب",
+        "بيت",
+        "موز",
+        "قمر"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الميم وتنتهي بحرف الباء؟",
+       "options": [
+        "بيت",
+        "موز",
+        "مكتب",
+        "قلم"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم مرة يتكرر حرف الميم في كلمة «ممحاة»؟",
+       "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة فيها حرف الميم ولا تبدأ به؟",
+       "options": [
+        "ماء",
+        "قمر",
+        "بيت",
+        "موز"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا اللام والدال",
+     "titleEn": "The letters Lam and Dal",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «لوز»؟",
+       "options": [
+        "الدال",
+        "الراء",
+        "اللام",
+        "النون"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «دب»؟",
+       "options": [
+        "اللام",
+        "الدال",
+        "الباء",
+        "الميم"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف اللام؟",
+       "options": [
+        "دار",
+        "ليل",
+        "باب",
+        "نجم"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الدال؟",
+       "options": [
+        "لبن",
+        "سمك",
+        "دجاجة",
+        "قمر"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «سلام»؟",
+       "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الدال؟",
+       "options": [
+        "ورد",
+        "لبن",
+        "شمس",
+        "قمر"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة فيها حرف اللام في وسطها؟",
+       "options": [
+        "باب",
+        "قلم",
+        "بيت",
+        "ماء"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الكلمة التي تبدأ بالدال وتنتهي باللام؟",
+       "options": [
+        "دفتر",
+        "دليل",
+        "دجاج",
+        "دلو"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي الكلمات تحتوي على حرفي اللام والدال معا؟",
+       "options": [
+        "بيت",
+        "شمس",
+        "ولد",
+        "نجم"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تبدأ بالدال وفيها حرف الميم؟",
+       "options": [
+        "دب",
+        "دار",
+        "دمية",
+        "دجاج"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا النون والراء",
+     "titleEn": "The letters Noon and Raa",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «نار»؟",
+       "options": [
+        "الراء",
+        "النون",
+        "اللام",
+        "الباء"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «رمل»؟",
+       "options": [
+        "النون",
+        "الدال",
+        "الراء",
+        "الميم"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف النون؟",
+       "options": [
+        "ريح",
+        "بحر",
+        "نجم",
+        "ورد"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الراء؟",
+       "options": [
+        "سمك",
+        "لبن",
+        "بيت",
+        "رجل"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «نور»؟",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف النون؟",
+       "options": [
+        "ورد",
+        "قمر",
+        "لبن",
+        "بيت"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة فيها حرف النون في وسطها؟",
+       "options": [
+        "بنت",
+        "ماء",
+        "بحر",
+        "ورد"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تبدأ بالنون وتنتهي بالراء؟",
+       "options": [
+        "نجم",
+        "نحل",
+        "نهر",
+        "نمل"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم مرة يتكرر حرف النون في كلمة «رنين»؟",
+       "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرفي النون والراء معا؟",
+       "options": [
+        "نرد",
+        "بيت",
+        "قلم",
+        "شمس"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "نشيد أسرتي ونص الاستماع",
+     "titleEn": "My Family poem and listening text",
+     "questions": [
+      {
+       "text": "ماذا نسمي أبا أبيك؟",
+       "options": [
+        "العم",
+        "الجد",
+        "الخال",
+        "الأخ"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم أخي والدك؟",
+       "options": [
+        "الخال",
+        "الجد",
+        "العم",
+        "الأخ"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم أخي والدتك؟",
+       "options": [
+        "العم",
+        "الخال",
+        "الجد",
+        "الابن"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم أخت أبيك؟",
+       "options": [
+        "الخالة",
+        "الأخت",
+        "العمة",
+        "الجدة"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما اسم ابن أخيك؟",
+       "options": [
+        "ابن الأخ",
+        "الجار",
+        "الصديق",
+        "الزميل"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم فردا في أسرة مكونة من أب وأم وولدين وبنت؟",
+       "options": [
+        "4",
+        "6",
+        "3",
+        "5"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "من يحبك ويرعاك ويعتني بك في البيت؟",
+       "options": [
+        "المعلم",
+        "الأسرة",
+        "الجار",
+        "الطبيب"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «جدتي»؟",
+       "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "من قريبة تجلس معك وتحكي لك القصص الجميلة؟",
+       "options": [
+        "الجار",
+        "الجدة",
+        "الجمل",
+        "الجسر"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ماذا نُظهر لأفراد أسرتنا؟",
+       "options": [
+        "الكذب",
+        "الشجار",
+        "الحب والاحترام",
+        "الإهمال"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة الثانية: مدرستي",
+   "titleEn": "Unit 2: My School",
+   "lessons": [
+    {
+     "titleAr": "حرفا الصاد والفاء",
+     "titleEn": "The letters Saad and Faa",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «فيل»؟",
+       "options": [
+        "الصاد",
+        "الفاء",
+        "السين",
+        "الشين"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «صقر»؟",
+       "options": [
+        "الفاء",
+        "الضاد",
+        "الصاد",
+        "الطاء"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الفاء؟",
+       "options": [
+        "صندوق",
+        "فنجان",
+        "بيت",
+        "قمر"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الصاد؟",
+       "options": [
+        "فراشة",
+        "بطة",
+        "صابون",
+        "تفاح"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «فم»؟",
+       "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الفاء؟",
+       "options": [
+        "سيف",
+        "قمر",
+        "بيت",
+        "لبن"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة فيها حرف الصاد في وسطها؟",
+       "options": [
+        "صقر",
+        "بيت",
+        "رصيف",
+        "قمر"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تبدأ بالصاد وتنتهي بالفاء؟",
+       "options": [
+        "صفر",
+        "صيف",
+        "صدق",
+        "صبح"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرف الفاء ولا تبدأ به؟",
+       "options": [
+        "فيل",
+        "صقر",
+        "سيف",
+        "قمر"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة لا تحتوي على حرف الصاد؟",
+       "options": [
+        "صابون",
+        "رصيف",
+        "صقر",
+        "فيل"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا السين والقاف",
+     "titleEn": "The letters Seen and Qaf",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «سمكة»؟",
+       "options": [
+        "القاف",
+        "الصاد",
+        "السين",
+        "الشين"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «قمر»؟",
+       "options": [
+        "الكاف",
+        "الفاء",
+        "الغين",
+        "القاف"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف السين؟",
+       "options": [
+        "قلم",
+        "سيارة",
+        "ورد",
+        "بيت"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف القاف؟",
+       "options": [
+        "سمك",
+        "لبن",
+        "قطة",
+        "بحر"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «سيف»؟",
+       "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف القاف؟",
+       "options": [
+        "ورق",
+        "سمك",
+        "لبن",
+        "بيت"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة فيها حرف السين في وسطها؟",
+       "options": [
+        "ماء",
+        "مساء",
+        "بحر",
+        "قمر"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تبدأ بالسين وتنتهي بالقاف؟",
+       "options": [
+        "سمك",
+        "سحب",
+        "سبق",
+        "سحر"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرفي السين والقاف معا؟",
+       "options": [
+        "بيت",
+        "سوق",
+        "قمر",
+        "لبن"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة لا تحتوي على حرف القاف؟",
+       "options": [
+        "قطار",
+        "قمر",
+        "قلم",
+        "بيت"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا التاء والحاء",
+     "titleEn": "The letters Taa and Haa",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «تفاحة»؟",
+       "options": [
+        "الثاء",
+        "التاء",
+        "الطاء",
+        "الدال"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «حوت»؟",
+       "options": [
+        "الخاء",
+        "الهاء",
+        "الحاء",
+        "العين"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف التاء؟",
+       "options": [
+        "حليب",
+        "تمر",
+        "موز",
+        "باب"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الحاء؟",
+       "options": [
+        "تين",
+        "بيت",
+        "حقيبة",
+        "سمك"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «تمر»؟",
+       "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف التاء؟",
+       "options": [
+        "بيت",
+        "قمر",
+        "سمك",
+        "ورد"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة فيها حرف التاء في وسطها؟",
+       "options": [
+        "ستة",
+        "ماء",
+        "بحر",
+        "قلم"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تبدأ بالتاء وتنتهي بالحاء؟",
+       "options": [
+        "تمر",
+        "تين",
+        "توت",
+        "تفاح"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرفي التاء والحاء معا؟",
+       "options": [
+        "قمر",
+        "تحت",
+        "بيت",
+        "سمك"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الحرف الذي يأتي بعد حرف الحاء في كلمة «حمام»؟",
+       "options": [
+        "الميم",
+        "الباء",
+        "التاء",
+        "الراء"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "نشيد مدرستي حديقتي",
+     "titleEn": "My School Is My Garden poem",
+     "questions": [
+      {
+       "text": "ماذا نسمي المكان الذي نتعلم فيه؟",
+       "options": [
+        "المدرسة",
+        "المستشفى",
+        "السوق",
+        "المسجد"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "من يعلمنا القراءة والكتابة في المدرسة؟",
+       "options": [
+        "الطبيب",
+        "البائع",
+        "المعلم",
+        "الحارس"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ماذا نجد أمامنا في الفصل؟",
+       "options": [
+        "السبورة",
+        "النهر",
+        "الجبل",
+        "البحر"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ماذا نسمي المكان الذي فيه أشجار وزهور في المدرسة؟",
+       "options": [
+        "المطبخ",
+        "الحديقة",
+        "الغرفة",
+        "المصعد"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ماذا نحمل معنا إلى المدرسة؟",
+       "options": [
+        "الثلاجة",
+        "الحقيبة",
+        "السرير",
+        "المكيف"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أين نقرأ الكتب ونستعيرها؟",
+       "options": [
+        "المطبخ",
+        "الحمام",
+        "المكتبة",
+        "الملعب"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "بماذا نكتب الدرس على السبورة؟",
+       "options": [
+        "بالملعقة",
+        "بالمقص",
+        "بالطباشير",
+        "بالمشط"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما التصرف الصحيح داخل الفصل؟",
+       "options": [
+        "نركض ونصيح",
+        "ننصت للمعلم",
+        "نرمي الكتب",
+        "نتكلم دون إذن"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما أهم هدف للمدرسة؟",
+       "options": [
+        "السفر",
+        "التعليم والتربية",
+        "التجارة",
+        "الرياضة فقط"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كيف شبّه النشيد المدرسة؟",
+       "options": [
+        "بالبحر",
+        "بالجبل",
+        "بالحديقة",
+        "بالصحراء"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة الثالثة: حيّنا",
+   "titleEn": "Unit 3: Our Neighborhood",
+   "lessons": [
+    {
+     "titleAr": "حرفا العين والجيم",
+     "titleEn": "The letters Ain and Jeem",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «جمل»؟",
+       "options": [
+        "العين",
+        "الحاء",
+        "الجيم",
+        "الغين"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «عصفور»؟",
+       "options": [
+        "الغين",
+        "الجيم",
+        "الفاء",
+        "العين"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الجيم؟",
+       "options": [
+        "عنب",
+        "جزر",
+        "موز",
+        "بطيخ"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف العين؟",
+       "options": [
+        "جبل",
+        "عسل",
+        "بيت",
+        "قمر"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «عين»؟",
+       "options": [
+        "3",
+        "5",
+        "2",
+        "4"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الجيم؟",
+       "options": [
+        "بيت",
+        "سمك",
+        "ثلج",
+        "ورد"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة فيها حرف العين في وسطها؟",
+       "options": [
+        "بحر",
+        "سعيد",
+        "تفاح",
+        "قمر"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تبدأ بالجيم وتنتهي بالعين؟",
+       "options": [
+        "جزر",
+        "جبل",
+        "جمل",
+        "جمع"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرفي العين والجيم معا؟",
+       "options": [
+        "بيت",
+        "عجل",
+        "قمر",
+        "سمك"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي حيوان يُعرف بسفينة الصحراء؟",
+       "options": [
+        "الجمل",
+        "الحوت",
+        "الدب",
+        "القطة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا الكاف والهاء",
+     "titleEn": "The letters Kaf and Haa",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «كرة»؟",
+       "options": [
+        "الهاء",
+        "الكاف",
+        "القاف",
+        "الجيم"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «هلال»؟",
+       "options": [
+        "الهاء",
+        "الحاء",
+        "الخاء",
+        "العين"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الكاف؟",
+       "options": [
+        "ورد",
+        "كتاب",
+        "شمس",
+        "بيت"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الهاء؟",
+       "options": [
+        "قمر",
+        "لبن",
+        "سيف",
+        "هدية"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «كتب»؟",
+       "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الهاء؟",
+       "options": [
+        "وجه",
+        "سمك",
+        "قمر",
+        "بيت"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة فيها حرف الكاف في وسطها؟",
+       "options": [
+        "بحر",
+        "سكر",
+        "ماء",
+        "لبن"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرفي الكاف والهاء معا؟",
+       "options": [
+        "بيت",
+        "قمر",
+        "كهف",
+        "لبن"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما الحرف الثالث في كلمة «كتاب»؟",
+       "options": [
+        "التاء",
+        "الكاف",
+        "الألف",
+        "الباء"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي هذه الكلمات لا تحتوي على حرف الهاء؟",
+       "options": [
+        "هلال",
+        "كتاب",
+        "هدية",
+        "هاتف"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا الشين والغين",
+     "titleEn": "The letters Sheen and Ghain",
+     "questions": [
+      {
+       "text": "بأي حرف تبدأ كلمة «شجرة»؟",
+       "options": [
+        "الشين",
+        "السين",
+        "الصاد",
+        "الجيم"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "بأي حرف تبدأ كلمة «غيمة»؟",
+       "options": [
+        "الفاء",
+        "القاف",
+        "العين",
+        "الغين"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الشين؟",
+       "options": [
+        "قمر",
+        "شمس",
+        "نجم",
+        "بحر"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الغين؟",
+       "options": [
+        "ورد",
+        "غزال",
+        "قطة",
+        "سمك"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم حرفا في كلمة «شمس»؟",
+       "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الشين؟",
+       "options": [
+        "قمر",
+        "بيت",
+        "ريش",
+        "لبن"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة فيها حرف الغين في وسطها؟",
+       "options": [
+        "كبير",
+        "صغير",
+        "بيت",
+        "سمك"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرفي الشين والغين معا؟",
+       "options": [
+        "شغل",
+        "بيت",
+        "قمر",
+        "سمك"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما الحرف الثاني في كلمة «شجرة»؟",
+       "options": [
+        "الشين",
+        "الراء",
+        "الجيم",
+        "التاء"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي حيوان يُعرف بملك الغابة؟",
+       "options": [
+        "الحوت",
+        "الأسد",
+        "الدب",
+        "القطة"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "نص الاستماع والنشيد",
+     "titleEn": "Listening text and poem",
+     "questions": [
+      {
+       "text": "من هو الجار؟",
+       "options": [
+        "الشخص الذي يسكن بجوار بيتك",
+        "المعلم في المدرسة",
+        "الطبيب في المستشفى",
+        "الشخص الذي يسافر معك"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أين نشتري الخبز الطازج؟",
+       "options": [
+        "المسجد",
+        "المخبز",
+        "المدرسة",
+        "المستشفى"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أين نذهب عندما نمرض؟",
+       "options": [
+        "المكتبة",
+        "الملعب",
+        "المستشفى",
+        "الحديقة"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أين نشتري الخضار والفواكه؟",
+       "options": [
+        "السوق",
+        "المسجد",
+        "المدرسة",
+        "المطار"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "من يقود الصلاة في المسجد؟",
+       "options": [
+        "الطبيب",
+        "الإمام",
+        "الحارس",
+        "البائع"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ماذا نقول للجار عند لقائه؟",
+       "options": [
+        "لا أعرفك",
+        "اذهب بعيدا",
+        "أرني ذلك",
+        "السلام عليكم"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما عمل رجل الإطفاء؟",
+       "options": [
+        "يبيع الخبز",
+        "يعلم الطلاب",
+        "يصلح السيارات",
+        "يطفئ الحرائق"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "كيف نحافظ على نظافة حيّنا؟",
+       "options": [
+        "نرمي الأوراق في الشارع",
+        "نكسر الأشجار",
+        "نرمي القمامة في الحاويات",
+        "نترك الماء يسيل"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أين نعبر الشارع بأمان؟",
+       "options": [
+        "وسط الطريق دون انتباه",
+        "على الممر المخصص للمشاة",
+        "من بين السيارات المسرعة",
+        "وأنا أركض"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "لماذا نحب حيّنا؟",
+       "options": [
+        "لأنه بعيد عن المدرسة",
+        "لأنه مليء بالقمامة",
+        "لأن فيه أهلنا وجيراننا",
+        "لأنه بلا أصدقاء"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة الرابعة: وطني",
+   "titleEn": "Unit 4: My Homeland",
+   "lessons": [
+    {
+     "titleAr": "حرفا الخاء والزاي",
+     "titleEn": "The letters Khaa and Zay",
+     "questions": [
+      {
+       "text": "بماذا تبدأ كلمة (خبز)؟",
+       "options": [
+        "الخاء",
+        "الحاء",
+        "الجيم",
+        "العين"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الزاي؟",
+       "options": [
+        "بيت",
+        "زهرة",
+        "قلم",
+        "سمكة"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم نقطة فوق حرف الخاء؟",
+       "options": [
+        "نقطتان",
+        "ثلاث نقاط",
+        "نقطة واحدة",
+        "بلا نقط"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الخاء؟",
+       "options": [
+        "بيت",
+        "قلم",
+        "كتاب",
+        "فَرْخ"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الحرف الذي يشبه حرف الراء ويختلف عنه بنقطة فوقه؟",
+       "options": [
+        "ز",
+        "د",
+        "و",
+        "ن"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات فيها حرف الخاء؟",
+       "options": [
+        "قمر",
+        "خروف",
+        "نجم",
+        "سيارة"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات فيها حرف الزاي؟",
+       "options": [
+        "كتاب",
+        "مدرسة",
+        "زرافة",
+        "ماء"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أكمل الكلمة بالحرف المناسب: ___يتون",
+       "options": [
+        "خ",
+        "ط",
+        "ض",
+        "ز"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تحتوي على الخاء والزاي معاً؟",
+       "options": [
+        "خزانة",
+        "بيت",
+        "قمر",
+        "كتاب"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الزاي؟",
+       "options": [
+        "قلم",
+        "عزيز",
+        "بيت",
+        "كتاب"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا الطاء والظاء",
+     "titleEn": "The letters Taa and Zaa",
+     "questions": [
+      {
+       "text": "أي كلمة تبدأ بحرف الطاء؟",
+       "options": [
+        "ظبي",
+        "طائرة",
+        "بيت",
+        "ورد"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حيوان يبدأ اسمه بحرف الظاء؟",
+       "options": [
+        "قطة",
+        "بطة",
+        "ظبي",
+        "أسد"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الطاء وتدل على خضار أحمر؟",
+       "options": [
+        "ظرف",
+        "جزر",
+        "بصل",
+        "طماطم"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما معنى كلمة (ظلام)؟",
+       "options": [
+        "عكس النور",
+        "الماء",
+        "الشمس",
+        "الهواء"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الفرق بين الطاء والظاء في الشكل؟",
+       "options": [
+        "الطاء فيها نقطة فوقها والظاء بلا نقطة",
+        "الظاء فيها نقطة فوقها والطاء بلا نقطة",
+        "كلتاهما فيها نقطة فوقها",
+        "كلتاهما بلا نقط"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أكمل الكلمة: ___بيب",
+       "options": [
+        "ظ",
+        "ت",
+        "ط",
+        "ب"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات فيها حرف الظاء؟",
+       "options": [
+        "قمر",
+        "سمكة",
+        "بيت",
+        "نظافة"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات فيها حرف الطاء؟",
+       "options": [
+        "بطة",
+        "قمر",
+        "شمس",
+        "ورقة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الطاء؟",
+       "options": [
+        "ورد",
+        "خط",
+        "قلم",
+        "كتب"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة لا تبدأ بحرف الطاء؟",
+       "options": [
+        "طبيب",
+        "طاولة",
+        "ظرف",
+        "طفل"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا الضاد والذال",
+     "titleEn": "The letters Dad and Dhal",
+     "questions": [
+      {
+       "text": "أي حيوان يبدأ اسمه بحرف الذال؟",
+       "options": [
+        "قطة",
+        "فيل",
+        "ذئب",
+        "بقرة"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حيوان يبدأ اسمه بحرف الضاد؟",
+       "options": [
+        "ذئب",
+        "أسد",
+        "قط",
+        "ضفدع"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الذال وتدل على معدن ثمين؟",
+       "options": [
+        "ذهب",
+        "ضوء",
+        "بيت",
+        "رمل"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الضاد وتدل على ما نرى به في النهار؟",
+       "options": [
+        "ذهب",
+        "ضوء",
+        "حليب",
+        "جمل"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الحرف الذي يشبه حرف الدال ويختلف عنه بنقطة فوقه؟",
+       "options": [
+        "ر",
+        "ز",
+        "ذ",
+        "ص"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الحرف الذي يشبه حرف الصاد ويختلف عنه بنقطة فوقه؟",
+       "options": [
+        "ط",
+        "ع",
+        "م",
+        "ض"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أكمل الكلمة: ___كيّ (عكس الغبي)",
+       "options": [
+        "ذ",
+        "د",
+        "ز",
+        "ض"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات تحتوي على حرف الضاد؟",
+       "options": [
+        "بيت",
+        "أرض",
+        "قلم",
+        "سمكة"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرف الذال في وسطها؟",
+       "options": [
+        "قلم",
+        "مدرسة",
+        "بذرة",
+        "حليب"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما معنى كلمة (ذَنَب) في الجملة: هَزَّ الكلبُ ذَنَبَه؟",
+       "options": [
+        "الرأس",
+        "البطن",
+        "الأذن",
+        "الذيل"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "حرفا الثاء والواو",
+     "titleEn": "The letters Thaa and Waw",
+     "questions": [
+      {
+       "text": "كم نقطة فوق حرف الثاء؟",
+       "options": [
+        "نقطة واحدة",
+        "نقطتان",
+        "بلا نقط",
+        "ثلاث نقاط"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حيوان يبدأ اسمه بحرف الثاء؟",
+       "options": [
+        "ثعلب",
+        "أسد",
+        "بقرة",
+        "كلب"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الواو؟",
+       "options": [
+        "ثلج",
+        "وطن",
+        "قلم",
+        "بيت"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الثاء وتعني ما يلبسه الإنسان؟",
+       "options": [
+        "وطن",
+        "شمس",
+        "ثوب",
+        "قمر"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بحرف الثاء وتدل على شيء أبيض يسقط في الشتاء؟",
+       "options": [
+        "مطر",
+        "رمل",
+        "ورق",
+        "ثلج"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات فيها حرف الواو في وسطها؟",
+       "options": [
+        "نوم",
+        "قلم",
+        "بيت",
+        "سمكة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أكمل الكلمة: ___ور (ذكر البقر)",
+       "options": [
+        "ب",
+        "ث",
+        "ت",
+        "ط"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الكلمة التي تعني أرض الإنسان التي يعيش فيها؟",
+       "options": [
+        "ثلج",
+        "ماء",
+        "وطن",
+        "سماء"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي حرف يشبه حرف التاء ولكن فيه ثلاث نقاط فوقه؟",
+       "options": [
+        "ب",
+        "ن",
+        "ي",
+        "ث"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الثاء؟",
+       "options": [
+        "حديث",
+        "بيت",
+        "كتاب",
+        "قلم"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة الخامسة: صحتي وغذائي",
+   "titleEn": "Unit 5: My Health and Food",
+   "lessons": [
+    {
+     "titleAr": "حرفا الياء والهمزة",
+     "titleEn": "The letters Yaa and Hamza",
+     "questions": [
+      {
+       "text": "أي كلمة تبدأ بحرف الياء؟",
+       "options": [
+        "يد",
+        "ماء",
+        "سمكة",
+        "قمر"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حيوان اسمه يبدأ بحرف الهمزة؟",
+       "options": [
+        "قطة",
+        "أرنب",
+        "فيل",
+        "بقرة"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أكمل الكلمة: ___اسمين (زهرة بيضاء عطرة)",
+       "options": [
+        "ب",
+        "ن",
+        "ي",
+        "ث"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بحرف الياء؟",
+       "options": [
+        "كتاب",
+        "قلم",
+        "بيت",
+        "كرسي"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بالهمزة؟",
+       "options": [
+        "ماء",
+        "بيت",
+        "قلم",
+        "شمس"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما اسم الحرف الذي يظهر وحده في كلمة (ماء)؟",
+       "options": [
+        "الياء",
+        "الهمزة",
+        "الواو",
+        "الألف"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي حرف فيه نقطتان تحته؟",
+       "options": [
+        "ن",
+        "ب",
+        "ي",
+        "ث"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرف الياء في وسطها؟",
+       "options": [
+        "قلم",
+        "سمك",
+        "ورد",
+        "كيس"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الحرف الذي تبدأ به كلمة (أب)؟",
+       "options": [
+        "الهمزة",
+        "الباء",
+        "التاء",
+        "الياء"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي كلمة تحتوي على حرفي الياء والهمزة معاً؟",
+       "options": [
+        "بيت",
+        "شيء",
+        "قلم",
+        "كتاب"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الحركات القصيرة",
+     "titleEn": "Short vowels",
+     "questions": [
+      {
+       "text": "ما اسم الحركة التي تُكتب فوق الحرف وتعطيه صوت (أَ)؟",
+       "options": [
+        "الكسرة",
+        "الفتحة",
+        "الضمة",
+        "السكون"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم الحركة التي تُكتب تحت الحرف؟",
+       "options": [
+        "الفتحة",
+        "الضمة",
+        "الكسرة",
+        "التنوين"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الحركة التي تُكتب على شكل واو صغيرة فوق الحرف؟",
+       "options": [
+        "الفتحة",
+        "الكسرة",
+        "السكون",
+        "الضمة"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كيف نقرأ الحرف (بِ)؟",
+       "options": [
+        "بي",
+        "با",
+        "بو",
+        "ب"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الفرق بين الفتحة والكسرة؟",
+       "options": [
+        "الفتحة تحت الحرف والكسرة فوقه",
+        "الفتحة فوق الحرف والكسرة تحته",
+        "كلتاهما فوق الحرف",
+        "كلتاهما تحت الحرف"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات يكون حرفها الأول مكسوراً؟",
+       "options": [
+        "بَيْت",
+        "بُرتقال",
+        "بِنْت",
+        "قَمَر"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات يكون حرفها الأول مضموماً؟",
+       "options": [
+        "بَيْت",
+        "بِنْت",
+        "قَمَر",
+        "بُرتقال"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما اسم الحركات الثلاث القصيرة؟",
+       "options": [
+        "الفتحة والضمة والكسرة",
+        "الألف والواو والياء",
+        "الهمزة والتنوين والسكون",
+        "الشدة والمد والوصل"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (قَمَر) كم فتحة نرى؟",
+       "options": [
+        "فتحة واحدة",
+        "ثلاث فتحات",
+        "فتحتان",
+        "أربع فتحات"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كيف نقرأ الحرف (دُ)؟",
+       "options": [
+        "دا",
+        "دي",
+        "دو",
+        "د"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المدود",
+     "titleEn": "Long vowels (madd)",
+     "questions": [
+      {
+       "text": "ما أحرف المدّ الثلاثة؟",
+       "options": [
+        "الهمزة والتاء والنون",
+        "الألف والدال والراء",
+        "الألف والواو والياء",
+        "الواو والميم والباء"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حرف مدّ يأتي بعد الفتحة؟",
+       "options": [
+        "الواو",
+        "الياء",
+        "الهمزة",
+        "الألف"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حرف مدّ يأتي بعد الضمة؟",
+       "options": [
+        "الواو",
+        "الألف",
+        "الياء",
+        "التاء"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حرف مدّ يأتي بعد الكسرة؟",
+       "options": [
+        "الألف",
+        "الياء",
+        "الواو",
+        "التاء"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في كلمة (كِتاب) ما حرف المدّ؟",
+       "options": [
+        "التاء",
+        "الكاف",
+        "الألف",
+        "الباء"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (نُور) ما حرف المدّ؟",
+       "options": [
+        "الراء",
+        "النون",
+        "الألف",
+        "الواو"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (فِيل) ما حرف المدّ؟",
+       "options": [
+        "الياء",
+        "الفاء",
+        "اللام",
+        "الألف"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات لا تحتوي على حرف مدّ؟",
+       "options": [
+        "كِتاب",
+        "قَلَم",
+        "نُور",
+        "فِيل"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (صَباح) ما حرف المدّ؟",
+       "options": [
+        "الباء",
+        "الحاء",
+        "الألف",
+        "الصاد"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي حرف ليس من حروف المدّ؟",
+       "options": [
+        "الألف",
+        "الواو",
+        "الياء",
+        "الهمزة"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "السكون والتنوين",
+     "titleEn": "Sukoon and tanween",
+     "questions": [
+      {
+       "text": "ما العلامة التي تدل على أن الحرف ساكن؟",
+       "options": [
+        "الفتحة",
+        "الكسرة",
+        "الشدة",
+        "السكون"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما شكل علامة السكون؟",
+       "options": [
+        "دائرة صغيرة فوق الحرف",
+        "واو صغيرة فوق الحرف",
+        "خط صغير مائل فوق الحرف",
+        "خط صغير مائل تحت الحرف"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ماذا تعني كلمة (ساكن) عن الحرف؟",
+       "options": [
+        "الحرف الذي يُنطق بقوة",
+        "الحرف الذي لا تُكتب عليه حركة",
+        "الحرف الذي يُكتب مرتين",
+        "الحرف الذي يبدأ به الاسم"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم نوعاً للتنوين؟",
+       "options": [
+        "اثنان",
+        "أربعة",
+        "ثلاثة",
+        "واحد"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما اسم التنوين الذي يكون بضمتين في آخر الكلمة؟",
+       "options": [
+        "تنوين الفتح",
+        "تنوين الكسر",
+        "السكون",
+        "تنوين الضم"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما التنوين؟",
+       "options": [
+        "صوت نون ساكنة يلحق آخر الاسم",
+        "حرف مدّ في وسط الكلمة",
+        "علامة توضع فوق الحرف المشدد",
+        "حرف يُكتب في أول الكلمة"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (بَيْتٌ) أي صوت يُنطق في آخرها عند التنوين؟",
+       "options": [
+        "الميم",
+        "النون",
+        "اللام",
+        "الواو"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (شَمْسٌ) أي حرف عليه السكون؟",
+       "options": [
+        "الشين",
+        "السين",
+        "الميم",
+        "اللام"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (قَلْب) أي حرف عليه السكون؟",
+       "options": [
+        "القاف",
+        "الباء",
+        "الألف",
+        "اللام"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ما الفرق بين الفتحة والسكون؟",
+       "options": [
+        "الفتحة حركة تُنطق، والسكون يعني أن الحرف لا حركة له",
+        "السكون حركة تُنطق، والفتحة لا تُنطق",
+        "كلاهما تنوين",
+        "كلاهما حركة قصيرة تُنطق"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الوحدة السادسة: الحيوانات والطبيعة",
+   "titleEn": "Unit 6: Animals and Nature",
+   "lessons": [
+    {
+     "titleAr": "الشدة",
+     "titleEn": "Shadda",
+     "questions": [
+      {
+       "text": "ما العلامة التي تدل على تضعيف الحرف؟",
+       "options": [
+        "الشدة",
+        "السكون",
+        "المد",
+        "الهمزة"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ماذا تعني الشدة على الحرف؟",
+       "options": [
+        "يُحذف الحرف من الكلمة",
+        "يُكتب الحرف مرتين ويُنطق مشدّداً",
+        "يصبح الحرف ساكناً",
+        "يصبح الحرف مدّاً"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "ما الحرف المشدد في كلمة (سُكَّر)؟",
+       "options": [
+        "السين",
+        "الراء",
+        "الكاف",
+        "الميم"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "كم مرة نقرأ الحرف المشدد في كلمة (بَطَّة)؟",
+       "options": [
+        "مرة واحدة",
+        "ثلاث مرات",
+        "لا نقرؤه",
+        "مرتين"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "في كلمة (قِطَّة) ما الحرف المشدد؟",
+       "options": [
+        "الطاء",
+        "القاف",
+        "التاء",
+        "الألف"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما معنى كلمة (قِطَّة)؟",
+       "options": [
+        "نبات يُؤكل",
+        "حيوان أليف يموء",
+        "لعبة للأطفال",
+        "طائر صغير"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أين تُكتب الشدة؟",
+       "options": [
+        "تحت آخر حرف في الكلمة",
+        "في أول الكلمة فقط",
+        "فوق الحرف المكرر",
+        "فوق حرف المد"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (حَمَّام) ما الحرف المشدد؟",
+       "options": [
+        "الحاء",
+        "الألف",
+        "اللام",
+        "الميم"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي الكلمات التالية لا تحتوي على شدة؟",
+       "options": [
+        "قَلَم",
+        "سَكَّر",
+        "بَطَّة",
+        "حَمَّام"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "كم حرفاً نقرأ في كلمة (بَطَّةٌ) إذا عددنا الحرف المشدد مرتين؟",
+       "options": [
+        "اثنان",
+        "أربعة",
+        "ثلاثة",
+        "خمسة"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "اللام الشمسية واللام القمرية",
+     "titleEn": "Sun and moon Lam",
+     "questions": [
+      {
+       "text": "أي اللامين لا تُنطق؟",
+       "options": [
+        "القمرية",
+        "الشمسية",
+        "كلتاهما",
+        "لا واحدة منهما"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بلام شمسية؟",
+       "options": [
+        "القمر",
+        "البيت",
+        "الشمس",
+        "الكتاب"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بلام قمرية؟",
+       "options": [
+        "الشجرة",
+        "النجمة",
+        "الزهرة",
+        "القمر"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حرف من هذه الحروف يُعدّ من الحروف الشمسية؟",
+       "options": [
+        "ت",
+        "ب",
+        "ق",
+        "ك"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حرف من هذه الحروف يُعدّ من الحروف القمرية؟",
+       "options": [
+        "س",
+        "ب",
+        "ن",
+        "ت"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في كلمة (الشمس) أي حرف يأخذ الشدة؟",
+       "options": [
+        "الميم",
+        "السين",
+        "الشين",
+        "اللام"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تُكتب بلام قمرية وتُنطق فيها اللام؟",
+       "options": [
+        "الشمس",
+        "النجمة",
+        "الزهرة",
+        "الكتاب"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ماذا يحدث للام الشمسية عند النطق؟",
+       "options": [
+        "لا تُنطق ويُشدّد الحرف الذي بعدها",
+        "تُنطق بوضوح مع الحرف بعدها",
+        "تُنطق مرتين",
+        "يُحذف الحرف الذي بعدها"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تبدأ بلام قمرية وتعني حيواناً؟",
+       "options": [
+        "الزرافة",
+        "الفيل",
+        "الشمس",
+        "النجمة"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي الحروف التالية ليس من الحروف الشمسية؟",
+       "options": [
+        "ص",
+        "ز",
+        "ق",
+        "ن"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "التاء المربوطة والمفتوحة",
+     "titleEn": "Taa marbuta and Taa maftuha",
+     "questions": [
+      {
+       "text": "أي كلمة تنتهي بالتاء المربوطة؟",
+       "options": [
+        "بيت",
+        "كتاب",
+        "مدرسة",
+        "قلم"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تبدأ بالتاء المفتوحة؟",
+       "options": [
+        "زهرة",
+        "شجرة",
+        "سيارة",
+        "تفاحة"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي كلمة تنتهي بالتاء المفتوحة؟",
+       "options": [
+        "بيت",
+        "مدرسة",
+        "زهرة",
+        "شجرة"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أي حرف يشبه الهاء وفوقه نقطتان؟",
+       "options": [
+        "التاء المفتوحة",
+        "التاء المربوطة",
+        "الياء",
+        "الهاء"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "أين تُكتب التاء المربوطة؟",
+       "options": [
+        "في أول الكلمة",
+        "في وسط الكلمة",
+        "في آخر الكلمة",
+        "في أول الجملة"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ما الكلمة التي تعني مكاناً نتعلم فيه؟",
+       "options": [
+        "بيت",
+        "حديقة",
+        "مستشفى",
+        "مدرسة"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تنتهي بتاء مربوطة وتعني نوعاً من الفاكهة؟",
+       "options": [
+        "تفاحة",
+        "كتاب",
+        "قلم",
+        "بيت"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تحتوي على تاء مفتوحة في وسطها؟",
+       "options": [
+        "مدرسة",
+        "مَكْتَب",
+        "تفاحة",
+        "سيارة"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "أي كلمة تنتهي بتاء مربوطة وتعني مكاناً يُعالج فيه المرضى؟",
+       "options": [
+        "بيت",
+        "قلم",
+        "عيادة",
+        "كتاب"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "أي جملة فيها كلمة مكتوبة بالتاء المربوطة؟",
+       "options": [
+        "رأيتُ الشمسَ",
+        "قرأتُ الكتابَ",
+        "شربتُ الماءَ",
+        "ذهبتُ إلى المدرسةِ"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "قراءة جمل وفقرات قصيرة",
+     "titleEn": "Reading short sentences and passages",
+     "questions": [
+      {
+       "text": "قرأت ليلى كتاباً جميلاً عن الحيوانات. ماذا قرأت ليلى؟",
+       "options": [
+        "جريدة عن الرياضة",
+        "قصة عن البحر",
+        "رسالة لأمها",
+        "كتاباً عن الحيوانات"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "الظبي يركض بسرعة في الصحراء. أين يركض الظبي؟",
+       "options": [
+        "في الصحراء",
+        "في البحر",
+        "في السماء",
+        "في المدرسة"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "نعيش في وطن جميل اسمه السعودية. ما اسم وطننا؟",
+       "options": [
+        "مصر",
+        "السعودية",
+        "الأردن",
+        "اليمن"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "شربت سلمى كوباً من الحليب في الصباح. ماذا شربت سلمى؟",
+       "options": [
+        "العصير",
+        "الشاي",
+        "الحليب",
+        "الماء"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "الشمس تشرق في الصباح وتغرب في المساء. متى تشرق الشمس؟",
+       "options": [
+        "في المساء",
+        "في الليل",
+        "بعد الظهر",
+        "في الصباح"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "يحب خالد أكل التفاح ويشرب الحليب كل صباح. ماذا يأكل خالد؟",
+       "options": [
+        "التفاح",
+        "الخبز",
+        "الجبن",
+        "الرز"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "في الحديقة وردة حمراء وشجرة خضراء. ما لون الشجرة؟",
+       "options": [
+        "أحمر",
+        "أخضر",
+        "أزرق",
+        "أصفر"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "ذهب الولد إلى السوق مع أبيه، فاشترى الأب خبزاً وماءً. ماذا اشترى الأب؟",
+       "options": [
+        "الكتب والأقلام",
+        "التفاح والموز",
+        "الخبز والماء",
+        "الكراسي والطاولات"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "الدلفين حيوان يعيش في البحر، ويتنفس الهواء من الأعلى. ماذا يتنفس الدلفين؟",
+       "options": [
+        "الماء",
+        "الرمل",
+        "الحجر",
+        "الهواء"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "ذهب الطالب إلى المدرسة الساعة السابعة صباحاً، ثم عاد إلى البيت بعد الظهر. متى عاد الطالب إلى البيت؟",
+       "options": [
+        "بعد الظهر",
+        "في الصباح",
+        "في المساء",
+        "في منتصف الليل"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

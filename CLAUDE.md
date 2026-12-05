@@ -124,7 +124,7 @@ Briefer than the two above since they're less central, but real and shipped:
 
 ### Library
 
-`/app/library` (`Library.tsx`, data in `src/lib/library.ts`): ready quizzes laid out grade -> subject -> unit -> lesson. Grade 6 only for now, bundled as JSON in `src/data/library/g6-*.json` (drafted by a model, still needs teacher review), plus `g6-nafs.json`, a Nafs (national test) practice track: reading, math and science, one lesson per official performance level (very_low/low/mid/high, with that level's skills from the ETEC document). Playing a lesson copies it into the teacher's quizzes (like the sample quiz) and opens the host screen. Dev previews: `/join/library-preview`, `/join/editor-preview` (the quiz editor).
+`/app/library` (`Library.tsx`, data in `src/lib/library.ts`): ready quizzes laid out grade -> subject -> unit -> lesson, 10 questions per lesson. One JSON file per grade and subject, `src/data/library/g<grade>-<subject>.json`, picked up by `import.meta.glob` and loaded lazily per grade (`loadGrade`), so the questions never ship in the main bundle; `GRADES` is whatever grades have files. Units and lessons follow the Saudi MOE curriculum (1448 edition); questions were drafted by Haiku and checked by a Sonnet pass, still worth a teacher's review. `g<3|6|9>-nafs.json` are Nafs (national test) practice tracks, one lesson per official performance level (very_low/low/mid/high) with that level's skills from the ETEC document; grade 3 has reading and math only, since Nafs tests no science in grade 3. Playing a lesson copies it into the teacher's quizzes (like the sample quiz, `grade_level` set) and opens the host screen. Dev previews: `/join/library-preview`, `/join/editor-preview` (the quiz editor).
 
 ### First game
 

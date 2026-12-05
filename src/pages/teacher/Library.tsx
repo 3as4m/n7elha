@@ -3,14 +3,14 @@
 // Laid out like the other teacher pages: subjects as a list down the side,
 // each unit as one white panel of lesson rows, play as the main action.
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { ChevronDown, Play } from "lucide-react";
 import { toast } from "@/components/ui/sonner";
 import { useAuth } from "@/lib/auth";
 import { Buddy } from "@/components/site/Buddy";
-import { GRADE6, LOOK, copyLesson, lessonCount, type LibLesson } from "@/lib/library";
+import { GRADES, copyLesson, gradeName, gradeShort, lessonCount, loadGrade, look as lookOf, type LibLesson, type LibSubject } from "@/lib/library";
 import { cn } from "@/lib/utils";
 
 const INK = "#14282D";
@@ -36,19 +36,43 @@ const Library = () => {
   const ar = i18n.language === "ar";
   const { user } = useAuth();
   const nav = useNavigate();
-  const [params] = useSearchParams();
-  const [subjectId, setSubjectId] = useState(() => GRADE6.some(s => s.id === params.get("s")) ? params.get("s")! : GRADE6[0].id);
+  const [params, setParams] = useSearchParams();
+  // the grade comes from the link, else the last one opened, else grade 6
+  const [grade, setGrade] = useState(() => {
+    const g = Number(params.get("g") || localStorage.getItem("nefelha_lib_grade") || 6);
+    return GRADES.includes(g) ? g : GRADES.includes(6) ? 6 : GRADES[0];
+  });
+  const [subjects, setSubjects] = useState<LibSubject[] | null>(null);
+  const [subjectId, setSubjectId] = useState(() => params.get("s") || "");
   const [open, setOpen] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
-  const subject = GRADE6.find(s => s.id === subjectId)!;
-  const look = LOOK[subject.id];
-  const isNafs = subject.id === "nafs";
+
+  useEffect(() => {
+    let live = true;
+    setSubjects(null);
+    localStorage.setItem("nefelha_lib_grade", String(grade));
+    loadGrade(grade).then(list => { if (live) setSubjects(list); });
+    return () => { live = false; };
+  }, [grade]);
+
+  const pickGrade = (g: number) => {
+    setGrade(g); setOpen(null);
+    setParams(p => { p.set("g", String(g)); return p; }, { replace: true });
+  };
+  const pickSubject = (id: string) => {
+    setSubjectId(id); setOpen(null);
+    setParams(p => { p.set("s", id); return p; }, { replace: true });
+  };
+
+  const subject = subjects?.find(s => s.id === subjectId) ?? subjects?.[0];
+  const look = lookOf(subject?.id ?? "");
+  const isNafs = subject?.id === "nafs";
 
   const play = async (lesson: LibLesson, key: string) => {
     if (!user) { toast.error(ar ? "سجّل دخولك أولاً" : "Sign in first"); return; }
     setBusy(key);
     try {
-      nav(`/app/host/${await copyLesson(user.id, subject, lesson, ar)}`);
+      nav(`/app/host/${await copyLesson(user.id, grade, subject!, lesson, ar)}`);
     } catch (e: any) {
       toast.error(e.message || "Error");
       setBusy(null);
@@ -63,27 +87,37 @@ const Library = () => {
           <h1 className="text-[34px] sm:text-[40px] leading-tight" style={{ fontFamily: DISPLAY, color: SLATE }}>{ar ? "المكتبة" : "Library"}</h1>
           <p className="text-sm font-semibold text-black/50">{ar ? "دروس جاهزة للعب، مرتبة حسب المنهج" : "Lessons ready to play, laid out by the curriculum"}</p>
         </div>
-        <div className="flex items-center gap-2">
-          <span className="h-10 px-4 rounded-xl flex items-center text-sm font-black text-white border-2 border-[hsl(var(--nb-border))]" style={{ background: SLATE }}>
-            {ar ? "الصف السادس" : "Grade 6"}
-          </span>
-          <span className="text-xs font-semibold text-black/40">{ar ? "بقية الصفوف قريبًا" : "Other grades soon"}</span>
-        </div>
+      </div>
+
+      {/* grades */}
+      <div className="mt-5 flex flex-wrap items-center gap-1.5">
+        {GRADES.map(g => {
+          const on = g === grade;
+          return (
+            <button key={g} onClick={() => pickGrade(g)} title={gradeName(g, ar)}
+              className={cn("h-10 min-w-10 px-3 rounded-xl text-sm font-black tabular-nums border-2 border-[hsl(var(--nb-border))] transition-colors",
+                on ? "text-white" : "bg-white hover:bg-black/[0.04]")}
+              style={on ? { background: SLATE } : undefined}>
+              {gradeShort(g, ar)}
+            </button>
+          );
+        })}
+        <span className="ms-2 text-sm font-black" style={{ color: SLATE }}>{gradeName(grade, ar)}</span>
       </div>
 
       <div className="mt-6 flex flex-col md:flex-row gap-5 md:gap-6 items-start">
         {/* subjects */}
         <nav className="w-full md:w-56 shrink-0 md:sticky md:top-4">
           <ul className="flex md:flex-col gap-1.5 overflow-x-auto pb-1 md:pb-0">
-            {GRADE6.map(s => {
-              const on = s.id === subjectId;
+            {(subjects ?? []).map(s => {
+              const on = s.id === subject?.id;
               return (
                 <li key={s.id} className="shrink-0">
-                  <button onClick={() => { setSubjectId(s.id); setOpen(null); }}
+                  <button onClick={() => pickSubject(s.id)}
                     className={cn("w-full flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-start transition-colors",
                       on ? "text-white" : "hover:bg-black/5")}
                     style={on ? { background: SLATE } : undefined}>
-                    <Buddy shape={LOOK[s.id].shape} color={LOOK[s.id].color} mood={on ? "grin" : "smile"} className="w-8 shrink-0" />
+                    <Buddy shape={lookOf(s.id).shape} color={lookOf(s.id).color} mood={on ? "grin" : "smile"} className="w-8 shrink-0" />
                     <span className="flex-1 min-w-0 whitespace-nowrap md:whitespace-normal text-[14px] font-bold leading-tight">{ar ? s.nameAr : s.nameEn}</span>
                     <span className={cn("hidden md:block text-xs font-bold tabular-nums", on ? "text-white/60" : "text-black/35")}>{lessonCount(s)}</span>
                   </button>
@@ -94,6 +128,7 @@ const Library = () => {
         </nav>
 
         {/* the subject */}
+        {!subject ? <div className="flex-1 py-10 text-center text-black/40">...</div> : (
         <main className="flex-1 min-w-0 w-full">
           <div className="flex items-center gap-4">
             <Buddy shape={look.shape} color={look.color} mood="grin" className="w-14 shrink-0" />
@@ -122,7 +157,7 @@ const Library = () => {
                 </header>
                 <ul className="divide-y-2 divide-black/[0.06]">
                   {u.lessons.map((l, li) => {
-                    const key = `${subject.id}-${ui}-${li}`;
+                    const key = `${grade}-${subject.id}-${ui}-${li}`;
                     const expanded = open === key;
                     return (
                       <li key={key}>
@@ -184,6 +219,7 @@ const Library = () => {
             {ar ? "نسخة أولى: الأسئلة مسودة وتحتاج مراجعة معلم قبل الاعتماد." : "First draft: the questions still need a teacher's review."}
           </p>
         </main>
+        )}
       </div>
     </div>
   );
