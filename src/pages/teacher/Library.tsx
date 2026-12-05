@@ -91,12 +91,16 @@ const Library = () => {
 
       {/* grades */}
       <div className="mt-5 flex flex-wrap items-center gap-1.5">
-        {GRADES.map(g => {
+        {/* all twelve, so there's never a gap; grades with no lessons yet are greyed out */}
+        {Array.from({ length: 12 }, (_, i) => i + 1).map(g => {
           const on = g === grade;
+          const ready = GRADES.includes(g);
           return (
-            <button key={g} onClick={() => pickGrade(g)} title={gradeName(g, ar)}
-              className={cn("h-10 min-w-10 px-3 rounded-xl text-sm font-black tabular-nums border-2 border-[hsl(var(--nb-border))] transition-colors",
-                on ? "text-white" : "bg-white hover:bg-black/[0.04]")}
+            <button key={g} onClick={() => ready && pickGrade(g)} disabled={!ready}
+              title={ready ? gradeName(g, ar) : `${gradeName(g, ar)} · ${ar ? "قريبًا" : "Coming soon"}`}
+              className={cn("h-10 min-w-10 px-3 rounded-xl text-sm font-black tabular-nums border-2 transition-colors",
+                !ready ? "border-dashed border-black/20 text-black/25 cursor-not-allowed"
+                  : on ? "text-white border-[hsl(var(--nb-border))]" : "bg-white hover:bg-black/[0.04] border-[hsl(var(--nb-border))]")}
               style={on ? { background: SLATE } : undefined}>
               {gradeShort(g, ar)}
             </button>
