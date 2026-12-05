@@ -1,0 +1,4255 @@
+{
+ "id": "english",
+ "nameAr": "اللغة الإنجليزية",
+ "nameEn": "English",
+ "units": [
+  {
+   "titleAr": "اثنان أفضل من واحد",
+   "titleEn": "Two Is Better Than One",
+   "lessons": [
+    {
+     "titleAr": "شركاء من الحيوانات",
+     "titleEn": "Animal Partners",
+     "questions": [
+      {
+       "text": "Which animal is trained to guide people who cannot see?",
+       "options": [
+        "A guide dog",
+        "A goldfish",
+        "A canary",
+        "A hamster"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the main job of a sheepdog on a farm?",
+       "options": [
+        "To lay eggs",
+        "To herd the sheep",
+        "To pull a plough",
+        "To catch fish"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'partner' mean in this lesson?",
+       "options": [
+        "Someone who is your enemy",
+        "Someone who lives far away and never meets you",
+        "Someone who works or lives with you as a team",
+        "Someone who sells you food"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which animal is most commonly kept as a pet at home?",
+       "options": [
+        "A lion",
+        "A shark",
+        "A bear",
+        "A cat"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How can animals help people in hospitals?",
+       "options": [
+        "By comforting patients",
+        "By driving ambulances",
+        "By writing reports",
+        "By cooking meals"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase means 'for a very long time'?",
+       "options": [
+        "For a minute",
+        "For centuries",
+        "Yesterday",
+        "Next week"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word describes a relationship where both sides benefit?",
+       "options": [
+        "Hostile",
+        "Secret",
+        "Mutual",
+        "Lonely"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does a sled dog usually do?",
+       "options": [
+        "Swims in the sea",
+        "Flies over mountains",
+        "Climbs trees",
+        "Pulls a sled over snow"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence about working dogs.",
+       "options": [
+        "The dogs were working all day.",
+        "The dogs is working all day.",
+        "The dogs are work all day.",
+        "The dog were working all days."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "The word 'intelligent' means:",
+       "options": [
+        "Slow and lazy",
+        "Clever and able to learn quickly",
+        "Angry and loud",
+        "Small and weak"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "other وothers وanother وdo التوكيدية",
+     "titleEn": "Other, others, another; emphatic do",
+     "questions": [
+      {
+       "text": "This cake is delicious. Can I have ___ piece?",
+       "options": [
+        "other",
+        "others",
+        "another",
+        "the others"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "I have two sisters. One is a doctor, and ___ is a teacher.",
+       "options": [
+        "another",
+        "others",
+        "other",
+        "the other"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Some people like tea, but ___ prefer coffee.",
+       "options": [
+        "others",
+        "another",
+        "the other",
+        "another one"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence uses emphatic 'do' correctly?",
+       "options": [
+        "I understand do the problem.",
+        "I do understand the problem.",
+        "I do understands the problem.",
+        "I understands do the problem."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "He ___ finish his homework, even though it was late.",
+       "options": [
+        "does",
+        "had",
+        "did",
+        "was"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is used for one more of the same kind of noun?",
+       "options": [
+        "others",
+        "other",
+        "either",
+        "another"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "There are five cars. Two are red, and the ___ three are blue.",
+       "options": [
+        "other",
+        "another",
+        "others",
+        "one"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence about asking for water.",
+       "options": [
+        "Please give me other glass of water.",
+        "Please give me another glass of water.",
+        "Please give me others glass of water.",
+        "Please give me the another glass of water."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "She ___ know the answer, so she is raising her hand.",
+       "options": [
+        "do",
+        "doing",
+        "does",
+        "is"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "He ___ seem tired, but he is actually very energetic.",
+       "options": [
+        "is",
+        "has",
+        "had",
+        "does"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المضارع البسيط والمستمر والصفات",
+     "titleEn": "Present simple vs. present progressive; adjectives",
+     "questions": [
+      {
+       "text": "Look! The baby ___ now.",
+       "options": [
+        "is sleeping",
+        "sleeps",
+        "sleep",
+        "slept"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Water ___ at 100 degrees Celsius at sea level.",
+       "options": [
+        "is boiling",
+        "boils",
+        "boil",
+        "boiled"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Right now, my sister ___ her homework.",
+       "options": [
+        "does",
+        "do",
+        "is doing",
+        "did"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The sun ___ in the east.",
+       "options": [
+        "is rising",
+        "rise",
+        "rose",
+        "rises"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Right now, my father ___ a new car.",
+       "options": [
+        "is buying",
+        "buys",
+        "bought",
+        "has bought"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The movie was very ___; I fell asleep.",
+       "options": [
+        "bored",
+        "boring",
+        "boredom",
+        "bore"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "She felt ___ after she won the race.",
+       "options": [
+        "exciting",
+        "excitement",
+        "excited",
+        "excitedly"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase has its adjectives in the correct order?",
+       "options": [
+        "an old small wooden box",
+        "a wooden old small box",
+        "a small wooden old box",
+        "a small old wooden box"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is in the present progressive?",
+       "options": [
+        "They are watching TV now.",
+        "They watch TV every day.",
+        "They watched TV yesterday.",
+        "They have watched TV."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which verb is normally NOT used in the progressive form?",
+       "options": [
+        "run",
+        "know",
+        "write",
+        "eat"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "شخصيات مؤثرة",
+   "titleEn": "Influential People",
+   "lessons": [
+    {
+     "titleAr": "الشيخ سليمان الراجحي: قصة نجاح",
+     "titleEn": "Sheikh Sulaiman bin Abdul-Aziz Al-Rajhi: A Success Story",
+     "questions": [
+      {
+       "text": "A success story usually describes someone who:",
+       "options": [
+        "never tried anything new",
+        "gave up at the first problem",
+        "achieved a goal through effort",
+        "lives on another planet"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which quality helps most when building a business from small beginnings?",
+       "options": [
+        "Laziness",
+        "Fear of every risk",
+        "Ignoring advice",
+        "Patience and hard work"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'humble beginnings' mean?",
+       "options": [
+        "A simple and modest start",
+        "A very rich family",
+        "A famous school",
+        "A sudden fortune"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word means 'to start something new'?",
+       "options": [
+        "Retire",
+        "Launch",
+        "Inherit",
+        "Collapse"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is a synonym of 'generous'?",
+       "options": [
+        "Greedy",
+        "Selfish",
+        "Giving",
+        "Rude"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is in the passive voice?",
+       "options": [
+        "A young man founded the company.",
+        "The young man founds companies.",
+        "The young man is founding a company.",
+        "The company was founded by a young man."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A 'role model' is someone who:",
+       "options": [
+        "others admire and try to copy",
+        "others fear",
+        "works only for money",
+        "never speaks in public"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase means 'over a long period of time'?",
+       "options": [
+        "In a single day",
+        "Over the long term",
+        "At the last minute",
+        "Once in a blue moon"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word describes a person who is honest and fair in business?",
+       "options": [
+        "Careless",
+        "Reckless",
+        "Trustworthy",
+        "Shy"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Sheikh Sulaiman Al-Rajhi is best known for his success in which field?",
+       "options": [
+        "Space exploration",
+        "Professional football",
+        "Film production",
+        "Business and banking"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "used to وbe used to وwould",
+     "titleEn": "Used to vs. be used to; would for past habits",
+     "questions": [
+      {
+       "text": "I ___ live in a small village when I was a child.",
+       "options": [
+        "used to",
+        "use to",
+        "am used to",
+        "be used to"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She ___ the noise of the city now.",
+       "options": [
+        "used to",
+        "is used to",
+        "would",
+        "was used"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "We ___ play football in the street when we were young.",
+       "options": [
+        "will",
+        "are used to",
+        "would",
+        "have"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the correct sentence about a childhood bike.",
+       "options": [
+        "When I was young, I am used to have a red bike.",
+        "When I was young, I use to having a red bike.",
+        "When I was young, I would having a red bike.",
+        "When I was young, I used to have a red bike."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ahmed ___ waking up early for school; it is no problem for him now.",
+       "options": [
+        "is used to",
+        "used to",
+        "would",
+        "was"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase means 'to be accustomed to something'?",
+       "options": [
+        "Used to",
+        "Be used to",
+        "Would",
+        "Use to"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence about the sea.",
+       "options": [
+        "They use to live near the sea.",
+        "They are used live near the sea.",
+        "They used to live near the sea.",
+        "They used live near the sea."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "They ___ a lot of snow here, but now winters are warmer.",
+       "options": [
+        "would have",
+        "are used to have",
+        "use to have",
+        "used to have"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Fatima lives in Jeddah now; she ___ live in Taif.",
+       "options": [
+        "used to",
+        "is used to",
+        "would be",
+        "will"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "After moving to Riyadh, I ___ the traffic.",
+       "options": [
+        "used to",
+        "got used to",
+        "use to",
+        "would"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المضارع التام والماضي البسيط",
+     "titleEn": "Present perfect vs. past simple",
+     "questions": [
+      {
+       "text": "I ___ my homework already.",
+       "options": [
+        "finished",
+        "finish",
+        "have finished",
+        "was finishing"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "We ___ to Dubai last summer.",
+       "options": [
+        "have gone",
+        "have been",
+        "gone",
+        "went"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She ___ in this school since 2020.",
+       "options": [
+        "has studied",
+        "studied",
+        "studies",
+        "is studying"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Have you ever ___ sushi?",
+       "options": [
+        "ate",
+        "eaten",
+        "eat",
+        "eating"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "I ___ my keys yesterday.",
+       "options": [
+        "have lost",
+        "lose",
+        "lost",
+        "losing"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "How long ___ you ___ English?",
+       "options": [
+        "have / study",
+        "did / studied",
+        "is / studied",
+        "have / studied"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence about homework.",
+       "options": [
+        "She has finished her homework.",
+        "She has finish her homework.",
+        "She finished her homework since yesterday.",
+        "She has finishing her homework."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Last week, the scientists ___ a new planet.",
+       "options": [
+        "have discovered",
+        "discovered",
+        "discover",
+        "are discovering"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence about a film.",
+       "options": [
+        "I have saw that film twice.",
+        "I seen that film twice.",
+        "I have seen that film twice.",
+        "I have see that film twice."
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "He ___ his phone, so he can't call you now.",
+       "options": [
+        "breaks",
+        "is breaking",
+        "broken",
+        "has broken"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ماذا سيخترعون بعد ذلك؟",
+   "titleEn": "What Will They Think of Next?",
+   "lessons": [
+    {
+     "titleAr": "إجازة خارج هذا العالم",
+     "titleEn": "An Out-Of-This-World Vacation",
+     "questions": [
+      {
+       "text": "Who travels into space as part of a mission?",
+       "options": [
+        "An astronaut",
+        "A chef",
+        "A farmer",
+        "A postman"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The Moon orbits around the ___.",
+       "options": [
+        "Sun",
+        "Earth",
+        "Mars",
+        "Jupiter"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which planet is known as the Red Planet?",
+       "options": [
+        "Venus",
+        "Saturn",
+        "Mars",
+        "Neptune"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a trip to space for fun called?",
+       "options": [
+        "Space mining",
+        "Space farming",
+        "Space school",
+        "Space tourism"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What do astronauts wear to survive in space?",
+       "options": [
+        "A special spacesuit",
+        "A sun hat",
+        "A raincoat",
+        "A swimsuit"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The Earth takes about 24 hours to ___ once on its axis.",
+       "options": [
+        "orbit",
+        "rotate",
+        "shrink",
+        "freeze"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Gravity on the Moon is weaker than on Earth, so astronauts can ___ more easily.",
+       "options": [
+        "grow older",
+        "hear better",
+        "jump higher",
+        "swim faster"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means 'without weight'?",
+       "options": [
+        "heavy",
+        "wealthy",
+        "weatherproof",
+        "weightless"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A 'vacation' is a:",
+       "options": [
+        "holiday trip",
+        "school exam",
+        "job interview",
+        "hospital visit"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which phrase is the best meaning of 'destination'?",
+       "options": [
+        "The vehicle you use",
+        "The place you travel to",
+        "The guide who goes with you",
+        "The ticket you buy"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المستقبل التام والتام المستمر",
+     "titleEn": "Future perfect and future perfect progressive",
+     "questions": [
+      {
+       "text": "By next June, I ___ my degree.",
+       "options": [
+        "have finished",
+        "finished",
+        "will have finished",
+        "am finishing"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "By 6 p.m. tomorrow, she ___ the report.",
+       "options": [
+        "has finished",
+        "finished",
+        "is finishing",
+        "will have finished"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "By the time you arrive, we ___ dinner.",
+       "options": [
+        "will have eaten",
+        "have eaten",
+        "ate",
+        "are eating"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "By next month, I ___ for this company for ten years.",
+       "options": [
+        "have been working",
+        "will have been working",
+        "had worked",
+        "work"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "By June, they ___ for six hours.",
+       "options": [
+        "have been waiting",
+        "waited",
+        "will have been waiting",
+        "are waiting"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses the future perfect?",
+       "options": [
+        "They moved on Friday.",
+        "They are moving on Friday.",
+        "They have moved on Friday.",
+        "They will have moved by Friday."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which tense shows how long an activity lasts up to a point in the future?",
+       "options": [
+        "Future perfect progressive",
+        "Present simple",
+        "Past perfect",
+        "Future simple"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "By the end of the trip, the astronauts ___ over 100 photos.",
+       "options": [
+        "have taken",
+        "will have taken",
+        "took",
+        "are taking"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Before the bell rings, the students ___ their papers.",
+       "options": [
+        "have submitted",
+        "submitted",
+        "will have submitted",
+        "are submitting"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "By the end of this year, I ___ English for eight years.",
+       "options": [
+        "have been learning",
+        "learned",
+        "learn",
+        "will have been learning"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمل الزمن المستقبلي والأفعال الماضية",
+     "titleEn": "Future time clauses; regular and irregular past verbs",
+     "questions": [
+      {
+       "text": "I will call you when I ___ home.",
+       "options": [
+        "get",
+        "will get",
+        "gets",
+        "getting"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "We will leave as soon as the rain ___.",
+       "options": [
+        "will stop",
+        "stops",
+        "stop",
+        "stopping"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Before she ___ to Paris, she will learn French.",
+       "options": [
+        "will go",
+        "go",
+        "goes",
+        "going"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Yesterday, I ___ a big sandwich.",
+       "options": [
+        "eated",
+        "eat",
+        "eaten",
+        "ate"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "She ___ her room this morning.",
+       "options": [
+        "cleaned",
+        "clean",
+        "cleans",
+        "cleaning"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "They ___ the match last night.",
+       "options": [
+        "winned",
+        "won",
+        "wins",
+        "winning"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the correct past simple form of 'stop'?",
+       "options": [
+        "stoped",
+        "stopp",
+        "stopped",
+        "stopping"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the past simple of 'bring'?",
+       "options": [
+        "brang",
+        "bringed",
+        "bring",
+        "brought"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "After they ___ dinner, they will watch a film.",
+       "options": [
+        "finish",
+        "will finish",
+        "finished",
+        "finishing"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Choose the correct sentence about telling news.",
+       "options": [
+        "I'll tell you the news after the meeting will end.",
+        "I'll tell you the news after the meeting ends.",
+        "I'll tell you after the meeting will ends.",
+        "I'll tell you the news after meeting ends the."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "عالم التلفاز",
+   "titleEn": "The World of TV",
+   "lessons": [
+    {
+     "titleAr": "صيغة قصص التحري في التلفاز",
+     "titleEn": "The Formula behind Detective Stories on TV",
+     "questions": [
+      {
+       "text": "Who solves the crime in a detective story?",
+       "options": [
+        "The weather",
+        "The furniture",
+        "The detective",
+        "The newspaper"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a 'clue'?",
+       "options": [
+        "A type of weapon",
+        "A long journey",
+        "A famous actor",
+        "A piece of information that helps solve a mystery"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A 'suspect' is a person who:",
+       "options": [
+        "might be guilty of a crime",
+        "has been proved innocent",
+        "is always a police officer",
+        "is always a judge"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What usually comes at the beginning of a detective story?",
+       "options": [
+        "The solution is revealed",
+        "A crime is committed",
+        "The detective retires",
+        "The story ends happily"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a 'twist' in a story?",
+       "options": [
+        "The same as the beginning",
+        "A list of characters",
+        "An unexpected change or surprise",
+        "A type of map"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means 'to examine carefully to find facts'?",
+       "options": [
+        "celebrate",
+        "decorate",
+        "hesitate",
+        "investigate"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a 'motive'?",
+       "options": [
+        "The reason someone commits a crime",
+        "The place where a crime happens",
+        "The tool used in a crime",
+        "The time of day"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is a 'witness'?",
+       "options": [
+        "A judge who decides the sentence",
+        "A person who saw an event",
+        "A person who sells evidence",
+        "A police car"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What are 'episodes' in a TV series?",
+       "options": [
+        "Single pictures",
+        "Parts of a newspaper",
+        "Separate parts of the series",
+        "Tickets to a film"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence uses 'suspense' correctly?",
+       "options": [
+        "The suspense is a type of food.",
+        "He cooked suspense for dinner.",
+        "The suspense bought a new car.",
+        "The music created suspense before the door opened."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "أدوات الربط المزدوجة",
+     "titleEn": "Both ... and, not only ... but also, either ... or",
+     "questions": [
+      {
+       "text": "She is both smart ___ kind.",
+       "options": [
+        "and",
+        "or",
+        "nor",
+        "yet"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "You can have either tea ___ coffee.",
+       "options": [
+        "and",
+        "or",
+        "nor",
+        "but"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "He is not only tall ___ also strong.",
+       "options": [
+        "and",
+        "or",
+        "but",
+        "nor"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Either the teacher or the students ___ to choose the topic.",
+       "options": [
+        "is",
+        "be",
+        "am",
+        "are"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The café serves both breakfast ___ lunch.",
+       "options": [
+        "and",
+        "or",
+        "nor",
+        "yet"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence about studying.",
+       "options": [
+        "Not only she did study hard, but she also helped her friends.",
+        "Not only did she study hard, but she also helped her friends.",
+        "Not only she studied hard but also she helped her friends.",
+        "Not only she studied hard but she also helped her friends."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "___ you finish the project on time, or you will lose marks.",
+       "options": [
+        "Both you",
+        "Not only you",
+        "Either you",
+        "Neither you"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Both the teacher ___ the students were happy.",
+       "options": [
+        "or",
+        "nor",
+        "but",
+        "and"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence means 'Tom likes football and Tom likes tennis'?",
+       "options": [
+        "Tom likes both football and tennis.",
+        "Tom likes either football and tennis.",
+        "Tom likes not only football or tennis.",
+        "Tom likes neither football and tennis."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "What does 'either ... or' show?",
+       "options": [
+        "Two things that are both true at once",
+        "A choice between two options",
+        "A comparison of two items",
+        "An addition of a third item"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المقارنة والتفضيل",
+     "titleEn": "Comparatives and superlatives; I'd rather/I'd prefer",
+     "questions": [
+      {
+       "text": "This road is ___ than the other one.",
+       "options": [
+        "more long",
+        "the longer",
+        "longer",
+        "the longest"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Ahmed is ___ student in the class.",
+       "options": [
+        "taller",
+        "the taller",
+        "more tall",
+        "the tallest"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the comparative of 'good'?",
+       "options": [
+        "better",
+        "gooder",
+        "more good",
+        "best"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the superlative of 'bad'?",
+       "options": [
+        "the badest",
+        "the worst",
+        "the most bad",
+        "the worse"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is the correct comparative of 'difficult'?",
+       "options": [
+        "difficulter",
+        "most difficult",
+        "more difficult",
+        "difficultest"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "I'd rather ___ at home than go out tonight.",
+       "options": [
+        "to stay",
+        "staying",
+        "stayed",
+        "stay"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence about travelling.",
+       "options": [
+        "I'd rather walk than take a taxi.",
+        "I'd rather to walk than take a taxi.",
+        "I'd rather walking than take a taxi.",
+        "I'd prefer walk than take a taxi."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The more you practise, ___ you become.",
+       "options": [
+        "more better",
+        "the better",
+        "the best",
+        "better more"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "This is the ___ mountain in the region.",
+       "options": [
+        "higher",
+        "most highest",
+        "highest",
+        "highter"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Choose the correct sentence about lessons.",
+       "options": [
+        "This is the most interesting lessons of the term.",
+        "This is the interesting most lesson of the term.",
+        "This lesson is most interesting than the others.",
+        "This is the most interesting lesson of the term."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "هل تحتاج إليه حقًا؟",
+   "titleEn": "Do You Really Need It?",
+   "lessons": [
+    {
+     "titleAr": "إعلانات في كل مكان",
+     "titleEn": "Ads Everywhere: Do You \"Buy\" It?",
+     "questions": [
+      {
+       "text": "What is the main purpose of most advertisements?",
+       "options": [
+        "To persuade people to buy or use a product",
+        "To teach grammar rules",
+        "To report the weather",
+        "To tell a long story about history"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a slogan?",
+       "options": [
+        "A long article in a newspaper",
+        "A short, memorable phrase used to sell a brand",
+        "A type of verb tense",
+        "A formal letter to a government office"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a celebrity endorsement?",
+       "options": [
+        "A famous person writing a school textbook",
+        "A famous person's private family photo",
+        "A famous person recommending a product",
+        "A famous person's home address"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which technique uses phrases such as 'Only three left today!'?",
+       "options": [
+        "Quoting a religious text",
+        "Describing the history of a city",
+        "Explaining a math formula",
+        "Creating a sense of urgency"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In 'This is a fantastic phone,' which word is an adjective?",
+       "options": [
+        "fantastic",
+        "This",
+        "phone",
+        "is"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a testimonial in advertising?",
+       "options": [
+        "A list of ingredients printed on a box",
+        "A customer's personal statement praising a product",
+        "A legal contract between two companies",
+        "A map showing where a store is"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Why do advertisers often use bright colors and large pictures?",
+       "options": [
+        "To make the text hard to read",
+        "To hide the price from buyers",
+        "To grab attention quickly",
+        "Because the law requires them to"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is a 'claim' in an advertisement?",
+       "options": [
+        "A bill that the customer must pay",
+        "A question sent in by a reader",
+        "A photo of the company's office",
+        "A statement that the product does something specific"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A deceptive advertisement is one that:",
+       "options": [
+        "gives a false or misleading impression",
+        "is printed in a newspaper",
+        "uses only well-known actors",
+        "is shown on television at night"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which is a good critical question to ask about an ad?",
+       "options": [
+        "How many words does the ad have?",
+        "Is the claim supported by real evidence?",
+        "Who printed the ad on paper?",
+        "What is the font size of the logo?"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمل الظرف والسبب والغرض",
+     "titleEn": "Adverb clauses: because, since, now that, in order to",
+     "questions": [
+      {
+       "text": "We stayed home ___ it was raining.",
+       "options": [
+        "in order to",
+        "because",
+        "unless",
+        "although"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She studied hard ___ pass the exam.",
+       "options": [
+        "because",
+        "unless",
+        "in order to",
+        "now that"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'since' mean in 'Since you are here, let's start'?",
+       "options": [
+        "after a long time",
+        "during the same time",
+        "in case",
+        "because"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In 'Now that you have a phone, you can call me,' 'now that' means:",
+       "options": [
+        "because, as a result of the fact that",
+        "before",
+        "if",
+        "although"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "He is tired ___ he worked all day.",
+       "options": [
+        "unless",
+        "because",
+        "although",
+        "even"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "We left early ___ the traffic.",
+       "options": [
+        "avoiding",
+        "avoid to",
+        "to avoid",
+        "for avoid"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "Since it raining, we took the bus.",
+        "Since was raining it, we took the bus.",
+        "We took the bus since it raining.",
+        "Since it was raining, we took the bus."
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "We can start now ___ everyone has arrived.",
+       "options": [
+        "now that",
+        "unless",
+        "although",
+        "in order to"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "___ the weather was bad, the match continued.",
+       "options": [
+        "Because",
+        "Although",
+        "Since",
+        "Now that"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "We stayed inside ___ the heat.",
+       "options": [
+        "because",
+        "in order",
+        "because of",
+        "since of"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "الجمل الشرطية",
+     "titleEn": "Conditional sentences with when, if, even if, unless",
+     "questions": [
+      {
+       "text": "'Unless' means:",
+       "options": [
+        "even if",
+        "because",
+        "if not",
+        "whether"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In 'I will call you when I arrive,' 'when' shows:",
+       "options": [
+        "a condition: only if",
+        "a contrast",
+        "a reason",
+        "a time: at the moment that"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "'Even if it rains, we will go to the park' means:",
+       "options": [
+        "we will go whether or not it rains",
+        "we will go only if it rains",
+        "we will go because it rains",
+        "we will not go to the park"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "You will fail ___ you do not study.",
+       "options": [
+        "if",
+        "unless",
+        "when",
+        "even"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "If you heat ice, it ___.",
+       "options": [
+        "will melt",
+        "melted",
+        "melts",
+        "melting"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "If it ___ tomorrow, we will cancel the trip.",
+       "options": [
+        "will rain",
+        "rained",
+        "raining",
+        "rains"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "If I ___ rich, I would travel the world.",
+       "options": [
+        "were",
+        "will be",
+        "am being",
+        "have been"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "If she ___ known, she would have left earlier.",
+       "options": [
+        "has",
+        "had",
+        "would have",
+        "was"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "'You can't enter unless you have a ticket' means:",
+       "options": [
+        "you can enter even without a ticket",
+        "the ticket is free",
+        "you can enter only if you have a ticket",
+        "you must buy the ticket later"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "'Even if the bus is late, I will not take a taxi' means:",
+       "options": [
+        "I will take a taxi if the bus is late",
+        "the bus is always on time",
+        "I do not like taxis at all",
+        "I will not take a taxi, whatever happens with the bus"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الفجوة بين الجنسين",
+   "titleEn": "The Gender Divide",
+   "lessons": [
+    {
+     "titleAr": "هل يتحدث الرجال والنساء اللغة نفسها؟",
+     "titleEn": "Do Men and Women Speak the Same Language?",
+     "questions": [
+      {
+       "text": "In the title 'Do Men and Women Speak the Same Language?', 'speak the same language' means:",
+       "options": [
+        "speak two languages fluently",
+        "translate a book",
+        "learn Latin grammar",
+        "communicate in a way others understand"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is an example of non-verbal communication?",
+       "options": [
+        "facial expressions",
+        "grammar rules",
+        "vocabulary lists",
+        "a written essay"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A stereotype is:",
+       "options": [
+        "a scientific law",
+        "a fixed, oversimplified idea about a whole group",
+        "a type of verb tense",
+        "a formal letter"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "To speak assertively means to speak:",
+       "options": [
+        "very quietly and slowly",
+        "without using any words",
+        "confidently and directly",
+        "only in a foreign language"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Tone of voice refers to:",
+       "options": [
+        "the number of words used",
+        "the spelling of a word",
+        "the grammar of a sentence",
+        "the way something is said, which shows feeling"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A generalization about men or women:",
+       "options": [
+        "is not true for every individual",
+        "is always true for everyone",
+        "is proven by every study",
+        "has the force of a law"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which action is interrupting someone?",
+       "options": [
+        "waiting for your turn to talk",
+        "cutting in before the speaker finishes",
+        "asking a question after they finish",
+        "nodding while listening"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Active listening involves:",
+       "options": [
+        "thinking about lunch while others talk",
+        "speaking the whole time",
+        "paying attention and responding to what is said",
+        "checking your phone often"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a synonym of 'vague'?",
+       "options": [
+        "precise",
+        "loud",
+        "quick",
+        "unclear"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "To be misunderstood means to be:",
+       "options": [
+        "understood wrongly",
+        "ignored completely",
+        "praised by everyone",
+        "asked to repeat"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأفعال مع المصدر وصيغة ing",
+     "titleEn": "Verbs + infinitives or gerunds",
+     "questions": [
+      {
+       "text": "I enjoy ___ to music.",
+       "options": [
+        "listening",
+        "to listen",
+        "listen",
+        "listened"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She decided ___ abroad.",
+       "options": [
+        "studying",
+        "to study",
+        "study",
+        "studies"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "They avoid ___ late.",
+       "options": [
+        "to stay",
+        "stay",
+        "staying",
+        "stayed"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "He promised ___ me with my homework.",
+       "options": [
+        "helping",
+        "help",
+        "helps",
+        "to help"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "We finished ___ the report.",
+       "options": [
+        "writing",
+        "to write",
+        "write",
+        "written"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "I can't afford ___ a new car.",
+       "options": [
+        "buying",
+        "to buy",
+        "buy",
+        "bought"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "She suggested ___ the museum.",
+       "options": [
+        "to visit",
+        "visit",
+        "visiting",
+        "visits"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "He hopes ___ the exam.",
+       "options": [
+        "passing",
+        "pass",
+        "passed",
+        "to pass"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Don't forget ___ the door.",
+       "options": [
+        "to lock",
+        "locking",
+        "lock",
+        "locked"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The students refused ___ the test again.",
+       "options": [
+        "taking",
+        "to take",
+        "take",
+        "taken"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "المبني للمجهول والمضارع التام المستمر",
+     "titleEn": "Passive infinitives and gerunds; present perfect progressive",
+     "questions": [
+      {
+       "text": "The report has to ___ by Monday.",
+       "options": [
+        "submitting",
+        "be submitted",
+        "to submit",
+        "submitted"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "I hate ___ interrupted when I am speaking.",
+       "options": [
+        "to be",
+        "been",
+        "being",
+        "to being"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence uses the present perfect progressive?",
+       "options": [
+        "I have read this book.",
+        "I read since noon.",
+        "I am reading since noon.",
+        "I have been reading since noon."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is passive?",
+       "options": [
+        "The cake was baked by Sara.",
+        "Sara baked the cake.",
+        "Sara is baking the cake.",
+        "Sara has baked the cake."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "The lesson ___ in the morning.",
+       "options": [
+        "teaches",
+        "is taught",
+        "is teaching",
+        "taught"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "After ___ checked by the doctor, he felt better.",
+       "options": [
+        "been",
+        "to being",
+        "being",
+        "be"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "The gift seems ___ by everyone.",
+       "options": [
+        "loving",
+        "to love",
+        "loved",
+        "to be loved"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "He is said ___ the best player in the team.",
+       "options": [
+        "to be",
+        "being",
+        "to being",
+        "be"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The new road is ___ built, so traffic is slow.",
+       "options": [
+        "been",
+        "being",
+        "be",
+        "to be"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the passive form of 'Someone stole my bag.'",
+       "options": [
+        "My bag stole.",
+        "My bag has steal.",
+        "My bag was stolen.",
+        "My bag is stealing."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "كل إنسان يخطئ",
+   "titleEn": "Everyone Makes Mistakes",
+   "lessons": [
+    {
+     "titleAr": "حوادث سعيدة",
+     "titleEn": "Happy Accidents",
+     "questions": [
+      {
+       "text": "Who discovered penicillin by accident?",
+       "options": [
+        "Louis Pasteur",
+        "Isaac Newton",
+        "Alexander Fleming",
+        "Marie Curie"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Percy Spencer discovered a use for microwaves after:",
+       "options": [
+        "a glass of milk spilled on a computer",
+        "his car engine overheated",
+        "a plant grew too fast in his garden",
+        "a candy bar melted in his pocket"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "The adhesive behind Post-it notes was:",
+       "options": [
+        "weak and easy to remove",
+        "very strong and permanent",
+        "made of metal",
+        "used for cooking food"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Velcro was inspired by:",
+       "options": [
+        "a broken bicycle chain",
+        "burrs stuck to a dog's fur",
+        "a leaf falling from a tree",
+        "a glass of spilled milk"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A 'happy accident' is:",
+       "options": [
+        "a bad event that was planned",
+        "a joke in a movie",
+        "a fortunate result of something unplanned",
+        "a decision made after a long meeting"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Serendipity means:",
+       "options": [
+        "planning every step carefully",
+        "losing something important",
+        "a type of musical instrument",
+        "finding something good by chance"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Penicillin is important because it:",
+       "options": [
+        "fights bacterial infections",
+        "cures all viral infections",
+        "makes food taste better",
+        "removes stains from clothes"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word means 'happening by chance'?",
+       "options": [
+        "deliberate",
+        "accidental",
+        "scheduled",
+        "systematic"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What did Fleming notice that led to penicillin?",
+       "options": [
+        "bacteria grew faster in cold water",
+        "a dish broke in the lab",
+        "mould in a dish had killed nearby bacteria",
+        "light changed the colour of bacteria"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Roy Plunkett discovered Teflon while working on:",
+       "options": [
+        "bicycle tyres",
+        "telephone wires",
+        "paper bags",
+        "new refrigerant gases"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأفعال الناقصة في الماضي",
+     "titleEn": "Modals and passive modals in the past",
+     "questions": [
+      {
+       "text": "You ___ called me. I was worried.",
+       "options": [
+        "must",
+        "can",
+        "will",
+        "should have"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "She ___ have left already; her bag is gone.",
+       "options": [
+        "must have",
+        "must",
+        "will have to",
+        "can to"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "I ___ have finished the test, but I'm not certain.",
+       "options": [
+        "must have",
+        "might have",
+        "should be",
+        "have to"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The window ___ broken by the strong wind.",
+       "options": [
+        "could have",
+        "could been",
+        "could have been",
+        "might be have"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "The letter ___ sent yesterday, but it wasn't.",
+       "options": [
+        "should have",
+        "should be",
+        "should been",
+        "should have been"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Ali ___ studied harder for the exam, but he went to the beach.",
+       "options": [
+        "should have",
+        "must",
+        "can",
+        "will"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "With more practice, you ___ have won the match.",
+       "options": [
+        "must have",
+        "could have",
+        "can have to",
+        "could to"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The phone is missing from the desk. It ___ fallen off.",
+       "options": [
+        "must",
+        "should be",
+        "might have",
+        "will have to"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "You ___ spent so much money.",
+       "options": [
+        "mustn't",
+        "couldn't to",
+        "wouldn't",
+        "shouldn't have"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "She ___ been tired after the long flight, but she still went shopping.",
+       "options": [
+        "must have been",
+        "must be",
+        "has must been",
+        "must been"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "الأسماء المعدودة وغير المعدودة",
+     "titleEn": "Count and non-count nouns; expressions of quantity",
+     "questions": [
+      {
+       "text": "How ___ water do we need?",
+       "options": [
+        "much",
+        "many",
+        "few",
+        "much of"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "How ___ students are in the class?",
+       "options": [
+        "much",
+        "many",
+        "little",
+        "any of"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "There is ___ milk in the fridge.",
+       "options": [
+        "a",
+        "many",
+        "some",
+        "fewer"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "I have ___ friends, so I am lonely.",
+       "options": [
+        "a few",
+        "a little",
+        "little",
+        "few"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "We need ___ information before we decide.",
+       "options": [
+        "a little",
+        "a few",
+        "many",
+        "several"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "There are ___ eggs left, so we can bake a cake.",
+       "options": [
+        "a little",
+        "a few",
+        "little",
+        "much"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is uncountable?",
+       "options": [
+        "book",
+        "chair",
+        "advice",
+        "pencil"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is countable?",
+       "options": [
+        "furniture",
+        "information",
+        "equipment",
+        "letter"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word goes with 'bread' to mean one portion?",
+       "options": [
+        "slice",
+        "glass",
+        "bottle",
+        "sheet"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "She gave me a useful ___ of advice.",
+       "options": [
+        "slice",
+        "piece",
+        "head",
+        "group"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "ضد كل التوقعات",
+   "titleEn": "Against the Odds",
+   "lessons": [
+    {
+     "titleAr": "النجاة ضد كل التوقعات",
+     "titleEn": "Survival Against the Odds",
+     "questions": [
+      {
+       "text": "Shackleton's ship Endurance was trapped and crushed by:",
+       "options": [
+        "a volcano",
+        "pack ice",
+        "a desert storm",
+        "a river flood"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In Shackleton's Endurance expedition (1914-1917), what happened to the crew?",
+       "options": [
+        "Half of them died",
+        "Nobody survived",
+        "All of them survived",
+        "Only the captain survived"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "To survive means to:",
+       "options": [
+        "win a race",
+        "leave a place forever",
+        "write a long book",
+        "stay alive after a dangerous situation"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In 'against the odds,' the word 'odds' means:",
+       "options": [
+        "chances",
+        "prices",
+        "numbers of students",
+        "days of the week"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "To rescue someone means to:",
+       "options": [
+        "hide them from others",
+        "save them from danger",
+        "make a copy of them",
+        "hurt them on purpose"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "To endure something means to:",
+       "options": [
+        "finish it quickly",
+        "forget it completely",
+        "suffer it patiently and keep going",
+        "laugh loudly at it"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Survival 'resources' are:",
+       "options": [
+        "holidays and celebrations",
+        "songs and dances",
+        "enemies and rivals",
+        "supplies and materials needed to stay alive"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Desperate means:",
+       "options": [
+        "having a strong need with little hope",
+        "very calm and happy",
+        "very rich and famous",
+        "too lazy to move"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A common survival rule says a person can go about how long without water?",
+       "options": [
+        "three hours",
+        "three days",
+        "three months",
+        "three years"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Frostbite is:",
+       "options": [
+        "a type of food",
+        "a kind of sport",
+        "an injury to skin caused by extreme cold",
+        "a kind of storm"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "such that وso that واختزال الجمل",
+     "titleEn": "Such ... that / so ... that; reducing adverb clauses",
+     "questions": [
+      {
+       "text": "It was ___ hot that we stayed inside.",
+       "options": [
+        "such",
+        "too",
+        "so",
+        "very much"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "He is ___ a clever boy that he solved it.",
+       "options": [
+        "so",
+        "too",
+        "very",
+        "such"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The bag was so heavy ___ I couldn't lift it.",
+       "options": [
+        "that",
+        "which",
+        "because",
+        "when"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She speaks ___ fast that nobody understands her.",
+       "options": [
+        "such",
+        "so",
+        "too",
+        "enough"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "There were ___ many people that we could not move.",
+       "options": [
+        "such",
+        "too",
+        "so",
+        "many"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "While I was walking home, I met my friend. Reduced: '___ home, I met my friend.'",
+       "options": [
+        "Walked",
+        "To walk",
+        "Walks",
+        "Walking"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Because she was tired, she went to bed early. Reduced: '___, she went to bed early.'",
+       "options": [
+        "Being tired",
+        "Be tired",
+        "To be tired",
+        "Tire being"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Since he lives near the school, he walks. Reduced: '___ near the school, he walks.'",
+       "options": [
+        "Lived",
+        "Living",
+        "To live",
+        "Lives"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Choose the correct sentence.",
+       "options": [
+        "The movie was such boring that we left early.",
+        "The movie was boring such that we left early.",
+        "The movie was so boring that we left early.",
+        "The movie was such boring so that we left early."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "It was ___ cold day that the lake froze.",
+       "options": [
+        "so a",
+        "such",
+        "too a",
+        "such a"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "الماضي التام والماضي المستمر",
+     "titleEn": "Past perfect and past progressive",
+     "questions": [
+      {
+       "text": "When I arrived, the film ___ already started.",
+       "options": [
+        "has",
+        "have",
+        "was",
+        "had"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "At 8 p.m. yesterday, we ___ dinner.",
+       "options": [
+        "were having",
+        "have had",
+        "are having",
+        "had"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "She ___ to bed when the phone rang.",
+       "options": [
+        "had gone",
+        "was going",
+        "has gone",
+        "is going"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "By the time we got to the station, the train ___.",
+       "options": [
+        "has left",
+        "was leaving",
+        "had left",
+        "leaves"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses the past progressive?",
+       "options": [
+        "It has snowed when we woke up.",
+        "It snowed when we had woken.",
+        "It is snowing when we woke up.",
+        "It was snowing when we woke up."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses the past perfect?",
+       "options": [
+        "They had lived here for years.",
+        "They have lived here.",
+        "They lived here yesterday.",
+        "They were living here."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "While I ___ the dishes, the phone rang.",
+       "options": [
+        "had washed",
+        "was washing",
+        "washed",
+        "have washed"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "___ I arrived, they had left.",
+       "options": [
+        "While",
+        "Until now",
+        "Before",
+        "Nowadays"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "They were ___ when the power went out.",
+       "options": [
+        "watch TV",
+        "watched TV",
+        "to watch TV",
+        "watching TV"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "Yesterday at noon, we were swimming.",
+        "Yesterday at noon, we had swam.",
+        "Yesterday at noon, we swam had.",
+        "Yesterday at noon, we have been swimming."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "الجمال مجرد مظهر",
+   "titleEn": "Beauty Is Only Skin Deep",
+   "lessons": [
+    {
+     "titleAr": "تغير مفهوم الجمال عبر التاريخ",
+     "titleEn": "Changing Concepts of Beauty in History",
+     "questions": [
+      {
+       "text": "What does 'concept' mean in the phrase 'changing concepts of beauty'?",
+       "options": [
+        "An idea or general understanding of something",
+        "A large piece of garden furniture",
+        "A type of musical instrument",
+        "A sudden loss of memory"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which statement best describes beauty standards across history?",
+       "options": [
+        "They have stayed exactly the same everywhere",
+        "They have changed from one era and culture to another",
+        "They were decided only by doctors",
+        "They never affected fashion"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In many periods of European history, what was pale skin often a sign of?",
+       "options": [
+        "Hard outdoor labor in the fields",
+        "Living close to the sea",
+        "Wealth, because the person did not work outdoors",
+        "Poor health caused by sunlight"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is closest in meaning to 'trend' in 'a beauty trend'?",
+       "options": [
+        "A medical examination",
+        "A written legal contract",
+        "A type of weather",
+        "A fashion that is popular for a time"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word best completes the sentence? Standards of beauty are ____ by culture.",
+       "options": [
+        "influenced",
+        "erased",
+        "cooked",
+        "boiled"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "The phrase 'skin deep' describes beauty that is:",
+       "options": [
+        "Found deep under the sea",
+        "Only on the surface",
+        "Carved into stone",
+        "Measured with a ruler"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In 'an ideal body shape', what does 'ideal' mean?",
+       "options": [
+        "The most common",
+        "The cheapest",
+        "The best or most desired",
+        "The oldest"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which cosmetic did ancient Egyptians use to line their eyes?",
+       "options": [
+        "Lead pencil",
+        "Oil paint",
+        "Wood glue",
+        "Kohl"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A society that admires slim bodies in one era and fuller bodies in another shows that beauty is:",
+       "options": [
+        "Shaped by culture and history",
+        "Always the same for every person",
+        "Decided by the weather",
+        "Fixed entirely by genetics"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word means the opposite of 'attractive'?",
+       "options": [
+        "Attracted",
+        "Unattractive",
+        "Attractor",
+        "Attractively"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمل الاسم مع that",
+     "titleEn": "Noun clauses beginning with that",
+     "questions": [
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "I think he is right that.",
+        "That I think he right is.",
+        "I think that he is right.",
+        "I that think he is right."
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In 'It is clear that she worked hard', what is the function of 'that she worked hard'?",
+       "options": [
+        "An adverb of time",
+        "An adjective describing 'clear'",
+        "The object of a preposition",
+        "The real subject of the sentence"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Complete the sentence: The news ____ the team had won surprised everyone.",
+       "options": [
+        "that",
+        "which",
+        "where",
+        "whose"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word starts a noun clause after 'the fact'?",
+       "options": [
+        "although",
+        "that",
+        "when",
+        "there"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: I believe ____ the exam was easy.",
+       "options": [
+        "who",
+        "whom",
+        "that",
+        "which"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: The problem is ____ we have no money.",
+       "options": [
+        "what",
+        "whose",
+        "which",
+        "that"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which group of words is the noun clause in 'She promised that she would call'?",
+       "options": [
+        "that she would call",
+        "promised",
+        "she would",
+        "would call only"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence uses a noun clause correctly?",
+       "options": [
+        "He said that closed the museum.",
+        "He said that the museum was closed.",
+        "He that said museum closed.",
+        "That the museum closed said he."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In 'The idea that money brings happiness is false', what does the noun clause describe?",
+       "options": [
+        "The verb 'is'",
+        "The word 'money'",
+        "The noun 'idea'",
+        "The adjective 'false'"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which is the best rewrite of 'We were surprised. Our team lost.' using a noun clause?",
+       "options": [
+        "We surprised that our team lost were.",
+        "Surprised we that team lost our.",
+        "We were that surprised team lost.",
+        "We were surprised that our team lost."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "البناء للمجهول والمشتقات",
+     "titleEn": "Needs to be done; get/have done; participles",
+     "questions": [
+      {
+       "text": "Which sentence means that someone else cuts her hair for her?",
+       "options": [
+        "She has her hair cut.",
+        "She has cut her hair.",
+        "She cuts her hair herself.",
+        "Her hair has cut."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Choose the passive form: Somebody is repairing the bridge.",
+       "options": [
+        "The bridge repairs.",
+        "The bridge is being repaired.",
+        "The bridge has repaired.",
+        "The bridge is repairing."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: The house needs ____ painted.",
+       "options": [
+        "is",
+        "be",
+        "to be",
+        "been"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which participle completes the sentence? The letter ____ yesterday was from my uncle.",
+       "options": [
+        "writing",
+        "write",
+        "writes",
+        "written"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: I had my car ____ last week.",
+       "options": [
+        "serviced",
+        "service",
+        "servicing",
+        "to service"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the past participle of 'choose'?",
+       "options": [
+        "chose",
+        "chosen",
+        "choosed",
+        "choosing"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is the passive form of 'They will finish the project by Friday'?",
+       "options": [
+        "The project will finish by Friday.",
+        "The project is finishing by Friday.",
+        "The project will be finished by Friday.",
+        "The project has been finish by Friday."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "My shoes need cleaned by.",
+        "My shoes need clean.",
+        "My shoes are cleaning need.",
+        "My shoes need cleaning."
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "In 'Shocked by the news, she sat down', what is the word 'shocked'?",
+       "options": [
+        "A past participle used as an adjective phrase",
+        "A present participle",
+        "An infinitive",
+        "A gerund"
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is the correct causative version of 'The mechanic fixed my phone'?",
+       "options": [
+        "I had fix my phone by the mechanic.",
+        "I had my phone fixed by the mechanic.",
+        "I got the phone fixed myself.",
+        "I have my phone fixed mechanic."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "قالوا وقلنا",
+   "titleEn": "They Said, We Said",
+   "lessons": [
+    {
+     "titleAr": "لماذا نتناقل الشائعات",
+     "titleEn": "Psst. Pass It On. (Why We Gossip)",
+     "questions": [
+      {
+       "text": "What does 'gossip' mean?",
+       "options": [
+        "A formal written report",
+        "A type of physical exercise",
+        "Informal talk about other people's private affairs",
+        "A medical test"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which phrase means to repeat information to someone else?",
+       "options": [
+        "Keep it secret",
+        "Look it up",
+        "Turn it down",
+        "Pass it on"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is 'psst' used for?",
+       "options": [
+        "To get someone's attention quietly",
+        "To express great anger",
+        "To ask for money",
+        "To describe a loud noise"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which of these is a common reason people gossip?",
+       "options": [
+        "To improve their physical strength",
+        "To feel closer to others by sharing news",
+        "To learn a foreign alphabet",
+        "To record historical dates"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which is a harmful result of gossip?",
+       "options": [
+        "It always makes friendships stronger",
+        "It helps doctors diagnose illness",
+        "It can damage a person's reputation",
+        "It makes people taller"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is closest in meaning to 'reputation'?",
+       "options": [
+        "A written contract",
+        "A bank balance",
+        "Physical strength",
+        "The opinion others have of someone"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word is closest in meaning to 'rumor'?",
+       "options": [
+        "An unconfirmed story passed between people",
+        "An official announcement",
+        "A scientific proof",
+        "A legal decision"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence shows a person being discreet?",
+       "options": [
+        "She shouted the news across the hall.",
+        "She kept the secret to herself.",
+        "He posted every detail online.",
+        "They told the whole class at once."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In 'spreading rumors', what grammatical form is 'spreading'?",
+       "options": [
+        "A past simple tense",
+        "A passive voice verb",
+        "A gerund (the -ing form used as a noun)",
+        "An infinitive with 'to'"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word means to be careful with private information?",
+       "options": [
+        "Reckless",
+        "Noisy",
+        "Curious",
+        "Discreet"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "الكلام المنقول والمباشر",
+     "titleEn": "Reported speech vs. quoted speech",
+     "questions": [
+      {
+       "text": "Change to reported speech: He said, 'I am tired.'",
+       "options": [
+        "He said that he was tired.",
+        "He said that I am tired.",
+        "He says he is tired yesterday.",
+        "He said he tired."
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Change to reported speech: She said, 'I will call you tomorrow.'",
+       "options": [
+        "She said she will call me tomorrow.",
+        "She said she would call me the next day.",
+        "She said she calls me next day.",
+        "She said I would call her tomorrow."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In reported speech, what usually happens to the present simple tense?",
+       "options": [
+        "It changes to the future simple",
+        "It changes to the past perfect continuous",
+        "It changes to the past simple",
+        "It stays exactly the same"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word changes 'here' in reported speech?",
+       "options": [
+        "Where",
+        "Hear",
+        "Their",
+        "There"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'yesterday' usually change to in reported speech?",
+       "options": [
+        "The day before",
+        "Tomorrow",
+        "Today",
+        "The day after"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Change to reported speech: He asked, 'Where do you live?'",
+       "options": [
+        "He asked me where do I live.",
+        "He asked me where I lived.",
+        "He asked where do you live me.",
+        "He asked me where you live."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which word introduces a reported yes/no question?",
+       "options": [
+        "where",
+        "what",
+        "if",
+        "that"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Change to reported speech: 'Close the door, please.'",
+       "options": [
+        "He asked me close the door.",
+        "He told to me close door.",
+        "He said me to close the door.",
+        "He asked me to close the door."
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Change to reported speech: She said, 'I have finished.'",
+       "options": [
+        "She said she had finished.",
+        "She said she had finish.",
+        "She said she finishes.",
+        "She said she finished had."
+       ],
+       "correct_index": 0,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Change to reported speech: He said, 'I can swim.'",
+       "options": [
+        "He said he swims.",
+        "He said he could swim.",
+        "He said he would can swim.",
+        "He said I can swim."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمل whether/if والأفعال المساعدة",
+     "titleEn": "Noun clauses with whether/if; modal auxiliaries",
+     "questions": [
+      {
+       "text": "Complete the sentence: She asked me ____ I was coming to the party.",
+       "options": [
+        "that",
+        "which",
+        "whether",
+        "whose"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: I don't know ____ he will come.",
+       "options": [
+        "what",
+        "which",
+        "whose",
+        "if"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which modal shows strong obligation? You ____ wear a seatbelt.",
+       "options": [
+        "must",
+        "might",
+        "could",
+        "would"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which sentence is grammatically correct?",
+       "options": [
+        "I wonder she will accept whether the offer.",
+        "I wonder whether she will accept the offer.",
+        "I wonder whether will she accept the offer.",
+        "I wonder if she accepts will the offer."
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which modal gives advice? You ____ see a doctor if the pain continues.",
+       "options": [
+        "shall",
+        "would",
+        "should",
+        "mustn't"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Change to reported speech: 'You must leave now.' He told me I ____ leave then.",
+       "options": [
+        "must",
+        "musted",
+        "have must",
+        "had to"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which modal expresses a logical conclusion? He must be tired; he has worked all day.",
+       "options": [
+        "must",
+        "shall",
+        "would",
+        "dare"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase shows a past habit?",
+       "options": [
+        "should",
+        "used to",
+        "might",
+        "can"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In 'Whether we win matters little', what is the function of 'Whether we win'?",
+       "options": [
+        "The object of a verb",
+        "An adverb of place",
+        "The subject of the sentence",
+        "An adjective describing 'matters'"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which modal shows past ability? When I was young, I ____ swim.",
+       "options": [
+        "can",
+        "must",
+        "should",
+        "could"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "عبّر عن نفسك",
+   "titleEn": "Express Yourself",
+   "lessons": [
+    {
+     "titleAr": "لغات مخترعة",
+     "titleEn": "Invented Languages",
+     "questions": [
+      {
+       "text": "Who created the language Esperanto?",
+       "options": [
+        "L. L. Zamenhof",
+        "J. R. R. Tolkien",
+        "Marc Okrand",
+        "Johann Schleyer"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In which year was Esperanto first published?",
+       "options": [
+        "1907",
+        "1887",
+        "1867",
+        "1978"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Klingon is a constructed language from which franchise?",
+       "options": [
+        "Star Wars",
+        "Harry Potter",
+        "Star Trek",
+        "The Hobbit"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "J. R. R. Tolkien invented Elvish languages for which famous work?",
+       "options": [
+        "Frozen",
+        "Sherlock Holmes",
+        "Dracula",
+        "The Lord of the Rings"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the term for a language deliberately created by people?",
+       "options": [
+        "Constructed language",
+        "Natural language",
+        "Dead language",
+        "Sign language"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which is an example of a natural language?",
+       "options": [
+        "Esperanto",
+        "Arabic",
+        "Klingon",
+        "Quenya"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What was the main goal of Esperanto?",
+       "options": [
+        "To replace all written alphabets",
+        "To describe only fictional planets",
+        "To be an easy shared language for people from different countries",
+        "To record the sounds of birds"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'dead language' mean?",
+       "options": [
+        "A language invented last year",
+        "A language spoken only on the internet",
+        "A language with no written alphabet",
+        "A language no longer spoken as a native language"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Why do writers and filmmakers often create new languages?",
+       "options": [
+        "To make a fictional world feel real",
+        "To save money on printing books",
+        "To measure distances between cities",
+        "To cure illnesses"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "In Esperanto, which ending is used for most nouns?",
+       "options": [
+        "-ing",
+        "-o",
+        "-s only",
+        "No ending at all"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "جمل الصفة وأسماء الموصول",
+     "titleEn": "Adjective clauses and relative pronouns",
+     "questions": [
+      {
+       "text": "Complete the sentence: The man ____ lives next door is a doctor.",
+       "options": [
+        "which",
+        "whom",
+        "who",
+        "where"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: The phone ____ is on the table is mine.",
+       "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: The woman ____ son is a pilot called me.",
+       "options": [
+        "whose",
+        "who",
+        "which",
+        "whom"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: The school ____ I study is near my house.",
+       "options": [
+        "who",
+        "where",
+        "whose",
+        "when"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which part of 'The cake that Sara baked was delicious' is the adjective clause?",
+       "options": [
+        "was delicious",
+        "The cake",
+        "that Sara baked",
+        "Sara baked"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "A non-defining relative clause is usually separated from the rest of the sentence with:",
+       "options": [
+        "Question marks",
+        "Apostrophes",
+        "Exclamation marks",
+        "Commas"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which relative pronoun refers to things?",
+       "options": [
+        "which",
+        "who",
+        "whom",
+        "whoever"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: The day ____ we met was sunny.",
+       "options": [
+        "who",
+        "when",
+        "whose",
+        "whom"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "The girl whom is standing there is my sister.",
+        "The girl which is standing there is my sister.",
+        "The girl who is standing there is my sister.",
+        "The girl whose is standing there is my sister."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What is the function of an adjective clause?",
+       "options": [
+        "It gives a command",
+        "It shows only the time of an action",
+        "It replaces the verb tense",
+        "It describes or identifies a noun"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      }
+     ]
+    },
+    {
+     "titleAr": "الشرط في المضارع وwish",
+     "titleEn": "Conditional if-clauses (present); wish/if only",
+     "questions": [
+      {
+       "text": "Complete the sentence: If it rains, we ____ stay home.",
+       "options": [
+        "will",
+        "would",
+        "had",
+        "were"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: If you heat ice, it ____.",
+       "options": [
+        "melted",
+        "melts",
+        "has melted",
+        "melting"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: I wish I ____ taller.",
+       "options": [
+        "am",
+        "be",
+        "were",
+        "will be"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: If only I ____ the answer now!",
+       "options": [
+        "know",
+        "knows",
+        "will know",
+        "knew"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which tense combination is used in zero conditionals?",
+       "options": [
+        "Present simple in both clauses",
+        "Future in both clauses",
+        "Past perfect in both clauses",
+        "Present continuous in both clauses"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: If I ____ you, I would apologize.",
+       "options": [
+        "be",
+        "were",
+        "had been",
+        "will be"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is a first conditional?",
+       "options": [
+        "If it snowed, we would go sledding.",
+        "If it had snowed, we would have gone sledding.",
+        "If it snows, we will go sledding.",
+        "If it snowed, we will go sledding."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'I wish I had more time' express?",
+       "options": [
+        "A certain fact about the past",
+        "A promise about the future",
+        "A command to the listener",
+        "A present wish about a situation that is not true now"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: If you ____ harder, you will succeed.",
+       "options": [
+        "work",
+        "worked",
+        "working",
+        "have worked"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which tense follows 'wish' when talking about a present situation?",
+       "options": [
+        "Future simple",
+        "Past simple",
+        "Present perfect",
+        "Past perfect"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titleAr": "مفقود ووجد",
+   "titleEn": "Lost and Found",
+   "lessons": [
+    {
+     "titleAr": "انظر ماذا وجدت!",
+     "titleEn": "Look What I Found!",
+     "questions": [
+      {
+       "text": "What does 'found' mean in 'Look what I found!'?",
+       "options": [
+        "Lost something",
+        "Bought something new",
+        "Discovered something by chance",
+        "Cooked something"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which phrase names a place where lost items are kept?",
+       "options": [
+        "Pharmacy",
+        "Bakery",
+        "Stadium",
+        "Lost and found"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which word is a synonym of 'hidden'?",
+       "options": [
+        "Concealed",
+        "Visible",
+        "Obvious",
+        "Open"
+       ],
+       "correct_index": 0,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What is the past participle of 'find'?",
+       "options": [
+        "finded",
+        "found",
+        "finds",
+        "finding"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "What does 'uncover' mean?",
+       "options": [
+        "To bury deep underground",
+        "To break into small pieces",
+        "To reveal something that was hidden",
+        "To sell at an auction"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "A treasure hunt usually involves:",
+       "options": [
+        "Cooking a meal",
+        "Writing a letter to a king",
+        "Sleeping late",
+        "Searching for hidden clues"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence uses 'found' as a past simple verb?",
+       "options": [
+        "They found the keys under the sofa.",
+        "They have a found keys.",
+        "The found is under the sofa.",
+        "They finding keys sofa."
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which adjective describes something that nobody has claimed?",
+       "options": [
+        "Unfinished",
+        "Unclaimed",
+        "Unfair",
+        "Untidy"
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which word belongs to the same family as 'discovery'?",
+       "options": [
+        "Discuss",
+        "Disappear",
+        "Discover",
+        "Dislike"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "In 'the lost wallet', what kind of word is 'lost'?",
+       "options": [
+        "A present participle",
+        "A noun",
+        "An infinitive",
+        "A past participle used as an adjective"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    },
+    {
+     "titleAr": "where وwhen وwhose في جمل الصفة",
+     "titleEn": "Where and when in adjective clauses; whose",
+     "questions": [
+      {
+       "text": "Complete the sentence: This is the hospital ____ I was born.",
+       "options": [
+        "where",
+        "who",
+        "whose",
+        "when"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: I remember the day ____ we first met.",
+       "options": [
+        "where",
+        "when",
+        "who",
+        "whose"
+       ],
+       "correct_index": 1,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: The village ____ my grandfather grew up is small.",
+       "options": [
+        "when",
+        "who",
+        "where",
+        "whom"
+       ],
+       "correct_index": 2,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: Autumn is the season ____ the leaves fall.",
+       "options": [
+        "where",
+        "whose",
+        "who",
+        "when"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Complete the sentence: The author ____ novel won the prize spoke at our school.",
+       "options": [
+        "whose",
+        "who",
+        "which",
+        "whom"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: The boy ____ bag was lost is my classmate.",
+       "options": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "That is the shop when we bought the shoes.",
+        "That is the shop whose we bought the shoes.",
+        "That is the shop where we bought the shoes.",
+        "That is the shop who we bought the shoes."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'whose' show in an adjective clause?",
+       "options": [
+        "Time",
+        "Place",
+        "Reason",
+        "Possession or belonging"
+       ],
+       "correct_index": 3,
+       "difficulty": "easy"
+      },
+      {
+       "text": "Which relative adverb introduces a reason?",
+       "options": [
+        "why",
+        "where",
+        "when",
+        "whose"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: The hour ____ the train leaves is six in the morning.",
+       "options": [
+        "where",
+        "when",
+        "whose",
+        "whom"
+       ],
+       "correct_index": 1,
+       "difficulty": "medium"
+      }
+     ]
+    },
+    {
+     "titleAr": "الشرط في الماضي والتقديم والتأخير",
+     "titleEn": "Conditional if-clauses (past); as if/as though; inversions",
+     "questions": [
+      {
+       "text": "Complete the sentence: If I had known, I ____ have come.",
+       "options": [
+        "will",
+        "had",
+        "would",
+        "shall"
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: He talks as if he ____ the director of the company.",
+       "options": [
+        "is",
+        "will be",
+        "has been",
+        "were"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Complete the sentence: Had she studied harder, she ____ have passed.",
+       "options": [
+        "would",
+        "will",
+        "had",
+        "shall"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which sentence is correct?",
+       "options": [
+        "Never I have seen such a beautiful view.",
+        "Never have I seen such a beautiful view.",
+        "Never I seen have such a beautiful view.",
+        "Never have I seen such view a beautiful."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "Which sentence is a third conditional?",
+       "options": [
+        "If she leaves earlier, she will catch the bus.",
+        "If she left earlier, she would catch the bus.",
+        "If she had left earlier, she would have caught the bus.",
+        "If she left earlier, she catches the bus."
+       ],
+       "correct_index": 2,
+       "difficulty": "medium"
+      },
+      {
+       "text": "What does 'If I had won the lottery, I would have bought a house' express?",
+       "options": [
+        "A fact that is always true",
+        "A future promise",
+        "A regular habit",
+        "Something that did not happen in the past"
+       ],
+       "correct_index": 3,
+       "difficulty": "medium"
+      },
+      {
+       "text": "Which phrase is a synonym of 'as if'?",
+       "options": [
+        "As though",
+        "Even though",
+        "In spite of",
+        "Because of"
+       ],
+       "correct_index": 0,
+       "difficulty": "medium"
+      },
+      {
+       "text": "'Should you need help, call me' is an inverted form of which sentence?",
+       "options": [
+        "Unless you need help, call me.",
+        "If you should need help, call me.",
+        "Although you need help, call me.",
+        "Because you need help, call me."
+       ],
+       "correct_index": 1,
+       "difficulty": "hard"
+      },
+      {
+       "text": "In 'Hardly had I arrived when it started raining', what is the role of 'Hardly'?",
+       "options": [
+        "A question word",
+        "A conjunction of cause",
+        "A negative adverb that triggers inversion",
+        "An adjective describing rain"
+       ],
+       "correct_index": 2,
+       "difficulty": "hard"
+      },
+      {
+       "text": "In 'Only after the exam did she relax', what grammar feature is used?",
+       "options": [
+        "Passive voice",
+        "Reported speech",
+        "Relative clause",
+        "Inversion after 'only after'"
+       ],
+       "correct_index": 3,
+       "difficulty": "hard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
