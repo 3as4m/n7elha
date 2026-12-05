@@ -549,7 +549,7 @@ const Dashboard = () => {
         </p>
         <div className="grid grid-cols-4 sm:grid-cols-8 gap-x-2 gap-y-4">
           {SHELF.map(s => (
-            <Link key={s.id} to={`/app/library?s=${s.id}`} className="group flex flex-col items-center gap-2 text-center">
+            <Link key={s.id} to={s.id === "nafs" ? "/app/library?g=nafs" : `/app/library?s=${s.id}`} className="group flex flex-col items-center gap-2 text-center">
               <Buddy shape={look(s.id).shape} color={look(s.id).color} mood="smile"
                 className="w-12 sm:w-14 transition-transform group-hover:-translate-y-1 group-hover:scale-110" />
               <span className="text-[12px] font-semibold leading-tight text-foreground/75 group-hover:text-foreground">{ar ? s.nameAr : s.nameEn}</span>

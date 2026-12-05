@@ -10,7 +10,7 @@ import { ChevronDown, Play } from "lucide-react";
 import { toast } from "@/components/ui/sonner";
 import { useAuth } from "@/lib/auth";
 import { Buddy } from "@/components/site/Buddy";
-import { GRADES, copyLesson, gradeName, gradeShort, lessonCount, loadGrade, look as lookOf, type LibLesson, type LibSubject } from "@/lib/library";
+import { GRADES, NAFS_GRADES, copyLesson, gradeName, gradeShort, lessonCount, loadGrade, loadNafs, look as lookOf, type LibLesson, type LibSubject, type LibUnit } from "@/lib/library";
 import { cn } from "@/lib/utils";
 
 const INK = "#14282D";
@@ -37,9 +37,11 @@ const Library = () => {
   const { user } = useAuth();
   const nav = useNavigate();
   const [params, setParams] = useSearchParams();
-  // the grade comes from the link, else the last one opened, else grade 6
-  const [grade, setGrade] = useState(() => {
-    const g = Number(params.get("g") || localStorage.getItem("nefelha_lib_grade") || 6);
+  // a grade, or the Nafs shelf; from the link, else the last one opened, else grade 6
+  const [grade, setGrade] = useState<number | "nafs">(() => {
+    const raw = params.get("g") || localStorage.getItem("nefelha_lib_grade") || "6";
+    if (raw === "nafs" && NAFS_GRADES.length) return "nafs";
+    const g = Number(raw);
     return GRADES.includes(g) ? g : GRADES.includes(6) ? 6 : GRADES[0];
   });
   const [subjects, setSubjects] = useState<LibSubject[] | null>(null);
@@ -51,11 +53,11 @@ const Library = () => {
     let live = true;
     setSubjects(null);
     localStorage.setItem("nefelha_lib_grade", String(grade));
-    loadGrade(grade).then(list => { if (live) setSubjects(list); });
+    (grade === "nafs" ? loadNafs() : loadGrade(grade)).then(list => { if (live) setSubjects(list); });
     return () => { live = false; };
   }, [grade]);
 
-  const pickGrade = (g: number) => {
+  const pickGrade = (g: number | "nafs") => {
     setGrade(g); setOpen(null);
     setParams(p => { p.set("g", String(g)); return p; }, { replace: true });
   };
@@ -66,13 +68,13 @@ const Library = () => {
 
   const subject = subjects?.find(s => s.id === subjectId) ?? subjects?.[0];
   const look = lookOf(subject?.id ?? "");
-  const isNafs = subject?.id === "nafs";
+  const isNafs = grade === "nafs";
 
-  const play = async (lesson: LibLesson, key: string) => {
+  const play = async (lesson: LibLesson, key: string, unit: LibUnit) => {
     if (!user) { toast.error(ar ? "سجّل دخولك أولاً" : "Sign in first"); return; }
     setBusy(key);
     try {
-      nav(`/app/host/${await copyLesson(user.id, grade, subject!, lesson, ar)}`);
+      nav(`/app/host/${await copyLesson(user.id, grade === "nafs" ? subject!.grade ?? 0 : grade, subject!, lesson, ar, unit)}`);
     } catch (e: any) {
       toast.error(e.message || "Error");
       setBusy(null);
@@ -106,7 +108,19 @@ const Library = () => {
             </button>
           );
         })}
-        <span className="ms-2 text-sm font-black" style={{ color: SLATE }}>{gradeName(grade, ar)}</span>
+        {/* Nafs is its own shelf, apart from the grades */}
+        {NAFS_GRADES.length > 0 && (
+          <>
+            <span className="mx-1.5 h-6 w-0.5 rounded bg-black/15" aria-hidden />
+            <button onClick={() => pickGrade("nafs")}
+              className={cn("h-10 px-4 rounded-xl text-sm font-black border-2 border-[hsl(var(--nb-border))] transition-colors",
+                grade === "nafs" ? "text-white" : "bg-white hover:bg-black/[0.04]")}
+              style={grade === "nafs" ? { background: lookOf("nafs").color } : undefined}>
+              {ar ? "نافس" : "Nafs"}
+            </button>
+          </>
+        )}
+        <span className="ms-2 text-sm font-black" style={{ color: SLATE }}>{grade === "nafs" ? (ar ? "تدريب نافس" : "Nafs practice") : gradeName(grade, ar)}</span>
       </div>
 
       <div className="mt-6 flex flex-col md:flex-row gap-5 md:gap-6 items-start">
@@ -146,8 +160,8 @@ const Library = () => {
           {isNafs && (
             <p className="mt-3 text-[15px] leading-relaxed text-black/65">
               {ar
-                ? "تدريب على الاختبار الوطني (نافس) للصف السادس حسب مستويات الأداء الرسمية. لكل مادة أربعة مستويات: ابدأ بالأول وارتقِ مع فصلك."
-                : "Practice for the national Nafs test, grade 6, by the official performance levels. Four levels per subject: start with the first and climb with your class."}
+                ? `تدريب على الاختبار الوطني (نافس) لـ${subject.nameAr} حسب مستويات الأداء الرسمية. لكل مادة أربعة مستويات: ابدأ بالأول وارتقِ مع فصلك.`
+                : `Practice for the national Nafs test, ${subject.nameEn}, by the official performance levels. Four levels per subject: start with the first and climb with your class.`}
             </p>
           )}
 
@@ -178,7 +192,7 @@ const Library = () => {
                               </span>
                             </span>
                           </button>
-                          <button onClick={() => play(l, key)} disabled={busy !== null}
+                          <button onClick={() => play(l, key, u)} disabled={busy !== null}
                             className="shrink-0 h-10 px-4 rounded-xl flex items-center gap-1.5 text-sm font-black text-white border-2 border-[hsl(var(--nb-border))] disabled:opacity-60"
                             style={{ background: SLATE }}>
                             <Play className="h-4 w-4 fill-current" />{busy === key ? "..." : (ar ? "العب" : "Play")}

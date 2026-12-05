@@ -14,7 +14,7 @@ import type { BuddyShape } from "@/components/site/buddyShapes";
 export type LibQuestion = { text: string; options: string[]; correct_index: number; difficulty: "easy" | "medium" | "hard" };
 export type LibLesson = { titleAr: string; titleEn: string; level?: string; skillsAr?: string[]; questions: LibQuestion[] };
 export type LibUnit = { titleAr: string; titleEn: string; lessons: LibLesson[] };
-export type LibSubject = { id: string; nameAr: string; nameEn: string; units: LibUnit[] };
+export type LibSubject = { id: string; nameAr: string; nameEn: string; units: LibUnit[]; grade?: number };
 
 // One JSON file per grade and subject, g<grade>-<subject>.json. Each grade is
 // loaded only when a teacher opens it, so the questions never weigh down the
@@ -22,7 +22,11 @@ export type LibSubject = { id: string; nameAr: string; nameEn: string; units: Li
 const FILES = import.meta.glob<{ default: LibSubject }>("../data/library/g*-*.json");
 const fileGrade = (path: string) => Number(path.match(/\/g(\d+)-[^/]+\.json$/)?.[1]);
 
-export const GRADES: number[] = [...new Set(Object.keys(FILES).map(fileGrade))].filter(Boolean).sort((a, b) => a - b);
+// Nafs practice is its own category, not scattered through the grades.
+const isNafsFile = (path: string) => /-nafs\.json$/.test(path);
+const gradesOf = (paths: string[]) => [...new Set(paths.map(fileGrade))].filter(Boolean).sort((a, b) => a - b);
+export const GRADES: number[] = gradesOf(Object.keys(FILES).filter(p => !isNafsFile(p)));
+export const NAFS_GRADES: number[] = gradesOf(Object.keys(FILES).filter(isNafsFile));
 
 const ORDER = ["nafs", "arabic", "math", "science", "english", "islamic", "social", "digital", "critical",
   "physics", "chemistry", "biology", "earth"];
@@ -31,12 +35,21 @@ const rank = (id: string) => (ORDER.indexOf(id) + 1 || ORDER.length + 1);
 const cache = new Map<number, Promise<LibSubject[]>>();
 export const loadGrade = (grade: number): Promise<LibSubject[]> => {
   if (!cache.has(grade)) {
-    const paths = Object.keys(FILES).filter(p => fileGrade(p) === grade);
+    const paths = Object.keys(FILES).filter(p => fileGrade(p) === grade && !isNafsFile(p));
     cache.set(grade, Promise.all(paths.map(p => FILES[p]().then(m => m.default)))
       .then(list => list.sort((a, b) => rank(a.id) - rank(b.id))));
   }
   return cache.get(grade)!;
 };
+
+/** The Nafs tracks, one per tested grade (3, 6, 9), each with its subjects as units. */
+let nafsCache: Promise<LibSubject[]> | null = null;
+export const loadNafs = (): Promise<LibSubject[]> =>
+  (nafsCache ??= Promise.all(Object.keys(FILES).filter(isNafsFile).sort((a, b) => fileGrade(a) - fileGrade(b))
+    .map(p => FILES[p]().then(m => {
+      const g = fileGrade(p);
+      return { ...m.default, id: `nafs-${g}`, nameAr: gradeName(g, true), nameEn: gradeName(g, false), grade: g };
+    }))));
 
 const ORDINAL_AR = ["", "الأول", "الثاني", "الثالث", "الرابع", "الخامس", "السادس"];
 /** "الصف الأول" .. "الصف السادس", then the intermediate and secondary years the way Saudi schools say them. */
@@ -78,17 +91,23 @@ const LOOKS: Record<string, { shape: BuddyShape; color: string }> = {
   earth:     { shape: "bush",     color: "#8B6F47" },
 };
 const SPARE: BuddyShape[] = ["heart", "spool", "cross", "buddy"];
-export const look = (id: string) => LOOKS[id] ?? {
+export const look = (id: string) => LOOKS[id.startsWith("nafs") ? "nafs" : id] ?? {
   shape: SPARE[[...id].reduce((h, c) => h + c.charCodeAt(0), 0) % SPARE.length], color: "#7C8B8F",
 };
 
 export const lessonCount = (s: LibSubject) => s.units.reduce((n, u) => n + u.lessons.length, 0);
 
 /** Copy a lesson into the teacher's quizzes and return the new quiz id. */
-export const copyLesson = async (userId: string, grade: number, subject: LibSubject, lesson: LibLesson, ar: boolean): Promise<string> => {
-  const title = `${ar ? subject.nameAr : subject.nameEn}: ${ar ? lesson.titleAr : lesson.titleEn}`;
+export const copyLesson = async (userId: string, grade: number, subject: LibSubject, lesson: LibLesson, ar: boolean, unit?: LibUnit): Promise<string> => {
+  const nafs = subject.id.startsWith("nafs");
+  const lessonName = ar ? lesson.titleAr : lesson.titleEn;
+  // a Nafs lesson is named by its level, so its title needs the subject (the unit) too
+  const title = nafs && unit
+    ? `${ar ? "نافس" : "Nafs"} ${ar ? subject.nameAr : subject.nameEn}: ${ar ? unit.titleAr : unit.titleEn} - ${lessonName}`
+    : `${ar ? subject.nameAr : subject.nameEn}: ${lessonName}`;
   const { data: quiz, error } = await supabase.from("quizzes")
-    .insert({ created_by: userId, title, subject: ar ? subject.nameAr : subject.nameEn, grade_level: String(grade), source: "manual" })
+    .insert({ created_by: userId, title, subject: nafs ? (ar ? "نافس" : "Nafs") : ar ? subject.nameAr : subject.nameEn,
+      grade_level: String(subject.grade ?? grade), source: "manual" })
     .select("id").single();
   if (error) throw error;
   const rows = lesson.questions.map((q, i) => ({
