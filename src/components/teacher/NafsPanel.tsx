@@ -43,7 +43,7 @@ export const NafsPanel = ({ questions, responses, students, ar }: { questions: a
               {sum.counts[l]} {ar ? "طالب" : sum.counts[l] === 1 ? "student" : "students"}
             </span>
             <span className="w-24 shrink-0 text-end text-xs font-bold text-primary/55">
-              {l === "below" ? "" : `${ar ? "صح" : "right"} ${pct(sum.accuracy[l as NafsLevel])}`}
+              {l === "below" ? null : <>{ar ? "صح" : "right"} <span dir="ltr">{pct(sum.accuracy[l as NafsLevel])}</span></>}
             </span>
           </div>
         ))}
