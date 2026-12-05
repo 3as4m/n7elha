@@ -76,6 +76,7 @@ const Landing = () => {
         libKicker: "المكتبة",
         libTitle: "المنهج كله، جاهز للعب",
         libBody: "دروس المنهج السعودي من كتب 1448، من الصف الأول الابتدائي إلى الثالث الثانوي، وتدريب نافس بمستوياته. اختر الدرس واضغط العب.",
+        libMore: "وتبي أكثر؟ اكتب أي موضوع أو صوّر صفحة من الكتاب، ويولّد لك الذكاء الاصطناعي اختبارًا جديدًا في ثوانٍ. يعني الأسئلة ما تخلص، والمتعة ما تخلص.",
         libStats: [["+23,000", "سؤال جاهز"], ["+2,300", "درس"], ["12", "صفًّا + نافس"]],
 
         boardKicker: "بدون أجهزة",
@@ -148,6 +149,7 @@ const Landing = () => {
         libKicker: "THE LIBRARY",
         libTitle: "The whole curriculum, ready to play",
         libBody: "Saudi curriculum lessons from the 1448 textbooks, first grade through twelfth, plus Nafs practice by level. Pick a lesson and press play.",
+        libMore: "Want more? Type any topic or snap a page of the textbook, and AI writes you a new quiz in seconds. The questions never run out, and neither does the fun.",
         libStats: [["23,000+", "ready questions"], ["2,300+", "lessons"], ["12", "grades + Nafs"]],
 
         boardKicker: "NO DEVICES NEEDED",
@@ -464,6 +466,7 @@ const Landing = () => {
                   ))}
                 </div>
                 <p className="mt-9 mx-auto max-w-2xl text-[15px] sm:text-[16px] leading-relaxed opacity-80">{t.libBody}</p>
+                <p className="mt-5 mx-auto max-w-2xl text-[19px] sm:text-[22px] leading-snug" style={{ color: LIME, fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>{t.libMore}</p>
               </div>
             </PaperSheet>
           </div>
