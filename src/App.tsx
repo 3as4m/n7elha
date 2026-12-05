@@ -50,6 +50,7 @@ const HvzPreview  = lazy(() => import("./pages/play/HvzPreview"));
 // Dev-only layout preview for the analytics page over synthetic data (see the file header).
 const AnalyticsPreview = lazy(() => import("./pages/teacher/AnalyticsPreview"));
 const LavaPreview = lazy(() => import("./pages/play/LavaPreview"));
+const FiguresPreview = lazy(() => import("./pages/play/FiguresPreview"));
 const NotFound    = lazy(() => import("./pages/NotFound"));
 
 import { ScrollToTop } from "@/components/ScrollToTop";
@@ -91,6 +92,7 @@ const AppContent = () => {
             {import.meta.env.DEV && <Route path="/join/lava-preview" element={<LavaPreview />} />}
             {import.meta.env.DEV && <Route path="/join/library-preview" element={<LibraryPage />} />}
             {import.meta.env.DEV && <Route path="/join/editor-preview" element={<QuizEditor />} />}
+            {import.meta.env.DEV && <Route path="/join/figures-preview" element={<FiguresPreview />} />}
             <Route path="/join/:sessionId" element={<Game />} />
             <Route path="/scan/:kitId/:typeCode" element={<ScanSquare />} />
             {/* Homework links are shared straight to students — short, no code, no lobby. */}

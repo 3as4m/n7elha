@@ -6,7 +6,9 @@ import { useAuth } from "@/lib/auth";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Sparkles, Plus, ArrowUp, Camera, Paperclip, FileText, X, Loader2, Gauge, Hash, ListOrdered, FileQuestion, Check, RefreshCw, Pencil, ChevronDown, Play, Upload, Image as ImageIcon, Trash2 } from "lucide-react";
+import { Sparkles, Plus, ArrowUp, Camera, Paperclip, FileText, X, Loader2, Gauge, Hash, ListOrdered, FileQuestion, Check, RefreshCw, Pencil, ChevronDown, Play, Upload, Image as ImageIcon, Trash2, Shapes } from "lucide-react";
+import { QuestionFigure } from "@/components/QuestionFigure";
+import { cleanFigure } from "@/lib/figures";
 import { DashboardAccents } from "@/components/teacher/DashboardAccents";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
@@ -129,6 +131,7 @@ const Dashboard = () => {
   const [creativity, setCreativity] = useState(1);
   const [difficulty, setDifficulty] = useState("medium");
   const [numQ, setNumQ] = useState(5);
+  const [figures, setFigures] = useState(false); // drawn figures (graphs, clocks, shapes...) are opt-in
   const [busy, setBusy] = useState(false);
   const [statusIdx, setStatusIdx] = useState(0);
 
@@ -234,11 +237,19 @@ const Dashboard = () => {
           difficulty,
           creativity: CREATIVITY[creativity].key,
           language: i18n.language,
+          figures,
         },
       });
       if (error) throw error;
       if (data?.error) throw new Error(data.error);
-      const qs = data?.questions ?? [];
+      // a figure that doesn't parse, or that would give the answer away, is dropped or trimmed here
+      const noTex = (t: unknown) => String(t ?? "").replace(/\$\$?([^$]+?)\$\$?/g, "$1").replace(/\\cdot|\\times/g, "×").trim();
+      const qs = (data?.questions ?? []).map((raw: any) => {
+        const q = { ...raw, text: noTex(raw.text), options: (raw.options ?? []).map(noTex) };
+        if (!q.figure) return q;
+        const figure = cleanFigure(q.figure, q);
+        return figure ? { ...q, figure } : (({ figure: _f, ...rest }) => rest)(q);
+      });
       if (!qs.length) throw new Error("AI returned no questions");
 
       const title = data.title || prompt.slice(0, 60) || (ar ? "اختبار جديد" : "New Quiz");
@@ -428,6 +439,13 @@ const Dashboard = () => {
                 ))}
               </PopoverContent>
             </Popover>
+
+            <button type="button" onClick={() => setFigures(v => !v)} aria-pressed={figures}
+              className={`${CHIP} ${figures ? "!bg-[#14282D] !text-white" : ""}`}>
+              <Shapes className="h-4 w-4" />
+              {ar ? "رسوم وأشكال" : "Figures"}
+              {figures && <Check className="h-3.5 w-3.5" />}
+            </button>
 
             {hasSource && (
               <Popover>
@@ -631,6 +649,17 @@ const ReviewDraft = ({
               placeholder={ar ? "نص السؤال" : "Question text"}
               maxLength={500}
             />
+
+            {/* Drawn figure (opt-in at generation) */}
+            {q.figure && (
+              <div className="relative max-w-md">
+                <QuestionFigure figure={q.figure} />
+                <button type="button" onClick={() => onUpdateQ(i, { figure: undefined })} aria-label={ar ? "إزالة الشكل" : "Remove figure"}
+                  className="absolute top-2 end-2 h-7 w-7 rounded-md bg-background/90 border inline-flex items-center justify-center hover:bg-background">
+                  <X className="h-3 w-3" />
+                </button>
+              </div>
+            )}
 
             {/* Image */}
             {q.image_url ? (
