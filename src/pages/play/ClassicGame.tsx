@@ -6,18 +6,13 @@ import { toast } from "@/components/ui/sonner";
 import { supabase } from "@/integrations/supabase/client";
 import { GainChip } from "@/components/game/GameFeedback";
 import { cn } from "@/lib/utils";
-import { Trophy, Check, X, Star } from "lucide-react";
+import { Star, LogOut } from "lucide-react";
 import { playSelect, playCorrect, playWrong, playGameOver, primeAudio } from "@/lib/sound";
-import beanPair from "@/assets/doodles/bean-pair.png";
-import commaPair from "@/assets/doodles/comma-pair.png";
-import logoMark from "@/assets/logo-mark.png";
-import zigzagTrio from "@/assets/doodles/zigzag-trio.png";
-import triangleTrio from "@/assets/doodles/triangle-trio.png";
-import flaskDoodle from "@/assets/doodles/flask.png";
-import keyDoodle from "@/assets/doodles/key.png";
-import notebookDoodle from "@/assets/doodles/notebook.png";
-import catDoodle from "@/assets/doodles/cool-cat.png";
 import { Avatar } from "@/components/Avatar";
+import { Buddy, ShapeField, type Mood } from "@/components/site/Buddy";
+import { BUDDY_SHAPES, type BuddyShape } from "@/components/site/buddyShapes";
+import { PaperSheet } from "@/components/site/PaperSheet";
+import { ClassicPodium } from "@/components/game/ClassicPodium";
 import MissedReview from "@/components/game/MissedReview";
 
 type Q = { id: string; text: string; options: string[]; correct_index: number; position: number; image_url?: string; nafs_level?: string | null };
@@ -30,7 +25,8 @@ const fmt = (n: number) => n.toLocaleString();
 const MAX_POINTS = 1000;
 const MIN_POINTS = 100;
 
-// DEV-ONLY PREVIEW HARNESS — /join/preview?preview=1&mode=classic&phase=waiting|question|done
+// DEV-ONLY PREVIEW HARNESS — /join/preview?preview=1&mode=classic&phase=waiting|question|answered|finished|done
+// (&lang=ar for Arabic, &pick=1 to hold a right answer, &pick=0 a wrong one)
 const MOCK_STUDENTS = [
   { id: "s1", name: "Sara",   crypto: 3840, correct_answers: 8, total_answers: 9 },
   { id: "s2", name: "Omar",   crypto: 3100, correct_answers: 7, total_answers: 9 },
@@ -45,41 +41,27 @@ const MOCK_Q: Q = {
 };
 const MOCK_SESSION = { id: "preview", code: "DEMO", quiz_id: "mock", status: "running", settings: { lang: "en", timePerQ: 20 } };
 
-// The 4 accent colors from the host's mode-picker icon badges, reused as answer button fills.
-const ANSWER_COLORS = ["#3a9e6e", "#3F5A63", "#C8783A", "#8B4A3A"];
+// The site's palette (landing, buddies, cut paper)
+const CREAM = "#F3E7C9";
+const SLATE = "#2B3F45";
+const INK = "#14282D";
+const TEAL = "#0E7C7B";
+const LIME = "#A9CB1E";
+const CORAL = "#E8794A";
+const HAND = "'ArslanWessam', 'Almarai', sans-serif";
 
-// Background scatter doodles — hand-drawn stickers to fill dead space. Sits behind
-// content at z-0; opaque white cards naturally clip them to just the empty gaps.
-const CONFETTI = [beanPair, commaPair, zigzagTrio, triangleTrio];
-const SCATTER = Array.from({ length: 10 }, (_, i) => {
-  const src = CONFETTI[i % CONFETTI.length];
-  const seed = i * 53 + 7;
-  return {
-    src,
-    top: `${(seed * 7) % 90}%`,
-    left: `${(seed * 13) % 92}%`,
-    rotate: (seed * 17) % 360,
-    size: 26 + (seed % 20),
-    opacity: 0.5 + ((seed % 4) * 0.08),
-  };
-});
-const HERO_STICKERS = [
-  { src: flaskDoodle, top: "8%", left: "3%", size: 46, rotate: -6, opacity: 0.6 },
-  { src: keyDoodle, top: "83%", left: "74%", size: 52, rotate: 8, opacity: 0.6 },
-  { src: notebookDoodle, top: "70%", left: "4%", size: 40, rotate: 5, opacity: 0.55 },
-  { src: catDoodle, top: "6%", left: "72%", size: 42, rotate: -4, opacity: 0.55 },
+// Each answer is a color and one of the buddy shapes, so "the coral heart" is
+// as easy to find on the phone as "answer 2". On the reveal the right one gets
+// a face.
+const ANSWERS: { bg: string; fg: string; shape: BuddyShape }[] = [
+  { bg: TEAL, fg: "#FFFFFF", shape: "splash" },
+  { bg: CORAL, fg: INK, shape: "heart" },
+  { bg: LIME, fg: INK, shape: "pinwheel" },
+  { bg: SLATE, fg: "#FFFFFF", shape: "bows" },
 ];
-const DoodleLayer = () => (
-  <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
-    {SCATTER.map((d, i) => (
-      <img key={i} src={d.src} alt="" draggable={false}
-        style={{ position: "absolute", top: d.top, left: d.left, width: d.size, height: "auto", opacity: d.opacity, transform: `rotate(${d.rotate}deg)` }} />
-    ))}
-    {HERO_STICKERS.map((h, i) => (
-      <img key={`hero-${i}`} src={h.src} alt="" draggable={false}
-        style={{ position: "absolute", top: h.top, left: h.left, width: h.size, height: "auto", opacity: h.opacity, transform: `rotate(${h.rotate}deg)` }} />
-    ))}
-  </div>
+
+const Glyph = ({ shape, color, className }: { shape: BuddyShape; color: string; className?: string }) => (
+  <svg aria-hidden viewBox="-1.05 -1.05 2.1 2.1" className={className}><path d={BUDDY_SHAPES[shape].d} fill={color} /></svg>
 );
 
 interface Props { sessionId: string; studentId: string; }
@@ -89,15 +71,19 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
   const [searchParams] = useSearchParams();
   const isPreview = searchParams.get("preview") === "1" && searchParams.get("mode") === "classic";
   const { i18n } = useTranslation();
-  const [session,   setSession]   = useState<any>(isPreview ? MOCK_SESSION : null);
+  const [session,   setSession]   = useState<any>(isPreview ? { ...MOCK_SESSION, settings: { ...MOCK_SESSION.settings, lang: searchParams.get("lang") ?? "en" } } : null);
   const [questions, setQuestions] = useState<Q[]>(isPreview ? [MOCK_Q] : []);
   const [students,  setStudents]  = useState<any[]>(isPreview ? MOCK_STUDENTS : []);
   const [me,        setMe]        = useState<any>(isPreview ? MOCK_STUDENTS[2] : null);
   const [phase, setPhase] = useState<Phase>(isPreview ? ((searchParams.get("phase") as any) ?? "waiting") : "waiting");
-  const [picked,   setPicked]   = useState<number | null>(null);
+  const previewPick = isPreview && searchParams.get("pick") != null ? Number(searchParams.get("pick")) : null;
+  const [picked,   setPicked]   = useState<number | null>(previewPick);
+  // what the last answer earned, for the feedback strip under the answers
+  const [result,   setResult]   = useState<{ correct: boolean; points: number; timeout: boolean } | null>(
+    previewPick != null ? { correct: previewPick === MOCK_Q.correct_index, points: previewPick === MOCK_Q.correct_index ? 840 : 0, timeout: false } : null);
   const [currentQ, setCurrentQ] = useState<Q | null>(isPreview ? MOCK_Q : null);
   const [qSeed,    setQSeed]    = useState(0);
-  const startedAtRef = useRef<number>(0);
+  const startedAtRef = useRef<number>(isPreview ? Date.now() : 0);
   const askedCount   = useRef(0);
   // Homework (settings.assign) and Nafs practice: every question once (Nafs in
   // level order, homework at random), picking up after a reload from what this
@@ -181,7 +167,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
 
   // pick question
   useEffect(() => {
-    if (phase !== "question" || questions.length === 0) return;
+    if (phase !== "question" || questions.length === 0 || isPreview) return;
     const pool = oneEach ? questions.filter(q => !answeredIds.current.has(q.id)) : questions;
     if (!pool.length) {
       // homework: AssignClock takes over with the board; live Nafs: show the student their result
@@ -194,6 +180,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
       : pool[Math.floor(Math.random() * pool.length)];
     setCurrentQ(next);
     setPicked(null);
+    setResult(null);
     askedCount.current += 1;
     startedAtRef.current = Date.now();
   }, [phase, qSeed, questions]);
@@ -213,6 +200,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
     const elapsed = (Date.now() - startedAtRef.current) / 1000;
     const timeFrac = Math.max(0, Math.min(1, 1 - elapsed / duration));
     const points = correct ? Math.round(MIN_POINTS + (MAX_POINTS - MIN_POINTS) * timeFrac) : 0;
+    setResult({ correct, points, timeout: idx < 0 });
     if (correct) playCorrect(); else playWrong();
     if (!isPreview) {
       await supabase.from("question_responses").insert({
@@ -243,14 +231,14 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
 
   // auto-advance after reveal
   useEffect(() => {
-    if (phase !== "answered") return;
+    if (phase !== "answered" || isPreview) return;
     const t = setTimeout(() => { setQSeed(s => s + 1); setPhase(p => (p === "answered" ? "question" : p)); }, 1600);
     return () => clearTimeout(t);
   }, [phase]);
 
   if (!session) return (
-    <div className="min-h-screen flex items-center justify-center font-bold text-lg" style={{ background: "hsl(var(--background))", color: "hsl(var(--foreground))" }}>
-      ...
+    <div className="min-h-[100dvh] grid place-items-center" style={{ background: CREAM }}>
+      <Buddy shape="pebble" color={TEAL} mood="smile" faceColor={CREAM} className="w-16 animate-pulse" />
     </div>
   );
 
@@ -258,171 +246,203 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
   const NB = "border-2 border-[hsl(var(--nb-border))]";
 
   return (
-    <div className="min-h-[100dvh] flex flex-col overflow-hidden" style={{ background: "hsl(var(--background))", color: "hsl(var(--foreground))" }}>
-      <DoodleLayer />
+    <div className="relative isolate min-h-[100dvh] flex flex-col overflow-hidden" style={{ background: CREAM, color: SLATE }}>
+      <ShapeField color="#E8D6AE" />
 
-      {/* top strip */}
-      <header className="relative z-10 shrink-0 flex items-center justify-between px-4 py-3">
-        <div className="flex items-center gap-2 min-w-0 max-w-[50%]">
-          <img src={logoMark} alt="nehelha" className="h-6 w-6 object-contain shrink-0" />
-          <span className="font-bold text-sm truncate" style={{ color: "#3F5A63" }}>{me?.name ?? "—"}</span>
+      {/* top strip: who you are, and your points */}
+      <header className="relative z-10 shrink-0 flex items-center justify-between gap-3 px-4 pt-4 pb-2">
+        <div className="flex items-center gap-2.5 min-w-0">
+          {me && <Avatar name={me.name} colorIndex={me.avatar_color} faceIndex={me.avatar_face} size={36} />}
+          <span dir="auto" className="font-extrabold text-[15px] truncate">{me?.name ?? "—"}</span>
         </div>
         <GainChip value={me ? me.crypto ?? 0 : null}
-          className={cn("flex items-center gap-1.5 px-3 py-1.5 rounded-full font-black text-sm tabular-nums overflow-hidden", NB, "shadow-[3px_3px_0_0_hsl(var(--nb-border))]")}
-          style={{ background: "#FFFFFF", color: "#3F5A63" }} popStyle={{ background: "#8FC44A", color: "#14282D" }}>
-          <Star className="h-3.5 w-3.5 fill-[#8FC44A] text-[#8FC44A]" />
+          className={cn("flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-black text-[15px] tabular-nums overflow-hidden shrink-0", NB, "shadow-[3px_3px_0_0_hsl(var(--nb-border))]")}
+          style={{ background: "#FFFFFF", color: SLATE }} popStyle={{ background: LIME, color: INK }}>
+          <Star className="h-4 w-4" style={{ fill: LIME, color: LIME }} />
           {fmt(me?.crypto ?? 0)}
         </GainChip>
       </header>
 
-      <main className="relative z-10 flex-1 flex flex-col min-h-0 overflow-hidden px-4">
+      <main className="relative z-10 flex-1 flex flex-col min-h-0 px-4">
 
         {/* WAITING ──────────────────────────────────────────────────────────── */}
         {phase === "waiting" && (
-          <div className="flex-1 flex flex-col max-w-md mx-auto w-full py-4 overflow-y-auto">
-            <h1 className="text-3xl font-black text-center mb-1" style={{ color: "#3F5A63" }}>
-              {ar ? "استعد!" : "Get Ready!"}
+          <div className="flex-1 flex flex-col max-w-md mx-auto w-full py-6 overflow-y-auto">
+            <h1 className="text-[48px] leading-none text-center" style={{ fontFamily: HAND }}>
+              {ar ? "استعد!" : "Get ready!"}
             </h1>
-            <p className="text-center text-sm mb-6" style={{ color: "hsl(199 15% 45%)" }}>
-              {ar ? `جلسة #${session.code}` : `session #${session.code}`}
+            <p className="mt-3 text-center text-[14px] font-bold opacity-60">
+              <span dir="ltr">#{session.code}</span>
+              <span className="mx-2">·</span>
+              {ar ? `${students.length} في الفصل` : `${students.length} in class`}
             </p>
 
-            <div className="grid grid-cols-2 gap-2.5">
+            {/* the class, as buddies: no boxes */}
+            <div className="mt-8 flex flex-wrap justify-center gap-x-4 gap-y-5">
               {students.map((s, i) => {
                 const isMe = s.id === studentId;
                 return (
-                  <div
-                    key={s.id}
-                    className={cn("flex items-center gap-2.5 px-3 py-2.5 rounded-2xl bg-white", NB,
-                      isMe ? "shadow-[4px_4px_0_0_hsl(var(--nb-border))]" : "shadow-[3px_3px_0_0_hsl(var(--nb-border))]")}
-                    style={{ animation: `fade-up 0.3s cubic-bezier(0.16,1,0.3,1) ${Math.min(i * 50, 500)}ms both` }}
-                  >
-                    <Avatar name={s.name} colorIndex={s.avatar_color} faceIndex={s.avatar_face} size="sm" />
-                    <span className="font-bold text-sm truncate" style={{ color: "#3F5A63" }}>{s.name}</span>
+                  <div key={s.id} className="flex w-[72px] flex-col items-center"
+                    style={{ animation: `fade-up 0.35s cubic-bezier(0.16,1,0.3,1) ${Math.min(i * 45, 600)}ms both` }}>
+                    <Avatar name={s.name} colorIndex={s.avatar_color} faceIndex={s.avatar_face} size={isMe ? 58 : 48} />
+                    <span dir="auto" className={cn("mt-1.5 max-w-full truncate text-[12.5px]", isMe ? "font-black" : "font-bold opacity-75")} style={isMe ? { color: TEAL } : undefined}>
+                      {s.name}
+                    </span>
                   </div>
                 );
               })}
             </div>
 
-            <div className="mt-auto pt-8 text-center text-xs font-medium" style={{ color: "hsl(199 15% 55%)" }}>
-              {ar ? "بانتظار المعلّم لبدء الجلسة" : "waiting for the host to start"}
+            <div className="mt-auto pt-10 flex flex-col items-center gap-3">
+              <div className="flex items-end gap-1.5" dir="ltr">
+                {(["splash", "pebble", "heart"] as BuddyShape[]).map((sh, i) => (
+                  <Buddy key={sh} shape={sh} color={[LIME, TEAL, CORAL][i]} mood={(["grin", "happy", "oh"] as Mood[])[i]} faceColor={i === 1 ? CREAM : undefined}
+                    className="w-9 animate-bounce" style={{ animationDelay: `${i * 160}ms`, animationDuration: "1.4s" }} />
+                ))}
+              </div>
+              <span className="text-[14px] font-bold opacity-60">{ar ? "بانتظار المعلّم يبدأ اللعبة" : "Waiting for the teacher to start"}</span>
             </div>
           </div>
         )}
 
         {/* QUESTION / ANSWERED ──────────────────────────────────────────────── */}
         {(phase === "question" || phase === "answered") && currentQ && (
-          <div className="flex-1 flex flex-col max-w-md mx-auto w-full py-4 gap-4 overflow-hidden">
-            <div className={cn("rounded-2xl bg-white p-5 shrink-0", NB, "shadow-[4px_4px_0_0_hsl(var(--nb-border))]")}>
-              {currentQ.image_url && (
-                <img src={currentQ.image_url} alt="" className={cn("mb-3 max-h-[22vh] w-auto object-contain rounded-xl mx-auto", NB)} />
-              )}
-              <p dir="auto" className="text-lg font-bold text-center leading-snug" style={{ color: "#3F5A63" }}>
-                {currentQ.text}
-              </p>
-            </div>
+          <div className="flex-1 flex flex-col max-w-md mx-auto w-full pt-3 pb-5 gap-5 min-h-0">
+            <PaperSheet color="#FFFDF6" tilt={-1.2} edge={askedCount.current} className="shrink-0">
+              <div className="px-6 pt-5 pb-6">
+                <span className="block text-center text-[12px] font-black tracking-wide" style={{ color: TEAL }}>
+                  {ar ? `سؤال ${Math.max(1, askedCount.current)}` : `Question ${Math.max(1, askedCount.current)}`}
+                </span>
+                {currentQ.image_url && (
+                  <img src={currentQ.image_url} alt="" className="mt-3 max-h-[22vh] w-auto object-contain rounded-xl mx-auto" />
+                )}
+                <p dir="auto" className="mt-2 text-[20px] sm:text-[22px] font-extrabold text-center leading-snug" style={{ color: SLATE }}>
+                  {currentQ.text}
+                </p>
+                {timerEnabled && picked === null && (
+                  <div className="mt-4 h-2 rounded-full overflow-hidden" style={{ background: "rgba(43,63,69,0.12)" }}>
+                    <div key={currentQ.id + qSeed} className="h-full rounded-full origin-left"
+                      style={{ background: TEAL, animation: `classic-timer ${duration}s linear forwards` }} />
+                  </div>
+                )}
+              </div>
+            </PaperSheet>
 
-            <div className="grid grid-cols-2 gap-2.5 auto-rows-min content-center flex-1 min-h-0 overflow-y-auto">
+            <div className="grid grid-cols-2 gap-3 auto-rows-[minmax(112px,140px)] content-center flex-1 min-h-0">
               {currentQ.options.map((opt, i) => {
+                const a = ANSWERS[i % ANSWERS.length];
                 const isCorrect = i === currentQ.correct_index;
-                const isPicked  = picked === i;
-                const showResult = picked !== null;
-
-                let bg = ANSWER_COLORS[i % ANSWER_COLORS.length];
-                let color = "white";
-                let opacity = 1;
-                let shadow = "shadow-[4px_4px_0_0_hsl(var(--nb-border))]";
-
-                if (showResult) {
-                  if (isCorrect) {
-                    shadow = "shadow-[5px_5px_0_0_hsl(var(--nb-border))] scale-[1.02]";
-                  } else if (isPicked) {
-                    bg = "hsl(0 84% 60%)";
-                  } else {
-                    opacity = 0.35;
-                  }
-                }
-
+                const isPicked = picked === i;
+                const shown = picked !== null;
+                const dim = shown && !isCorrect && !isPicked;
                 return (
+                  <div key={i} className="grid" style={{ animation: `fade-up 0.35s cubic-bezier(0.16,1,0.3,1) ${i * 60}ms both` }}>
                   <button
-                    key={i}
                     disabled={picked !== null}
                     onClick={() => submit(i)}
                     className={cn(
-                      "relative rounded-2xl px-3 py-4 min-h-[84px] flex items-center justify-center font-bold text-sm md:text-base leading-snug text-center transition-all active:scale-[0.97]",
-                      NB, shadow
+                      "relative rounded-[26px] px-3 pt-10 pb-4 flex items-center justify-center text-center font-extrabold text-[16px] leading-snug transition-all duration-300",
+                      NB,
+                      !shown && "active:translate-x-[3px] active:translate-y-[3px] active:shadow-none",
+                      shown && isCorrect ? "scale-[1.03] shadow-[6px_6px_0_0_hsl(var(--nb-border))]" : "shadow-[4px_4px_0_0_hsl(var(--nb-border))]",
                     )}
-                    style={{ background: bg, color, opacity }}
+                    style={{ background: a.bg, color: a.fg, opacity: dim ? 0.28 : 1 }}
                   >
-                    {showResult && isCorrect && <Check className="h-4 w-4 shrink-0 absolute left-2 top-2" strokeWidth={3} />}
-                    {showResult && isPicked && !isCorrect && <X className="h-4 w-4 shrink-0 absolute left-2 top-2" strokeWidth={3} />}
+                    <span className="absolute top-2.5 start-3 w-8 h-8">
+                      {shown && (isCorrect || isPicked)
+                        ? <Buddy shape={a.shape} color={CREAM} mood={isCorrect ? "grin" : "meh"} className="w-8 h-8" />
+                        : <Glyph shape={a.shape} color={a.fg} className="w-8 h-8 opacity-80" />}
+                    </span>
                     <span dir="auto">{opt}</span>
                   </button>
+                  </div>
                 );
               })}
             </div>
+
+            {/* what that answer earned */}
+            <div className="shrink-0 h-[68px]">
+              {result && (
+                <div style={{ animation: "fade-up 0.3s cubic-bezier(0.16,1,0.3,1) both" }}>
+                  <PaperSheet color={result.correct ? LIME : CORAL} tilt={result.correct ? 1.2 : -1.2} edge={result.correct ? 0 : 1}>
+                    <div className="flex items-center justify-center gap-3 px-5 py-3">
+                      <Buddy shape={result.correct ? "splash" : "pebble"} color={CREAM} mood={result.correct ? "grin" : "oh"} className="w-10 h-10 shrink-0" />
+                      <span className="text-[26px] leading-none" style={{ fontFamily: HAND, color: INK }}>
+                        {result.correct
+                          ? (ar ? "صح!" : "Right!")
+                          : result.timeout ? (ar ? "خلص الوقت" : "Time's up") : (ar ? "مو هذي" : "Not that one")}
+                      </span>
+                      {result.correct && <span dir="ltr" className="font-black text-[20px] tabular-nums" style={{ color: INK }}>+{fmt(result.points)}</span>}
+                    </div>
+                  </PaperSheet>
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+
+        {/* FINISHED (Nafs, live): every question answered ──────────────────── */}
+        {phase === "finished" && (
+          <div className="flex-1 max-w-md mx-auto w-full py-10 flex flex-col items-center justify-center gap-5 text-center">
+            {me && <Avatar name={me.name} colorIndex={me.avatar_color} faceIndex={me.avatar_face} size={120} />}
+            <h1 className="text-[40px] leading-tight" style={{ fontFamily: HAND }}>{ar ? "خلّصت كل الأسئلة!" : "You answered them all!"}</h1>
+            <p className="text-[15px] font-bold opacity-60">{ar ? "انتظر لين يخلص الباقين" : "Wait for the others to finish"}</p>
           </div>
         )}
 
         {/* DONE ─────────────────────────────────────────────────────────────── */}
-        {phase === "finished" && (
-          <div className="flex-1 max-w-md mx-auto w-full py-6 flex flex-col items-center gap-4 text-center">
-            <h1 className="text-2xl font-black" style={{ color: "#3F5A63" }}>{ar ? "خلّصت كل الأسئلة!" : "You answered them all!"}</h1>
-            <p className="text-sm font-bold opacity-60" style={{ color: "#3F5A63" }}>{ar ? "انتظر لين يخلص الباقين" : "Wait for the others to finish"}</p>
-          </div>
-        )}
-
         {phase === "done" && (() => {
           const ranked = [...students].sort((a, b) => (b.crypto ?? 0) - (a.crypto ?? 0));
           const myRank = ranked.findIndex(s => s.id === studentId) + 1 || 1;
-          const winner = ranked[0];
-          const rest   = ranked.slice(1, 6);
-
+          const rest = ranked.slice(3, 8);
           return (
-            <div className="flex-1 max-w-md mx-auto w-full py-4 flex flex-col gap-4 overflow-y-auto">
-              <h1 className="text-2xl font-black text-center" style={{ color: "#3F5A63" }}>
-                {ar ? "انتهى الوقت!" : "Time's Up!"}
+            <div className="flex-1 max-w-md mx-auto w-full py-4 flex flex-col overflow-y-auto">
+              <h1 className="text-[44px] leading-none text-center" style={{ fontFamily: HAND }}>
+                {ar ? "انتهت اللعبة!" : "Game over!"}
               </h1>
+              <p className="mt-3 text-center text-[15px] font-extrabold" style={{ color: TEAL }}>
+                {ar ? `أنت في المركز ${myRank} من ${ranked.length}` : `You placed ${myRank} of ${ranked.length}`}
+              </p>
 
-              {winner && (
-                <div className={cn("rounded-2xl bg-[#8FC44A] p-5 flex flex-col items-center gap-2 text-center", NB, "shadow-[5px_5px_0_0_hsl(var(--nb-border))]")}>
-                  <Trophy className="h-6 w-6 text-white" />
-                  <Avatar name={winner.name} colorIndex={winner.avatar_color} faceIndex={winner.avatar_face} size="xl" />
-                  <div className="font-black text-lg text-white">{winner.name}</div>
-                  <div className="font-black text-2xl tabular-nums text-white">{fmt(winner.crypto ?? 0)} pts</div>
-                </div>
+              <div className="mt-8"><ClassicPodium ranked={ranked} meId={studentId} ar={ar} /></div>
+
+              {(rest.length > 0 || myRank > 8) && (
+                <ol className="mt-8">
+                  {rest.map((s, i) => {
+                    const isMe = s.id === studentId;
+                    return (
+                      <li key={s.id} className={cn("flex items-center gap-3 px-3 py-2.5 border-b border-black/10", isMe && "rounded-2xl border-transparent")}
+                        style={isMe ? { background: "rgba(169,203,30,0.35)" } : undefined}>
+                        <span className="w-6 text-center font-black tabular-nums opacity-50">{i + 4}</span>
+                        <Avatar name={s.name} colorIndex={s.avatar_color} faceIndex={s.avatar_face} size={34} />
+                        <span dir="auto" className="flex-1 truncate font-extrabold text-[15px]">{s.name}</span>
+                        <span className="font-black tabular-nums text-[15px]">{fmt(s.crypto ?? 0)}</span>
+                      </li>
+                    );
+                  })}
+                  {myRank > 8 && me && (
+                    <li className="mt-2 flex items-center gap-3 px-3 py-2.5 rounded-2xl" style={{ background: "rgba(169,203,30,0.35)" }}>
+                      <span className="w-6 text-center font-black tabular-nums opacity-50">{myRank}</span>
+                      <Avatar name={me.name} colorIndex={me.avatar_color} faceIndex={me.avatar_face} size={34} />
+                      <span dir="auto" className="flex-1 truncate font-extrabold text-[15px]">{me.name}</span>
+                      <span className="font-black tabular-nums text-[15px]">{fmt(me.crypto ?? 0)}</span>
+                    </li>
+                  )}
+                </ol>
               )}
 
-              <div className="space-y-2">
-                {rest.map((s, i) => {
-                  const isMe = s.id === studentId;
-                  return (
-                    <div key={s.id} className={cn("flex items-center gap-3 px-3 py-2.5 rounded-2xl bg-white", NB,
-                      isMe ? "shadow-[4px_4px_0_0_hsl(var(--nb-border))]" : "shadow-[3px_3px_0_0_hsl(var(--nb-border))]")}>
-                      <span className="font-black tabular-nums w-5 text-center text-sm" style={{ color: "hsl(199 15% 55%)" }}>{i + 2}</span>
-                      <Avatar name={s.name} colorIndex={s.avatar_color} faceIndex={s.avatar_face} size="sm" />
-                      <span className="font-bold text-sm flex-1 truncate" style={{ color: "#3F5A63" }}>{s.name}{isMe && " ←"}</span>
-                      <span className="font-black tabular-nums text-sm" style={{ color: "#3F5A63" }}>{fmt(s.crypto ?? 0)}</span>
-                    </div>
-                  );
-                })}
-                {myRank > 6 && me && (
-                  <div className={cn("flex items-center gap-3 px-3 py-2.5 rounded-2xl bg-white", NB, "shadow-[4px_4px_0_0_hsl(var(--nb-border))]")}>
-                    <span className="font-black tabular-nums w-5 text-center text-sm" style={{ color: "hsl(199 15% 55%)" }}>{myRank}</span>
-                    <Avatar name={me.name} colorIndex={me.avatar_color} faceIndex={me.avatar_face} size="sm" />
-                    <span className="font-bold text-sm flex-1 truncate" style={{ color: "#3F5A63" }}>{me.name} ←</span>
-                    <span className="font-black tabular-nums text-sm" style={{ color: "#3F5A63" }}>{fmt(me.crypto ?? 0)}</span>
-                  </div>
-                )}
+              <div className="mt-auto pt-8 flex flex-col items-center gap-4">
+                <MissedReview sessionId={sessionId} studentId={studentId} ar={ar} />
+                <button
+                  onClick={() => navigate("/join")}
+                  className={cn("w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-full font-extrabold text-[15px] text-white transition-all", NB,
+                    "shadow-[4px_4px_0_0_hsl(var(--nb-border))] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0_0_hsl(var(--nb-border))]")}
+                  style={{ background: SLATE }}
+                >
+                  <LogOut className="h-4 w-4" />
+                  {ar ? "خروج" : "Exit"}
+                </button>
               </div>
-
-              <MissedReview sessionId={sessionId} studentId={studentId} ar={ar} className="self-center mt-auto" />
-              <button
-                onClick={() => navigate("/join")}
-                className={cn("mt-auto py-3 rounded-2xl font-bold text-sm bg-[#3F5A63] text-white", NB, "shadow-[4px_4px_0_0_hsl(var(--nb-border))] hover:translate-x-px hover:translate-y-px hover:shadow-[2px_2px_0_0_hsl(var(--nb-border))] transition-all")}
-              >
-                {ar ? "خروج" : "exit"}
-              </button>
             </div>
           );
         })()}

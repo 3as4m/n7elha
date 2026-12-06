@@ -49,6 +49,8 @@ const HvzPreview  = lazy(() => import("./pages/play/HvzPreview"));
 // Dev-only layout preview for the analytics page over synthetic data (see the file header).
 const AnalyticsPreview = lazy(() => import("./pages/teacher/AnalyticsPreview"));
 const LavaPreview = lazy(() => import("./pages/play/LavaPreview"));
+// Dev-only look at the Classic projector board over a made-up class.
+const ClassicMonitorPage = lazy(() => import("./pages/teacher/ClassicMonitor"));
 const FiguresPreview = lazy(() => import("./pages/play/FiguresPreview"));
 const NotFound    = lazy(() => import("./pages/NotFound"));
 
@@ -89,6 +91,7 @@ const AppContent = () => {
             {import.meta.env.DEV && <Route path="/join/hvz-preview" element={<HvzPreview />} />}
             {import.meta.env.DEV && <Route path="/join/analytics-preview" element={<AnalyticsPreview />} />}
             {import.meta.env.DEV && <Route path="/join/lava-preview" element={<LavaPreview />} />}
+            {import.meta.env.DEV && <Route path="/join/classic-board-preview" element={<ClassicMonitorPage sessionId="preview" session={{ id: "preview", code: "4721", status: "running", started_at: new Date().toISOString(), settings: { lang: new URLSearchParams(location.search).get("lang") ?? "ar", minutes: 5 }, quizzes: { title: "مراجعة الوحدة الثالثة" } }} />} />}
             {import.meta.env.DEV && <Route path="/join/library-preview" element={<LibraryPage />} />}
             {import.meta.env.DEV && <Route path="/join/editor-preview" element={<QuizEditor />} />}
             {import.meta.env.DEV && <Route path="/join/figures-preview" element={<FiguresPreview />} />}
