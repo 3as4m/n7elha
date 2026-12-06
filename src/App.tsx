@@ -17,7 +17,6 @@ import { PageLoader } from "@/components/PageLoader";
 // editor, the teacher dashboard, and all the game-mode canvases/physics
 // engines before ever seeing the landing page.
 const Landing     = lazy(() => import("./pages/Landing"));
-const Services    = lazy(() => import("./pages/Services"));
 const About       = lazy(() => import("./pages/About"));
 const Partners    = lazy(() => import("./pages/Partners"));
 const Contact     = lazy(() => import("./pages/Contact"));
@@ -76,7 +75,7 @@ const AppContent = () => {
           <Suspense fallback={<PageLoader />}>
           <Routes>
             <Route path="/" element={<Landing />} />
-            <Route path="/services" element={<Services />} />
+            <Route path="/services" element={<Navigate to="/schools" replace />} />
             <Route path="/about" element={<About />} />
             <Route path="/partners" element={<Partners />} />
             <Route path="/contact" element={<Contact />} />

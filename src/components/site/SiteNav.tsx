@@ -29,8 +29,8 @@ export const SiteNav = () => {
   }, [menuOpen]);
 
   const t = isAr
-    ? { home: "الرئيسية", about: "من نحن", services: "الخدمات", schools: "المدارس", blog: "المدونة", partners: "تواصل معنا", login: "دخول", signup: "تسجيل", dashboard: "لوحتي", joinGame: "ادخل اللعبة" }
-    : { home: "HOME", about: "ABOUT", services: "FEATURES", schools: "SCHOOLS", blog: "BLOG", partners: "CONTACT", login: "LOG IN", signup: "SIGN UP", dashboard: "DASHBOARD", joinGame: "JOIN GAME" };
+    ? { home: "الرئيسية", about: "من نحن", schools: "المدارس", blog: "المدونة", partners: "تواصل معنا", login: "دخول", signup: "تسجيل", dashboard: "لوحتي", joinGame: "ادخل اللعبة" }
+    : { home: "HOME", about: "ABOUT", schools: "SCHOOLS", blog: "BLOG", partners: "CONTACT", login: "LOG IN", signup: "SIGN UP", dashboard: "DASHBOARD", joinGame: "JOIN GAME" };
 
 
   return (
@@ -55,7 +55,6 @@ export const SiteNav = () => {
           <ul className={`hidden lg:flex items-center gap-7 text-[13px] font-medium text-black/80 ${isAr ? "tracking-normal" : "tracking-[0.18em]"}`}>
             {[
               { to: "/", label: t.home },
-              { to: "/services", label: t.services },
               { to: "/schools", label: t.schools },
               { to: "/blog", label: t.blog },
               { to: "/about", label: t.about },
@@ -156,7 +155,6 @@ export const SiteNav = () => {
           <nav className="px-5 py-2">
             {[
               { to: "/", label: t.home },
-              { to: "/services", label: t.services },
               { to: "/schools", label: t.schools },
               { to: "/blog", label: t.blog },
               { to: "/about", label: t.about },

@@ -69,6 +69,14 @@ const Schools = () => {
               ["معلمين يكملون", "المعلم اللي يستمتع بتدريسه يكمل معكم، وهذا يوفر عليكم البحث والتدريب من جديد كل سنة."],
             ],
           },
+          {
+            word: "الفعاليات",
+            title: "فعالية يتكلم عنها الكل",
+            points: [
+              ["بطولة بين الفصول", "يوم مفتوح، اليوم الوطني أو أسبوع المراجعة. نجهّز الفعالية وأسئلتها معكم."],
+              ["على الشاشة الكبيرة", "نشغّل اللعبة مباشرة على شاشة المسرح أو الساحة، مع ترتيب ونتائج لحظية للفصول."],
+            ],
+          },
         ] as Gain[],
 
         startKicker: "كيف تبدأ",
@@ -124,6 +132,14 @@ const Schools = () => {
             points: [
               ["An engaged class, a lighter lesson", "When students are excited, the lesson gets easier on the teacher and burnout drops."],
               ["Teachers who stay", "A teacher who enjoys teaching stays with you, which saves you hiring and training again every year."],
+            ],
+          },
+          {
+            word: "Events",
+            title: "An event everyone talks about",
+            points: [
+              ["A tournament between classes", "Open day, National Day or review week. We prepare the event and its questions with you."],
+              ["On the big screen", "We run the game live on the stage or courtyard screen, with live rankings and results for every class."],
             ],
           },
         ] as Gain[],

@@ -17,8 +17,8 @@ export const SiteFooter = () => {
         bigA: "خلّ حصتك الجاية",
         bigB: "يستنونها.",
         ctaBtn: "ابدأ معنا",
-        footerFeatures: "المميزات",
-        footerHow: "كيف يعمل",
+        footerSchools: "للمدارس",
+        footerBlog: "المدونة",
         footerAbout: "من نحن",
         footerContact: "تواصل",
         footerPrivacy: "الخصوصية",
@@ -30,8 +30,8 @@ export const SiteFooter = () => {
         bigA: "Make your next class",
         bigB: "the one they wait for.",
         ctaBtn: "Get started",
-        footerFeatures: "Features",
-        footerHow: "How it works",
+        footerSchools: "For schools",
+        footerBlog: "Blog",
         footerAbout: "About",
         footerContact: "Contact",
         footerPrivacy: "Privacy",
@@ -40,8 +40,8 @@ export const SiteFooter = () => {
       };
 
   const links = [
-    { label: t.footerFeatures, to: "/services" },
-    { label: t.footerHow, to: "/services#how" },
+    { label: t.footerSchools, to: "/schools" },
+    { label: t.footerBlog, to: "/blog" },
     { label: t.footerAbout, to: "/about" },
     { label: t.footerContact, to: "/contact" },
     { label: t.footerPrivacy, to: "#" },

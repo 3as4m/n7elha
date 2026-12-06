@@ -39,7 +39,7 @@ const Landing = () => {
         line2b: "",
         line3a: "",
         line3b: "مو يكرهه",
-        sub: "نفلها مو نظام إدارة تعلّم (LMS) ثاني، ولا أداة اختبارات. إحنا نغيّر نظرة الطالب للتعلّم — نخليه ينتظر الحصة، مو يتهرّب منها. تجربة مصمّمة للفصل العربي من الأساس: أنت جهّز درسك، وإحنا نحوّله لشي يحبه طلابك.",
+        sub: "نفلها شركة ناشئة سعودية في تقنية التعليم (EdTech)، تستخدم التلعيب لتحوّل الدرس إلى لعبة يلعبها الفصل كله: نقاط وتحديات ومنافسة على أسئلة المنهج نفسها، عشان الطالب ينتظر الحصة بدل ما يتهرّب منها.",
         cta: "ابدأ معنا",
         joinGame: "ادخل اللعبة",
 
@@ -113,7 +113,7 @@ const Landing = () => {
         line2b: "",
         line3a: "",
         line3b: "not dread it.",
-        sub: "nefelha isn't another LMS, and it isn't a quiz tool. We change how students feel about learning — so they look forward to class instead of running from it. Built for the Arabic classroom from the ground up: you prepare the lesson, we turn it into something your students love.",
+        sub: "nefelha is a Saudi EdTech startup that uses gamification to turn the lesson into a game the whole class plays: points, challenges and real competition on the curriculum's own questions, so students look forward to class instead of dodging it.",
         cta: "Get started",
         joinGame: "JOIN GAME",
 

@@ -17,7 +17,7 @@ import logoMark from "@/assets/logo-mark.png";
    Only between marketing pages: the teacher app, the student game and the
    projector stay instant. Back/forward and reduced motion stay instant too. */
 
-const SITE = /^\/(services|about|partners|contact|schools|blog(\/.*)?)?$/;
+const SITE = /^\/(about|partners|contact|schools|blog(\/.*)?)?$/;
 const isSite = (path: string) => SITE.test(path);
 
 const COVER_MS = 380;

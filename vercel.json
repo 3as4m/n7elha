@@ -3,6 +3,9 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/services", "destination": "/schools", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

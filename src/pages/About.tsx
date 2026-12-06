@@ -16,7 +16,7 @@ const About = () => {
     ? {
         kicker: "من نحن",
         title: "كنا الطلاب اللي في آخر الصف",
-        sub: "نفلها شركة ناشئة سعودية في تقنية التعليم (EdTech) تبني منصة تعليمية تفاعلية للفصل. لم نبدأ من دراسة سوق، بدأنا من تجربتنا نحن كطلاب.",
+        sub: "نفلها شركة ناشئة سعودية في تقنية التعليم (EdTech)، تستخدم التلعيب لتحوّل الدرس إلى لعبة يلعبها الفصل كله: نقاط وتحديات ومنافسة على أسئلة المنهج نفسها، عشان الطالب ينتظر الحصة بدل ما يتهرّب منها.",
         sub2: "جلسنا سنين في آخر الصف نعدّ الدقايق، ونعرف بالضبط وش يطفّي الطالب ووش يشعله. اليوم نبني الشي اللي تمنينا يكون موجود وقتها: حصة يدخلها الطالب متحمس، ويطلع منها فاهم.",
         motto: ["نلعب", "نتعلّم", "نتغيّر"],
 
@@ -37,7 +37,7 @@ const About = () => {
     : {
         kicker: "ABOUT US",
         title: "We were the kids in the back row",
-        sub: "nefelha is a Saudi EdTech startup building an interactive learning platform for the classroom. We did not begin with market research. We began with our own time as students.",
+        sub: "nefelha is a Saudi EdTech startup that uses gamification to turn the lesson into a game the whole class plays: points, challenges and real competition on the curriculum's own questions, so students look forward to class instead of dodging it.",
         sub2: "We spent years in the back row counting the minutes, and we know exactly what switches a student off and what lights them up. Today we are building what we wished existed back then: a lesson students walk into excited and leave understanding.",
         motto: ["We play", "We learn", "We change"],
 

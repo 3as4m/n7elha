@@ -147,7 +147,7 @@ const Partners = () => {
 };
 
 /* ---------- helpers ---------- */
-/* Same dividered-row language as Services: no bordered/shadowed box per
+/* Dividered rows, as on the Schools page: no bordered/shadowed box per
    item, distinguished by index number, icon and type scale instead. */
 
 const PathRow = ({
