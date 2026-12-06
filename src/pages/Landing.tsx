@@ -39,7 +39,7 @@ const Landing = () => {
         line2b: "",
         line3a: "",
         line3b: "مو يكرهه",
-        sub: "نفلها شركة ناشئة سعودية في تقنية التعليم (EdTech)، تستخدم التلعيب لتحوّل الدرس إلى لعبة يلعبها الفصل كله: نقاط وتحديات ومنافسة على أسئلة المنهج نفسها، عشان الطالب ينتظر الحصة بدل ما يتهرّب منها.",
+        sub: "نفلها شركة ناشئة سعودية في تقنية التعليم (EdTech)، تستخدم التلعيب (Gamification) لتحوّل الدرس إلى لعبة يلعبها الفصل كله: نقاط وتحديات ومنافسة على أسئلة المنهج نفسها. والنتيجة دافع داخلي حقيقي عند الطالب، يخليه ينتظر الحصة بدل ما يتهرّب منها، ويغيّر علاقته بالمدرسة كلها.",
         cta: "ابدأ معنا",
         joinGame: "ادخل اللعبة",
 
@@ -113,7 +113,7 @@ const Landing = () => {
         line2b: "",
         line3a: "",
         line3b: "not dread it.",
-        sub: "nefelha is a Saudi EdTech startup that uses gamification to turn the lesson into a game the whole class plays: points, challenges and real competition on the curriculum's own questions, so students look forward to class instead of dodging it.",
+        sub: "nefelha is a Saudi EdTech startup that uses gamification to turn the lesson into a game the whole class plays: points, challenges and real competition on the curriculum's own questions. The result is real intrinsic motivation: students look forward to class instead of dodging it, and their whole relationship with school changes.",
         cta: "Get started",
         joinGame: "JOIN GAME",
 
