@@ -401,8 +401,8 @@ const Game = () => {
         path={`/join/${sessionId}`}
         titleAr="جلسة لعب مباشرة"
         titleEn="Live Game Session"
-        descriptionAr="جلسة لعب مباشرة على نفلها."
-        descriptionEn="A live game session on nefelha."
+        descriptionAr="جلسة لعب مباشرة على نحلها."
+        descriptionEn="A live game session on nehelha."
         index={false}
       />
       {paused}
@@ -411,7 +411,7 @@ const Game = () => {
 
       {/* minimal top strip — logo left, balance right, sits directly on the CRT glass */}
       <header className="relative shrink-0 flex items-center justify-between px-4 pt-3 pb-1 z-10">
-        <img src={logoLight} alt="nefelha" className="h-6 w-6 object-contain" />
+        <img src={logoLight} alt="nehelha" className="h-6 w-6 object-contain" />
         <GainChip value={me ? me.crypto ?? 0 : null} className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-sm font-bold tabular-nums overflow-hidden"
           style={{ color: "hsl(120 100% 68%)" }} popStyle={{ background: "hsl(120 100% 55%)", color: "#04140A" }}>
           ₿ {fmt(me?.crypto ?? 0)}

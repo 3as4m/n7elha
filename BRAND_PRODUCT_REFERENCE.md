@@ -1,4 +1,4 @@
-# nefelha (نفلها) — Brand & Product Reference
+# nehelha (نحلها) — Brand & Product Reference
 
 Extracted directly from the codebase at `/Users/3as/n7elha-work`. Every value below is copied verbatim from source; nothing is inferred or paraphrased unless explicitly marked. File paths are relative to the repo root.
 
@@ -326,7 +326,7 @@ No SVG logo file exists — **NOT FOUND IN CODEBASE** ("For SVG logos, report th
 
 The task asks to identify variants (full lockup / icon-only / Arabic wordmark / Latin wordmark / light-bg version / dark-bg version / favicon). Based on filenames and actual usage:
 
-- **Icon/mark only:** `logo-mark.png` — used with `alt="nefelha"` and paired with a separate text span in `Logo.tsx` (the wordmark is HTML text, not baked into the image)
+- **Icon/mark only:** `logo-mark.png` — used with `alt="nehelha"` and paired with a separate text span in `Logo.tsx` (the wordmark is HTML text, not baked into the image)
 - **"Light" variant:** `logo-light.png` — used across dark-background game screens and the auth page; name implies it renders light-colored/for dark backgrounds, but this is inferred from naming and usage context, not confirmed by inspecting pixel content
 - **Full lockup:** `logo-full.png` exists on disk (1343×800, wide aspect suggesting mark+wordmark combined) but is **not used anywhere** — cannot confirm its content or intended variant beyond the filename
 - **Dedicated Arabic wordmark file, dedicated Latin wordmark file, dedicated dark-background file:** NOT FOUND IN CODEBASE — the wordmark is rendered as live text (see 3.4), not as a separate logo image per language
@@ -343,23 +343,23 @@ No SVG logo exists to report fills for. Two non-logo brand SVGs were found in `s
 
 ### 3.4 Exact Arabic spelling of the brand name, as it appears in the UI
 
-**نفلها**
+**نحلها**
 
 Verified in multiple source locations, verbatim:
-- `src/lib/i18n.ts:8` — `brand: "نفلها"`
-- `src/components/Logo.tsx:13` — `{isAr ? "نفلها" : "nefelha"}`
-- `index.html:34` — `<title>نفلها — التعلم التفاعلي للفصل العربي | nefelha</title>`
-- `public/manifest.json` — `"name": "نفلها - nefelha"`, `"short_name": "نفلها"`
-- `src/components/site/SiteNav.tsx:41` — `{isAr ? "نفلها" : "nefelha"}`
+- `src/lib/i18n.ts:8` — `brand: "نحلها"`
+- `src/components/Logo.tsx:13` — `{isAr ? "نحلها" : "nehelha"}`
+- `index.html:34` — `<title>نحلها — التعلم التفاعلي للفصل العربي | nehelha</title>`
+- `public/manifest.json` — `"name": "نحلها - nehelha"`, `"short_name": "نحلها"`
+- `src/components/site/SiteNav.tsx:41` — `{isAr ? "نحلها" : "nehelha"}`
 
 ### 3.5 Exact Latin transliteration, as it appears, with exact capitalization
 
-**nefelha** — always fully lowercase, never capitalized, in every source location checked:
-- `src/lib/i18n.ts:72` — `brand: "nefelha"`
-- `src/components/Logo.tsx:13` — `{isAr ? "نفلها" : "nefelha"}`
-- `index.html:34` — title tag ends in `| nefelha`
-- `src/pages/Landing.tsx:132` — `alternateName: "nefelha"` (JSON-LD structured data)
-- `package.json:2` — `"name": "knowledge-hack"` — **note:** the npm package name is `knowledge-hack`, not `nefelha` (this is the internal/repo project name, distinct from the product's public brand name)
+**nehelha** — always fully lowercase, never capitalized, in every source location checked:
+- `src/lib/i18n.ts:72` — `brand: "nehelha"`
+- `src/components/Logo.tsx:13` — `{isAr ? "نحلها" : "nehelha"}`
+- `index.html:34` — title tag ends in `| nehelha`
+- `src/pages/Landing.tsx:132` — `alternateName: "nehelha"` (JSON-LD structured data)
+- `package.json:2` — `"name": "knowledge-hack"` — **note:** the npm package name is `knowledge-hack`, not `nehelha` (this is the internal/repo project name, distinct from the product's public brand name)
 
 ---
 
@@ -431,19 +431,19 @@ A second, different hero line set exists on the actual marketing homepage, [`src
 | Key | Arabic | English |
 |---|---|---|
 | `line1`+`line2a`/`line3b` (hero headline, assembled from fragments) | نخلي الطالب / يحب التعلّم / (blank) / (blank) / مو يكرهه | Make students / love learning / (blank) / (blank) / not dread it. |
-| `sub` | نفلها مو نظام إدارة تعلّم (LMS) ثاني، ولا أداة اختبارات. إحنا نغيّر نظرة الطالب للتعلّم — نخليه ينتظر الحصة، مو يتهرّب منها. تجربة مصمّمة للفصل العربي من الأساس: أنت جهّز درسك، وإحنا نحوّله لشي يحبه طلابك. | nefelha isn't another LMS, and it isn't a quiz tool. We change how students feel about learning — so they look forward to class instead of running from it. Built for the Arabic classroom from the ground up: you prepare the lesson, we turn it into something your students love. |
+| `sub` | نحلها مو نظام إدارة تعلّم (LMS) ثاني، ولا أداة اختبارات. إحنا نغيّر نظرة الطالب للتعلّم — نخليه ينتظر الحصة، مو يتهرّب منها. تجربة مصمّمة للفصل العربي من الأساس: أنت جهّز درسك، وإحنا نحوّله لشي يحبه طلابك. | nehelha isn't another LMS, and it isn't a quiz tool. We change how students feel about learning — so they look forward to class instead of running from it. Built for the Arabic classroom from the ground up: you prepare the lesson, we turn it into something your students love. |
 
 The `<title>` tag ([`index.html:34`](index.html)) also carries a brand line:
 ```
-نفلها — التعلم التفاعلي للفصل العربي | nefelha
+نحلها — التعلم التفاعلي للفصل العربي | nehelha
 ```
 And the Landing page's `<Seo>` component ([`src/pages/Landing.tsx:124-127`](src/pages/Landing.tsx)) sets route-specific title/description tags:
-- `titleAr`: نفلها — نخلي الطلاب يحبون التعلّم | تجربة تفاعلية للفصل العربي
-- `titleEn`: nefelha — Make Students Love Learning | Interactive Classroom Experience
-- `descriptionAr`: نفلها مو نظام LMS ولا أداة اختبارات — إحنا نغيّر نظرة الطالب للتعلّم ونخليه يحب الحصة. تجربة تفاعلية للفصل العربي، تشتغل بدون أي تطبيق على أجهزة الطلاب.
-- `descriptionEn`: nefelha isn't an LMS or a quiz tool. It's an interactive classroom experience that makes students love learning, not dread it. AI-powered, Arabic-first, nine play modes — no apps needed.
+- `titleAr`: نحلها — نخلي الطلاب يحبون التعلّم | تجربة تفاعلية للفصل العربي
+- `titleEn`: nehelha — Make Students Love Learning | Interactive Classroom Experience
+- `descriptionAr`: نحلها مو نظام LMS ولا أداة اختبارات — إحنا نغيّر نظرة الطالب للتعلّم ونخليه يحب الحصة. تجربة تفاعلية للفصل العربي، تشتغل بدون أي تطبيق على أجهزة الطلاب.
+- `descriptionEn`: nehelha isn't an LMS or a quiz tool. It's an interactive classroom experience that makes students love learning, not dread it. AI-powered, Arabic-first, nine play modes — no apps needed.
 
-**Note:** these two hero copy sets (`i18n.ts` "Smart quiz platform for teachers" vs. `Landing.tsx` "Make students love learning") disagree on brand positioning — `i18n.ts`'s tagline frames the product as a quiz/testing tool, while `Landing.tsx`'s copy explicitly denies that framing ("nefelha isn't another LMS... isn't a quiz tool"). Reporting both since both exist in code; `i18n.ts`'s `tagline`/`hero_title`/`hero_sub` keys do not appear to be rendered on the actual Landing page (which uses its own local `t` object instead) — their live usage elsewhere in the app was not traced in this audit.
+**Note:** these two hero copy sets (`i18n.ts` "Smart quiz platform for teachers" vs. `Landing.tsx` "Make students love learning") disagree on brand positioning — `i18n.ts`'s tagline frames the product as a quiz/testing tool, while `Landing.tsx`'s copy explicitly denies that framing ("nehelha isn't another LMS... isn't a quiz tool"). Reporting both since both exist in code; `i18n.ts`'s `tagline`/`hero_title`/`hero_sub` keys do not appear to be rendered on the actual Landing page (which uses its own local `t` object instead) — their live usage elsewhere in the app was not traced in this audit.
 
 ---
 
@@ -521,7 +521,7 @@ Tertiary link, "read more" (line 73/112): اقرأ المزيد عنّا / Read 
 |---|---|---|
 | ctaKicker | الخطوة التالية | NEXT STEP |
 | ctaTitle | لنتحدث عن مدرستك | Let's talk about your school |
-| ctaSub | راسلنا بعدد الصفوف والمعلمين الذين تريد تفعيل نفلها لهم، وسنرد خلال يوم عمل. | Tell us how many classes and teachers you want to roll nefelha out to, and we'll get back to you within a business day. |
+| ctaSub | راسلنا بعدد الصفوف والمعلمين الذين تريد تفعيل نحلها لهم، وسنرد خلال يوم عمل. | Tell us how many classes and teachers you want to roll nehelha out to, and we'll get back to you within a business day. |
 | ctaLink | تواصل معنا | Get in touch |
 
 ### 7.4 Partners page CTAs, [`src/pages/Partners.tsx`](src/pages/Partners.tsx):
@@ -554,6 +554,6 @@ The task asked specifically for demo-request or pilot-enrollment copy. **NOT FOU
 1. **Tailwind's `font-sans`/`font-display` reference Tajawal/Cairo, but neither font is loaded anywhere** — the actually-rendered body font is Almarai/Outfit, set directly in `src/index.css`'s `@layer base` block, bypassing the Tailwind font utilities entirely.
 2. **`--gradient-cyan` is not cyan** — its value (`16 100% 60%` HSL) renders as `#FF5C1A`, a saturated orange.
 3. **`logo-full.png` is dead code** — present in `src/assets/` at 1343×800 but imported by zero files in `src/`.
-4. **Two different hero taglines exist for the same product**, in `src/lib/i18n.ts` ("Smart quiz platform for teachers") vs. `src/pages/Landing.tsx` ("nefelha isn't another LMS... isn't a quiz tool") — directly contradictory positioning, and it was not confirmed whether the `i18n.ts` tagline is rendered anywhere live.
+4. **Two different hero taglines exist for the same product**, in `src/lib/i18n.ts` ("Smart quiz platform for teachers") vs. `src/pages/Landing.tsx` ("nehelha isn't another LMS... isn't a quiz tool") — directly contradictory positioning, and it was not confirmed whether the `i18n.ts` tagline is rendered anywhere live.
 5. **Mode display names differ from their internal/documentation names**: `crypto_rush` displays as "Cyber War" / "حرب الاختراقات" (not "Crypto Rush"), and `dodgeball` displays as "Speed Challenge" / "تحدي السرعة" (not "Dodgeball") — both differ from the terminology used in `CLAUDE.md` and the `settings.mode` slug.
 6. **`.theme-dodgeball`'s CSS comment calls it the "Time Wizard theme"** — a third, different name for the same mode, found only in the comment directly above the class definition in `src/index.css:137`.

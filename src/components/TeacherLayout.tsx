@@ -36,8 +36,8 @@ const AppSidebar = () => {
   return (
     <aside className="sticky top-0 h-screen w-[4.25rem] md:w-[5.5rem] shrink-0 flex flex-col border-e-2 border-[hsl(var(--nb-border))]"
       style={{ background: RAIL }}>
-      <Link to="/app" className="h-16 md:h-[4.5rem] shrink-0 grid place-items-center" aria-label="nefelha">
-        <img src={logoLight} alt="nefelha" className="h-8 w-8 md:h-10 md:w-10 object-contain" />
+      <Link to="/app" className="h-16 md:h-[4.5rem] shrink-0 grid place-items-center" aria-label="nehelha">
+        <img src={logoLight} alt="nehelha" className="h-8 w-8 md:h-10 md:w-10 object-contain" />
       </Link>
 
       <nav className="flex-1 flex flex-col gap-1 px-1.5 md:px-2 pt-2 overflow-y-auto">
@@ -60,8 +60,8 @@ export const TeacherLayout = () => {
         path={location.pathname}
         titleAr="لوحة المعلم"
         titleEn="Teacher Dashboard"
-        descriptionAr="لوحة تحكم المعلم في نفلها."
-        descriptionEn="Teacher dashboard on nefelha."
+        descriptionAr="لوحة تحكم المعلم في نحلها."
+        descriptionEn="Teacher dashboard on nehelha."
         index={false}
       />
       <div className="min-h-screen bg-background flex w-full items-start">

@@ -23,7 +23,7 @@ export const SiteFooter = () => {
         footerContact: "تواصل",
         footerPrivacy: "الخصوصية",
         footerTerms: "الشروط",
-        footerRights: "© 2026 نفلها. جميع الحقوق محفوظة.",
+        footerRights: "© 2026 نحلها. جميع الحقوق محفوظة.",
       }
     : {
         talk: "Let's talk",
@@ -36,7 +36,7 @@ export const SiteFooter = () => {
         footerContact: "Contact",
         footerPrivacy: "Privacy",
         footerTerms: "Terms",
-        footerRights: "© 2026 nefelha. All rights reserved.",
+        footerRights: "© 2026 nehelha. All rights reserved.",
       };
 
   const links = [
@@ -112,7 +112,7 @@ export const SiteFooter = () => {
 
           <div className="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[12px] text-white/40 lg:max-w-[calc(100%-26rem)]">
             <Link to="/" className="flex items-center gap-2">
-              <img src={logoMark} alt="nefelha" className="h-5 w-5 object-contain brightness-0 invert opacity-70" />
+              <img src={logoMark} alt="nehelha" className="h-5 w-5 object-contain brightness-0 invert opacity-70" />
               <span>{t.footerRights}</span>
             </Link>
             <span className="tracking-wider">

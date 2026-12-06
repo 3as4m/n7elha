@@ -314,15 +314,15 @@ const Join = () => {
           path="/play"
           titleAr="انضم إلى لعبة"
           titleEn="Join a Game"
-          descriptionAr="أدخل رمز الغرفة للانضمام إلى جلسة نفلها."
-          descriptionEn="Enter your room code to join a live nefelha session."
+          descriptionAr="أدخل رمز الغرفة للانضمام إلى جلسة نحلها."
+          descriptionEn="Enter your room code to join a live nehelha session."
           index={false}
         />
         <ShapeField />
         <BackButton onClick={() => nav("/")} label={ar ? "رجوع" : "Back"} />
 
         <div className="relative z-10 w-full max-w-xs text-center animate-fade-up">
-          <img src={logoMark} alt="nefelha" className="mx-auto h-14 w-14 object-contain" />
+          <img src={logoMark} alt="nehelha" className="mx-auto h-14 w-14 object-contain" />
           <h1 className="mt-6 text-[34px] leading-tight" style={{ fontFamily: HAND, color: SLATE }}>
             {ar ? "ادخل رمز اللعبة" : "Enter the game code"}
           </h1>

@@ -2,11 +2,11 @@ import { Helmet } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
 
 const SITE_URL = "https://www.nefelha.com";
-const SITE_NAME_AR = "نفلها";
-const SITE_NAME_EN = "nefelha";
+const SITE_NAME_AR = "نحلها";
+const SITE_NAME_EN = "nehelha";
 
 type SeoProps = {
-  /** Page-specific title, without the site name — Seo appends " | نفلها" / " | nefelha". */
+  /** Page-specific title, without the site name — Seo appends " | نحلها" / " | nehelha". */
   titleAr: string;
   titleEn: string;
   descriptionAr: string;
@@ -17,7 +17,7 @@ type SeoProps = {
   index?: boolean;
   /** Raw JSON-LD object(s), homepage-only in practice — gives AI Overviews,
    *  ChatGPT, and Perplexity a structured entity to cite instead of having to
-   *  infer who nefelha is from prose. */
+   *  infer who nehelha is from prose. */
   jsonLd?: object | object[];
 };
 

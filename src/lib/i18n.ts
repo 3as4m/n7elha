@@ -5,7 +5,7 @@ import LanguageDetector from "i18next-browser-languagedetector";
 const resources = {
   ar: {
     translation: {
-      brand: "نفلها",
+      brand: "نحلها",
       tagline: "منصة الاختبارات الذكية للمعلمين",
       hero_title: "اختبارات تفاعلية. لعب ذكي. تعلم لا يُنسى.",
       hero_sub: "أنشئ اختباراتك يدوياً أو بالذكاء الاصطناعي من ملفاتك، استضف لعبة مباشرة، وراقب طلابك في الوقت الفعلي.",
@@ -25,7 +25,7 @@ const resources = {
       library: "المكتبة",
       settings: "الإعدادات",
       create_quiz: "إنشاء اختبار",
-      ai_generate: "توليد بواسطة نفلها",
+      ai_generate: "توليد بواسطة نحلها",
       manual_build: "بناء يدوي",
       title: "العنوان",
       subject: "المادة",
@@ -70,7 +70,7 @@ const resources = {
   },
   en: {
     translation: {
-      brand: "nefelha",
+      brand: "nehelha",
       tagline: "Smart quiz platform for teachers",
       hero_title: "Interactive quizzes. Smart play. Unforgettable learning.",
       hero_sub: "Build quizzes manually or with AI from your documents, host live games, and watch your classroom in real time.",
@@ -90,7 +90,7 @@ const resources = {
       library: "Library",
       settings: "Settings",
       create_quiz: "Create Quiz",
-      ai_generate: "Generate with nefelha",
+      ai_generate: "Generate with nehelha",
       manual_build: "Build Manually",
       title: "Title",
       subject: "Subject",

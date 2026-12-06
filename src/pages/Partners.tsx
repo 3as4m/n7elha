@@ -19,7 +19,7 @@ const Partners = () => {
         sub: "سواء كنت تدير مدرسة كاملة أو معلمًا واحدًا يجرّب المنصة لأول مرة، فريقنا يسمعك.",
 
         schoolsTitle: "للمدارس والإدارات التعليمية",
-        schoolsDesc: "نعمل مع مدارس السعودية التي تريد تفعيل نفلها على مستوى عدة صفوف أو معلمين، بما في ذلك دعم أنماط الألعاب الفعلية للفصول التي لا تملك أجهزة كافية لكل طالب.",
+        schoolsDesc: "نعمل مع مدارس السعودية التي تريد تفعيل نحلها على مستوى عدة صفوف أو معلمين، بما في ذلك دعم أنماط الألعاب الفعلية للفصول التي لا تملك أجهزة كافية لكل طالب.",
         schoolsCta: "راسلنا لمناقشة مدرستك",
 
         teachersTitle: "لمعلم فردي",
@@ -37,7 +37,7 @@ const Partners = () => {
         sub: "Whether you run a whole school or you're one teacher trying the platform for the first time, our team is listening.",
 
         schoolsTitle: "For schools and districts",
-        schoolsDesc: "We work with schools in Saudi Arabia that want to roll out nefelha across multiple classes or teachers, including support for Physical Games mode in classrooms without a device per student.",
+        schoolsDesc: "We work with schools in Saudi Arabia that want to roll out nehelha across multiple classes or teachers, including support for Physical Games mode in classrooms without a device per student.",
         schoolsCta: "Email us about your school",
 
         teachersTitle: "For an individual teacher",
@@ -59,8 +59,8 @@ const Partners = () => {
         path="/partners"
         titleAr="تواصل معنا — لمدارس ومعلمي السعودية"
         titleEn="Contact Us — For Schools and Teachers in Saudi Arabia"
-        descriptionAr="سواء كنت تدير مدرسة كاملة في السعودية أو معلمًا يجرّب نفلها لأول مرة، فريقنا يسمعك. تواصل معنا للشراكات أو الدعم الفني."
-        descriptionEn="Whether you run a whole school in Saudi Arabia or you're one teacher trying nefelha for the first time, our team is listening. Reach out for partnerships or support."
+        descriptionAr="سواء كنت تدير مدرسة كاملة في السعودية أو معلمًا يجرّب نحلها لأول مرة، فريقنا يسمعك. تواصل معنا للشراكات أو الدعم الفني."
+        descriptionEn="Whether you run a whole school in Saudi Arabia or you're one teacher trying nehelha for the first time, our team is listening. Reach out for partnerships or support."
       />
       <PageShapes />
       <SiteNav />

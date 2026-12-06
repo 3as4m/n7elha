@@ -28,7 +28,7 @@ const Schools = () => {
     ? {
         kicker: "للمدارس",
         title: "مدرسة يحبها الطالب، ويختارها أهله",
-        sub: "ولي الأمر يختار المدرسة من اللي يسمعه من عياله على العشا. نفلها تعطي طلابك شي يسولفون عنه كل يوم، وتعطيك أنت أرقام تثبت إن الحصة فعلًا تغيّرت.",
+        sub: "ولي الأمر يختار المدرسة من اللي يسمعه من عياله على العشا. نحلها تعطي طلابك شي يسولفون عنه كل يوم، وتعطيك أنت أرقام تثبت إن الحصة فعلًا تغيّرت.",
         cta: "احجز تجربة لمدرستك",
         bubbles: ["يمه اليوم فزنا على فصل ب!", "بكرة عندنا لعبة الزومبي، لا تغيّبوني", "الأستاذ خلانا نبني برج فوق الحمم"],
 
@@ -84,7 +84,7 @@ const Schools = () => {
         steps: [
           ["نبدأ بصف واحد", "نختار معكم صف أو مادة، ونجهّز المعلمين في يوم واحد."],
           ["تشوفون النتيجة", "كم أسبوع من اللعب، مع تقارير توضح التفاعل والفهم."],
-          ["تعمّمونها", "إذا عجبتكم، نفعّل نفلها لكل المدرسة ونتابع معكم."],
+          ["تعمّمونها", "إذا عجبتكم، نفعّل نحلها لكل المدرسة ونتابع معكم."],
         ],
 
         ctaTitle: "خلّ مدرستك هي اللي يسولفون عنها",
@@ -93,7 +93,7 @@ const Schools = () => {
     : {
         kicker: "FOR SCHOOLS",
         title: "A school students love, and parents choose",
-        sub: "Parents choose a school from what their kids tell them at dinner. nefelha gives your students something to talk about every day, and gives you the numbers to show that the lesson really changed.",
+        sub: "Parents choose a school from what their kids tell them at dinner. nehelha gives your students something to talk about every day, and gives you the numbers to show that the lesson really changed.",
         cta: "Book a trial for your school",
         bubbles: ["Mom, we beat class B today!", "Zombies game tomorrow, don't let me miss it", "Our teacher had us build a tower over lava"],
 
@@ -149,7 +149,7 @@ const Schools = () => {
         steps: [
           ["Start with one class", "We pick a class or subject with you and get the teachers ready in a day."],
           ["See the results", "A few weeks of play, with reports showing engagement and understanding."],
-          ["Roll it out", "If you like it, we turn nefelha on for the whole school and stay with you."],
+          ["Roll it out", "If you like it, we turn nehelha on for the whole school and stay with you."],
         ],
 
         ctaTitle: "Make your school the one they talk about",
@@ -165,10 +165,10 @@ const Schools = () => {
     >
       <Seo
         path="/schools"
-        titleAr="نفلها للمدارس — مدرسة يحبها الطالب ويختارها أهله"
-        titleEn="nefelha for Schools — A School Students Love and Parents Choose"
-        descriptionAr="وش تكسب مدرستك من نفلها: طلاب يكملون وأهالي يجددون، سمعة تميزكم، تقارير تقدرون تعرضونها، ومعلمين مرتاحين. ابدأ بتجربة على صف واحد."
-        descriptionEn="What your school gets from nefelha: students who stay and parents who renew, a reputation that sets you apart, reports you can show, and teachers at ease. Start with a trial in one class."
+        titleAr="نحلها للمدارس — مدرسة يحبها الطالب ويختارها أهله"
+        titleEn="nehelha for Schools — A School Students Love and Parents Choose"
+        descriptionAr="وش تكسب مدرستك من نحلها: طلاب يكملون وأهالي يجددون، سمعة تميزكم، تقارير تقدرون تعرضونها، ومعلمين مرتاحين. ابدأ بتجربة على صف واحد."
+        descriptionEn="What your school gets from nehelha: students who stay and parents who renew, a reputation that sets you apart, reports you can show, and teachers at ease. Start with a trial in one class."
       />
       <PageShapes />
       <SiteNav />

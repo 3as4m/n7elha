@@ -39,7 +39,7 @@ const Library = () => {
   const [params, setParams] = useSearchParams();
   // a grade, or the Nafs shelf; from the link, else the last one opened, else grade 6
   const [grade, setGrade] = useState<number | "nafs">(() => {
-    const raw = params.get("g") || localStorage.getItem("nefelha_lib_grade") || "6";
+    const raw = params.get("g") || localStorage.getItem("nehelha_lib_grade") || "6";
     if (raw === "nafs" && NAFS_GRADES.length) return "nafs";
     const g = Number(raw);
     return GRADES.includes(g) ? g : GRADES.includes(6) ? 6 : GRADES[0];
@@ -52,7 +52,7 @@ const Library = () => {
   useEffect(() => {
     let live = true;
     setSubjects(null);
-    localStorage.setItem("nefelha_lib_grade", String(grade));
+    localStorage.setItem("nehelha_lib_grade", String(grade));
     (grade === "nafs" ? loadNafs() : loadGrade(grade)).then(list => { if (live) setSubjects(list); });
     return () => { live = false; };
   }, [grade]);

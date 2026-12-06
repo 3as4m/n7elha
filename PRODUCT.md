@@ -1,4 +1,4 @@
-# nefelha Product Context
+# nehelha Product Context
 
 ## Register
 **product** — The design serves the app (classroom quiz platform), not the identity itself.

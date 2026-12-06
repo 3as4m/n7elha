@@ -179,16 +179,16 @@ const Homework = () => {
     <div className="min-h-[100dvh] flex flex-col" style={{ background: "hsl(var(--background))" }}>
       <Seo
         path={`/hw/${sessionId ?? ""}`}
-        titleAr="واجب — نفلها"
-        titleEn="Homework — nefelha"
-        descriptionAr="واجب تفاعلي من معلمك على منصة نفلها."
-        descriptionEn="An interactive homework assignment from your teacher on nefelha."
+        titleAr="واجب — نحلها"
+        titleEn="Homework — nehelha"
+        descriptionAr="واجب تفاعلي من معلمك على منصة نحلها."
+        descriptionEn="An interactive homework assignment from your teacher on nehelha."
         index={false}
       />
       <header className="shrink-0 flex items-center justify-between px-4 py-3">
         <div className="flex items-center gap-2 min-w-0">
-          <img src={logoMark} alt="nefelha" className="h-6 w-6 object-contain shrink-0" />
-          <span className="font-bold text-sm truncate" style={{ color: "#3F5A63" }}>{quizTitle || "nefelha"}</span>
+          <img src={logoMark} alt="nehelha" className="h-6 w-6 object-contain shrink-0" />
+          <span className="font-bold text-sm truncate" style={{ color: "#3F5A63" }}>{quizTitle || "nehelha"}</span>
         </div>
         {stage === "question" || stage === "reveal" ? (
           <span className={cn("px-3 py-1.5 rounded-full font-black text-sm tabular-nums bg-white", NB,

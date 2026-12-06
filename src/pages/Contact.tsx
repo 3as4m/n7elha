@@ -51,10 +51,10 @@ const Contact = () => {
     >
       <Seo
         path="/contact"
-        titleAr="تواصل معنا — نفلها"
-        titleEn="Contact Us — nefelha"
-        descriptionAr="راسل فريق نفلها. أسئلة المعلمين، شراكات المدارس، والدعم الفني — نقرأ كل رسالة ونرد خلال يوم عمل."
-        descriptionEn="Get in touch with the nefelha team. Teacher questions, school partnerships, and technical support — we read every message and reply within a working day."
+        titleAr="تواصل معنا — نحلها"
+        titleEn="Contact Us — nehelha"
+        descriptionAr="راسل فريق نحلها. أسئلة المعلمين، شراكات المدارس، والدعم الفني — نقرأ كل رسالة ونرد خلال يوم عمل."
+        descriptionEn="Get in touch with the nehelha team. Teacher questions, school partnerships, and technical support — we read every message and reply within a working day."
       />
       <PageShapes />
       <SiteNav />

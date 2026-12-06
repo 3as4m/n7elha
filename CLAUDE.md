@@ -35,7 +35,7 @@ npx supabase@latest secrets set KEY=value               # Set edge function secr
 
 ## What this app is
 
-**nefelha** is an Arabic-first classroom quiz game platform. Teachers create quizzes, host live sessions with a 4-char room code, and students join on their phones. Game modes (`session.settings.mode`, picked in `HostGame.tsx`):
+**nehelha** is an Arabic-first classroom quiz game platform. Teachers create quizzes, host live sessions with a 4-char room code, and students join on their phones. Game modes (`session.settings.mode`, picked in `HostGame.tsx`):
 
 - **Classic** (`classic`) — the original quiz race. Answer fast, earn more.
 - **Crypto Rush** (`crypto_rush`) — hacking/crypto theme. Correct answers earn crypto. Power-up lets players hack rivals to steal crypto.

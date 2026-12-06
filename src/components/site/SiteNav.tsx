@@ -42,14 +42,14 @@ export const SiteNav = () => {
               in, the dot drops onto it and settles, the name slides in) and the
               dot hops on hover. Two layers cut from logo-mark.png so the dot
               can move on its own; styles in index.css (.nav-logo-*). */}
-          <Link to="/" className="nav-logo group flex items-center gap-2 shrink-0" aria-label="nefelha">
+          <Link to="/" className="nav-logo group flex items-center gap-2 shrink-0" aria-label="nehelha">
             <span className="relative block h-8 w-[27px]">
               <img src={logoRibbon} alt="" className="nav-logo-ribbon absolute inset-0 h-full w-full object-contain" />
               <span className="nav-logo-hop absolute inset-0">
                 <img src={logoDot} alt="" className="nav-logo-dot h-full w-full object-contain" />
               </span>
             </span>
-            <span className="nav-logo-word text-[17px] font-medium tracking-tight text-black">{isAr ? "نفلها" : "nefelha"}</span>
+            <span className="nav-logo-word text-[17px] font-medium tracking-tight text-black">{isAr ? "نحلها" : "nehelha"}</span>
           </Link>
 
           <ul className={`hidden lg:flex items-center gap-7 text-[13px] font-medium text-black/80 ${isAr ? "tracking-normal" : "tracking-[0.18em]"}`}>

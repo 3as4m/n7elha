@@ -92,8 +92,8 @@ const Auth = () => {
         path="/auth"
         titleAr="تسجيل الدخول"
         titleEn="Log In"
-        descriptionAr="سجّل الدخول إلى حسابك في نفلها."
-        descriptionEn="Log in to your nefelha account."
+        descriptionAr="سجّل الدخول إلى حسابك في نحلها."
+        descriptionEn="Log in to your nehelha account."
         index={false}
       />
 
@@ -125,8 +125,8 @@ const Auth = () => {
 
       <header className="relative z-10 flex items-center justify-between px-5 sm:px-10 pt-5 sm:pt-7">
         <Link to="/" className="flex items-center gap-2">
-          <img src={logoMark} alt="nefelha" className="h-9 w-9 object-contain" />
-          <span className="text-[18px] font-semibold tracking-tight text-[#2B3F45]">{isAr ? "نفلها" : "nefelha"}</span>
+          <img src={logoMark} alt="nehelha" className="h-9 w-9 object-contain" />
+          <span className="text-[18px] font-semibold tracking-tight text-[#2B3F45]">{isAr ? "نحلها" : "nehelha"}</span>
         </Link>
         <LangToggle />
       </header>
@@ -138,7 +138,7 @@ const Auth = () => {
             style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif", color: "#3F5A63" }}
           >
             {mode === "signup"
-              ? (isAr ? <>ابدأ مع <span style={{ color: "#8FC44A" }}>نفلها</span></> : <>Start with <span style={{ color: "#8FC44A" }}>nefelha</span></>)
+              ? (isAr ? <>ابدأ مع <span style={{ color: "#8FC44A" }}>نحلها</span></> : <>Start with <span style={{ color: "#8FC44A" }}>nehelha</span></>)
               : (isAr ? <>أهلاً <span style={{ color: "#8FC44A" }}>من جديد</span></> : <>Welcome <span style={{ color: "#8FC44A" }}>back</span></>)}
           </h1>
           <p className="mt-3 text-center text-[15px] text-black/55">

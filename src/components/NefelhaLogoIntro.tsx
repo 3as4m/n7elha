@@ -1,4 +1,4 @@
-// nefelha logo sting, the light version, as pure SVG + CSS (no video file).
+// nehelha logo sting, the light version, as pure SVG + CSS (no video file).
 // The ن ribbon is pencil-sketched, flooded with ink, then the dot drops in
 // and lands with a small bounce, and the wordmark wipes in.
 // About 3s. Plays once on mount and holds the final logo. Users who prefer
@@ -48,7 +48,7 @@ export const NefelhaLogoIntro = ({ className, replayOnClick = false }: Props) =>
       onClick={replayOnClick ? () => setPlayKey(k => k + 1) : undefined}
     >
       <style>{CSS}</style>
-      <svg className="nl" key={playKey} viewBox="60 90 904 1050" role="img" aria-label="nefelha">
+      <svg className="nl" key={playKey} viewBox="60 90 904 1050" role="img" aria-label="nehelha">
   <defs>
     <mask id="nl-flood-mask"><circle className="nl-flood" style={{"transformOrigin": "250px 930px"} as CSSProperties} cx="250" cy="930" r="1300" fill="#fff"/></mask>
     <mask id="nl-word-mask"><rect className="nl-word" x="140" y="960" width="744" height="150" fill="#fff"/></mask>
@@ -65,7 +65,7 @@ export const NefelhaLogoIntro = ({ className, replayOnClick = false }: Props) =>
   <path className="nl-spark" style={{"animationDelay": "2.12s", "--dx": "118px", "--dy": "50px"} as CSSProperties} d="M668.5 236.5L671.9 249.1L684.5 252.5L671.9 255.9L668.5 268.5L665.1 255.9L652.5 252.5L665.1 249.1Z" fill="var(--nl-spark)"/><path className="nl-spark" style={{"animationDelay": "2.12s", "--dx": "-16px", "--dy": "127px"} as CSSProperties} d="M504.2 330.7L507.6 343.3L520.2 346.7L507.6 350.1L504.2 362.7L500.9 350.1L488.2 346.7L500.9 343.3Z" fill="var(--nl-spark)"/><path className="nl-spark" style={{"animationDelay": "2.12s", "--dx": "-127px", "--dy": "18px"} as CSSProperties} d="M369.5 197.7L372.9 210.3L385.5 213.7L372.9 217.1L369.5 229.7L366.2 217.1L353.5 213.7L366.2 210.3Z" fill="var(--nl-spark)"/><path className="nl-spark" style={{"animationDelay": "2.12s", "--dx": "-51px", "--dy": "-117px"} as CSSProperties} d="M461.7 32.3L465.1 44.9L477.7 48.3L465.1 51.7L461.7 64.3L458.3 51.7L445.7 48.3L458.3 44.9Z" fill="var(--nl-spark)"/><path className="nl-spark" style={{"animationDelay": "2.12s", "--dx": "99px", "--dy": "-81px"} as CSSProperties} d="M645.7 76.9L649.1 89.5L661.7 92.9L649.1 96.3L645.7 108.9L642.3 96.3L629.7 92.9L642.3 89.5Z" fill="var(--nl-spark)"/>
   <g className="nl-drop"><g className="nl-squash"><circle cx="524.4" cy="191.6" r="71.1" fill="var(--nl-dot)"/></g></g>
   <g mask="url(#nl-word-mask)">
-    <text x="512" y="1060" textAnchor="middle" direction="rtl" fontFamily="ArslanWessam, serif" fontSize="150" fill="var(--nl-ink)">نفلها</text>
+    <text x="512" y="1060" textAnchor="middle" direction="rtl" fontFamily="ArslanWessam, serif" fontSize="150" fill="var(--nl-ink)">نحلها</text>
   </g>
   
 </svg>

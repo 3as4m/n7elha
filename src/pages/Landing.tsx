@@ -39,7 +39,7 @@ const Landing = () => {
         line2b: "",
         line3a: "",
         line3b: "مو يكرهه",
-        sub: "نفلها شركة ناشئة سعودية في تقنية التعليم (EdTech)، تستخدم التلعيب (Gamification) لتحوّل الدرس إلى لعبة يلعبها الفصل كله: نقاط وتحديات ومنافسة على أسئلة المنهج نفسها. والنتيجة دافع داخلي حقيقي عند الطالب، يخليه ينتظر الحصة بدل ما يتهرّب منها، ويغيّر علاقته بالمدرسة كلها.",
+        sub: "نحلها شركة ناشئة سعودية في تقنية التعليم (EdTech)، تستخدم التلعيب (Gamification) لتحوّل الدرس إلى لعبة يلعبها الفصل كله: نقاط وتحديات ومنافسة على أسئلة المنهج نفسها. والنتيجة دافع داخلي حقيقي عند الطالب، يخليه ينتظر الحصة بدل ما يتهرّب منها، ويغيّر علاقته بالمدرسة كلها.",
         cta: "ابدأ معنا",
         joinGame: "ادخل اللعبة",
 
@@ -48,7 +48,7 @@ const Landing = () => {
         storyTitle: "الطالب حاضر بجسمه، غايب بعقله",
         sp1: "نعرف زين شكل الحصة: الطالب قاعد قدامك بس عقله بمكان ثاني. عيونه على الساعة، أو على الجوال تحت الطاولة، يعدّ الدقايق للجرس. مو لأنه ما يفهم — الطريقة اللي يتعلّم فيها ميتة، ما تعطيه سبب يهتم.",
         sp2: "والمعلم يحارب معركة خاسرة. ينافس جوالات وتطبيقات على انتباهٍ ما عاد يطول أكثر من دقايق. يجتهد ويجهّز زين، بس الصف طافي قبل لا يبدأ الدرس.",
-        sp3: "هالمفهوم — تجربة تعليمية تخلي الطالب يحب التعلّم بدل ما يهرب منه — ما موجود في الفصول العربية. قررنا نكون أول واحد يبنيه. من هني طلعت نفلها.",
+        sp3: "هالمفهوم — تجربة تعليمية تخلي الطالب يحب التعلّم بدل ما يهرب منه — ما موجود في الفصول العربية. قررنا نكون أول واحد يبنيه. من هني طلعت نحلها.",
 
         visKicker: "رؤية السعودية 2030",
         visTitleA: "الرؤية تنبني",
@@ -60,7 +60,7 @@ const Landing = () => {
           ["اقتصاد مزدهر", "مهارات المستقبل داخل كل درس", "الطالب يتعامل مع التقنية في كل حصة، والمعلم يبني أسئلته بالذكاء الاصطناعي، فتنمو الثقة الرقمية من الدرس نفسه."],
           ["وطن طموح", "معلم يشوف كل طالب", "تقارير بعد كل لعبة توضح مين فهم ومين يحتاج مساعدة، فيصير القرار في الفصل مبني على بيانات، مو على إحساس."],
         ],
-        visNote: "نفلها منتج مستقل، وليست جهة حكومية ولا شريكًا رسميًا لبرامج الرؤية. نبني باتجاهها.",
+        visNote: "نحلها منتج مستقل، وليست جهة حكومية ولا شريكًا رسميًا لبرامج الرؤية. نبني باتجاهها.",
 
         feelKicker: "ما نؤمن به",
         feelLine1: "التفاعل مو رقم",
@@ -82,7 +82,7 @@ const Landing = () => {
         boardKicker: "بدون أجهزة",
         boardTitleA: "لعبة على",
         boardTitleB: "الطاولة",
-        boardSub: "لوحة نفلها توصلك منّا، وجوال واحد مع المعلم يكفي. تنفع لكل مادة ولكل صف: الطلاب يلعبون بأيديهم، والأسئلة من اختبارك.",
+        boardSub: "لوحة نحلها توصلك منّا، وجوال واحد مع المعلم يكفي. تنفع لكل مادة ولكل صف: الطلاب يلعبون بأيديهم، والأسئلة من اختبارك.",
         boardSteps: ["توصلك اللوحة منّا، حطها على الطاولة", "تحرّكوا على المربعات بالدور", "وقفت على رمز؟ امسحه وجاوب السؤال"],
         vidKicker: "شوف بنفسك",
         vidTitleA: "نظرة سريعة",
@@ -101,7 +101,7 @@ const Landing = () => {
 
         forWhoKicker: "لمن هذه المنصة؟",
         forWhoTitle: "صُممت للمعلم العربي أولاً",
-        forWho1: "سواء كنت معلمًا في مدرسة حكومية تبحث عن طريقة تجعل مراجعة الدرس أكثر حيوية، أو مدرّسًا خاصًا يريد تتبع مستوى كل طالب بدقة — نفلها صُممت لك.",
+        forWho1: "سواء كنت معلمًا في مدرسة حكومية تبحث عن طريقة تجعل مراجعة الدرس أكثر حيوية، أو مدرّسًا خاصًا يريد تتبع مستوى كل طالب بدقة — نحلها صُممت لك.",
         forWho2: "لا يشترط أن تكون خبيرًا في التكنولوجيا. المنصة تعمل من المتصفح مباشرة، ولا تحتاج الطلاب إلى تحميل أي تطبيق. رمز قصير، وينضم الجميع في ثوانٍ.",
         forWho3: "الأسئلة باللغة العربية، التقارير باللغة العربية، وتجربة الطالب مصممة للشاشات الصغيرة التي يحملها طلابك في جيوبهم.",
         readMore: "اقرأ المزيد عنّا",
@@ -113,7 +113,7 @@ const Landing = () => {
         line2b: "",
         line3a: "",
         line3b: "not dread it.",
-        sub: "nefelha is a Saudi EdTech startup that uses gamification to turn the lesson into a game the whole class plays: points, challenges and real competition on the curriculum's own questions. The result is real intrinsic motivation: students look forward to class instead of dodging it, and their whole relationship with school changes.",
+        sub: "nehelha is a Saudi EdTech startup that uses gamification to turn the lesson into a game the whole class plays: points, challenges and real competition on the curriculum's own questions. The result is real intrinsic motivation: students look forward to class instead of dodging it, and their whole relationship with school changes.",
         cta: "Get started",
         joinGame: "JOIN GAME",
 
@@ -122,7 +122,7 @@ const Landing = () => {
         storyTitle: "Students show up. Their minds don't.",
         sp1: "We know exactly what class looks like. The student's body is there, but their mind is somewhere else. Eyes on the clock. Scrolling under the desk. Counting down to the bell. Not because they don't understand — it's because the way we teach gives them no reason to care.",
         sp2: "The teacher is fighting a losing battle over attention. Competing with devices they can't beat. Working hard, preparing well, but the room checks out before the lesson even starts.",
-        sp3: "The idea of making students actually want to learn — of creating an experience that intrinsically engages instead of coercing compliance — doesn't exist yet in Arabic classrooms. We decided to build it first. That's how nefelha started.",
+        sp3: "The idea of making students actually want to learn — of creating an experience that intrinsically engages instead of coercing compliance — doesn't exist yet in Arabic classrooms. We decided to build it first. That's how nehelha started.",
 
         visKicker: "SAUDI VISION 2030",
         visTitleA: "The Vision is built",
@@ -134,7 +134,7 @@ const Landing = () => {
           ["Thriving economy", "Future skills inside every lesson", "Students work with technology in every lesson, and teachers build their questions with AI, so digital confidence grows inside the lesson itself."],
           ["Ambitious nation", "A teacher who sees every student", "Reports after every game show who understood and who needs help, so decisions in class rest on data, not guesswork."],
         ],
-        visNote: "nefelha is an independent product, not a government body or an official partner of the Vision programs. We build in its direction.",
+        visNote: "nehelha is an independent product, not a government body or an official partner of the Vision programs. We build in its direction.",
 
         feelKicker: "WHAT WE BELIEVE",
         feelLine1: "Engagement isn't a number",
@@ -156,7 +156,7 @@ const Landing = () => {
         boardKicker: "NO DEVICES NEEDED",
         boardTitleA: "A game on",
         boardTitleB: "the table",
-        boardSub: "We send you the nefelha board, and one phone with the teacher is all it takes. It works for every subject and every grade: students play with their hands, the questions come from your quiz.",
+        boardSub: "We send you the nehelha board, and one phone with the teacher is all it takes. It works for every subject and every grade: students play with their hands, the questions come from your quiz.",
         boardSteps: ["Get the board from us and lay it on the table", "Take turns moving along the squares", "Land on a code? Scan it and answer the question"],
         vidKicker: "SEE IT",
         vidTitleA: "A quick look",
@@ -175,7 +175,7 @@ const Landing = () => {
 
         forWhoKicker: "WHO IS IT FOR",
         forWhoTitle: "Built around the Arabic-speaking teacher",
-        forWho1: "Whether you're a school teacher looking to make lesson reviews more engaging, or a private tutor who wants to track each student's level with precision — nefelha was built for you.",
+        forWho1: "Whether you're a school teacher looking to make lesson reviews more engaging, or a private tutor who wants to track each student's level with precision — nehelha was built for you.",
         forWho2: "You don't need to be tech-savvy. The platform runs entirely in the browser — students don't download anything. One short code and everyone's in within seconds.",
         forWho3: "Questions in Arabic, reports in Arabic, and a student experience designed for the small screens they carry in their pockets.",
         readMore: "Read more about us",
@@ -189,17 +189,17 @@ const Landing = () => {
     >
       <Seo
         path="/"
-        titleAr="نفلها — نخلي الطلاب يحبون التعلّم | تجربة تفاعلية للفصل العربي"
-        titleEn="nefelha — Make Students Love Learning | Interactive Classroom Experience"
-        descriptionAr="نفلها مو نظام LMS ولا أداة اختبارات — إحنا نغيّر نظرة الطالب للتعلّم ونخليه يحب الحصة. تجربة تفاعلية للفصل العربي، تشتغل بدون أي تطبيق على أجهزة الطلاب."
-        descriptionEn="nefelha isn't an LMS or a quiz tool. It's an interactive classroom experience that makes students love learning, not dread it. AI-powered, Arabic-first, nine play modes — no apps needed."
+        titleAr="نحلها — نخلي الطلاب يحبون التعلّم | تجربة تفاعلية للفصل العربي"
+        titleEn="nehelha — Make Students Love Learning | Interactive Classroom Experience"
+        descriptionAr="نحلها مو نظام LMS ولا أداة اختبارات — إحنا نغيّر نظرة الطالب للتعلّم ونخليه يحب الحصة. تجربة تفاعلية للفصل العربي، تشتغل بدون أي تطبيق على أجهزة الطلاب."
+        descriptionEn="nehelha isn't an LMS or a quiz tool. It's an interactive classroom experience that makes students love learning, not dread it. AI-powered, Arabic-first, nine play modes — no apps needed."
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "EducationalOrganization",
-          name: "نفلها",
-          alternateName: "nefelha",
+          name: "نحلها",
+          alternateName: "nehelha",
           url: "https://www.nefelha.com/",
-          description: "نفلها شركة ناشئة سعودية تبني تجربة تعليمية تفاعلية تخلي الطلاب يحبون التعلّم — بتوليد أسئلة بالذكاء الاصطناعي وتسعة أنماط لعب مباشرة بلا تطبيقات.",
+          description: "نحلها شركة ناشئة سعودية تبني تجربة تعليمية تفاعلية تخلي الطلاب يحبون التعلّم — بتوليد أسئلة بالذكاء الاصطناعي وتسعة أنماط لعب مباشرة بلا تطبيقات.",
           areaServed: { "@type": "Country", name: "Saudi Arabia" },
           address: { "@type": "PostalAddress", addressCountry: "SA" },
           inLanguage: ["ar", "en"],
@@ -536,7 +536,7 @@ const Landing = () => {
         {/* ---------------- VISION 2030 ---------------- */}
         {/* A sand sheet of cut paper with the class gathered at its bottom corner. A
             huge outlined 2030 sits behind the text, and each of the Vision's
-            three pillars gets what nefelha does for it, split by thin rules. */}
+            three pillars gets what nehelha does for it, split by thin rules. */}
         <section className="relative z-10 px-4 sm:px-8 md:px-12 py-10 sm:py-14" style={{ color: SLATE }}>
           <PaperSheet color={SAND} tilt={0.9} edge={1} className="wrap">
           {/* the class this is for, gathered at the bottom corner of the sheet */}

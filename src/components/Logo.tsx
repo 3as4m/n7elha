@@ -8,8 +8,8 @@ export const Logo = ({ className, withText = true }: { className?: string; withT
 
   return (
     <div className={cn("flex items-center gap-2", className)}>
-      <img src={logoMark} alt="nefelha" className="h-9 w-9 object-contain" />
-      {withText && <span className="text-xl font-bold tracking-tight text-foreground">{isAr ? "نفلها" : "nefelha"}</span>}
+      <img src={logoMark} alt="nehelha" className="h-9 w-9 object-contain" />
+      {withText && <span className="text-xl font-bold tracking-tight text-foreground">{isAr ? "نحلها" : "nehelha"}</span>}
     </div>
   );
 };

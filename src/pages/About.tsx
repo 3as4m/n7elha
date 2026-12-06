@@ -16,7 +16,7 @@ const About = () => {
     ? {
         kicker: "من نحن",
         title: "كنا الطلاب اللي في آخر الصف",
-        sub: "نفلها شركة ناشئة سعودية في تقنية التعليم (EdTech)، تستخدم التلعيب (Gamification) لتحوّل الدرس إلى لعبة يلعبها الفصل كله: نقاط وتحديات ومنافسة على أسئلة المنهج نفسها. والنتيجة دافع داخلي حقيقي عند الطالب، يخليه ينتظر الحصة بدل ما يتهرّب منها، ويغيّر علاقته بالمدرسة كلها.",
+        sub: "نحلها شركة ناشئة سعودية في تقنية التعليم (EdTech)، تستخدم التلعيب (Gamification) لتحوّل الدرس إلى لعبة يلعبها الفصل كله: نقاط وتحديات ومنافسة على أسئلة المنهج نفسها. والنتيجة دافع داخلي حقيقي عند الطالب، يخليه ينتظر الحصة بدل ما يتهرّب منها، ويغيّر علاقته بالمدرسة كلها.",
         sub2: "جلسنا سنين في آخر الصف نعدّ الدقايق، ونعرف بالضبط وش يطفّي الطالب ووش يشعله. اليوم نبني الشي اللي تمنينا يكون موجود وقتها: حصة يدخلها الطالب متحمس، ويطلع منها فاهم.",
         motto: ["نلعب", "نتعلّم", "نتغيّر"],
 
@@ -25,7 +25,7 @@ const About = () => {
         missionTitle: "طموحنا يبدأ من الخليج",
         m1: "هدفنا أن يصبح التعلّم التفاعلي هو الأصل في فصول الخليج، لا الاستثناء الذي يحدث مرة في الفصل الدراسي.",
         mapCaption: "من هنا نبدأ",
-        m2: "نبني نفلها لتعمل في الفصل الواقعي كما هو: الفصل الذي لا يملك جهازًا لكل طالب، والفصل الذي يملك. لهذا السبب تحديدًا بنينا نمط الألعاب الفعلية بلوح مطبوع ورموز QR، حتى لا تكون التقنية شرطًا لدخول التجربة.",
+        m2: "نبني نحلها لتعمل في الفصل الواقعي كما هو: الفصل الذي لا يملك جهازًا لكل طالب، والفصل الذي يملك. لهذا السبب تحديدًا بنينا نمط الألعاب الفعلية بلوح مطبوع ورموز QR، حتى لا تكون التقنية شرطًا لدخول التجربة.",
 
         valuesKicker: "ما الذي يوجّهنا",
         valuesTitle: "ثلاثة مبادئ لا نتنازل عنها",
@@ -37,7 +37,7 @@ const About = () => {
     : {
         kicker: "ABOUT US",
         title: "We were the kids in the back row",
-        sub: "nefelha is a Saudi EdTech startup that uses gamification to turn the lesson into a game the whole class plays: points, challenges and real competition on the curriculum's own questions. The result is real intrinsic motivation: students look forward to class instead of dodging it, and their whole relationship with school changes.",
+        sub: "nehelha is a Saudi EdTech startup that uses gamification to turn the lesson into a game the whole class plays: points, challenges and real competition on the curriculum's own questions. The result is real intrinsic motivation: students look forward to class instead of dodging it, and their whole relationship with school changes.",
         sub2: "We spent years in the back row counting the minutes, and we know exactly what switches a student off and what lights them up. Today we are building what we wished existed back then: a lesson students walk into excited and leave understanding.",
         motto: ["We play", "We learn", "We change"],
 
@@ -46,7 +46,7 @@ const About = () => {
         missionTitle: "Our ambition starts with the Gulf",
         m1: "We want interactive learning to become the default in GCC classrooms, not the exception that happens once a semester.",
         mapCaption: "This is where we start",
-        m2: "We build nefelha for the classroom as it actually is: the one without a device for every student, and the one with. That is exactly why we built Physical Games, a printed board and QR codes, so that technology is never the price of admission.",
+        m2: "We build nehelha for the classroom as it actually is: the one without a device for every student, and the one with. That is exactly why we built Physical Games, a printed board and QR codes, so that technology is never the price of admission.",
 
         valuesKicker: "WHAT GUIDES US",
         valuesTitle: "Three principles we don't compromise on",
@@ -70,10 +70,10 @@ const About = () => {
     >
       <Seo
         path="/about"
-        titleAr="من نحن — نفلها، شركة تقنية تعليم سعودية"
-        titleEn="About Us — nefelha, an EdTech Startup in Saudi Arabia"
-        descriptionAr="نفلها شركة ناشئة سعودية في تقنية التعليم أسسها طلاب سابقون أرادوا منصة تعليمية تفاعلية مصممة للفصل العربي من الأساس، لا مترجمة عنه. تعرّف على قصتنا وقيمنا."
-        descriptionEn="nefelha is a Saudi EdTech startup founded by former students who wanted an interactive learning platform built for the Arabic classroom from the ground up, not translated into it. Meet our story and values."
+        titleAr="من نحن — نحلها، شركة تقنية تعليم سعودية"
+        titleEn="About Us — nehelha, an EdTech Startup in Saudi Arabia"
+        descriptionAr="نحلها شركة ناشئة سعودية في تقنية التعليم أسسها طلاب سابقون أرادوا منصة تعليمية تفاعلية مصممة للفصل العربي من الأساس، لا مترجمة عنه. تعرّف على قصتنا وقيمنا."
+        descriptionEn="nehelha is a Saudi EdTech startup founded by former students who wanted an interactive learning platform built for the Arabic classroom from the ground up, not translated into it. Meet our story and values."
       />
       <PageShapes />
       <SiteNav />
@@ -110,7 +110,7 @@ const About = () => {
               className="pointer-events-none select-none absolute -z-10 -top-4 end-[-2%] text-[150px] sm:text-[230px] leading-none text-white opacity-[0.07]"
               style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}
             >
-              نفلها
+              نحلها
             </span>
 
             <div className="relative grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,24rem)] gap-12 lg:gap-16 items-center">

@@ -1,4 +1,4 @@
-# nefelha Design System
+# nehelha Design System
 
 ## Color Strategy
 **Committed** — One saturated color (lime green #8FC44A) carries ~30% of surfaces; paired with a restrained teal primary (#3F5A63) and careful neutrals. Neobrutalist: hard edges, no gradients, intentional shadow depth.
