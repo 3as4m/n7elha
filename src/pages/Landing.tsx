@@ -94,7 +94,7 @@ const Landing = () => {
         phonesKicker: "على جوال الطالب",
         phonesTitle: "نفس السؤال، عوالم مختلفة",
         phonesSub: "الطالب يدخل برمز من أربعة أرقام، ثم يلعب. كل نمط يغيّر الشكل والإحساس بالكامل، فنفس أسئلتك تصير تجربة جديدة كل حصة.",
-        beliefs: ["الطالب يبي يكون هنا", "اللعب جدّ، والتعلّم هو الهدف", "المعلم قلب الحصة"],
+        beliefs: ["التعلّم التفاعلي هو الأصل، لا الاستثناء", "جودة تعليم أفضل في المملكة والوطن العربي", "علاقة أقوى بين الطالب والمعلم، أساسها الشغف للتعلّم", "دمج التقنية في التعليم"],
         phoneJoinCap: "يدخل بالرمز",
         phoneClassicCap: "الوضع الكلاسيكي",
         phoneCryptoCap: "سباق التشفير",
@@ -168,7 +168,7 @@ const Landing = () => {
         phonesKicker: "ON THE STUDENT'S PHONE",
         phonesTitle: "The same question, different worlds",
         phonesSub: "A student joins with a four-digit code, then plays. Each mode changes the look and the feel completely, so the questions you already wrote become a new experience every lesson.",
-        beliefs: ["Students want to be there", "Play is serious, learning is the goal", "The teacher is the heart of the lesson"],
+        beliefs: ["Interactive learning as the norm, not the exception", "Better education in the Kingdom and the Arab world", "A stronger bond between student and teacher, built on a passion for learning", "Technology brought into education"],
         phoneJoinCap: "Joins with a code",
         phoneClassicCap: "Classic",
         phoneCryptoCap: "Crypto Rush",
@@ -366,9 +366,10 @@ const Landing = () => {
                   ["pebble", TEAL, "smile", t.beliefs[0]],
                   ["splash", LIME, "grin", t.beliefs[1]],
                   ["coral", CORAL, "wink", t.beliefs[2]],
+                  ["heart", SLATE, "happy", t.beliefs[3]],
                 ] as const).map(([shape, color, mood, cap]) => (
                   <li key={cap} className="flex items-center gap-3">
-                    <Buddy shape={shape} color={color} mood={mood} faceColor={color === TEAL ? CREAM : undefined} className="w-10 h-10 shrink-0" />
+                    <Buddy shape={shape} color={color} mood={mood} faceColor={color === TEAL || color === SLATE ? CREAM : undefined} className="w-10 h-10 shrink-0" />
                     <span className="text-[20px] sm:text-[22px]" style={{ color: SLATE, fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>{cap}</span>
                   </li>
                 ))}

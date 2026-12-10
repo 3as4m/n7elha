@@ -23,15 +23,17 @@ const About = () => {
 
 
         missionTitle: "طموحنا يبدأ من الخليج",
-        m1: "هدفنا أن يصبح التعلّم التفاعلي هو الأصل في فصول الخليج، لا الاستثناء الذي يحدث مرة في الفصل الدراسي.",
         mapCaption: "من هنا نبدأ",
         m2: "نبني نحلها لتعمل في الفصل الواقعي كما هو: الفصل الذي لا يملك جهازًا لكل طالب، والفصل الذي يملك. لهذا السبب تحديدًا بنينا نمط الألعاب الفعلية بلوح مطبوع ورموز QR، حتى لا تكون التقنية شرطًا لدخول التجربة.",
 
-        valuesKicker: "ما الذي يوجّهنا",
-        valuesTitle: "ثلاثة مبادئ لا نتنازل عنها",
-        v1t: "الطالب لازم يبي يكون هنا", v1d: "إذا الطالب ما يبي يحضر الحصة، ولا شي ثاني يشتغل. لا منهج ولا تقرير ولا اختبار. نبدأ من الحماس، والباقي يجي وراه.",
-        v2t: "اللعب جدّ", v2d: "المتعة هي الطريق، والتعلّم هو الهدف. كل فوز في اللعبة وراه إجابة صحيحة، وما نضيف شي يلهي الطالب عن السؤال.",
-        v3t: "المعلم قلب الحصة", v3d: "ما نبي نستبدل المعلم. نعطيه أدوات تخلي حصته هي اللي يستناها الطلاب، وهو اللي يقودها.",
+        valuesKicker: "أهدافنا",
+        valuesTitle: "ليش أسسنا نحلها",
+        values: [
+          "أن يصبح التعلّم التفاعلي هو الأصل في فصول الخليج، لا الاستثناء الذي يحدث مرة في الفصل الدراسي",
+          "تغيير جودة التعليم وتحسينها في المملكة والوطن العربي",
+          "تحسين العلاقة بين الطالب والمعلم في المدرسة، بزرع الشغف للتعلّم",
+          "دمج التقنية في التعليم",
+        ],
 
       }
     : {
@@ -44,24 +46,19 @@ const About = () => {
 
 
         missionTitle: "Our ambition starts with the Gulf",
-        m1: "We want interactive learning to become the default in GCC classrooms, not the exception that happens once a semester.",
         mapCaption: "This is where we start",
         m2: "We build nehelha for the classroom as it actually is: the one without a device for every student, and the one with. That is exactly why we built Physical Games, a printed board and QR codes, so that technology is never the price of admission.",
 
-        valuesKicker: "WHAT GUIDES US",
-        valuesTitle: "Three principles we don't compromise on",
-        v1t: "Students have to want to be there", v1d: "If students don't want to be in class, nothing else works: not the curriculum, not the report, not the test. We start from excitement, and the rest follows.",
-        v2t: "Play is serious", v2d: "Fun is the way, learning is the goal. Every win in the game comes from a right answer, and we add nothing that pulls students away from the question.",
-        v3t: "The teacher is the heart of the lesson", v3d: "We are not here to replace teachers. We give them tools that make their lesson the one students wait for, with them leading it.",
+        valuesKicker: "OUR GOALS",
+        valuesTitle: "Why we started nehelha",
+        values: [
+          "Make interactive learning the norm in Gulf classrooms, not the exception that happens once a semester",
+          "Change and raise the quality of education in the Kingdom and the Arab world",
+          "Improve the relationship between student and teacher by planting a passion for learning",
+          "Bring technology into education",
+        ],
 
       };
-
-  const values = [
-    { title: t.v1t, desc: t.v1d },
-    { title: t.v2t, desc: t.v2d },
-    { title: t.v3t, desc: t.v3d },
-  ];
-
 
   return (
     <div
@@ -119,8 +116,7 @@ const About = () => {
                   {t.missionTitle}
                 </h2>
                 <div className="mt-6 h-1 w-16 rounded-full" style={{ background: LIME }} />
-                <p className="mt-6 text-[17px] sm:text-[19px] leading-relaxed text-white font-medium">{t.m1}</p>
-                <p className="mt-4 text-[15px] leading-relaxed text-white/75">{t.m2}</p>
+                <p className="mt-6 text-[17px] sm:text-[19px] leading-relaxed text-white font-medium">{t.m2}</p>
               </div>
 
               <div className="relative mx-auto w-full max-w-sm">
@@ -137,8 +133,8 @@ const About = () => {
       </section>
 
       {/* ---------------- VALUES ---------------- */}
-      {/* Three principles as big statements: a large outlined number, the
-          principle in display type, one line under it. Rows split by hairlines,
+      {/* The four goals the company was founded on, one line each: a large
+          outlined number and the goal in display type. Rows split by hairlines,
           no icon tiles, nothing sticky. */}
       <section className="wrap px-5 sm:px-8 md:px-14 py-16 sm:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] gap-10 lg:gap-16">
@@ -150,17 +146,16 @@ const About = () => {
           </div>
 
           <ol>
-            {values.map((v, i) => (
-              <li key={v.title} className="grid grid-cols-[4.5rem_minmax(0,1fr)] sm:grid-cols-[6.5rem_minmax(0,1fr)] gap-4 sm:gap-6 py-8 sm:py-10 border-t border-black/15 last:border-b">
+            {t.values.map((v, i) => (
+              <li key={v} className="grid items-center grid-cols-[4.5rem_minmax(0,1fr)] sm:grid-cols-[6.5rem_minmax(0,1fr)] gap-4 sm:gap-6 py-8 sm:py-10 border-t border-black/15 last:border-b">
                 <span
                   className="text-[64px] sm:text-[88px] leading-[0.8] font-extrabold"
-                  style={{ color: "transparent", WebkitTextStroke: `2px ${i === 1 ? LIME : TEAL}`, fontFamily: "'Outfit', 'Almarai', sans-serif" }}
+                  style={{ color: "transparent", WebkitTextStroke: `2px ${i % 2 ? LIME : TEAL}`, fontFamily: "'Outfit', 'Almarai', sans-serif" }}
                 >
-                  {isAr ? ["١", "٢", "٣"][i] : i + 1}
+                  {isAr ? ["١", "٢", "٣", "٤"][i] : i + 1}
                 </span>
                 <div>
-                  <h3 className="text-[24px] sm:text-[32px] tracking-tight leading-[1.15]" style={{ color: "#2B3F45", fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>{v.title}</h3>
-                  <p className="mt-3 max-w-xl text-[15px] sm:text-[16px] leading-relaxed text-black/65">{v.desc}</p>
+                  <h3 className="text-[24px] sm:text-[32px] tracking-tight leading-[1.35]" style={{ color: "#2B3F45", fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>{v}</h3>
                 </div>
               </li>
             ))}
