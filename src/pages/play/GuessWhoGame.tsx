@@ -15,6 +15,7 @@
 
 import { type CSSProperties, memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Star, Volume2, VolumeX } from "lucide-react";
+import QuestionImage from "@/components/game/QuestionImage";
 import { asStudent, loadQuestions, loadReview, loadRoster, loadSession, newAttempt, sendAnswer, type PhoneQuestion } from "@/lib/studentApi";
 import {
   afterMiss, askId, COLORS, dealRound, disguise, drawCard, fits, FREE, getUp, glimpse, missedCards, PROPS, rivalAsk, ruledOut, shortenRound, shuffle, standing, takeCard, useful, winPoints,
@@ -633,22 +634,22 @@ export const GuessWhoGame = ({ sessionId, studentId, onDone, io: givenIO }: {
             <svg viewBox="0 0 400 100" preserveAspectRatio="none" className="absolute inset-0 h-[calc(100%+20px)] w-full" aria-hidden>
               <path d="M0 5L210 0L400 4V100H0Z" fill={CREAM} stroke={INK} strokeWidth="3" vectorEffect="non-scaling-stroke" />
             </svg>
-            <div className="relative max-h-[74dvh] overflow-y-auto px-4 pb-5 pt-6">
+            <div className={cn("relative overflow-y-auto px-4 pb-5 pt-6", q.image_url ? "max-h-[88dvh]" : "max-h-[74dvh]")}>
               <p dir="auto" className="text-center text-[22px] leading-none" style={{ fontFamily: HAND, color: checked && !checked.correct ? "#B9522A" : TEAL }}>
                 {checked ? (checked.correct ? (ar ? "صح! اسحب بطاقة" : "Right! Draw a card") : (ar ? (g.current.tries[q.id] ?? 0) + 1 < 3 ? "مو هذي، بترجع لك بعدين" : "مو هذي" : "Not that one. It will be back"))
                   : (g.current.tries[q.id] ?? 0) > 0 ? (ar ? "رجعت لك! ركّز" : "This one's back!") : (ar ? "جاوب صح وتسحب بطاقة" : "Get it right to draw a card")}
               </p>
-              {q.image_url && <img src={q.image_url} alt="" className="mx-auto mt-3 max-h-[20dvh] w-auto rounded-xl object-contain" />}
+              {q.image_url && <QuestionImage src={q.image_url} ar={ar} className="mt-3" />}
               <p dir="auto" className={cn("mt-3 text-center font-extrabold leading-snug", q.text.length > 110 ? "text-[16px]" : "text-[20px]")}>{q.text}</p>
               <div className="mt-4 grid grid-cols-2 gap-3">
                 {q.options.map((o, i) => {
                   const a = ANSWERS[i % 4], isRight = checked?.correct_index === i, isPick = picked === i;
                   return (
                     <button key={i} disabled={picked !== null} onClick={() => answer(i)}
-                      className={cn("relative flex min-h-[92px] items-center justify-center rounded-[22px] px-3 pb-3 pt-9 text-center font-extrabold leading-snug transition-all duration-200", o.length > 34 ? "text-[13.5px]" : "text-[17px]", NB,
+                      className={cn("relative flex items-center justify-center rounded-[22px] text-center font-extrabold leading-snug transition-all duration-200", q.image_url ? "min-h-[58px] py-2 pl-3 pr-11" : "min-h-[92px] px-3 pb-3 pt-9", o.length > 34 ? "text-[13.5px]" : "text-[17px]", NB,
                         picked === null ? PRESS : isRight ? "scale-[1.03] shadow-[5px_5px_0_0_#14282D]" : isPick ? "translate-x-[3px] translate-y-[3px]" : "shadow-[4px_4px_0_0_#14282D]")}
                       style={{ background: a.bg, color: a.fg, opacity: checked && !isRight ? (isPick ? 0.6 : 0.25) : 1 }}>
-                      <svg viewBox="-1.05 -1.05 2.1 2.1" className="absolute left-1/2 top-2 h-7 w-7 -translate-x-1/2" aria-hidden style={{ overflow: "visible" }}>
+                      <svg viewBox="-1.05 -1.05 2.1 2.1" className={cn("absolute h-7 w-7", q.image_url ? "right-3 top-1/2 -translate-y-1/2" : "left-1/2 top-2 -translate-x-1/2")} aria-hidden style={{ overflow: "visible" }}>
                         {isRight ? <WhoFigure shape={a.shape} fill={CREAM} face="grin" look={{ color: 0, hat: null, glasses: null, mustache: false, bow: false }} />
                           : <path d={BUDDY_SHAPES[a.shape].d} fill={a.fg} opacity=".8" />}
                       </svg>

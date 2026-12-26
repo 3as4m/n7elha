@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { toast } from "@/components/ui/sonner";
 import { Store, X, ChevronUp, Zap, Battery, Feather, ArrowUp, ArrowLeft, ArrowRight, Trophy, HelpCircle } from "lucide-react";
+import QuestionImage from "@/components/game/QuestionImage";
 import { supabase } from "@/integrations/supabase/client";
 import { GainChip } from "@/components/game/GameFeedback";
 import { cn } from "@/lib/utils";
@@ -867,7 +868,7 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
               <div className="shrink-0 px-4 py-4"
                 style={{ background: "rgba(12,16,26,0.85)", border: "2px solid #12151f", borderTopColor: "#3d4560", boxShadow: "0 4px 0 0 #12151f" }}>
                 {currentQ.image_url && (
-                  <img src={currentQ.image_url} alt="" className="mx-auto max-h-[22vh] w-auto object-contain mb-3" />
+                  <QuestionImage src={currentQ.image_url} ar={ar} className="mb-3" />
                 )}
                 <p className="text-base font-bold leading-snug text-center" style={{ color: "#ffd876" }}>
                   {currentQ.text}

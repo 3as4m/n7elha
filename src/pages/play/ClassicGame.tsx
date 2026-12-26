@@ -7,6 +7,7 @@ import { loadQuestions, loadReview, newAttempt, sendAnswer, watchRoom, type Phon
 import { GainChip } from "@/components/game/GameFeedback";
 import { cn } from "@/lib/utils";
 import { Star, LogOut } from "lucide-react";
+import QuestionImage from "@/components/game/QuestionImage";
 import { playSelect, playCorrect, playWrong, playGameOver, primeAudio } from "@/lib/sound";
 import { Avatar } from "@/components/Avatar";
 import { Buddy, ShapeField, type Mood } from "@/components/site/Buddy";
@@ -35,6 +36,8 @@ const MOCK_Q: Q = {
   id: "q1", position: 0, correct_index: 1,
   text: "Which planet is known as the Red Planet?",
   options: ["Venus", "Mars", "Jupiter", "Saturn"],
+  // &img=<url> to see the question with a picture
+  ...(new URLSearchParams(location.search).get("img") && import.meta.env.DEV ? { image_url: new URLSearchParams(location.search).get("img")! } : {}),
 };
 const MOCK_SESSION = { id: "preview", code: "DEMO", quiz_id: "mock", status: "running", settings: { lang: "en", timePerQ: 20 } };
 
@@ -297,7 +300,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
                   {ar ? `سؤال ${Math.max(1, asked)}` : `Question ${Math.max(1, asked)}`}
                 </span>
                 {currentQ.image_url && (
-                  <img src={currentQ.image_url} alt="" className="mt-3 max-h-[22vh] w-auto object-contain rounded-xl mx-auto" />
+                  <QuestionImage src={currentQ.image_url} ar={ar} className="mt-4" imgClassName="max-h-[min(30dvh,calc(100dvh-520px))]" />
                 )}
                 <p dir="auto" className="mt-2 text-[20px] sm:text-[22px] font-extrabold text-center leading-snug" style={{ color: SLATE }}>
                   {currentQ.text}
@@ -311,7 +314,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
               </div>
             </PaperSheet>
 
-            <div className="grid grid-cols-2 gap-3 auto-rows-[minmax(112px,140px)] content-center flex-1 min-h-0">
+            <div className={cn("grid grid-cols-2 gap-3 content-center flex-1 min-h-0", currentQ.image_url ? "auto-rows-[minmax(64px,76px)]" : "auto-rows-[minmax(112px,140px)]")}>
               {currentQ.options.map((opt, i) => {
                 const a = ANSWERS[i % ANSWERS.length];
                 const isCorrect = i === currentQ.correct_index;
@@ -324,14 +327,15 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
                     disabled={picked !== null}
                     onClick={() => submit(i)}
                     className={cn(
-                      "relative rounded-[26px] px-3 pt-10 pb-4 flex items-center justify-center text-center font-extrabold text-[16px] leading-snug transition-all duration-300",
+                      "relative rounded-[26px] flex items-center justify-center text-center font-extrabold text-[16px] leading-snug transition-all duration-300",
+                      currentQ.image_url ? "py-2 ps-12 pe-3" : "px-3 pt-10 pb-4",
                       NB,
                       !shown && (isPicked ? "translate-x-[3px] translate-y-[3px] !shadow-none" : "active:translate-x-[3px] active:translate-y-[3px] active:shadow-none"),
                       shown && isCorrect ? "scale-[1.03] shadow-[6px_6px_0_0_hsl(var(--nb-border))]" : "shadow-[4px_4px_0_0_hsl(var(--nb-border))]",
                     )}
                     style={{ background: a.bg, color: a.fg, opacity: dim ? 0.28 : 1 }}
                   >
-                    <span className="absolute top-2.5 start-3 w-8 h-8">
+                    <span className={cn("absolute start-3 w-8 h-8", currentQ.image_url ? "top-1/2 -translate-y-1/2" : "top-2.5")}>
                       {shown && (isCorrect || isPicked)
                         ? <Buddy shape={a.shape} color={CREAM} mood={isCorrect ? "grin" : "meh"} className="w-8 h-8" />
                         : <Glyph shape={a.shape} color={a.fg} className="w-8 h-8 opacity-80" />}
