@@ -67,6 +67,8 @@ All state lives in Supabase — no separate backend. The teacher side reads and 
 
 ### Route structure
 
+A new top-level route in `App.tsx` must also be added to `rewrites` in `vercel.json` (destination `/`, not `/index.html`, which `cleanUrls` removes). Without it the page still opens, through `404.html`, but with a 404 status, so Google won't index it.
+
 **Teacher (`/app/*`)** — requires auth, wrapped in `TeacherLayout` (fixed sidebar, `collapsible="none"`, 5.5rem wide, icon-above-label style):
 - `/app` → Dashboard
 - `/app/quizzes` → list; `/app/quizzes/new?ai=1` → AI builder; `/app/quizzes/:id/edit` → manual editor
