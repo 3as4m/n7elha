@@ -195,3 +195,17 @@ export function playClack(step = 0) {
   noiseBurst(1500 + (step % 5) * 170, 3, 45);
   tone(250 + (step % 5) * 24, 60, "triangle");
 }
+
+// Ghost Race: the start lights, the truck taking off, and wheels spinning in sand.
+export function playLight(go = false) {
+  if (!guard()) return;
+  tone(go ? 880 : 440, go ? 420 : 160, "square");
+}
+export function playTurbo() {
+  if (!guard()) return;
+  [0, 70, 140, 210].forEach((d, i) => setTimeout(() => { noiseBurst(300 + i * 420, 1.2, 190); tone(110 + i * 60, 150, "triangle"); }, d));
+}
+export function playSand() {
+  if (!guard()) return;
+  noiseBurst(420 + Math.random() * 160, 1.4, 130);
+}

@@ -1,0 +1,14 @@
+/* Ghost Race: the paper and the shouting over the road (the road is a canvas). */
+.race-strip { animation: race-strip .38s cubic-bezier(.2,1.3,.4,1) both; }
+@keyframes race-strip { from { transform: translateY(-115%) rotate(-2deg); } to { transform: none; } }
+.race-pop { animation: race-pop .35s cubic-bezier(.3,1.7,.5,1) both; }
+@keyframes race-pop { from { opacity: 0; scale: .5; } to { opacity: 1; scale: 1; } }
+.race-shout { animation: race-shout 1.25s cubic-bezier(.2,1.5,.4,1) both; }
+@keyframes race-shout { 0% { opacity: 0; transform: scale(.3) rotate(-9deg); } 22%, 72% { opacity: 1; transform: scale(1) rotate(-4deg); } 100% { opacity: 0; transform: scale(1.12) rotate(-4deg); } }
+.race-dig { animation: race-dig .5s ease-in-out infinite alternate; }
+@keyframes race-dig { from { transform: scale(1) rotate(-2deg); } to { transform: scale(1.06) rotate(-2deg); } }
+.race-confetti { animation: race-confetti 3s linear infinite; }
+@keyframes race-confetti { from { transform: translateY(-10vh) rotate(0); } to { transform: translateY(108vh) rotate(500deg); } }
+.race-gate { border-radius: 14px; }
+.race-gate:focus-visible { outline: 4px solid #FFF8E6; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .race-confetti, .race-dig { animation: none; } }

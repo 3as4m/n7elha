@@ -1,3 +1,4 @@
+import { assignScoreText } from "@/lib/assign";
 import { useEffect, useMemo, useState } from "react";
 import { QuietAccents } from "@/components/teacher/DashboardAccents";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
@@ -73,7 +74,10 @@ const GameResults = () => {
   const ar = (session?.settings?.lang ?? i18n.language) === "ar";
   const mode = session?.settings?.mode ?? "crypto_rush";
   // classic and humansvszombies also score by accumulated points stored in the `crypto` column
-  const isPointsMode = mode === "crypto_rush" || mode === "classic" || mode === "humansvszombies" || mode === "dontlookdown" || mode === "guesswho";
+  const isPointsMode = mode === "crypto_rush" || mode === "classic" || mode === "humansvszombies" || mode === "dontlookdown" || mode === "guesswho" || mode === "ghostrace";
+  // Ghost Race is won on time, so that is what its results show.
+  const scoreText = (s: any) => mode === "ghostrace" ? assignScoreText(s, mode) : fmt(s.crypto);
+  const scoreName = mode === "ghostrace" ? (ar ? "الوقت" : "Time") : ar ? "النقاط" : "Points";
   const hvzWinner = session?.settings?.winner as ("humans" | "zombies" | undefined);
 
   const ranked = useMemo(
@@ -101,12 +105,12 @@ const GameResults = () => {
 
   const exportCsv = () => {
     const header = ar
-      ? ["الترتيب","الاسم", mode === "paintfight" ? "المساحة%" : mode === "crypto_rush" ? "العملة" : mode === "classic" ? "النقاط" : "الحالة", "صحيح","الإجمالي","الدقة%"]
-      : ["Rank","Name", mode === "paintfight" ? "Territory%" : mode === "crypto_rush" ? "Crypto" : mode === "classic" ? "Points" : "Status", "Correct","Total","Accuracy%"];
+      ? ["الترتيب","الاسم", mode === "paintfight" ? "المساحة%" : mode === "crypto_rush" ? "العملة" : isPointsMode ? scoreName : "الحالة", "صحيح","الإجمالي","الدقة%"]
+      : ["Rank","Name", mode === "paintfight" ? "Territory%" : mode === "crypto_rush" ? "Crypto" : isPointsMode ? scoreName : "Status", "Correct","Total","Accuracy%"];
     const rows = ranked.map((s, i) => {
       const a = s.total_answers ? (s.correct_answers / s.total_answers) * 100 : 0;
       const metric = mode === "paintfight" ? paintPctFor(s.id).toFixed(0)
-        : isPointsMode ? String(s.crypto) : (s.eliminated ? (ar ? "أُقصي" : "Eliminated") : (ar ? "نجا" : "Survived"));
+        : mode === "ghostrace" ? scoreText(s) : isPointsMode ? String(s.crypto) : (s.eliminated ? (ar ? "أُقصي" : "Eliminated") : (ar ? "نجا" : "Survived"));
       return { id: s.id, cells: [String(i + 1), s.name, metric, String(s.correct_answers), String(s.total_answers), a.toFixed(0)] };
     });
     const csv = resultsCsv(header, rows, questions, responses, ar ? "نسبة الإجابات الصحيحة" : "% right");
@@ -261,7 +265,7 @@ const GameResults = () => {
           ];
           const scoreFor = (s: any) =>
             mode === "paintfight" ? pct(paintPctFor(s.id))
-            : isPointsMode       ? fmt(s.crypto)
+            : isPointsMode       ? scoreText(s)
             : null;
 
           // A real podium: 3rd on the left, champion raised in the middle, 2nd on
@@ -373,7 +377,7 @@ const GameResults = () => {
                   <tr className="border-b border-primary/25 bg-primary/10">
                     {[ar ? "#" : "#", ar ? "اللاعب" : "Player",
                       mode === "paintfight" ? (ar ? "المساحة" : "Territory")
-                        : isPointsMode ? (ar ? "النقاط" : "Points") : (ar ? "الحالة" : "Status"),
+                        : isPointsMode ? scoreName : (ar ? "الحالة" : "Status"),
                       ar ? "صحيح" : "Correct", ar ? "الدقة" : "Accuracy",
                       ...(mode === "crypto_rush" ? [ar ? "الاختراقات" : "Hacks"] : []),
                       ...(mode === "humansvszombies" ? [ar ? "الفريق" : "Team"] : []),
@@ -404,7 +408,7 @@ const GameResults = () => {
                         {mode === "paintfight"
                           ? <td className="px-4 py-3 text-center font-black tabular-nums text-primary">{pct(paintPctFor(s.id))}</td>
                           : isPointsMode
-                          ? <td className="px-4 py-3 text-center font-black tabular-nums text-primary">{fmt(s.crypto)}</td>
+                          ? <td className="px-4 py-3 text-center font-black tabular-nums text-primary">{scoreText(s)}</td>
                           : <td className="px-4 py-3 text-center">
                               <span className={cn("text-[10px] font-bold tracking-widest",
                                 s.eliminated ? "text-destructive/80" : "text-primary")}>

@@ -55,6 +55,8 @@ const LavaPreview = lazy(() => import("./pages/play/LavaPreview"));
 const ClassicMonitorPage = lazy(() => import("./pages/teacher/ClassicMonitor"));
 // Dev-only playable preview for Who Is It, with a made-up quiz (see the file header).
 const WhoPreview = lazy(() => import("./pages/play/WhoPreview"));
+// Dev-only playable preview for Ghost Race, with a made-up quiz (see the file header).
+const RacePreview = lazy(() => import("./pages/play/RacePreview"));
 const FiguresPreview = lazy(() => import("./pages/play/FiguresPreview"));
 const NotFound    = lazy(() => import("./pages/NotFound"));
 
@@ -102,6 +104,7 @@ const AppContent = () => {
             {import.meta.env.DEV && <Route path="/join/editor-preview" element={<QuizEditor />} />}
             {import.meta.env.DEV && <Route path="/join/figures-preview" element={<FiguresPreview />} />}
             {import.meta.env.DEV && <Route path="/join/who-preview" element={<WhoPreview />} />}
+            {import.meta.env.DEV && <Route path="/join/race-preview" element={<RacePreview />} />}
             <Route path="/join/:sessionId" element={<Game />} />
             <Route path="/scan/:kitId/:typeCode" element={<ScanSquare />} />
             {/* Homework links are shared straight to students — short, no code, no lobby. */}

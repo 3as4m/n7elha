@@ -3,7 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/lib/auth";
-import { Copy, Play, Users, Zap, Heart, Skull, Timer, Trophy, Flame, ChevronLeft, Check, Minus, Plus, ListChecks, Biohazard, ChevronUp, QrCode, Link2, Presentation, House, ScanFace } from "lucide-react";
+import { Copy, Play, Users, Zap, Heart, Skull, Timer, Trophy, Flame, ChevronLeft, Check, Minus, Plus, ListChecks, Biohazard, ChevronUp, QrCode, Link2, Presentation, House, ScanFace, Ghost } from "lucide-react";
 import { BitcoinIcon, LavaBucketIcon, DynamiteIcon, PaintRollerIcon } from "@/components/game/icons";
 import { computeArenaSize } from "@/lib/paintFight";
 import { roomsFor, zeroCount } from "@/lib/humansVsZombies";
@@ -18,7 +18,7 @@ const genCode = () => {
   return Array.from({ length: 4 }, () => c[Math.floor(Math.random() * c.length)]).join("");
 };
 
-type GameMode = "crypto_rush" | "hotpotato" | "lavafloor" | "classic" | "humansvszombies" | "dontlookdown" | "paintfight" | "physical" | "guesswho";
+type GameMode = "crypto_rush" | "hotpotato" | "lavafloor" | "classic" | "humansvszombies" | "dontlookdown" | "paintfight" | "physical" | "guesswho" | "ghostrace";
 
 const MODES: { id: GameMode; icon: React.ReactNode; label: string; labelAr: string; desc: string; descAr: string; accent: string; num: string }[] = [
   {
@@ -30,6 +30,16 @@ const MODES: { id: GameMode; icon: React.ReactNode; label: string; labelAr: stri
     descAr: "أجب بسرعة، اكسب أكثر — سباق الأسئلة الأصلي",
     accent: "#8FC44A",
     num: "00",
+  },
+  {
+    id: "ghostrace",
+    icon: <Ghost className="h-6 w-6" strokeWidth={2} />,
+    label: "Ghost Race",
+    labelAr: "سباق الأشباح",
+    desc: "A desert race against the ghosts of classmates who already played",
+    descAr: "سباق في البر ضد أشباح زملائه اللي لعبوا قبله",
+    accent: "#F2A468",
+    num: "11",
   },
   {
     id: "guesswho",
@@ -632,6 +642,19 @@ const HostGame = () => {
                     <span>{assigning
                       ? (ar ? "كل طالب يجاوب على كل الأسئلة مرة، وأعلى نقاط يتصدر" : "Every student answers each question once; most points leads")
                       : (ar ? "أعلى نقاط عند انتهاء الوقت يفوز" : "Highest points when time runs out wins")}</span>
+                  </div>
+                </>
+              )}
+              {mode === "ghostrace" && (
+                <>
+                  <p className="text-black/65 leading-relaxed">
+                    {ar
+                      ? "كل سؤال أربع بوابات على الطريق. الإجابة الصحيحة تطلّق السيارة، والغلط يغرّزها في الرمل ويرجع السؤال بعدين. السيارات الشفافة هي سباقات زملائه اللي لعبوا قبله، ولمّا يخلص يصير هو شبح للي بعده. التفكير ما يضرّ: ساعة السباق توقف إذا طوّل في السؤال، والتخمين دايم أبطأ."
+                      : "Every question is four gates across the road. The right one sends the truck flying, a wrong one leaves it stuck in the sand and the question comes back later. The see-through trucks are the recorded races of classmates who already played, and once a student finishes, they become a ghost for the next one. Thinking is safe: the race clock waits on a long question, and guessing is always slower."}
+                  </p>
+                  <div className="flex items-center gap-2 text-black/45">
+                    <Trophy className="h-4 w-4 shrink-0" style={{ color: selectedAccent }} />
+                    <span>{ar ? "الترتيب بوقت السباق، ونحسب أول جولة بس" : "Ranked by race time; only the first race counts"}</span>
                   </div>
                 </>
               )}

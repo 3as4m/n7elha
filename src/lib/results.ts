@@ -1,6 +1,8 @@
 /* Who won. Each mode scores on a different column, so this is the one place
    the ranking rule per mode is written down. */
 
+import { rankAssignment } from "@/lib/assign";
+
 export type RankableStudent = {
   id: string;
   crypto?: number | null;
@@ -21,6 +23,7 @@ export const rankStudents = <T extends RankableStudent>(
   mode: string,
   { hvzWinner, paintPctById }: RankOptions = {},
 ): T[] => {
+  if (mode === "ghostrace") return rankAssignment(students, mode);
   if (mode === "dodgeball") {
     // Survivors first, then the eliminated in reverse order of elimination:
     // lasting longer places higher.

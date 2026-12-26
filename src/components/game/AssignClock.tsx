@@ -9,7 +9,7 @@ import { Timer } from "lucide-react";
 import { loadQuestions, loadRoster, watchRoom } from "@/lib/studentApi";
 import { Avatar } from "@/components/Avatar";
 import { ShapeField } from "@/components/site/Buddy";
-import { endsItself, assignmentClosed, assignScore, assignTimed, assignScoreLabel, personalEndsAt, rankAssignment } from "@/lib/assign";
+import { endsItself, assignmentClosed, assignScoreText, assignTimed, assignScoreLabel, personalEndsAt, rankAssignment } from "@/lib/assign";
 import { playGameOver } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 
@@ -97,7 +97,7 @@ export const AssignClock = ({ session, studentId, children }: {
           {allAnswered ? (ar ? "خلّصت!" : "All done!") : (ar ? "خلص وقتك!" : "Time's up!")}
         </h1>
         <div className="mt-2 text-[56px] font-extrabold leading-none tabular-nums" dir="ltr" style={{ fontFamily: "'Outfit', system-ui, sans-serif" }}>
-          {assignScore(mine, mode)}<span className="ms-1 text-[22px] opacity-50">{unit}</span>
+          {assignScoreText(mine, mode)}<span className="ms-1 text-[22px] opacity-50">{unit}</span>
         </div>
         {myRank > 0 && board && (
           <p className="mt-2 text-[15px] font-bold opacity-70">
@@ -112,7 +112,7 @@ export const AssignClock = ({ session, studentId, children }: {
                 <span className="w-5 text-center text-sm font-black opacity-50 tabular-nums">{i + 1}</span>
                 <Avatar name={s.name} colorIndex={s.avatar_color} faceIndex={s.avatar_face} size={34} />
                 <span dir="auto" className="flex-1 truncate font-bold">{s.name}</span>
-                <span className="font-black tabular-nums" dir="ltr">{assignScore(s, mode)}<span className="ms-0.5 text-xs opacity-50">{unit}</span></span>
+                <span className="font-black tabular-nums" dir="ltr">{assignScoreText(s, mode)}<span className="ms-0.5 text-xs opacity-50">{unit}</span></span>
               </li>
             ))}
           </ol>

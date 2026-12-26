@@ -14,7 +14,7 @@ import { useConfirmDialog } from "@/hooks/use-confirm-dialog";
 import { Avatar } from "@/components/Avatar";
 import { modeName } from "@/lib/modeLabels";
 import { NafsPanel } from "@/components/teacher/NafsPanel";
-import { assignmentClosed, assignScore, assignScoreLabel, assignTimed, personalEndsAt, rankAssignment } from "@/lib/assign";
+import { assignmentClosed, assignScoreLabel, assignScoreText, assignTimed, personalEndsAt, rankAssignment } from "@/lib/assign";
 
 const SLATE = "#3F5A63";
 const NB = "border-2 border-[hsl(var(--nb-border))] shadow-[3px_3px_0_0_hsl(var(--nb-border))]";
@@ -174,7 +174,7 @@ const AssignmentMonitor = () => {
                     </div>
                   </div>
                   <span className="text-lg font-black tabular-nums" dir="ltr" style={{ color: SLATE }}>
-                    {assignScore(s, mode)}<span className="ms-0.5 text-xs text-black/40">{unit}</span>
+                    {assignScoreText(s, mode)}<span className="ms-0.5 text-xs text-black/40">{unit}</span>
                   </span>
                 </li>
               );
