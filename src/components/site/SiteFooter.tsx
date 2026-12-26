@@ -44,8 +44,8 @@ export const SiteFooter = () => {
     { label: t.footerBlog, to: "/blog" },
     { label: t.footerAbout, to: "/about" },
     { label: t.footerContact, to: "/contact" },
-    { label: t.footerPrivacy, to: "#" },
-    { label: t.footerTerms, to: "#" },
+    { label: t.footerPrivacy, to: "/privacy" },
+    { label: t.footerTerms, to: "/terms" },
   ];
   const social = [
     { icon: Twitter, href: "#" },

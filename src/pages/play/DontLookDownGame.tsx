@@ -22,9 +22,12 @@ import {
 import { PX, themeBlendAt, themeIndexAt, starAlphaAt, THEMES, STARRY_FROM } from "@/lib/dldLevel";
 import { artH } from "@/lib/dldArt";
 import { readSettings } from "@/lib/sessionSettings";
+import {
+  asStudent, loadQuestions, loadRoster, loadSession, newAttempt, sendAnswer, tellServer, watchRoom,
+  type PhoneQuestion,
+} from "@/lib/studentApi";
 import MissedReview from "@/components/game/MissedReview";
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; image_url?: string };
 type Phase = "waiting" | "playing" | "done";
 type ShopTab = "economy" | "parkour";
 type Peer = { id: string; name: string; x: number; y: number; face: number; t: number; avatarColor?: number | null; avatarFace?: number | null };
@@ -80,13 +83,13 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
   const { i18n } = useTranslation();
 
   const [session, setSession]     = useState<any>(null);
-  const [questions, setQuestions] = useState<Q[]>([]);
+  const [questions, setQuestions] = useState<PhoneQuestion[]>([]);
   const [me, setMe]               = useState<any>(null);
   const [phase, setPhase]         = useState<Phase>("waiting");
   const [showQuiz, setShowQuiz]   = useState(false);
   const [showShop, setShowShop]   = useState(false);
   const [shopTab, setShopTab]     = useState<ShopTab>("parkour");
-  const [currentQ, setCurrentQ]   = useState<Q | null>(null);
+  const [currentQ, setCurrentQ]   = useState<PhoneQuestion | null>(null);
   const [picked, setPicked]       = useState<number | null>(null);
   const [qSeed, setQSeed]         = useState(0);
   const [showSummit, setShowSummit] = useState(false);
@@ -102,6 +105,11 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
   const peersRef  = useRef<Record<string, Peer>>({});
   const chanRef   = useRef<any>(null);
   const pickedRef = useRef<number | null>(null);
+  // One id per question shown: a retry is counted once, and a late reply can
+  // tell that another question is up by now.
+  const attemptRef = useRef("");
+  const aliveRef  = useRef(true);
+  const phaseRef  = useRef<Phase>("waiting");
   const buyingRef = useRef(false);
   const localWriteAtRef = useRef(0);
   const meRef     = useRef<any>(null);
@@ -135,40 +143,65 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
   const streak       = me?.streak ?? 0;
 
   useEffect(() => { meRef.current = me; }, [me]);
+  useEffect(() => { phaseRef.current = phase; }, [phase]);
+  useEffect(() => {
+    aliveRef.current = true;
+    return () => { aliveRef.current = false; };
+  }, []);
+
+  /** Takes a row from the server. The best height never goes down: the phone may be ahead of it. */
+  const mergeRow = (row: any) => setMe((prev: any) => ({
+    ...prev, ...row, height_reached: Math.max(prev?.height_reached ?? 0, row.height_reached ?? 0),
+  }));
+  /** A reply to something this phone just did: hold off live reads that may be older. */
+  const takeReply = (row: any) => { localWriteAtRef.current = Date.now(); mergeRow(row); };
 
   // ── Initial load ──────────────────────────────────────────────────────────
   useEffect(() => {
+    let gone = false;
     (async () => {
-      const { data: s } = await supabase.from("game_sessions").select("*, quizzes(id,title)").eq("id", sessionId).maybeSingle();
-      setSession(s);
-      if (s?.quiz_id) {
-        const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
-        setQuestions((qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] })));
-      }
-      const { data: m } = await supabase.from("game_students").select("*").eq("id", studentId).maybeSingle();
-      if (m) {
-        setMe(m);
-        // Built straight from the session that just loaded rather than from the
-        // ref, which is still holding the placeholder climb until React rerenders.
-        const sp = groundSpawn(buildClimb(readSettings(s?.settings).minutes ?? 5));
-        pRef.current.x = sp.x; pRef.current.y = sp.y;
-        pRef.current.maxHeight = (m as any).height_reached ?? 0;
-        pRef.current.energy = ENERGY.start;
+      // Questions are only read here, so a dropped request is tried again.
+      while (!gone) {
+        try {
+          const s = await loadSession(sessionId);
+          const qs = await loadQuestions(sessionId);
+          const m = (await loadRoster(sessionId))?.me;
+          if (gone) return;
+          setSession(s);
+          setQuestions(qs);
+          if (m) {
+            mergeRow(m);
+            // Built straight from the session that just loaded rather than from the
+            // ref, which is still holding the placeholder climb until React rerenders.
+            const sp = groundSpawn(buildClimb(readSettings(s?.settings).minutes ?? 5));
+            pRef.current.x = sp.x; pRef.current.y = sp.y;
+            pRef.current.maxHeight = m.height_reached ?? 0;
+            pRef.current.energy = ENERGY.start;
+          }
+          return;
+        } catch {
+          await new Promise(r => setTimeout(r, 2000));
+        }
       }
     })();
+    return () => { gone = true; };
   }, [sessionId, studentId]);
 
-  // ── Realtime: session status + own row, plus the position broadcast ───────
+  // ── Live updates: session status + own row ────────────────────────────────
+  useEffect(() => watchRoom(sessionId, {
+    session: setSession,
+    roster: roster => {
+      // A kicked player is Game.tsx's business.
+      if (!roster) return;
+      // Ignore reads that may predate our own write for a moment.
+      if (Date.now() - localWriteAtRef.current < 2000) return;
+      mergeRow(roster.me);
+    },
+  }), [sessionId]);
+
+  // ── Position broadcast ────────────────────────────────────────────────────
   useEffect(() => {
     const ch = supabase.channel(`dld-${sessionId}`, { config: { broadcast: { self: false } } })
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_sessions", filter: `id=eq.${sessionId}` },
-        (p: any) => setSession((prev: any) => ({ ...prev, ...p.new })))
-      .on("postgres_changes", { event: "UPDATE", schema: "public", table: "game_students", filter: `id=eq.${studentId}` },
-        (p: any) => {
-          // Ignore the echo of our own optimistic write for a moment.
-          if (Date.now() - localWriteAtRef.current < 2000) return;
-          setMe((prev: any) => ({ ...prev, ...p.new }));
-        })
       .on("broadcast", { event: "pos" }, ({ payload }: any) => {
         if (!payload?.id || payload.id === studentId) return;
         peersRef.current[payload.id] = { ...payload, t: Date.now() };
@@ -480,14 +513,14 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
           const h = Math.round(p.maxHeight);
           localWriteAtRef.current = Date.now();
           setMe((prev: any) => ({ ...prev, height_reached: h }));
-          supabase.from("game_students").update({ height_reached: h }).eq("id", m.id).then(undefined, () => {});
+          tellServer(sessionId, "st_height", { p_height: h });
         }
       }
       raf = requestAnimationFrame(frame);
     };
     raf = requestAnimationFrame(frame);
     return () => cancelAnimationFrame(raf);
-  }, [phase, studentId, ar]);
+  }, [phase, sessionId, studentId, ar]);
 
   // ── Trivia ────────────────────────────────────────────────────────────────
   useEffect(() => {
@@ -495,72 +528,77 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
     setCurrentQ(questions[Math.floor(Math.random() * questions.length)]);
     setPicked(null);
     pickedRef.current = null;
+    attemptRef.current = newAttempt();
   }, [showQuiz, qSeed, questions.length]);
 
-  const answer = (idx: number) => {
+  const answer = async (idx: number) => {
     if (!currentQ || !me || pickedRef.current !== null) return;
     pickedRef.current = idx;
     setPicked(idx);
-    const correct = idx === currentQ.correct_index;
+    const attempt = attemptRef.current;
+    const cashBefore = me.crypto ?? 0;
 
-    let newStreak: number, newCash: number, cashDelta = 0;
-    if (correct) {
-      newStreak = (me.streak ?? 0) + 1;
-      const m = streakMultiplier(newStreak);
-      cashDelta = incomeTier.payout * m;
-      newCash = (me.crypto ?? 0) + cashDelta;
-      const gain = ENERGY.rewardPerCorrect * m;
+    const r = await sendAnswer(sessionId, currentQ.id, idx, attempt);
+    if (!aliveRef.current) return;
+    const over = phaseRef.current === "done";
+    const stillUp = attempt === attemptRef.current;
+
+    if (!r) {
+      if (!stillUp || over) return;
+      pickedRef.current = null;
+      setPicked(null);
+      toast.error(ar ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again");
+      return;
+    }
+
+    // The answer counted, so the row and the energy are owed even if the
+    // student has moved on to another question.
+    if (stillUp) setCurrentQ(q => q && { ...q, correct_index: r.correct_index });
+    takeReply(r.me);
+    if (over) return;
+
+    if (r.correct) {
+      const gain = ENERGY.rewardPerCorrect * streakMultiplier(r.me.streak);
+      const tank = ENERGY_TANK_TIERS.find(t => t.level === (r.me.energy_tier ?? 1)) ?? ENERGY_TANK_TIERS[0];
       const p = pRef.current;
-      p.energy = Math.min(maxEnergy, p.energy + gain);
+      p.energy = Math.min(tank.maxEnergy, p.energy + gain);
     } else {
-      const cur = me.streak ?? 0;
-      newStreak = streakIns.dropBy === null ? 0 : Math.max(0, cur - streakIns.dropBy);
-      newCash = Math.floor((me.crypto ?? 0) * (1 - multIns.lossPct / 100));
-      const lost = (me.crypto ?? 0) - newCash;
+      const lost = cashBefore - r.me.crypto;
       toast.error(lost > 0 ? (ar ? `خطأ! -$${lost}` : `Wrong! -$${lost}`) : (ar ? "إجابة خاطئة" : "Wrong answer"));
     }
 
-    const updates: any = { total_answers: (me.total_answers ?? 0) + 1, streak: newStreak, crypto: newCash };
-    if (correct) updates.correct_answers = (me.correct_answers ?? 0) + 1;
-    localWriteAtRef.current = Date.now();
-    setMe((prev: any) => ({ ...prev, ...updates }));
-    // Atomic (dld_apply_answer migration): the physics loop keeps running under
-    // the overlays, so this can't clobber a concurrent write.
-    supabase.rpc("dld_apply_answer", {
-      p_student_id: me.id, p_correct: correct,
-      p_drop_by: streakIns.dropBy, p_cash_delta: cashDelta, p_loss_pct: multIns.lossPct,
-    }).then(undefined, () => {});
-    supabase.from("question_responses").insert({
-      session_id: sessionId, student_id: me.id, question_id: currentQ.id,
-      question_index: me.total_answers ?? 0, answer_index: idx, is_correct: correct,
-    }).then(undefined, () => {});
-
-    setTimeout(() => setQSeed(s => s + 1), 900);
+    if (stillUp) setTimeout(() => { if (attempt === attemptRef.current) setQSeed(s => s + 1); }, 900);
   };
 
   // ── Purchases ─────────────────────────────────────────────────────────────
-  // Atomic + affordability-checked server-side (dld_spend migration): the
-  // local `cash < cost` guard below can pass on a stale balance (a void fall
-  // or a wrong answer can land between render and tap), so the DB re-checks
-  // at write time and returns no rows if it's no longer affordable.
-  const buy = (patch: any, cost: number, label: string) => {
+  // The `cash < cost` guard can pass on a stale balance (a wrong answer can
+  // land between render and tap), so the server checks the price against the
+  // live row and says `ok: false` if it's no longer affordable.
+  const sendBuy = async (item: string, onRefused?: () => void) => {
+    try {
+      const res = await asStudent<{ ok: boolean; me: any }>(sessionId, "st_buy", { p_item: item });
+      if (!res) throw new Error("no key");
+      if (!aliveRef.current) return;
+      takeReply(res.me);
+      if (!res.ok) {
+        onRefused?.();
+        toast.error(ar ? "لم تعد تملك ما يكفي" : "No longer affordable");
+      }
+    } catch {
+      // Unknown whether it went through: show what the server has.
+      const roster = await loadRoster(sessionId).catch(() => null);
+      if (roster && aliveRef.current) takeReply(roster.me);
+    }
+  };
+
+  const buy = (item: string, patch: any, cost: number, label: string) => {
     if (!me || cash < cost || buyingRef.current) return;
     buyingRef.current = true;
     const next = { ...patch, crypto: Math.max(0, cash - cost) };
     localWriteAtRef.current = Date.now();
     setMe((prev: any) => ({ ...prev, ...next }));
     toast.success(label);
-    supabase.rpc("dld_spend", {
-      p_student_id: me.id, p_cost: cost,
-      p_income_tier: patch.income_tier ?? null,
-      p_streak_drain_tier: patch.streak_drain_tier ?? null,
-      p_cash_insurance_tier: patch.cash_insurance_tier ?? null,
-      p_energy_tier: patch.energy_tier ?? null,
-      p_battery_tier: patch.battery_tier ?? null,
-      p_double_jump: patch.double_jump ?? null,
-    }).then(({ data, error }: any) => {
-      if (!error && (!data || data.length === 0)) toast.error(ar ? "لم تعد تملك ما يكفي" : "No longer affordable");
-    }, () => {});
+    sendBuy(item);
     setTimeout(() => { buyingRef.current = false; }, 400);
   };
 
@@ -572,9 +610,7 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
     localWriteAtRef.current = Date.now();
     setMe((prev: any) => ({ ...prev, crypto: remaining }));
     toast.success(ar ? "سقوط الريشة مفعّل!" : "Feather Fall active!");
-    supabase.rpc("dld_spend", { p_student_id: me.id, p_cost: FEATHER_FALL_COST }).then(({ data, error }: any) => {
-      if (!error && (!data || data.length === 0)) toast.error(ar ? "لم تعد تملك ما يكفي" : "No longer affordable");
-    }, () => {});
+    sendBuy("feather", () => { pRef.current.featherUntil = 0; });
     setShowShop(false);
     setTimeout(() => { buyingRef.current = false; }, 400);
   };
@@ -842,18 +878,22 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
                 {currentQ.options.map((opt, i) => {
                   const isCorrect = i === currentQ.correct_index;
                   const isPicked = picked === i;
-                  const show = picked !== null;
+                  // Right and wrong are only known once the server has answered.
+                  const show = currentQ.correct_index != null;
+                  const waiting = !show && isPicked;
                   // A platform: dark stone body, a lit top edge, a hard shadow
                   // underneath so it reads as something with thickness.
                   let body = "#2f3646", top = "#98a3b5", col = "#dce4f0", dim = false;
                   if (show && isCorrect)     { body = "#1f4635"; top = "#7fe0a2"; col = "#b8f5d0"; }
                   else if (show && isPicked) { body = "#4a2230"; top = "#f87171"; col = "#fecaca"; }
                   else if (show)             { body = "#20242f"; top = "#3d4560"; col = "#5d6780"; dim = true; }
+                  else if (waiting)          { top = "#7dd3fc"; }
                   return (
                     <button key={i} disabled={picked !== null} onClick={() => answer(i)}
                       className={cn(
                         "relative flex items-center justify-center px-3 py-4 text-sm font-bold transition-all",
                         !show && "active:translate-y-[3px]",
+                        waiting && "translate-y-[3px]",
                       )}
                       style={{
                         minHeight: 82,
@@ -862,7 +902,7 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
                         border: "2px solid #12151f",
                         borderTopWidth: 4,
                         borderTopColor: top,
-                        boxShadow: show ? "0 2px 0 0 #12151f" : "0 5px 0 0 #12151f",
+                        boxShadow: show || waiting ? "0 2px 0 0 #12151f" : "0 5px 0 0 #12151f",
                         opacity: dim ? 0.55 : 1,
                       }}>
                       <span className="absolute top-1.5 start-2 h-2 w-2" style={{ background: top }} aria-hidden />
@@ -914,17 +954,17 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
                   current={ar ? incomeTier.nameAr : incomeTier.nameEn}
                   next={nextIncome && { name: ar ? nextIncome.nameAr : nextIncome.nameEn, cost: nextIncome.cost,
                     detail: `$${incomeTier.payout} → $${nextIncome.payout}` }}
-                  cash={cash} onBuy={() => nextIncome && buy({ income_tier: nextIncome.level }, nextIncome.cost, ar ? nextIncome.nameAr : nextIncome.nameEn)} />
+                  cash={cash} onBuy={() => nextIncome && buy("income", { income_tier: nextIncome.level }, nextIncome.cost, ar ? nextIncome.nameAr : nextIncome.nameEn)} />
                 <ShopRow ar={ar} labelEn="STREAK INSURANCE" labelAr="تأمين السلسلة"
                   current={ar ? streakIns.nameAr : streakIns.nameEn}
                   next={nextStreakIns && { name: ar ? nextStreakIns.nameAr : nextStreakIns.nameEn, cost: nextStreakIns.cost,
                     detail: ar ? `تفقد ${nextStreakIns.dropBy} فقط` : `drop only ${nextStreakIns.dropBy} on a miss` }}
-                  cash={cash} onBuy={() => nextStreakIns && buy({ streak_drain_tier: nextStreakIns.level }, nextStreakIns.cost, ar ? nextStreakIns.nameAr : nextStreakIns.nameEn)} />
+                  cash={cash} onBuy={() => nextStreakIns && buy("streak", { streak_drain_tier: nextStreakIns.level }, nextStreakIns.cost, ar ? nextStreakIns.nameAr : nextStreakIns.nameEn)} />
                 <ShopRow ar={ar} labelEn="MULTIPLIER INSURANCE" labelAr="تأمين المضاعف"
                   current={ar ? multIns.nameAr : multIns.nameEn}
                   next={nextMultIns && { name: ar ? nextMultIns.nameAr : nextMultIns.nameEn, cost: nextMultIns.cost,
                     detail: ar ? `تفقد ${nextMultIns.lossPct}% فقط` : `lose only ${nextMultIns.lossPct}%` }}
-                  cash={cash} onBuy={() => nextMultIns && buy({ cash_insurance_tier: nextMultIns.level }, nextMultIns.cost, ar ? nextMultIns.nameAr : nextMultIns.nameEn)} />
+                  cash={cash} onBuy={() => nextMultIns && buy("insurance", { cash_insurance_tier: nextMultIns.level }, nextMultIns.cost, ar ? nextMultIns.nameAr : nextMultIns.nameEn)} />
               </div>
             )}
 
@@ -934,13 +974,13 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
                   current={`${energyTank.maxEnergy}`}
                   next={nextTank && { name: ar ? nextTank.nameAr : nextTank.nameEn, cost: nextTank.cost,
                     detail: `${energyTank.maxEnergy} → ${nextTank.maxEnergy} ${ar ? "طاقة" : "energy"}` }}
-                  cash={cash} onBuy={() => nextTank && buy({ energy_tier: nextTank.level }, nextTank.cost, ar ? nextTank.nameAr : nextTank.nameEn)} />
+                  cash={cash} onBuy={() => nextTank && buy("energy", { energy_tier: nextTank.level }, nextTank.cost, ar ? nextTank.nameAr : nextTank.nameEn)} />
 
                 <ShopRow ar={ar} labelEn="EFFICIENCY BATTERIES" labelAr="بطاريات الكفاءة" icon={<Battery className="h-4 w-4" />}
                   current={ar ? battery.nameAr : battery.nameEn}
                   next={nextBattery && { name: ar ? nextBattery.nameAr : nextBattery.nameEn, cost: nextBattery.cost,
                     detail: ar ? `استهلاك أقل بنسبة ${Math.round((1 - nextBattery.drainMult) * 100)}%` : `${Math.round((1 - nextBattery.drainMult) * 100)}% less energy used` }}
-                  cash={cash} onBuy={() => nextBattery && buy({ battery_tier: nextBattery.level }, nextBattery.cost, ar ? nextBattery.nameAr : nextBattery.nameEn)} />
+                  cash={cash} onBuy={() => nextBattery && buy("battery", { battery_tier: nextBattery.level }, nextBattery.cost, ar ? nextBattery.nameAr : nextBattery.nameEn)} />
 
                 <div>
                   <div className="flex items-center justify-between px-1 pb-1.5 text-[10px] tracking-widest uppercase"
@@ -956,7 +996,7 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
                     <BuyButton ar={ar} cash={cash} cost={DOUBLE_JUMP_COST}
                       name={ar ? "القفزة المزدوجة" : "Double Jump"}
                       detail={ar ? "قفزة إضافية في الهواء" : "one extra jump while airborne"}
-                      onBuy={() => buy({ double_jump: true }, DOUBLE_JUMP_COST, ar ? "القفزة المزدوجة!" : "Double Jump unlocked!")} />
+                      onBuy={() => buy("jump", { double_jump: true }, DOUBLE_JUMP_COST, ar ? "القفزة المزدوجة!" : "Double Jump unlocked!")} />
                   )}
                 </div>
 

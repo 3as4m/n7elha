@@ -32,8 +32,9 @@ const Face = ({ r, ar }: { r: OutputResult; ar?: boolean }) => {
   );
 };
 
-export const OutputCards = ({ onPick, ar }: { onPick: (r: OutputResult) => void; picked?: OutputResult | null; ar?: boolean }) => {
-  const deck = useMemo(() => buildDeck(), []);
+export const OutputCards = ({ deck: dealt, onPick, ar }: { deck?: OutputResult[]; onPick: (r: OutputResult, index: number) => void; picked?: OutputResult | null; ar?: boolean }) => {
+  // dealt by the server; the preview deals its own
+  const deck = useMemo(() => dealt ?? buildDeck(), []); // eslint-disable-line react-hooks/exhaustive-deps
   const [flipped, setFlipped] = useState<number | null>(null);
   const [showAll, setShowAll] = useState(false);
 
@@ -41,7 +42,7 @@ export const OutputCards = ({ onPick, ar }: { onPick: (r: OutputResult) => void;
     if (flipped !== null) return;
     setFlipped(i);
     setTimeout(() => setShowAll(true), 650);
-    setTimeout(() => onPick(deck[i]), deck[i].kind === "password" ? 1600 : 1300);
+    setTimeout(() => onPick(deck[i], i), deck[i].kind === "password" ? 1600 : 1300);
   };
 
   return (

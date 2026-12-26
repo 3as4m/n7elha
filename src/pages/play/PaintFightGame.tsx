@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { supabase } from "@/integrations/supabase/client";
 import { cn } from "@/lib/utils";
+import { loadSession, loadQuestions, loadRoster, watchRoom, sendAnswer, newAttempt, asStudent, tellServer } from "@/lib/studentApi";
 import PaintJoystick, { type JoystickVector } from "@/components/game/PaintJoystick";
 import { X, Skull, Droplet, Zap } from "lucide-react";
 import { GainChip } from "@/components/game/GameFeedback";
@@ -39,7 +40,8 @@ import MissedReview from "@/components/game/MissedReview";
 // opened by the player, on demand, and never expire — running dry halfway around
 // a loop, stranded outside your own ground, is the pressure, not a countdown.
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; image_url?: string };
+/** `correct_index` is missing until the question on screen has been answered. */
+type Q = { id: string; text: string; options: string[]; correct_index?: number; image_url?: string };
 type Phase = "waiting" | "playing" | "done";
 type Peer = {
   id: string; name: string; x: number; y: number; angle: number; hue: number;
@@ -118,6 +120,10 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
   const questionsRef = useRef<Q[]>([]);
   const lastQIdRef = useRef<string | null>(null);
   const localWriteAtRef = useRef(0);
+  /** Id of the question on screen, so a late reply can't touch a newer one. */
+  const attemptRef = useRef("");
+  const aliveRef   = useRef(true);
+  const overRef    = useRef(false);
   const fxRef = useRef(new PaintFx());
 
   const settings = session?.settings ?? {};
@@ -162,15 +168,6 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
     };
 
     const ch = supabase.channel(`pf-${sessionId}`, { config: { broadcast: { self: false } } })
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_sessions", filter: `id=eq.${sessionId}` },
-        (p: any) => setSession((prev: any) => ({ ...prev, ...p.new })))
-      .on("postgres_changes", { event: "UPDATE", schema: "public", table: "game_students", filter: `id=eq.${studentId}` },
-        (p: any) => {
-          // Ignore the echo of our own answer write for a moment, otherwise a
-          // slow round-trip can roll our counters backwards on screen.
-          if (Date.now() - localWriteAtRef.current < 2000) return;
-          setMe((prev: any) => ({ ...prev, ...p.new }));
-        })
       .on("postgres_changes", { event: "INSERT", schema: "public", table: "paint_fight_strokes", filter: `session_id=eq.${sessionId}` },
         (p: any) => {
           const row = p.new as Stroke;
@@ -223,7 +220,7 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
       })
       .on("broadcast", { event: "kill" }, ({ payload }: any) => {
         // The victim tells us we cut them off; we are the only client that
-        // writes our own kill counter. A dropped broadcast loses a tally mark
+        // reports our own kills. A dropped broadcast loses a tally mark
         // and nothing else — territory and deaths are never decided here.
         if (!payload) return;
         const isAr = arRef.current;
@@ -233,7 +230,7 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
         pRef.current.kills++;
         say(ar ? "أقصيت لاعبًا!" : "You cut someone off!", false);
         localWriteAtRef.current = Date.now();
-        supabase.from("game_students").update({ fight_kills: pRef.current.kills }).eq("id", studentId).then(undefined, () => {});
+        tellServer(sessionId, "st_kill");
       })
       .on("broadcast", { event: "grab" }, ({ payload }: any) => {
         if (!payload?.id || takenRef.current.has(payload.id)) return;
@@ -244,8 +241,31 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
       .subscribe();
     chanRef.current = ch;
 
+    let isSetUp = false;
+    const unwatch = watchRoom(sessionId, {
+      session: (s) => setSession((prev: any) => ({ ...prev, ...s })),
+      roster: (roster) => {
+        const row = roster?.me;
+        // Ignore a read from just before our own answer or kill, otherwise a
+        // slow round-trip can roll our counters backwards on screen.
+        if (!row || !isSetUp || Date.now() - localWriteAtRef.current < 2000) return;
+        setMe((prev: any) => ({
+          ...prev, ...row,
+          correct_answers: Math.max(prev?.correct_answers ?? 0, row.correct_answers ?? 0),
+          total_answers: Math.max(prev?.total_answers ?? 0, row.total_answers ?? 0),
+        }));
+      },
+    });
+
+    /** A dropped request at mount mustn't leave the phone with no player or questions. */
+    const retry = async <T,>(read: () => Promise<T>): Promise<T | undefined> => {
+      while (!cancelled) {
+        try { return await read(); } catch { await new Promise(r => setTimeout(r, 1500)); }
+      }
+    };
+
     (async () => {
-      const { data: s } = await supabase.from("game_sessions").select("*, quizzes(id,title)").eq("id", sessionId).maybeSingle();
+      const s = await retry(() => loadSession(sessionId));
       if (cancelled) return;
       setSession(s);
 
@@ -256,13 +276,11 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
       rowsRef.current = rows;
       pathsRef.current = new TerritoryPaths(cols);
 
-      if (s?.quiz_id) {
-        const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
-        if (cancelled) return;
-        questionsRef.current = (qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] })) as Q[];
-      }
+      const qs = await retry(() => loadQuestions(sessionId));
+      if (cancelled) return;
+      questionsRef.current = qs ?? [];
 
-      const { data: m } = await supabase.from("game_students").select("*").eq("id", studentId).maybeSingle();
+      const m = (await retry(() => loadRoster(sessionId)))?.me;
       if (cancelled) return;
       if (m) {
         setMe(m);
@@ -294,11 +312,13 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
         spawnHome();
       }
       pRef.current.tank = TANK.start;
+      isSetUp = true;
       setReady(true);
     })();
 
     return () => {
       cancelled = true;
+      unwatch();
       supabase.removeChannel(ch);
       chanRef.current = null;
     };
@@ -339,13 +359,14 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
     if (session.status === "lobby") setPhase("waiting");
     else if (session.status === "running") setPhase("playing");
     else if (session.status === "finished") setPhase("done");
+    overRef.current = session.status === "finished";
   }, [session?.status]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => { hueRef.current = myHue; }, [myHue]);
   useEffect(() => { nameRef.current = me?.name ?? ""; }, [me?.name]);
 
   // ── Flush newly-owned cells to the append-only log ──────────────────────
-  // One insert in flight at a time. Overlapping inserts could land in the
+  // One write in flight at a time. Overlapping writes could land in the
   // opposite order to the order they happened in, and for a last-write-wins
   // replay that means a cell we captured could end up back with whoever we took
   // it from — or worse, a wipe landing after the claims that followed it.
@@ -360,9 +381,12 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
       // batch is lost territory. Put them back and try again next tick.
       for (const idx of batch) pendingRef.current.add(idx);
     };
-    supabase.from("paint_fight_strokes")
-      .insert({ session_id: sessionId, student_id: studentId, hue: hueRef.current, cell_indices: batch, op })
-      .then(({ error }) => { if (error && op === "claim") requeue(); else flushingRef.current = false; }, requeue);
+    asStudent(sessionId, "st_stroke", { p_cells: batch, p_op: op }).then(() => {
+      // st_stroke returns nothing, so a null reply only means failure when
+      // this phone has no key to write with.
+      if (op === "claim" && !localStorage.getItem(`hash_key_${sessionId}`)) requeue();
+      else flushingRef.current = false;
+    }, requeue);
   };
   const flushRef = useRef(flush);
   flushRef.current = flush;
@@ -596,6 +620,7 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
       q = list[(list.indexOf(q) + 1) % list.length]; // never the same one twice running
     }
     lastQIdRef.current = q.id;
+    attemptRef.current = newAttempt();
     setCurrentQ(q);
     setPicked(null);
     pickedRef.current = null;
@@ -610,13 +635,30 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
     if (phase === "playing" && hud.tank <= 0 && !showQuiz) openQuiz();
   }, [hud.tank, phase, showQuiz]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const answer = (idx: number) => {
+  useEffect(() => {
+    aliveRef.current = true;
+    return () => { aliveRef.current = false; };
+  }, []);
+
+  const answer = async (idx: number) => {
     if (!currentQ || !me || pickedRef.current !== null) return;
     pickedRef.current = idx;                 // sync guard: a double-tap must not double-count
     setPicked(idx);
-    const correct = idx === currentQ.correct_index;
+    const q = currentQ, attempt = attemptRef.current;
+    const r = await sendAnswer(sessionId, q.id, idx, attempt);
+    if (!aliveRef.current || overRef.current) return;
+    // The quiz may have been closed and reopened while the reply was on its way.
+    const sameQ = () => attemptRef.current === attempt;
+    if (!r) {
+      if (!sameQ()) return;
+      pickedRef.current = null;
+      setPicked(null);
+      say(arRef.current ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again", true);
+      return;
+    }
+    if (sameQ()) setCurrentQ({ ...q, correct_index: r.correct_index });
 
-    if (correct) {
+    if (r.correct) {
       pRef.current.tank = Math.min(TANK.start, pRef.current.tank + TANK.rewardPerCorrect);
       setHud(h => ({ ...h, tank: pRef.current.tank }));
       playCorrect();
@@ -624,20 +666,10 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
       playWrong();  // the button turning red is feedback enough
     }
 
-    // Fire-and-forget writes: the game must never stall waiting on Supabase.
-    const updates: { total_answers: number; correct_answers?: number } = {
-      total_answers: (me.total_answers ?? 0) + 1,
-    };
-    if (correct) updates.correct_answers = (me.correct_answers ?? 0) + 1;
     localWriteAtRef.current = Date.now();
-    setMe((prev: Record<string, unknown>) => ({ ...prev, ...updates }));
-    supabase.from("game_students").update(updates).eq("id", me.id).then(undefined, () => {});
-    supabase.from("question_responses").insert({
-      session_id: sessionId, student_id: me.id, question_id: currentQ.id,
-      question_index: me.total_answers ?? 0, answer_index: idx, is_correct: correct,
-    }).then(undefined, () => {});
+    setMe((prev: any) => ({ ...prev, ...r.me }));
 
-    setTimeout(() => nextQuestion(), 850);
+    setTimeout(() => { if (aliveRef.current && sameQ()) nextQuestion(); }, 850);
   };
 
   const tankPct = Math.max(0, Math.min(100, (hud.tank / TANK.start) * 100));
@@ -778,7 +810,7 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
       </div>
 
       {toast && (
-        <div className="absolute inset-x-0 top-[38%] flex justify-center px-8 pointer-events-none">
+        <div className="absolute inset-x-0 top-[38%] z-50 flex justify-center px-8 pointer-events-none">
           <div className="px-5 py-2.5 rounded-full text-sm font-extrabold text-white text-center shadow-lg"
             style={{ background: toast.bad ? "#B4342F" : "#123A33" }}>
             {toast.text}
@@ -870,7 +902,7 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
                 {currentQ.options.map((opt, i) => {
                   const isCorrect = i === currentQ.correct_index;
                   const isPicked = picked === i;
-                  const show = picked !== null;
+                  const show = currentQ.correct_index != null;
                   // Each answer is a different player's color, so the screen
                   // reads as the same world as the arena rather than a form.
                   const hue = ANSWER_HUES[i % ANSWER_HUES.length];
@@ -879,12 +911,13 @@ const PaintFightGame = ({ sessionId, studentId }: Props) => {
                   else if (show && isPicked)      { bg = "#d64545"; ring = "#a02c2c"; }
                   else if (show)                  { bg = "rgba(18,58,51,0.07)"; ring = "transparent"; col = "rgba(18,58,51,0.35)"; }
                   return (
-                    <button key={i} disabled={show} onClick={() => answer(i)}
+                    <button key={i} disabled={picked !== null} onClick={() => answer(i)}
                       className={cn(
                         "min-h-[84px] px-3 py-4 rounded-[26px] text-[15px] font-extrabold text-center flex items-center justify-center transition-all duration-200 active:scale-95",
                         scale,
                         show && isCorrect && "animate-answer-correct",
                         show && isPicked && !isCorrect && "animate-answer-wrong",
+                        !show && picked !== null && !isPicked && "opacity-50",
                       )}
                       style={{ background: bg, color: col, boxShadow: show ? "none" : `0 5px 0 0 ${ring}` }}>
                       {opt}

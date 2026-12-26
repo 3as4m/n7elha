@@ -100,9 +100,11 @@ const PhysicalMonitor = ({ session, sessionId }: Props) => {
   const handleSquare = async (typeCode: number) => {
     setBusy(true);
     try {
-      const result = await dispensePhysicalQuestion(sessionId, session.quiz_id, typeCode);
+      const result = await dispensePhysicalQuestion(sessionId, typeCode);
       if (result.kind === "error") {
-        toast.error(ar ? "لا توجد أسئلة في هذا الاختبار" : "This quiz has no questions");
+        toast.error(result.message === "network"
+          ? (ar ? "تعذّر الاتصال، امسح الرمز مرة ثانية" : "Couldn't connect, scan the square again")
+          : (ar ? "لا توجد أسئلة في هذا الاختبار" : "This quiz has no questions"));
         return;
       }
       if (result.kind === "rest") { setPhase("rest"); return; }

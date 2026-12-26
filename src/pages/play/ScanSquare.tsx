@@ -4,7 +4,6 @@ import { useTranslation } from "react-i18next";
 import { Check, Square } from "lucide-react";
 import { findActiveSessionForKit, dispensePhysicalQuestion, SQUARE_TYPES, type DispenseResult } from "@/lib/physicalGames";
 import { Seo } from "@/components/Seo";
-import { readSettings } from "@/lib/sessionSettings";
 
 // Public, unauthenticated page opened directly by any phone's camera app when
 // it scans a printed square QR — the page load itself IS the scan. Each
@@ -28,8 +27,8 @@ const ScanSquare = () => {
     (async () => {
       const found = await findActiveSessionForKit(kitId);
       if ("error" in found) { setState(found.error === "kit-inactive" ? "no-kit" : "no-session"); return; }
-      setAr((readSettings(found.session.settings).lang ?? i18n.language) === "ar");
-      const r = await dispensePhysicalQuestion(found.session.id, found.session.quiz_id, Number(typeCode));
+      setAr((found.session.lang ?? i18n.language) === "ar");
+      const r = await dispensePhysicalQuestion(found.session.id, Number(typeCode));
       setResult(r);
       setState("done");
     })();
@@ -79,7 +78,9 @@ const ScanSquare = () => {
 
         {state === "done" && result?.kind === "error" && (
           <div className="rounded-3xl p-8 text-center bg-white border-2 border-[hsl(var(--nb-border))] shadow-[4px_4px_0_0_hsl(var(--nb-border))]">
-            <p className="text-[#3F5A63] font-semibold">{ar ? "لا توجد أسئلة في هذا الاختبار" : "This quiz has no questions"}</p>
+            <p className="text-[#3F5A63] font-semibold">{result.message === "network"
+              ? (ar ? "تعذّر الاتصال، امسح الرمز مرة ثانية" : "Couldn't connect, scan the square again")
+              : (ar ? "لا توجد أسئلة في هذا الاختبار" : "This quiz has no questions")}</p>
           </div>
         )}
 

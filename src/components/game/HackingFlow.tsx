@@ -1,47 +1,34 @@
-import { useEffect, useState } from "react";
-import { hackPct } from "@/lib/cryptoRush";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { supabase } from "@/integrations/supabase/client";
+import { asStudent } from "@/lib/studentApi";
 import { cn } from "@/lib/utils";
 import { Coins } from "lucide-react";
 
 const fmt = (n: number) => n.toLocaleString();
 
-/**
- * Pick a random target weighted by rank.
- * Higher-ranked (more crypto) students are 10% more likely to be picked
- * than the rest — nothing crazy, just a small bonus.
- */
-function pickWeightedTarget(students: any[]) {
-  if (students.length === 0) return null;
-  const sorted = [...students].sort((a, b) => (b.crypto || 0) - (a.crypto || 0));
-  const top = Math.max(1, Math.ceil(sorted.length * 0.2)); // top 20% = the "high rank"
-  const weights = sorted.map((_, i) => (i < top ? 1.1 : 1));
-  const total = weights.reduce((s, w) => s + w, 0);
-  let r = Math.random() * total;
-  for (let i = 0; i < sorted.length; i++) {
-    r -= weights[i];
-    if (r <= 0) return sorted[i];
-  }
-  return sorted[0];
-}
-
 export const HackingFlow = ({
-  me, students, sessionId, onDone, ar,
+  students, sessionId, onDone, ar,
 }: {
-  me: any; students: any[]; sessionId: string; onDone: () => void; ar?: boolean;
-  passwords?: string[]; // unused now — passwords come from real students
+  students: any[]; sessionId: string; onDone: () => void; ar?: boolean;
 }) => {
   const [target, setTarget] = useState<any | null>(null);
   const [phase, setPhase] = useState<"intro" | "guess" | "result">("intro");
   const [result, setResult] = useState<{ ok: boolean; transferred: number } | null>(null);
+  // The real password and four decoys, already shuffled. Only the server knows
+  // which is which. Frozen for the whole hack, so nothing moves under a finger.
+  const [choices, setChoices] = useState<string[]>([]);
+  const started = useRef(false);
 
-  // Pick a random target once on mount. Phase change is separate so React's
-  // cleanup does not cancel the timer when target state updates.
+  // The server picks who gets hacked (the richest a little more often).
   useEffect(() => {
-    if (target || students.length === 0) return;
-    setTarget(pickWeightedTarget(students));
-  }, [students, target]);
+    if (started.current || students.length === 0) return;
+    started.current = true;
+    asStudent<any>(sessionId, "st_hack_start").then(r => {
+      if (!r || r.error) { onDone(); return; }
+      setTarget({ id: r.target_id, name: r.target_name, crypto: students.find(s => s.id === r.target_id)?.crypto ?? 0 });
+      setChoices(r.choices ?? []);
+    }, onDone);
+  }, [students.length]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!target || phase !== "intro") return;
@@ -49,38 +36,14 @@ export const HackingFlow = ({
     return () => clearTimeout(t);
   }, [target, phase]);
 
-  // Build 5 password choices: the real one + 4 decoys from other students.
-  // Built once per target and then frozen. Deriving them from `students` made
-  // them reshuffle under the player's finger every time any score changed.
-  const [choices, setChoices] = useState<string[]>([]);
-  useEffect(() => {
-    if (!target || choices.length) return;
-    const real = (target.password as string) || "ghost_byte";
-    const otherPwds = students
-      .filter(s => s.id !== target.id && s.password)
-      .map(s => s.password as string)
-      .filter(p => p !== real);
-    const unique = Array.from(new Set(otherPwds));
-    const decoys = unique.sort(() => Math.random() - 0.5).slice(0, 4);
-    const fillers = ["null_route", "0xDEAD", "admin_root", "guest_42", "no_signal", "root_kit", "byte_me"];
-    for (const f of fillers) {
-      if (decoys.length >= 4) break;
-      if (!decoys.includes(f) && f !== real) decoys.push(f);
-    }
-    setChoices([real, ...decoys].sort(() => Math.random() - 0.5));
-  }, [target, students, choices.length]);
-
   const [trying, setTrying] = useState(false);
   const tryPwd = async (pwd: string) => {
     if (!target || trying) return;
     setTrying(true);
     // Checked and paid out on the server against the target's live row: their
     // current balance, and their current password (they may have changed it).
-    const { data } = await supabase.rpc("crypto_rush_hack", {
-      p_hacker_id: me.id, p_target_id: target.id, p_password: pwd, p_pct: hackPct(),
-    });
-    const row = data?.[0];
-    setResult({ ok: !!row?.success, transferred: Number(row?.transferred ?? 0) });
+    const r = await asStudent<any>(sessionId, "st_hack", { p_password: pwd }).catch(() => null);
+    setResult({ ok: !!r?.success, transferred: Number(r?.transferred ?? 0) });
     setPhase("result");
     setTimeout(onDone, 2400);
   };

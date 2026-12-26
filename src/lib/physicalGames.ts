@@ -8,10 +8,9 @@
 //
 // Square scans are meant to be opened by ANY phone's camera app (the printed
 // QR is a real URL to /scan/:kitId/:typeCode, a public unauthenticated
-// route), not just the teacher's device — so dispensePhysicalQuestion below
-// is shared between that public page and PhysicalMonitor's in-app scanner
-// fallback, and every call is a self-contained DB round trip (no client-side
-// session state to coordinate between different students' phones).
+// route), not just the teacher's device. So the lookup and the draw are server
+// functions (st_kit, st_draw), shared by that page and PhysicalMonitor's
+// in-app scanner fallback: no client-side state to coordinate between phones.
 
 import { supabase } from "@/integrations/supabase/client";
 
@@ -62,80 +61,21 @@ export type DispenseResult =
   | { kind: "error"; message: string };
 
 /** Finds the currently-running session for a kit, so any phone can independently resolve "what game is this board playing right now". */
-export const findActiveSessionForKit = async (kitId: string) => {
-  const { data: kit } = await supabase.from("kits").select("*").eq("id", kitId).maybeSingle();
-  if (!kit || kit.status !== "active") return { error: "kit-inactive" as const };
-  const { data: session } = await supabase.from("game_sessions").select("*")
-    .eq("kit_id", kitId).eq("status", "running")
-    .order("created_at", { ascending: false }).limit(1).maybeSingle();
-  if (!session) return { error: "no-session" as const };
-  return { session };
+export const findActiveSessionForKit = async (kitId: string):
+  Promise<{ error: "kit-inactive" | "no-session" } | { error?: undefined; session: { id: string; lang: string | null } }> => {
+  const { data, error } = await (supabase.rpc as any)("st_kit", { p_kit: kitId });
+  if (error || !data) return { error: "no-session" };
+  return data;
 };
 
-const SCAN_CACHE_TTL_MS = 30_000;
-
-/** Pulls the next unused question for a square scan, falling back to any unused question, then reshuffling once the whole quiz's been shown this session. */
-export const dispensePhysicalQuestion = async (sessionId: string, quizId: string, typeCode: number): Promise<DispenseResult> => {
+/** Pulls the next question for a square scan. */
+export const dispensePhysicalQuestion = async (sessionId: string, typeCode: number): Promise<DispenseResult> => {
   const type = SQUARE_TYPES[typeCode];
   if (!type) return { kind: "error", message: "unknown-type" };
   if (type.kind === "rest") return { kind: "rest", type };
 
-  // Rescanning the same square shortly after — a refresh, a double-tap, a
-  // second phone scanning the same physical square — replays the same
-  // question instead of drawing a new one, so refreshing can't be used to
-  // reroll for an easier question.
-  const { data: cached } = await supabase.from("physical_last_scan").select("question_id,dispensed_at")
-    .eq("session_id", sessionId).eq("type_code", typeCode).maybeSingle();
-  if (cached?.question_id && Date.now() - new Date(cached.dispensed_at).getTime() < SCAN_CACHE_TTL_MS) {
-    const { data: q } = await supabase.from("questions").select("id,text,options,correct_index").eq("id", cached.question_id).maybeSingle();
-    if (q) return { kind: "question", type, q: { ...q, options: q.options as string[] } };
-  }
-
-  const difficulty = type.kind === "wildcard"
-    ? (["easy", "medium", "hard"] as const)[Math.floor(Math.random() * 3)]
-    : type.difficulty!;
-
-  const usedIds = async () => {
-    const { data } = await supabase.from("physical_used_questions").select("question_id").eq("session_id", sessionId);
-    return new Set((data ?? []).map((u: any) => u.question_id));
-  };
-
-  const pickByDifficulty = async () => {
-    const used = await usedIds();
-    const { data: pool } = await supabase.from("questions").select("id,text,options,correct_index")
-      .eq("quiz_id", quizId).eq("difficulty", difficulty);
-    return (pool ?? []).filter((q: any) => !used.has(q.id));
-  };
-
-  let candidates = await pickByDifficulty();
-  if (!candidates.length) {
-    const { data: allOfDifficulty } = await supabase.from("questions").select("id").eq("quiz_id", quizId).eq("difficulty", difficulty);
-    const ids = (allOfDifficulty ?? []).map((q: any) => q.id);
-    if (ids.length) await supabase.from("physical_used_questions").delete().eq("session_id", sessionId).in("question_id", ids);
-    candidates = await pickByDifficulty();
-  }
-
-  // The quiz may not have any question tagged at this exact difficulty at all
-  // (e.g. generated without a difficulty spread) — fall back to any unused
-  // question rather than blocking play on a tagging gap.
-  if (!candidates.length) {
-    const used = await usedIds();
-    const { data: anyPool } = await supabase.from("questions").select("id,text,options,correct_index").eq("quiz_id", quizId);
-    candidates = (anyPool ?? []).filter((q: any) => !used.has(q.id));
-    if (!candidates.length) {
-      const allIds = (anyPool ?? []).map((q: any) => q.id);
-      if (allIds.length) await supabase.from("physical_used_questions").delete().eq("session_id", sessionId).in("question_id", allIds);
-      candidates = anyPool ?? [];
-    }
-  }
-
-  if (!candidates.length) return { kind: "error", message: "no-questions" };
-
-  const q = candidates[Math.floor(Math.random() * candidates.length)];
-  await supabase.from("physical_used_questions").insert({ session_id: sessionId, question_id: q.id });
-  await supabase.from("physical_last_scan").upsert(
-    { session_id: sessionId, type_code: typeCode, question_id: q.id, dispensed_at: new Date().toISOString() },
-    { onConflict: "session_id,type_code" }
-  );
-  return { kind: "question", type, q: { ...q, options: q.options as string[] } };
+  const { data, error } = await (supabase.rpc as any)("st_draw", { p_session: sessionId, p_type: typeCode });
+  if (error) return { kind: "error", message: "network" };
+  if (!data) return { kind: "error", message: "no-questions" };
+  return { kind: "question", type, q: data as PhysicalQuestion };
 };

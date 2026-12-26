@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { X, Check, BookOpen } from "lucide-react";
-import { supabase } from "@/integrations/supabase/client";
+import { loadReview } from "@/lib/studentApi";
 import { cn } from "@/lib/utils";
 
 // ── What you missed ─────────────────────────────────────────────────────────
@@ -31,11 +31,9 @@ const MissedReview = ({ sessionId, studentId, ar, tone = "light", className }: P
   useEffect(() => {
     let cancelled = false;
     (async () => {
-      const { data: rows } = await supabase.from("question_responses")
-        .select("question_id,answer_index,is_correct,answered_at")
-        .eq("session_id", sessionId).eq("student_id", studentId)
-        .order("answered_at", { ascending: true });
-      if (cancelled || !rows) return;
+      const review = await loadReview(sessionId).catch(() => null);
+      if (cancelled || !review) return;
+      const { rows, questions } = review;
       setTotal({ answered: rows.length, right: rows.filter(r => r.is_correct).length });
       const wrong = new Map<string, { picked: number; times: number }>();
       const rightAfter = new Set<string>();
@@ -48,10 +46,7 @@ const MissedReview = ({ sessionId, studentId, ar, tone = "light", className }: P
         } else if (wrong.has(r.question_id)) rightAfter.add(r.question_id);
       }
       if (wrong.size === 0) { setMissed([]); return; }
-      const { data: qs } = await supabase.from("questions")
-        .select("id,text,options,correct_index,image_url").in("id", [...wrong.keys()]);
-      if (cancelled) return;
-      const byId = new Map((qs ?? []).map(q => [q.id, { ...q, options: Array.isArray(q.options) ? q.options as string[] : [] } as Q]));
+      const byId = new Map<string, Q>(questions.map(q => [q.id, { ...q, options: Array.isArray(q.options) ? q.options as string[] : [] } as Q]));
       const list: Missed[] = [];
       for (const [id, w] of wrong) {
         const q = byId.get(id);

@@ -3,7 +3,7 @@ import { NAFS_LEVELS } from "@/lib/nafs";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { toast } from "@/components/ui/sonner";
-import { supabase } from "@/integrations/supabase/client";
+import { loadQuestions, loadReview, newAttempt, sendAnswer, watchRoom, type PhoneQuestion } from "@/lib/studentApi";
 import { GainChip } from "@/components/game/GameFeedback";
 import { cn } from "@/lib/utils";
 import { Star, LogOut } from "lucide-react";
@@ -15,15 +15,12 @@ import { PaperSheet } from "@/components/site/PaperSheet";
 import { ClassicPodium } from "@/components/game/ClassicPodium";
 import MissedReview from "@/components/game/MissedReview";
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; position: number; image_url?: string; nafs_level?: string | null };
+type Q = PhoneQuestion;
 type Phase = "waiting" | "question" | "answered" | "finished" | "done";
 
 const fmt = (n: number) => n.toLocaleString();
 
-
-// Kahoot-style speed scoring: faster correct answers earn more, floor at MIN_POINTS
-const MAX_POINTS = 1000;
-const MIN_POINTS = 100;
+// Speed scoring (100 to 1000 points, faster earns more) happens on the server, in st_answer.
 
 // DEV-ONLY PREVIEW HARNESS — /join/preview?preview=1&mode=classic&phase=waiting|question|answered|finished|done
 // (&lang=ar for Arabic, &pick=1 to hold a right answer, &pick=0 a wrong one)
@@ -78,18 +75,21 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
   const [phase, setPhase] = useState<Phase>(isPreview ? ((searchParams.get("phase") as any) ?? "waiting") : "waiting");
   const previewPick = isPreview && searchParams.get("pick") != null ? Number(searchParams.get("pick")) : null;
   const [picked,   setPicked]   = useState<number | null>(previewPick);
+  const ar = session?.settings?.lang === "ar";
   // what the last answer earned, for the feedback strip under the answers
   const [result,   setResult]   = useState<{ correct: boolean; points: number; timeout: boolean } | null>(
     previewPick != null ? { correct: previewPick === MOCK_Q.correct_index, points: previewPick === MOCK_Q.correct_index ? 840 : 0, timeout: false } : null);
   const [currentQ, setCurrentQ] = useState<Q | null>(isPreview ? MOCK_Q : null);
   const [qSeed,    setQSeed]    = useState(0);
   const startedAtRef = useRef<number>(isPreview ? Date.now() : 0);
-  const askedCount   = useRef(0);
+  const attemptRef   = useRef("");   // one per question shown (see sendAnswer)
+  const statusRef    = useRef<string>();
+  const [loadTry, setLoadTry] = useState(0);
+  const [asked, setAsked] = useState(0);   // the number on the question
   // Homework (settings.assign) and Nafs practice: every question once (Nafs in
   // level order, homework at random), picking up after a reload from what this
   // student has already answered.
   const answeredIds  = useRef<Set<string>>(new Set());
-  const studentsRef  = useRef<any[]>([]);
   const submitRef     = useRef<(idx: number) => void>(() => {});
 
   useEffect(() => {
@@ -105,41 +105,26 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
       setPhase((searchParams.get("phase") as any) ?? "waiting");
       return;
     }
+    let gone = false;
     (async () => {
-      const { data: s } = await supabase.from("game_sessions").select("*, quizzes(id, title)").eq("id", sessionId).maybeSingle();
-      setSession(s);
-      if (s?.quiz_id) {
-        const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
-        setQuestions((qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] })));
-      }
-      if (studentId) {
-        const { data: rs } = await supabase.from("question_responses").select("question_id").eq("session_id", sessionId).eq("student_id", studentId);
-        answeredIds.current = new Set((rs ?? []).map((r: any) => r.question_id));
-        askedCount.current = answeredIds.current.size;
-      }
-      const { data: ss } = await supabase.from("game_students").select("*").eq("session_id", sessionId).order("crypto", { ascending: false });
-      setStudents(ss ?? []);
-      setMe((ss ?? []).find((x: any) => x.id === studentId) ?? null);
-    })();
-  }, [sessionId, studentId]);
+      // what's already answered first, so a reload never re-asks a homework question
+      const { rows } = await loadReview(sessionId);
+      if (gone) return;
+      answeredIds.current = new Set(rows.map(r => r.question_id));
+      setAsked(rows.length);
+      const qs = await loadQuestions(sessionId);
+      if (!gone) setQuestions(qs);
+    })().catch(() => { if (!gone) setTimeout(() => setLoadTry(n => n + 1), 2000); });
+    return () => { gone = true; };
+  }, [sessionId, studentId, loadTry]);
 
-  studentsRef.current = students;
-
-  // realtime
+  // the game and the class, live
   useEffect(() => {
     if (!sessionId || isPreview) return;
-    const ch = supabase.channel(`cl-game-${sessionId}`)
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_sessions", filter: `id=eq.${sessionId}` },
-        (p: any) => setSession((prev: any) => ({ ...prev, ...p.new })))
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_students", filter: `session_id=eq.${sessionId}` },
-        async () => {
-          const { data: ss } = await supabase.from("game_students").select("*").eq("session_id", sessionId).order("crypto", { ascending: false });
-          setStudents(ss ?? []);
-          const m = (ss ?? []).find((x: any) => x.id === studentId);
-          if (m) setMe(m);
-        })
-      .subscribe();
-    return () => { supabase.removeChannel(ch); };
+    return watchRoom(sessionId, {
+      session: setSession,
+      roster: r => { if (r) { setStudents(r.students); setMe(r.me); } },
+    });
   }, [sessionId, studentId]);
 
   // status sync
@@ -181,7 +166,8 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
     setCurrentQ(next);
     setPicked(null);
     setResult(null);
-    askedCount.current += 1;
+    attemptRef.current = newAttempt();
+    setAsked(n => n + 1);
     startedAtRef.current = Date.now();
   }, [phase, qSeed, questions]);
 
@@ -195,27 +181,24 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
     if (picked !== null || !currentQ || !me || !sessionId) return;
     playSelect();
     setPicked(idx);
-    answeredIds.current.add(currentQ.id);
-    const correct = idx === currentQ.correct_index;
-    const elapsed = (Date.now() - startedAtRef.current) / 1000;
-    const timeFrac = Math.max(0, Math.min(1, 1 - elapsed / duration));
-    const points = correct ? Math.round(MIN_POINTS + (MAX_POINTS - MIN_POINTS) * timeFrac) : 0;
-    setResult({ correct, points, timeout: idx < 0 });
-    if (correct) playCorrect(); else playWrong();
-    if (!isPreview) {
-      await supabase.from("question_responses").insert({
-        session_id: sessionId, student_id: me.id, question_id: currentQ.id,
-        question_index: askedCount.current, answer_index: idx, is_correct: correct,
-      });
-      await supabase.from("game_students").update({
-        crypto: me.crypto + points,
-        total_answers: me.total_answers + 1,
-        correct_answers: me.correct_answers + (correct ? 1 : 0),
-      }).eq("id", me.id);
-    } else {
-      setMe((prev: any) => ({ ...prev, crypto: prev.crypto + points, total_answers: prev.total_answers + 1, correct_answers: prev.correct_answers + (correct ? 1 : 0) }));
+    const attempt = attemptRef.current;
+    // The server knows the right answer and the points; the phone finds out here.
+    const r = isPreview
+      ? { correct: idx === MOCK_Q.correct_index, correct_index: MOCK_Q.correct_index!, points: idx === MOCK_Q.correct_index ? 840 : 0, me }
+      : await sendAnswer(sessionId, currentQ.id, idx, attempt, Date.now() - startedAtRef.current);
+    if (attempt !== attemptRef.current) return;
+    if (!r) {
+      if (statusRef.current !== "running") return;
+      toast.error(ar ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again");
+      if (idx < 0) setPhase("answered"); else setPicked(null);
+      return;
     }
-    setTimeout(() => setPhase("answered"), 700);
+    answeredIds.current.add(currentQ.id);
+    setCurrentQ(q => q && { ...q, correct_index: r.correct_index });
+    setResult({ correct: r.correct, points: r.points, timeout: idx < 0 });
+    if (r.correct) playCorrect(); else playWrong();
+    setMe(r.me);
+    setTimeout(() => setPhase(p => (p === "question" ? "answered" : p)), 700);
   };
   submitRef.current = submit;
 
@@ -236,13 +219,13 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
     return () => clearTimeout(t);
   }, [phase]);
 
+  statusRef.current = session?.status;
   if (!session) return (
     <div className="min-h-[100dvh] grid place-items-center" style={{ background: CREAM }}>
       <Buddy shape="pebble" color={TEAL} mood="smile" faceColor={CREAM} className="w-16 animate-pulse" />
     </div>
   );
 
-  const ar = session.settings?.lang === "ar";
   const NB = "border-2 border-[hsl(var(--nb-border))]";
 
   return (
@@ -308,10 +291,10 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
         {/* QUESTION / ANSWERED ──────────────────────────────────────────────── */}
         {(phase === "question" || phase === "answered") && currentQ && (
           <div className="flex-1 flex flex-col max-w-md mx-auto w-full pt-3 pb-5 gap-5 min-h-0">
-            <PaperSheet color="#FFFDF6" tilt={-1.2} edge={askedCount.current} className="shrink-0">
+            <PaperSheet color="#FFFDF6" tilt={-1.2} edge={asked} className="shrink-0">
               <div className="px-6 pt-5 pb-6">
                 <span className="block text-center text-[12px] font-black tracking-wide" style={{ color: TEAL }}>
-                  {ar ? `سؤال ${Math.max(1, askedCount.current)}` : `Question ${Math.max(1, askedCount.current)}`}
+                  {ar ? `سؤال ${Math.max(1, asked)}` : `Question ${Math.max(1, asked)}`}
                 </span>
                 {currentQ.image_url && (
                   <img src={currentQ.image_url} alt="" className="mt-3 max-h-[22vh] w-auto object-contain rounded-xl mx-auto" />
@@ -333,7 +316,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
                 const a = ANSWERS[i % ANSWERS.length];
                 const isCorrect = i === currentQ.correct_index;
                 const isPicked = picked === i;
-                const shown = picked !== null;
+                const shown = picked !== null && currentQ.correct_index != null;
                 const dim = shown && !isCorrect && !isPicked;
                 return (
                   <div key={i} className="grid" style={{ animation: `fade-up 0.35s cubic-bezier(0.16,1,0.3,1) ${i * 60}ms both` }}>
@@ -343,7 +326,7 @@ const ClassicGame = ({ sessionId, studentId }: Props) => {
                     className={cn(
                       "relative rounded-[26px] px-3 pt-10 pb-4 flex items-center justify-center text-center font-extrabold text-[16px] leading-snug transition-all duration-300",
                       NB,
-                      !shown && "active:translate-x-[3px] active:translate-y-[3px] active:shadow-none",
+                      !shown && (isPicked ? "translate-x-[3px] translate-y-[3px] !shadow-none" : "active:translate-x-[3px] active:translate-y-[3px] active:shadow-none"),
                       shown && isCorrect ? "scale-[1.03] shadow-[6px_6px_0_0_hsl(var(--nb-border))]" : "shadow-[4px_4px_0_0_hsl(var(--nb-border))]",
                     )}
                     style={{ background: a.bg, color: a.fg, opacity: dim ? 0.28 : 1 }}

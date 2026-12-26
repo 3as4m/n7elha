@@ -1,12 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { supabase } from "@/integrations/supabase/client";
+import { findSession, forgetStudent, joinGame, loadRoster, savedStudentId } from "@/lib/studentApi";
 import { passwordChoices as cryptoPasswordChoices } from "@/lib/cryptoRush";
 import { toast } from "@/components/ui/sonner";
 import { cn } from "@/lib/utils";
 import logoMark from "@/assets/logo-mark.png";
-import { hueForJoinIndex } from "@/lib/paintFight";
 import { Seo } from "@/components/Seo";
 import { Avatar } from "@/components/Avatar";
 import { isAssignment, assignmentClosed } from "@/lib/assign";
@@ -168,15 +167,11 @@ const Join = () => {
 
   const validateCode = async (c: string) => {
     setLoading(true);
-    const { data, error } = await supabase
-      .from("game_sessions")
-      .select("*")
-      .eq("code", c)
-      .in("status", ["lobby", "running"])
-      .maybeSingle();
+    let data: any = null;
+    try { data = await findSession(c); } catch { /* treated as a wrong code */ }
     setLoading(false);
     submitting.current = false;
-    if (error || !data) {
+    if (!data) {
       toast.error(ar ? "رمز غير صحيح" : "Invalid code");
       setCells(["", "", "", ""]);
       setTimeout(() => r0.current?.focus(), 50);
@@ -189,11 +184,10 @@ const Join = () => {
     }
     // Already in this game on this phone (tab closed, page reloaded, code
     // typed again): go back in as the same player, not a second one.
-    const saved = localStorage.getItem(`hash_student_${data.id}`);
-    if (saved) {
-      const { data: row } = await supabase.from("game_students").select("id,approved").eq("id", saved).maybeSingle();
-      if (row && row.approved !== false) { nav(`/join/${data.id}`); return; }
-      localStorage.removeItem(`hash_student_${data.id}`);
+    if (savedStudentId(data.id)) {
+      const r = await loadRoster(data.id).catch(() => null);
+      if (r) { nav(`/join/${data.id}`); return; }
+      forgetStudent(data.id);
     }
     setSession(data);
     setStage("name");
@@ -250,42 +244,21 @@ const Join = () => {
 
   const doInsert = async (sess: any, playerName: string, password: string) => {
     try {
-      // Same name already in the game: once it's running that's this student
-      // on a new phone or a cleared browser, so hand them their player back
-      // (score intact). In the lobby it's more likely two kids with one name.
-      const { data: same } = await supabase.from("game_students").select("id,name,approved")
-        .eq("session_id", sess.id).ilike("name", playerName.trim());
-      const match = (same ?? []).find(s => s.approved !== false && s.name.trim().toLowerCase() === playerName.trim().toLowerCase());
-      if (match) {
-        const { data: fresh } = await supabase.from("game_sessions").select("status").eq("id", sess.id).maybeSingle();
-        if (fresh?.status === "running") {
-          localStorage.setItem(`hash_student_${sess.id}`, match.id);
-          toast(ar ? "رجعت إلى اللعبة" : "Welcome back");
-          nav(`/join/${sess.id}`);
-          return;
-        }
-        toast.error(ar ? "هذا الاسم مستخدم، اختر اسمًا آخر" : "That name is taken, pick another");
+      const r = await joinGame(sess.id, { name: playerName, password, color: avatarColorIdx, face: avatarFaceIdx });
+      if (r.error !== undefined) {
+        toast.error({
+          name: ar ? "اكتب اسمك" : "Type your name",
+          closed: ar ? "انتهت هذه اللعبة" : "This game is over",
+          taken: ar ? "هذا الاسم مستخدم، اختر اسمًا آخر" : "That name is taken, pick another",
+          active: ar ? "هذا الاسم يلعب الآن من جهاز آخر. اختر اسمًا آخر، أو انتظر نصف دقيقة إذا كنت أنت" : "That name is playing on another phone right now. Pick another, or wait half a minute if it's you",
+          full: ar ? "اللعبة ممتلئة" : "This game is full",
+        }[r.error]);
         setStage("name");
         return;
       }
-      const payload: any = {
-        session_id: sess.id, name: playerName.trim(), password,
-        avatar_color: avatarColorIdx, avatar_face: avatarFaceIdx,
-      };
-      if (sess.settings?.mode === "humansvszombies") {
-        // Everyone joins human; the first zombies are drawn at Start.
-        payload.team = "human";
-      }
-      if (sess.settings?.mode === "paintfight") {
-        const { count } = await supabase.from("game_students").select("id", { count: "exact", head: true }).eq("session_id", sess.id);
-        payload.fight_hue = hueForJoinIndex(count ?? 0);
-      }
-      const { data: student, error } = await supabase
-        .from("game_students")
-        .insert(payload)
-        .select().single();
-      if (error) throw error;
-      localStorage.setItem(`hash_student_${sess.id}`, student.id);
+      // The same name in a running game is that student on a new phone or a
+      // cleared browser: they get their player back, score intact.
+      if (r.back) toast(ar ? "رجعت إلى اللعبة" : "Welcome back");
       nav(`/join/${sess.id}`);
     } catch (err: any) {
       toast.error(err.message || (ar ? "تعذّر الانضمام" : "Could not join"));

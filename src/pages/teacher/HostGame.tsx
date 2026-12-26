@@ -382,7 +382,7 @@ const HostGame = () => {
       // first question, so tower widths match the roster at Start.
       const { data: cur } = await supabase.from("game_sessions").select("settings").eq("id", sessionId).maybeSingle();
       await supabase.from("game_sessions").update({ settings: { ...readSettings(cur?.settings), lfMode, lfTeams } }).eq("id", sessionId);
-      await supabase.rpc("lava_floor_assign", { p_session_id: sessionId });
+      await (supabase.rpc as any)("lava_host_assign", { p_session_id: sessionId });
       await supabase.from("lava_state").upsert({ session_id: sessionId, level: LAVA_START, rate: MIN_RATE, at: new Date().toISOString(), erupt_at: null });
     }
     await supabase.from("game_sessions").update(patch).eq("id", sessionId);

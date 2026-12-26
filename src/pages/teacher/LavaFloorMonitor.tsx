@@ -15,7 +15,7 @@ import { LavaHud, type FeedItem } from "@/components/game/LavaHud";
 // ── Lava Floor — projector ───────────────────────────────────────────────────
 // This screen owns the lava: it moves it, writes a snapshot to lava_state for
 // the phones every few seconds, fires the eruptions, and referees the towers
-// (lava_floor_referee) when one goes under or earns its way out. Phones only
+// (lava_host_referee) when one goes under or earns its way out. Phones only
 // send answers. Rules live in lavaFloor.ts.
 
 
@@ -94,11 +94,11 @@ const LavaFloorMonitor = ({ session, sessionId }: Props) => {
         lastBricks.current.set(s.id, s.crypto ?? 0);
       }
       studentsRef.current = list;
-      if (list.some(s => !s.lf_tower)) supabase.rpc("lava_floor_assign", { p_session_id: sessionId }).then(undefined, () => {});
+      if (list.some(s => !s.lf_tower)) (supabase.rpc as any)("lava_host_assign", { p_session_id: sessionId }).then(undefined, () => {});
     };
 
     (async () => {
-      await supabase.rpc("lava_floor_assign", { p_session_id: sessionId }).then(undefined, () => {});
+      await (supabase.rpc as any)("lava_host_assign", { p_session_id: sessionId }).then(undefined, () => {});
       const { data: ls } = await supabase.from("lava_state").select("*").eq("session_id", sessionId).maybeSingle();
       if (ls) {
         // picking up after a reload: carry the lava on from its last snapshot
@@ -188,7 +188,7 @@ const LavaFloorMonitor = ({ session, sessionId }: Props) => {
           if (!wantDunk && !wantOut) continue;
           if (now - (pendingRef.current.get(t.id) ?? 0) < 1500) continue;
           pendingRef.current.set(t.id, now);
-          supabase.rpc("lava_floor_referee", { p_tower: t.id, p_lava: lavaRef.current, p_need: climbNeed(t.width) }).then(undefined, () => {});
+          (supabase.rpc as any)("lava_host_referee", { p_tower: t.id, p_lava: lavaRef.current, p_need: climbNeed(t.width) }).then(undefined, () => {});
         }
       }
 

@@ -1,18 +1,18 @@
-import { useEffect, useRef, useState, useCallback, useMemo } from "react";
+import { useEffect, useRef, useState, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { toast } from "@/components/ui/sonner";
 import { supabase } from "@/integrations/supabase/client";
+import { asStudent, loadQuestions, newAttempt, sendAnswer, watchRoom, type PhoneQuestion } from "@/lib/studentApi";
 import { GainChip } from "@/components/game/GameFeedback";
 import { cn } from "@/lib/utils";
 import { BombIcon } from "@/components/BombIcon";
 import { Trophy, Zap, Check, X as XIcon, ChevronLeft, ChevronRight } from "lucide-react";
 import { playSelect, playCorrect, playWrong, playExplode, playGameOver, playHackAlert, primeAudio } from "@/lib/sound";
-import { POINTS_PER_CORRECT, PASS_SECONDS, BOOM_KEEP, pickTargets, fuseBurn, type Bomb, type FeedEvent } from "@/lib/passIt";
+import { PASS_SECONDS, pickTargets, fuseBurn, type Bomb, type FeedEvent } from "@/lib/passIt";
 import { Avatar } from "@/components/Avatar";
 import MissedReview from "@/components/game/MissedReview";
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; image_url?: string };
 type Phase = "waiting" | "question" | "answered" | "passing" | "exploded" | "done";
 
 
@@ -36,11 +36,11 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
   const navigate = useNavigate();
   const { i18n } = useTranslation();
   const [session, setSession]       = useState<any>(null);
-  const [questions, setQuestions]   = useState<Q[]>([]);
+  const [questions, setQuestions]   = useState<PhoneQuestion[]>([]);
   const [students, setStudents]     = useState<any[]>([]);
   const [me, setMe]                 = useState<any>(null);
   const [phase, setPhase]           = useState<Phase>("waiting");
-  const [currentQ, setCurrentQ]     = useState<Q | null>(null);
+  const [currentQ, setCurrentQ]     = useState<PhoneQuestion | null>(null);
   const [picked, setPicked]         = useState<number | null>(null);
   const [timeLeft, setTimeLeft]     = useState(20);
   const [qSeed, setQSeed]           = useState(0);
@@ -56,12 +56,15 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
   const [blasts, setBlasts] = useState(0);
 
   const qStartRef    = useRef(Date.now());
-  const askedRef     = useRef(0);
   const pickedRef    = useRef<number | null>(null);
+  const attemptRef   = useRef("");  // one id per question shown
+  const aliveRef     = useRef(true);
+  const phaseRef     = useRef<Phase>("waiting");
+  const bombsRef     = useRef<Bomb[]>([]);
+  const answerRef    = useRef<(idx: number) => void>(() => {});
   const passedRef    = useRef(false);
   const studentsRef  = useRef<any[]>([]);
   studentsRef.current = students;
-  const pointsRef = useRef(0);
   const myBombIdRef = useRef<string | null>(null);
   const passChRef = useRef<ReturnType<typeof supabase.channel> | null>(null);
   const passTimerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -70,6 +73,8 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
   const settings        = session?.settings ?? {};
   const bombs: Bomb[]   = useMemo(() => Array.isArray(settings.bombs) ? settings.bombs : [], [settings.bombs]);
   const feed: FeedEvent[] = useMemo(() => Array.isArray(settings.hpFeed) ? settings.hpFeed : [], [settings.hpFeed]);
+  phaseRef.current = phase;
+  bombsRef.current = bombs;
   const myBomb          = bombs.find(b => b.holderId === studentId) ?? null;
   const hasBomb         = !!myBomb;
   // The fuse is hidden on purpose: the drawing burns down, no seconds.
@@ -79,28 +84,32 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
     .map(b => students.find(s => s.id === b.holderId)).filter(Boolean), [bombs, students, studentId]);
   const nameOf = (id: string | null) => students.find(s => s.id === id)?.name ?? null;
 
-  // ── Initial load ─────────────────────────────────────────────────────────
+  // ── Load + live updates ──────────────────────────────────────────────────
   useEffect(() => {
+    aliveRef.current = true;
     // Prime audio on first user gesture (required by iOS Safari)
     const onFirstTouch = () => { primeAudio(); window.removeEventListener("pointerdown", onFirstTouch); };
     window.addEventListener("pointerdown", onFirstTouch, { once: true });
 
-    (async () => {
-      const { data: s } = await supabase.from("game_sessions").select("*, quizzes(id,title)").eq("id", sessionId).maybeSingle();
-      setSession(s);
-      if (s?.quiz_id) {
-        const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
-        setQuestions((qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] })));
-      }
-      const { data: ss } = await supabase.from("game_students").select("*").eq("session_id", sessionId).order("crypto", { ascending: false });
-      setStudents(ss ?? []);
-      setMe((ss ?? []).find((x: any) => x.id === studentId) ?? null);
-    })();
+    let retry: ReturnType<typeof setTimeout> | undefined;
+    const fetchQuestions = () => loadQuestions(sessionId).then(
+      qs => { if (aliveRef.current) setQuestions(qs); },
+      () => { if (aliveRef.current) retry = setTimeout(fetchQuestions, 2000); },
+    );
+    fetchQuestions();
+    // A null roster means this player was removed; Game.tsx handles that.
+    const stop = watchRoom(sessionId, {
+      session: s => setSession(s),
+      roster: r => { if (r) { setStudents(r.students); setMe(r.me); } },
+    });
 
-    return () => { window.removeEventListener("pointerdown", onFirstTouch); };
-  }, [sessionId, studentId]);
-
-  useEffect(() => { if (me) pointsRef.current = me.crypto ?? 0; }, [me?.crypto]); // eslint-disable-line react-hooks/exhaustive-deps
+    return () => {
+      aliveRef.current = false;
+      clearTimeout(retry);
+      stop();
+      window.removeEventListener("pointerdown", onFirstTouch);
+    };
+  }, [sessionId]);
 
   // Pass requests go to the projector, which moves the bomb (passIt.ts).
   useEffect(() => {
@@ -128,8 +137,8 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
     return () => clearTimeout(t);
   }, [incoming]);
 
-  // A bomb went off in my hands: I halve my own points (each phone writes only
-  // its own row). Handled blast ids are remembered so a reload can't double it.
+  // A bomb went off in my hands: the server halves my points, one blast at a
+  // time. Handled blast ids are remembered so a reload doesn't replay it.
   useEffect(() => {
     const key = `passit_blasts_${sessionId}`;
     let done: string[] = [];
@@ -141,11 +150,16 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
     try { localStorage.setItem(key, JSON.stringify(done)); } catch { /* private mode */ }
     setBlasts(done.length);
     (async () => {
-      const { data: row } = await supabase.from("game_students").select("crypto").eq("id", studentId).maybeSingle();
-      let pts = row?.crypto ?? pointsRef.current;
-      for (let i = 0; i < mine.length; i++) pts = Math.floor(pts * BOOM_KEEP);
-      pointsRef.current = pts;
-      await supabase.from("game_students").update({ crypto: pts }).eq("id", studentId);
+      for (const e of mine) {
+        // The server counts each blast once, so trying again is safe.
+        for (let i = 0; i < 4; i++) {
+          try {
+            const row = await asStudent(sessionId, "st_boom", { p_event: e.id });
+            if (row && aliveRef.current) setMe(row);
+            break;
+          } catch { await new Promise(r => setTimeout(r, 800 * (i + 1))); }
+        }
+      }
     })();
     setPhase("exploded");
   }, [feed]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -155,22 +169,6 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
     const t = setInterval(() => setNow(Date.now()), 250);
     return () => clearInterval(t);
   }, []);
-
-  // ── Realtime ──────────────────────────────────────────────────────────────
-  useEffect(() => {
-    const ch = supabase.channel(`hp-game-${sessionId}`)
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_sessions", filter: `id=eq.${sessionId}` },
-        (p: any) => setSession((prev: any) => ({ ...prev, ...p.new })))
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_students", filter: `session_id=eq.${sessionId}` },
-        async () => {
-          const { data: ss } = await supabase.from("game_students").select("*").eq("session_id", sessionId).order("crypto", { ascending: false });
-          setStudents(ss ?? []);
-          const m = (ss ?? []).find((x: any) => x.id === studentId);
-          if (m) setMe(m);
-        })
-      .subscribe();
-    return () => { supabase.removeChannel(ch); };
-  }, [sessionId, studentId]);
 
   // ── Session status sync ───────────────────────────────────────────────────
   useEffect(() => {
@@ -212,7 +210,7 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
     setCurrentQ(next);
     setPicked(null);
     pickedRef.current = null;
-    askedRef.current += 1;
+    attemptRef.current = newAttempt();
     qStartRef.current = Date.now();
   }, [phase, qSeed, questions.length]);
 
@@ -228,7 +226,7 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
       const elapsed = (Date.now() - qStartRef.current) / 1000;
       const left = Math.max(0, Math.ceil(duration - elapsed));
       setTimeLeft(left);
-      if (left <= 0 && pickedRef.current === null) { clearInterval(t); if (sessionStatusRef.current !== "finished") handleAnswer(-1); }
+      if (left <= 0 && pickedRef.current === null) { clearInterval(t); if (sessionStatusRef.current !== "finished") answerRef.current(-1); }
     }, 200);
     return () => clearInterval(t);
   }, [timerEnabled, phase, currentQ, duration]);
@@ -284,50 +282,46 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
   }, [bombs, phase]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // ── Answer handler ────────────────────────────────────────────────────────
-  const handleAnswer = useCallback((idx: number) => {
+  // The server marks and scores the pick; nothing is revealed until it replies.
+  const handleAnswer = async (idx: number) => {
     if (!currentQ || !me) return;
     if (pickedRef.current !== null) return;
     pickedRef.current = idx;
-
-    const correct = idx === currentQ.correct_index;
-    playSelect();
-    if (correct) playCorrect(); else playWrong();
     setPicked(idx);
+    playSelect();
 
-    if (correct) {
-      // Award points fire-and-forget
-      pointsRef.current += POINTS_PER_CORRECT;
-      supabase.from("game_students").update({
-        crypto: pointsRef.current,
-        correct_answers: (me.correct_answers ?? 0) + 1,
-        total_answers: (me.total_answers ?? 0) + 1,
-      }).eq("id", me.id).then(undefined, () => {});
+    const question = currentQ;
+    const attempt = attemptRef.current;
+    const hadBomb = hasBomb;
+    const r = await sendAnswer(sessionId, question.id, idx, attempt, Date.now() - qStartRef.current);
+    if (!aliveRef.current) return;
+    if (r) setMe(r.me);
+    // Still the question on screen? A bomb may have gone off while waiting.
+    const current = () => aliveRef.current && sessionStatusRef.current === "running"
+      && attemptRef.current === attempt && phaseRef.current === "question";
+    if (!current()) return;
 
-      if (hasBomb) {
-        // Choices: players who don't already hold a bomb.
-        const ids = pickTargets(studentsRef.current.map((s: any) => s.id), bombs, studentId, Math.random);
-        const targets = ids.map(id => studentsRef.current.find((s: any) => s.id === id)).filter(Boolean);
-        if (targets.length) {
-          setPassTargets(targets);
-          setTimeout(() => { if (sessionStatusRef.current !== "finished") setPhase("passing"); }, 600);
-        } else {
-          setTimeout(() => { if (sessionStatusRef.current !== "finished") setPhase("answered"); }, 700);
-        }
-      } else {
-        setTimeout(() => { if (sessionStatusRef.current !== "finished") setPhase("answered"); }, 700);
-      }
-    } else {
-      supabase.from("game_students").update({
-        total_answers: (me.total_answers ?? 0) + 1,
-      }).eq("id", me.id).then(undefined, () => {});
-      setTimeout(() => { if (sessionStatusRef.current !== "finished") setPhase("answered"); }, 700);
+    if (!r) {
+      if (idx < 0) { setQSeed(s => s + 1); return; }
+      pickedRef.current = null;
+      setPicked(null);
+      qStartRef.current = Date.now(); // a fresh countdown for the retry
+      toast.error((session?.settings?.lang ?? i18n.language) === "ar" ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again");
+      return;
     }
 
-    supabase.from("question_responses").insert({
-      session_id: sessionId, student_id: me.id, question_id: currentQ.id,
-      question_index: askedRef.current, answer_index: idx, is_correct: correct,
-    }).then(undefined, () => {});
-  }, [currentQ, me, hasBomb, bombs, studentId, sessionId]);
+    setCurrentQ({ ...question, correct_index: r.correct_index });
+    if (r.correct) playCorrect(); else playWrong();
+
+    // Right with a bomb in hand: choose among players who don't already hold one.
+    const targets = r.correct && hadBomb
+      ? pickTargets(studentsRef.current.map((s: any) => s.id), bombsRef.current, studentId, Math.random)
+        .map(id => studentsRef.current.find((s: any) => s.id === id)).filter(Boolean)
+      : [];
+    if (targets.length) setPassTargets(targets);
+    setTimeout(() => { if (current()) setPhase(targets.length ? "passing" : "answered"); }, targets.length ? 600 : 700);
+  };
+  answerRef.current = handleAnswer;
 
   const submit = (idx: number) => { if (pickedRef.current !== null) return; handleAnswer(idx); };
 
@@ -475,7 +469,8 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
                 {currentQ.options.map((opt, i) => {
                   const isCorrect = i === currentQ.correct_index;
                   const isPicked  = picked === i;
-                  const show      = picked !== null;
+                  const show      = currentQ.correct_index != null;
+                  const waiting   = !show && picked !== null;
                   const c = show && isCorrect ? { bg: PI.good, edge: "#15925F" }
                     : show && isPicked ? { bg: PI.bad, edge: "#B4213A" }
                     : ANSWER_COLORS[i % ANSWER_COLORS.length];
@@ -487,8 +482,9 @@ const HotPotatoGame = ({ sessionId, studentId }: Props) => {
                         show && isCorrect && "animate-answer-correct",
                         show && isPicked && !isCorrect && "animate-answer-wrong",
                         show && !isPicked && !isCorrect && "opacity-25",
+                        waiting && (isPicked ? "translate-y-1" : "opacity-50"),
                       )}
-                      style={{ background: c.bg, borderBottom: `6px solid ${c.edge}` }}>
+                      style={{ background: c.bg, borderBottom: `${waiting && isPicked ? 2 : 6}px solid ${c.edge}` }}>
                       {show && isCorrect && <Check className="absolute top-2 end-2 h-5 w-5" strokeWidth={3.5} />}
                       {show && isPicked && !isCorrect && <XIcon className="absolute top-2 end-2 h-5 w-5" strokeWidth={3.5} />}
                       {opt}

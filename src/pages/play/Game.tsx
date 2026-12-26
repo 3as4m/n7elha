@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useParams, useNavigate, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { toast } from "@/components/ui/sonner";
-import { supabase } from "@/integrations/supabase/client";
+import { asStudent, forgetStudent, loadQuestions, newAttempt, savedStudentId, sendAnswer, tellServer, watchRoom, type PhoneQuestion } from "@/lib/studentApi";
 import { GainChip } from "@/components/game/GameFeedback";
 import { Button } from "@/components/ui/button";
 import { Trophy } from "lucide-react";
@@ -25,7 +25,7 @@ import MissedReview from "@/components/game/MissedReview";
 import { AssignClock } from "@/components/game/AssignClock";
 import { isAssignment } from "@/lib/assign";
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; position: number };
+type Q = PhoneQuestion;
 
 // One printed line of the terminal. The waiting screen is an append-only log:
 // lines are pushed once and never removed, re-ordered or re-derived from state.
@@ -71,8 +71,9 @@ const Game = () => {
   const [output, setOutput] = useState<OutputResult | null>(null);
   const [currentQ, setCurrentQ] = useState<Q | null>(isPreview ? MOCK_Q : null);
   const [qSeed, setQSeed] = useState(0);
-  const studentId = sessionId ? (localStorage.getItem(`hash_student_${sessionId}`) ?? (isPreview ? "me" : null)) : null;
+  const studentId = sessionId ? (savedStudentId(sessionId) ?? (isPreview ? "me" : null)) : null;
   const startedAtRef = useRef<number>(0);
+  const submitRef = useRef<(idx: number) => void>(() => {});
 
   // Removed or renamed by the teacher. This channel is set up for every mode
   // (the mode components render below it), so it's the one place to notice.
@@ -88,16 +89,12 @@ const Game = () => {
     }
     if (!st.seen) return;
     st.seen = false;
-    localStorage.removeItem(`hash_student_${sessionId}`);
     toast.error(isAr ? "أخرجك المعلّم من اللعبة" : "Your teacher removed you from the game");
-    navigate("/join");
   };
   const sessionRef = useRef<any>(null);
   sessionRef.current = session;
-  const askedCount = useRef(0);
-  // Keep a ref to students so hack_events callback can read current names
-  // without causing the realtime channel to tear down on every score update.
-  const studentsRef = useRef<any[]>([]);
+  const attemptRef = useRef("");                     // one per question shown (see sendAnswer)
+  const [deck, setDeck] = useState<OutputResult[] | null>(null); // the cards dealt for the last right answer
   // Terminal log state. `students` is REPLACED wholesale (and re-sorted by crypto)
   // on every realtime event, so rendering the peer list straight off it made every
   // already-printed row re-mount/re-animate the moment a new player entered a name.
@@ -142,75 +139,38 @@ const Game = () => {
       setPhase(p);
       return;
     }
-    (async () => {
-      const { data: s } = await supabase.from("game_sessions").select("*, quizzes(id, title)").eq("id", sessionId).maybeSingle();
-      setSession(s);
-      if (s?.quiz_id) {
-        const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
-        setQuestions((qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] })));
-      }
-      const { data: ss } = await supabase.from("game_students").select("*").eq("session_id", sessionId).order("crypto", { ascending: false });
-      setStudents(ss ?? []);
-      checkStanding((ss ?? []).find((x: any) => x.id === studentId));
-      setMe((ss ?? []).find((x: any) => x.id === studentId) ?? null);
-    })();
+    if (!studentId) {
+      // never joined on this phone: only the code is needed, to send them to the join screen
+      return watchRoom(sessionId, { session: setSession });
+    }
+    // Every mode's component renders below this one and watches the same room
+    // (one shared connection), so this is also where a kick is noticed.
+    return watchRoom(sessionId, {
+      session: setSession,
+      roster: r => {
+        checkStanding(r?.me);
+        if (!r) {
+          // the saved player is gone (removed while away, or picked up on another phone)
+          forgetStudent(sessionId);
+          navigate("/join");
+          return;
+        }
+        setStudents(r.students);
+        setMe(r.me);
+      },
+      hack: targetId => { if (targetId === studentId) { playHackAlert(); setPhase("breach"); } },
+    });
   }, [sessionId, studentId]);
 
-  // Keep studentsRef in sync every render so closures always see current list
-  studentsRef.current = students;
-
-  // realtime — deps contain only stable values so the channel is created once
-  // and never torn down mid-game due to score updates changing `students`.
+  // Crypto Rush's own questions; the other modes load theirs.
+  const isCrypto = !!session && (!session.settings?.mode || session.settings.mode === "crypto_rush");
   useEffect(() => {
-    if (!sessionId || isPreview) return;
-    const ch = supabase.channel(`game-${sessionId}`)
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_sessions", filter: `id=eq.${sessionId}` },
-        (p: any) => setSession((prev: any) => ({ ...prev, ...p.new })))
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_students", filter: `session_id=eq.${sessionId}` },
-        async () => {
-          const { data: ss } = await supabase.from("game_students").select("*").eq("session_id", sessionId).order("crypto", { ascending: false });
-          setStudents(ss ?? []);
-          const m = (ss ?? []).find((x: any) => x.id === studentId);
-          if (m) setMe(m);
-          checkStanding(m);
-        })
-      .on("postgres_changes", { event: "INSERT", schema: "public", table: "hack_events", filter: `session_id=eq.${sessionId}` },
-        (p: any) => {
-          const ev = p.new;
-          // Use ref — not state — so this callback never causes channel re-creation
-          const hacker = studentsRef.current.find((x: any) => x.id === ev.hacker_id)?.name ?? "?";
-          const target = studentsRef.current.find((x: any) => x.id === ev.target_id)?.name ?? "?";
-          if (ev.success) {
-            if (ev.target_id === studentId) { playHackAlert(); setPhase("breach"); }
-          }
-        })
-      .subscribe();
-    return () => { supabase.removeChannel(ch); };
-  }, [sessionId, studentId]); // ← `students` removed: channel stays alive for the whole session
-
-  // A phone that sleeps or drops Wi-Fi misses realtime events (the game
-  // starting, ending, a kick). When it comes back, re-read the session and
-  // roster instead of trusting a stale screen.
-  useEffect(() => {
-    if (!sessionId || isPreview) return;
-    const resync = async () => {
-      if (document.visibilityState !== "visible") return;
-      const { data: s } = await supabase.from("game_sessions").select("*").eq("id", sessionId).maybeSingle();
-      if (s) setSession((prev: any) => ({ ...prev, ...s }));
-      const { data: ss } = await supabase.from("game_students").select("*").eq("session_id", sessionId).order("crypto", { ascending: false });
-      if (!ss) return;
-      setStudents(ss);
-      const m = ss.find((x: any) => x.id === studentId);
-      if (m) setMe(m);
-      checkStanding(m);
-    };
-    document.addEventListener("visibilitychange", resync);
-    window.addEventListener("online", resync);
-    return () => {
-      document.removeEventListener("visibilitychange", resync);
-      window.removeEventListener("online", resync);
-    };
-  }, [sessionId, studentId]);
+    if (!sessionId || !studentId || isPreview || !isCrypto || questions.length) return;
+    let gone = false;
+    const load = () => loadQuestions(sessionId).then(qs => { if (!gone) setQuestions(qs); }, () => { if (!gone) setTimeout(load, 2000); });
+    load();
+    return () => { gone = true; };
+  }, [sessionId, studentId, isCrypto]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Opened on a device that never joined this game: send it to the join
   // screen with the code filled in rather than a game with no player.
@@ -281,7 +241,7 @@ const Game = () => {
     setCurrentQ(next);
     setPicked(null);
     setOutput(null);
-    askedCount.current += 1;
+    attemptRef.current = newAttempt();
     startedAtRef.current = Date.now();
   }, [phase, qSeed, questions]);
 
@@ -297,7 +257,7 @@ const Game = () => {
       const elapsed = (Date.now() - startedAtRef.current) / 1000;
       const left = Math.max(0, Math.ceil(duration - elapsed));
       setTimeLeft(left);
-      if (left <= 0) { setPicked(p => p ?? -1); playWrong(); setPhase("wrong"); clearInterval(t); }
+      if (left <= 0) { submitRef.current(-1); clearInterval(t); }
     }, 200);
     return () => clearInterval(t);
   }, [phase, currentQ, duration, timerEnabled]);
@@ -314,34 +274,38 @@ const Game = () => {
     if (picked !== null || !currentQ || !me || !sessionId) return;
     playSelect();
     setPicked(idx);
-    const correct = idx === currentQ.correct_index;
-    if (correct) playCorrect(); else playWrong();
-    // Move on first, save after: the screen never waits on the network.
-    // A wrong answer goes straight to the red screen.
-    if (correct) setTimeout(() => setPhase("output"), 700);
-    else setPhase("wrong");
-    if (!isPreview) {
-      await supabase.from("question_responses").insert({
-        session_id: sessionId, student_id: me.id, question_id: currentQ.id,
-        question_index: askedCount.current, answer_index: idx, is_correct: correct,
-      });
-      await supabase.rpc("crypto_rush_answer", { p_student_id: me.id, p_correct: correct });
+    const attempt = attemptRef.current;
+    const r = isPreview
+      ? { correct: idx === MOCK_Q.correct_index, correct_index: MOCK_Q.correct_index!, deck: null, me }
+      : await sendAnswer(sessionId, currentQ.id, idx, attempt);
+    if (attempt !== attemptRef.current) return;
+    // hacked, or the game ended, while the answer was on its way: that screen stays
+    const move = (to: typeof phase) => setPhase(p => (p === "question" ? to : p));
+    if (!r) {
+      if (sessionRef.current?.status !== "running") return;
+      if (idx < 0) { move("answered"); return; }
+      toast.error(sessionRef.current?.settings?.lang === "ar" ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again");
+      setPicked(null);
+      return;
     }
+    setCurrentQ(q => q && { ...q, correct_index: r.correct_index });
+    setMe(r.me);
+    setDeck(r.deck ?? null);
+    if (r.correct) { playCorrect(); setTimeout(() => move("output"), 700); }
+    else { playWrong(); move("wrong"); }
   };
+  submitRef.current = submit;
 
   const nextQuestion = () => { setQSeed(s => s + 1); setPhase("question"); };
 
-  const onOutput = async (r: OutputResult) => {
+  // The server dealt the cards and pays out the one that was tapped.
+  const onOutput = async (r: OutputResult, index: number) => {
     setOutput(r);
     if (!me) return;
-    // Applied to the live balance on the server: a hack may have landed on
-    // this row since `me` was last read.
-    if ((r.kind === "flat" || r.kind === "mult") && !isPreview) {
-      await supabase.rpc("crypto_rush_reward", {
-        p_student_id: me.id,
-        p_flat: r.kind === "flat" ? r.value : 0,
-        p_mult: r.kind === "mult" ? r.value : 1,
-      });
+    if (!isPreview) {
+      const paid = asStudent<any>(sessionId!, "st_card", { p_index: index }).then(x => { if (x?.me) setMe(x.me); }, () => {});
+      // hacking and a new password are only allowed once the card is registered
+      if (r.kind === "hack" || r.kind === "password") await paid;
     }
     if (r.kind === "hack") { setPhase("hacking"); return; }
     if (r.kind === "password") { setPhase("repass"); return; }
@@ -482,7 +446,7 @@ const Game = () => {
               {currentQ.options.map((opt, i) => {
                 const isCorrect = i === currentQ.correct_index;
                 const isPicked  = picked === i;
-                const showResult = picked !== null;
+                const showResult = picked !== null && currentQ.correct_index != null;
 
                 let border = "hsl(120 100% 55% / 0.55)";
                 let color  = "hsl(120 90% 62%)";
@@ -503,6 +467,9 @@ const Game = () => {
                   } else {
                     opacity = 0.35;
                   }
+                } else if (isPicked) {
+                  color = "hsl(0 0% 96%)"; // sent, waiting for the verdict
+                  shadow = "";
                 }
 
                 return (
@@ -598,12 +565,12 @@ const Game = () => {
         })()}
 
         {phase === "output" && me && (
-          <OutputCards onPick={onOutput} picked={output} ar={ar} />
+          <OutputCards deck={deck ?? undefined} onPick={onOutput} picked={output} ar={ar} />
         )}
 
         {phase === "repass" && me && (
           <NewPassword ar={ar} current={me.password} onDone={async (pwd) => {
-            if (!isPreview) await supabase.from("game_students").update({ password: pwd }).eq("id", me.id);
+            if (!isPreview) tellServer(sessionId!, "st_password", { p_password: pwd });
             setMe((m: any) => m && { ...m, password: pwd });
             nextQuestion();
           }} />
@@ -611,7 +578,6 @@ const Game = () => {
 
         {phase === "hacking" && me && (
           <HackingFlow
-            me={me}
             students={students.filter(s => s.id !== me.id)}
             sessionId={sessionId!}
             onDone={nextQuestion}
@@ -624,14 +590,14 @@ const Game = () => {
         <WrongScreen
           ar={ar}
           timedOut={picked === -1}
-          answer={currentQ.options[currentQ.correct_index] ?? ""}
+          answer={currentQ.options[currentQ.correct_index ?? -1] ?? ""}
           onNext={nextQuestion}
         />
       )}
 
       {phase === "breach" && me && (
         <BreachModal me={me} ar={ar} onDone={async () => {
-          await supabase.from("game_students").update({ is_breached: false }).eq("id", me.id);
+          if (!isPreview) tellServer(sessionId!, "st_breach_done");
           nextQuestion();
         }} />
       )}

@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { toast } from "@/components/ui/sonner";
-import { supabase } from "@/integrations/supabase/client";
-import { playCorrect, playWrong, playBrick, playGameOver, primeAudio } from "@/lib/sound";
+import { asStudent, loadQuestions, newAttempt, sendAnswer, tellServer, watchRoom, type PhoneQuestion } from "@/lib/studentApi";
+import { playSelect, playCorrect, playWrong, playBrick, playGameOver, primeAudio } from "@/lib/sound";
 import MissedReview from "@/components/game/MissedReview";
 import { LavaBackdrop, LavaQuestionView, LavaWrongScreen } from "@/components/game/LavaPhone";
 import { LF_MODES, builtHeight, towerName, isOut, type LfMode, type Tower } from "@/lib/lavaFloor";
@@ -12,10 +12,10 @@ import { LF_MODES, builtHeight, towerName, isOut, type LfMode, type Tower } from
 // Just the questions. The game is played in the room, so the towers and the
 // lava are on the projector only. A correct answer lays a brick on the
 // student's tower (or, while it's under the lava, counts toward climbing out);
-// a wrong one shows the red screen with the right answer. The projector moves
+// a wrong one shows the red screen with the right answer. The server marks the
+// answer and lays the brick, so both show once it replies. The projector moves
 // the lava and referees; this screen only sends answers. Rules: lavaFloor.ts.
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; image_url?: string };
 type Phase = "waiting" | "question" | "correct" | "wrong" | "done";
 type Student = { id: string; name: string; lf_tower: string | null; crypto: number | null };
 
@@ -30,17 +30,19 @@ const LavaFloorGame = ({ sessionId, studentId }: Props) => {
   const navigate = useNavigate();
   const { i18n } = useTranslation();
   const [session, setSession] = useState<any>(null);
-  const [questions, setQuestions] = useState<Q[]>([]);
+  const [questions, setQuestions] = useState<PhoneQuestion[]>([]);
   const [students, setStudents] = useState<Student[]>([]);
   const [towers, setTowers] = useState<Tower[]>([]);
   const [phase, setPhase] = useState<Phase>("waiting");
-  const [q, setQ] = useState<Q | null>(null);
+  const [q, setQ] = useState<PhoneQuestion | null>(null);
   const [picked, setPicked] = useState<number | null>(null);
   const [timedOut, setTimedOut] = useState(false);
   const [timeLeft, setTimeLeft] = useState(0);
 
-  const deckRef = useRef<Q[]>([]);
-  const askedRef = useRef(0);
+  const deckRef = useRef<PhoneQuestion[]>([]);
+  const attemptRef = useRef("");  // one id per question shown
+  const aliveRef = useRef(true);
+  const answerRef = useRef<(idx: number) => void>(() => {});
   const qStartRef = useRef(0);
   const pickedRef = useRef<number | null>(null);
   const assignedRef = useRef(false);
@@ -53,43 +55,41 @@ const LavaFloorGame = ({ sessionId, studentId }: Props) => {
   const me = students.find(s => s.id === studentId) ?? null;
   const myTower = towers.find(t => t.id === me?.lf_tower) ?? null;
 
-  // ── load + realtime ────────────────────────────────────────────────────────
+  // ── load + live updates ────────────────────────────────────────────────────
   useEffect(() => {
+    aliveRef.current = true;
     const onFirstTouch = () => primeAudio();
     window.addEventListener("pointerdown", onFirstTouch, { once: true });
-    const loadStudents = async () => {
-      const { data } = await supabase.from("game_students")
-        .select("id,name,lf_tower,crypto").eq("session_id", sessionId).order("joined_at");
-      setStudents((data ?? []) as Student[]);
+    let retry: ReturnType<typeof setTimeout> | undefined;
+    const fetchQuestions = () => loadQuestions(sessionId).then(
+      qs => { if (aliveRef.current) setQuestions(qs); },
+      () => { if (aliveRef.current) retry = setTimeout(fetchQuestions, 2000); },
+    );
+    const loadTowers = () => {
+      asStudent<Tower[]>(sessionId, "st_towers")
+        .then(t => { if (t && aliveRef.current) setTowers(t); }, () => {}); // the next ping or poll tries again
     };
-    const loadTowers = async () => {
-      const { data } = await supabase.from("lava_towers").select("*").eq("session_id", sessionId).order("idx");
-      setTowers((data ?? []) as Tower[]);
+    fetchQuestions();
+    loadTowers();
+    // A null roster means this player was removed; Game.tsx handles that.
+    const stop = watchRoom(sessionId, {
+      session: s => setSession(s),
+      roster: r => { if (r) setStudents(r.students); },
+      towers: loadTowers,
+    });
+    return () => {
+      aliveRef.current = false;
+      clearTimeout(retry);
+      stop();
+      window.removeEventListener("pointerdown", onFirstTouch);
     };
-    (async () => {
-      const { data: s } = await supabase.from("game_sessions").select("*").eq("id", sessionId).maybeSingle();
-      setSession(s);
-      if (s?.quiz_id) {
-        const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
-        setQuestions((qs ?? []).map((x: any) => ({ ...x, options: Array.isArray(x.options) ? x.options : [] })));
-      }
-      await Promise.all([loadStudents(), loadTowers()]);
-    })();
-
-    const ch = supabase.channel(`lf-game-${sessionId}`)
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_sessions", filter: `id=eq.${sessionId}` },
-        (p: any) => setSession((prev: any) => ({ ...prev, ...p.new })))
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_students", filter: `session_id=eq.${sessionId}` }, loadStudents)
-      .on("postgres_changes", { event: "*", schema: "public", table: "lava_towers", filter: `session_id=eq.${sessionId}` }, loadTowers)
-      .subscribe();
-    return () => { window.removeEventListener("pointerdown", onFirstTouch); supabase.removeChannel(ch); };
   }, [sessionId]);
 
   // Joined after the start (or the host's assignment missed us): get a tower.
   useEffect(() => {
     if (session?.status !== "running" || !me || me.lf_tower || assignedRef.current) return;
     assignedRef.current = true;
-    supabase.rpc("lava_floor_assign", { p_session_id: sessionId }).then(undefined, () => { assignedRef.current = false; });
+    tellServer(sessionId, "st_tower_assign");
   }, [session?.status, me?.lf_tower]);
 
   // ── phase from the session ─────────────────────────────────────────────────
@@ -112,7 +112,7 @@ const LavaFloorGame = ({ sessionId, studentId }: Props) => {
     setPicked(null);
     setTimedOut(false);
     pickedRef.current = null;
-    askedRef.current += 1;
+    attemptRef.current = newAttempt();
     qStartRef.current = Date.now();
     setPhase("question");
   };
@@ -124,17 +124,36 @@ const LavaFloorGame = ({ sessionId, studentId }: Props) => {
     const t = setInterval(() => {
       const left = Math.max(0, Math.ceil(settings.timePerQ - (Date.now() - qStartRef.current) / 1000));
       setTimeLeft(left);
-      if (left <= 0) { clearInterval(t); answer(-1); }
+      if (left <= 0 && pickedRef.current === null) { clearInterval(t); answerRef.current(-1); }
     }, 200);
     return () => clearInterval(t);
   }, [phase, q, timerOn]);
 
-  const answer = (idx: number) => {
+  // The server marks the pick and lays the brick; nothing is revealed until it replies.
+  const answer = async (idx: number) => {
     if (!q || !me || pickedRef.current !== null) return;
     pickedRef.current = idx;
     setPicked(idx);
-    const correct = idx === q.correct_index;
-    if (correct) {
+    playSelect();
+
+    const question = q;
+    const attempt = attemptRef.current;
+    const r = await sendAnswer(sessionId, question.id, idx, attempt, Date.now() - qStartRef.current);
+    if (!aliveRef.current) return;
+    if (r) setStudents(list => list.map(s => (s.id === r.me.id ? r.me : s)));
+    if (attemptRef.current !== attempt || statusRef.current !== "running") return;
+
+    if (!r) {
+      if (idx < 0) { nextQuestion(); return; }
+      pickedRef.current = null;
+      setPicked(null);
+      qStartRef.current = Date.now(); // a fresh countdown for the retry
+      toast.error(ar ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again");
+      return;
+    }
+
+    setQ({ ...question, correct_index: r.correct_index });
+    if (r.correct) {
       playCorrect(); playBrick();
       navigator.vibrate?.(30);
       setPhase("correct");
@@ -144,12 +163,8 @@ const LavaFloorGame = ({ sessionId, studentId }: Props) => {
       setTimedOut(idx < 0);
       setPhase("wrong");   // straight to the red screen; it moves on by itself
     }
-    supabase.rpc("lava_floor_answer", { p_student_id: me.id, p_correct: correct }).then(undefined, () => {});
-    supabase.from("question_responses").insert({
-      session_id: sessionId, student_id: me.id, question_id: q.id,
-      question_index: askedRef.current, answer_index: idx, is_correct: correct,
-    }).then(undefined, () => {});
   };
+  answerRef.current = answer;
 
   const modeInfo = LF_MODES.find(m => m.id === mode)!;
   const font = { fontFamily: "'Outfit', 'Almarai', system-ui, sans-serif" };
@@ -205,7 +220,7 @@ const LavaFloorGame = ({ sessionId, studentId }: Props) => {
             : undefined}
           timerFrac={timerOn && phase === "question" ? timeLeft / settings.timePerQ : null} />
       )}
-      {phase === "wrong" && q && (
+      {phase === "wrong" && q?.correct_index != null && (
         <LavaWrongScreen ar={ar} answer={q.options[q.correct_index]} timedOut={timedOut} onDone={nextQuestion} />
       )}
     </div>

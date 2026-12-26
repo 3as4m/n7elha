@@ -69,15 +69,14 @@ const Landing = () => {
 
         statsKicker: "بالأرقام",
         stats: [
-          ["3X", "انتباه أكثر من الحصة العادية"],
-          ["16+", "نمط لعب تفاعلي"],
-          ["2X", "تحصيل علمي، بمتعة"],
+          ["23,000+", "سؤال جاهز في المكتبة"],
+          ["8", "أنماط لعب"],
+          ["12", "صفًّا دراسيًا، ومعها نافس"],
         ],
         libKicker: "المكتبة",
         libTitle: "المنهج كله، جاهز للعب",
         libBody: "دروس المنهج السعودي من كتب 1448، من الصف الأول الابتدائي إلى الثالث الثانوي، وتدريب نافس بمستوياته. اختر الدرس واضغط العب.",
         libMore: "وتبي أكثر؟ اكتب أي موضوع أو صوّر صفحة من الكتاب، ويولّد لك الذكاء الاصطناعي اختبارًا جديدًا في ثوانٍ. يعني الأسئلة ما تخلص، والمتعة ما تخلص.",
-        libStats: [["+23,000", "سؤال جاهز"], ["+2,300", "درس"], ["12", "صفًّا + نافس"]],
 
         boardKicker: "بدون أجهزة",
         boardTitleA: "لعبة على",
@@ -143,15 +142,14 @@ const Landing = () => {
 
         statsKicker: "BY THE NUMBERS",
         stats: [
-          ["3X", "more engaged than a regular class"],
-          ["16+", "interactive game modes"],
-          ["2X", "the learning, all fun"],
+          ["23,000+", "ready questions in the library"],
+          ["8", "game modes"],
+          ["12", "school grades, plus Nafs"],
         ],
         libKicker: "THE LIBRARY",
         libTitle: "The whole curriculum, ready to play",
         libBody: "Saudi curriculum lessons from the 1448 textbooks, first grade through twelfth, plus Nafs practice by level. Pick a lesson and press play.",
         libMore: "Want more? Type any topic or snap a page of the textbook, and AI writes you a new quiz in seconds. The questions never run out, and neither does the fun.",
-        libStats: [["23,000+", "ready questions"], ["2,300+", "lessons"], ["12", "grades + Nafs"]],
 
         boardKicker: "NO DEVICES NEEDED",
         boardTitleA: "A game on",
@@ -435,7 +433,7 @@ const Landing = () => {
                       </svg>
                       <span
                         dir="ltr"
-                        className="relative text-[72px] sm:text-[64px] md:text-[84px] font-extrabold leading-none tracking-tight"
+                        className={`relative font-extrabold leading-none tracking-tight ${num.length > 4 ? "text-[38px] sm:text-[30px] md:text-[40px] lg:text-[44px]" : "text-[72px] sm:text-[64px] md:text-[84px]"}`}
                         style={{ fontFamily: "'Outfit', system-ui, sans-serif", color: bgColor === TEAL ? CREAM : SLATE }}
                       >
                         {num}
@@ -451,8 +449,8 @@ const Landing = () => {
         </section>
 
         {/* ---------------- THE LIBRARY ---------------- */}
-        {/* The ready-made library (src/data/library) as three numbers on a teal
-            sheet. Counts are rounded down so they stay true as lessons change. */}
+        {/* The ready-made library (src/data/library) on a teal sheet. Its
+            counts are in "by the numbers" above. */}
         <section className="relative px-4 sm:px-8 md:px-12 pt-2 sm:pt-4 pb-10 sm:pb-14">
           <div className="wrap relative">
             <Buddy shape="sprout" color={LIME} mood="happy" className="absolute -top-7 start-6 sm:start-12 z-20 w-16 sm:w-20 -rotate-6" />
@@ -460,15 +458,7 @@ const Landing = () => {
               <div className="px-7 sm:px-12 md:px-16 py-12 sm:py-14 text-center" style={{ color: CREAM }}>
                 <span className={`text-[12px] font-semibold ${isAr ? "tracking-normal" : "tracking-[0.25em]"}`} style={{ color: LIME }}>{t.libKicker}</span>
                 <h2 className="mt-3 text-[28px] sm:text-[38px] tracking-tight leading-[1.15]" style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>{t.libTitle}</h2>
-                <div className="mt-9 grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-4">
-                  {t.libStats.map(([num, label]) => (
-                    <div key={label}>
-                      <div dir="ltr" className="text-[56px] sm:text-[52px] md:text-[68px] font-extrabold leading-none tracking-tight" style={{ fontFamily: "'Outfit', system-ui, sans-serif" }}>{num}</div>
-                      <div className="mt-2 text-[18px] sm:text-[20px]" style={{ fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>{label}</div>
-                    </div>
-                  ))}
-                </div>
-                <p className="mt-9 mx-auto max-w-2xl text-[15px] sm:text-[16px] leading-relaxed opacity-80">{t.libBody}</p>
+                <p className="mt-6 mx-auto max-w-2xl text-[15px] sm:text-[16px] leading-relaxed opacity-80">{t.libBody}</p>
                 <p className="mt-5 mx-auto max-w-2xl text-[19px] sm:text-[22px] leading-snug" style={{ color: LIME, fontFamily: "'ArslanWessam', 'Almarai', sans-serif" }}>{t.libMore}</p>
               </div>
             </PaperSheet>

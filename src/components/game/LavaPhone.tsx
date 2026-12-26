@@ -46,12 +46,13 @@ export const LavaBackdrop = () => (
   </div>
 );
 
-type Q = { text: string; options: string[]; correct_index: number; image_url?: string };
+type Q = { text: string; options: string[]; image_url?: string };
 
 /**
  * The question as big plain text over the lava, and the four answers as stone
- * bricks. The brick you pick for a right answer turns white and lifts, and the
- * bricks-laid count at the top takes the "+1".
+ * bricks. The brick you pick stays pressed in until the server replies; if it
+ * was right it turns white and lifts, and the bricks-laid count at the top
+ * takes the "+1".
  */
 export const LavaQuestionView = ({ q, picked, correct, onAnswer, timerFrac, ar, bricks, note }: {
   q: Q; picked: number | null; correct: boolean; onAnswer: (i: number) => void; timerFrac?: number | null; ar: boolean;
@@ -91,7 +92,8 @@ export const LavaQuestionView = ({ q, picked, correct, onAnswer, timerFrac, ar, 
     <div className="grid grid-cols-2 gap-3">
       {q.options.map((opt, i) => {
         const won = correct && picked === i;
-        const faded = picked !== null && !won;
+        const held = picked === i && !won;
+        const faded = picked !== null && picked !== i;
         return (
           <button key={i} type="button" disabled={picked !== null} onClick={() => onAnswer(i)} dir="auto"
             className="relative min-h-[104px] rounded-[14px] px-3 pt-3 pb-4 text-[19px] font-extrabold leading-snug transition-all duration-150 active:translate-y-[3px] active:[box-shadow:0_2px_0_var(--sh)]"
@@ -99,8 +101,8 @@ export const LavaQuestionView = ({ q, picked, correct, onAnswer, timerFrac, ar, 
               background: won ? "#FFFFFF" : LAVA.stone,
               color: LAVA.ink,
               ["--sh" as string]: won ? "#CDBF9F" : LAVA.stoneShade,
-              boxShadow: `inset 0 3px 0 ${won ? "#FFFFFF" : LAVA.stoneLight}, 0 5px 0 ${won ? "#CDBF9F" : LAVA.stoneShade}, 0 7px 0 #0D0612`,
-              transform: won ? "translateY(-4px)" : undefined,
+              boxShadow: `inset 0 3px 0 ${won ? "#FFFFFF" : LAVA.stoneLight}, 0 ${held ? 2 : 5}px 0 ${won ? "#CDBF9F" : LAVA.stoneShade}, 0 ${held ? 4 : 7}px 0 #0D0612`,
+              transform: won ? "translateY(-4px)" : held ? "translateY(3px)" : undefined,
               opacity: faded ? 0.35 : 1,
             }}>
             {opt}

@@ -1,7 +1,9 @@
 // ── Crypto Rush (Cyber War) ─────────────────────────────────────────────────
 // Shared by the join screen (first password), the reward cards and the
 // password-change card. Balances are only ever changed through the
-// crypto_rush_* RPCs so no phone writes a number it read earlier.
+// st_* functions on the server (see studentApi.ts): it deals the cards, picks
+// who gets hacked and checks the password. The pool below is for the preview
+// and is mirrored in st__deck().
 
 // English pool: trendy internet-slang flavored, keeps the "hacker handle" feel
 export const PASSWORD_POOL_EN = [
@@ -49,6 +51,3 @@ export const drawCard = (rand: () => number = Math.random): OutputResult =>
   rand() < PASSWORD_CARD_CHANCE ? { kind: "password" } : POOL[Math.floor(rand() * POOL.length)];
 
 export const buildDeck = (rand: () => number = Math.random): OutputResult[] => [drawCard(rand), drawCard(rand), drawCard(rand)];
-
-/** Share of the target's balance a successful hack takes. */
-export const hackPct = (rand: () => number = Math.random) => 0.3 + rand() * 0.4;

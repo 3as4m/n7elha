@@ -4,9 +4,9 @@
 // the teacher closes the assignment, or the due date passes) it takes the game
 // off the screen and shows where they landed in the class.
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Timer } from "lucide-react";
-import { supabase } from "@/integrations/supabase/client";
+import { loadQuestions, loadRoster, watchRoom } from "@/lib/studentApi";
 import { Avatar } from "@/components/Avatar";
 import { ShapeField } from "@/components/site/Buddy";
 import { assignmentClosed, assignScore, assignTimed, assignScoreLabel, personalEndsAt, rankAssignment } from "@/lib/assign";
@@ -31,19 +31,13 @@ export const AssignClock = ({ session, studentId, children }: {
   const [now, setNow] = useState(Date.now());
   const [board, setBoard] = useState<any[] | null>(null);
   const timed = assignTimed(mode);
+  const roster = useRef<any[]>([]);
   const [total, setTotal] = useState(0); // questions in the quiz, for an untimed run
 
   useEffect(() => {
-    supabase.from("game_students").select("*").eq("id", studentId).maybeSingle().then(({ data }) => setMe(data));
-    if (timed) return;
-    supabase.from("questions").select("id", { count: "exact", head: true }).eq("quiz_id", session.quiz_id)
-      .then(({ count }) => setTotal(count ?? 0));
+    if (!timed) loadQuestions(session.id).then(qs => setTotal(qs.length), () => {});
     // follow our own row: the run is over when its answer count reaches the quiz length
-    const ch = supabase.channel(`assign-me-${studentId}`)
-      .on("postgres_changes", { event: "UPDATE", schema: "public", table: "game_students", filter: `id=eq.${studentId}` },
-        (p: any) => setMe((prev: any) => ({ ...prev, ...p.new })))
-      .subscribe();
-    return () => { supabase.removeChannel(ch); };
+    return watchRoom(session.id, { roster: r => { if (r) { setMe(r.me); roster.current = r.students; } } });
   }, [studentId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
@@ -61,8 +55,8 @@ export const AssignClock = ({ session, studentId, children }: {
     if (!over) return;
     playGameOver();
     const t = setTimeout(async () => {
-      const { data } = await supabase.from("game_students").select("*").eq("session_id", session.id);
-      setBoard(rankAssignment(data ?? [], mode));
+      const r = await loadRoster(session.id).catch(() => null);
+      setBoard(rankAssignment(r?.students ?? roster.current, mode));
     }, 1200);
     return () => clearTimeout(t);
   }, [over]); // eslint-disable-line react-hooks/exhaustive-deps

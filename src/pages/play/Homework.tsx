@@ -10,18 +10,20 @@
 //      because it is a timed race; a homework set has to be finite and fair.
 //   2. Progress is resumable. A student who closes the tab (or whose phone
 //      dies) comes back to the question they were on rather than starting
-//      over — their answered-question ids are read back from
-//      `question_responses`, which is the same table the teacher's analytics
-//      already read, so nothing new has to be stored to make this work.
+//      over — what they have answered is read back from the server
+//      (loadReview), the same records the teacher's analytics use.
 //
 // Identity is the same localStorage handle the live modes use, so a student
 // can only be one person per session on one device.
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { isAssignment } from "@/lib/assign";
 import { useTranslation } from "react-i18next";
-import { supabase } from "@/integrations/supabase/client";
+import {
+  asStudent, forgetStudent, joinGame, loadQuestions, loadReview, loadRoster, loadSession, newAttempt,
+  savedStudentId, sendAnswer, type JoinError, type PhoneQuestion,
+} from "@/lib/studentApi";
 import { toast } from "@/components/ui/sonner";
 import { cn } from "@/lib/utils";
 import { Check, X, BookOpen, PartyPopper, Lock } from "lucide-react";
@@ -29,7 +31,6 @@ import { playSelect, playCorrect, playWrong, playGameOver, primeAudio } from "@/
 import logoMark from "@/assets/logo-mark.png";
 import { Seo } from "@/components/Seo";
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; position: number; image_url?: string };
 type Stage = "loading" | "closed" | "name" | "question" | "reveal" | "done";
 
 // Same four answer fills as Classic, so a student who has played live in class
@@ -44,14 +45,16 @@ const Homework = () => {
 
   const [session, setSession] = useState<any>(null);
   const [quizTitle, setQuizTitle] = useState("");
-  const [questions, setQuestions] = useState<Q[]>([]);
-  const [me, setMe] = useState<any>(null);
+  const [questions, setQuestions] = useState<PhoneQuestion[]>([]);
   const [stage, setStage] = useState<Stage>("loading");
   const [name, setName] = useState("");
   const [joining, setJoining] = useState(false);
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [score, setScore] = useState(0);
+  const pickedRef = useRef<number | null>(null);
+  const attemptRef = useRef("");
+  const aliveRef = useRef(true);
 
   const ar = (session?.settings?.lang ?? i18n.language) === "ar";
   const dueAt: string | null = session?.settings?.dueAt ?? null;
@@ -63,71 +66,88 @@ const Homework = () => {
     return () => window.removeEventListener("pointerdown", onFirstTouch);
   }, []);
 
+  useEffect(() => {
+    aliveRef.current = true;
+    return () => { aliveRef.current = false; };
+  }, []);
+
+  // Questions can only be read once this phone has joined (it needs the key).
+  const resume = async (closed: boolean) => {
+    const list = await loadQuestions(sessionId!);
+    // Resume by question id rather than by a stored counter: a response row is
+    // proof the question was actually answered. The score is recomputed from
+    // those rows too, since the student's totals are only written once, at the
+    // very end (st_finish).
+    const { rows } = await loadReview(sessionId!);
+    setQuestions(list);
+    const done = new Set(rows.map(r => r.question_id));
+    setScore(rows.filter(r => r.is_correct).length);
+    const next = list.findIndex(q => !done.has(q.id));
+
+    if (next === -1) setStage("done");
+    else if (closed) setStage("closed");
+    else { setIdx(next); setStage("question"); }
+  };
+
   // ── Load the assignment, and resume wherever this student left off ────────
   useEffect(() => {
     if (!sessionId) return;
-    (async () => {
-      const { data: s } = await supabase
-        .from("game_sessions").select("*, quizzes(id, title)").eq("id", sessionId).maybeSingle();
+    let gone = false;
+    const load = async () => {
+      const s = await loadSession(sessionId);
+      if (gone) return;
       if (!s) { setStage("closed"); return; }
       // An assignment (a real game played at home) runs through the normal
       // game route; this page only serves the old question-list homework.
       if (isAssignment(s.settings)) { navigate(`/join/${sessionId}`, { replace: true }); return; }
       setSession(s);
-      setQuizTitle((s as any).quizzes?.title ?? "");
-
-      const { data: qs } = await supabase
-        .from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
-      const list: Q[] = (qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] }));
-      setQuestions(list);
+      setQuizTitle(s.quizzes?.title ?? "");
 
       const cfg = (s.settings ?? {}) as { dueAt?: string };
       const closed = s.status === "finished" || s.status === "cancelled"
         || (!!cfg.dueAt && Date.now() > new Date(cfg.dueAt).getTime());
 
-      const storedId = localStorage.getItem(`hash_student_${sessionId}`);
-      if (!storedId) { setStage(closed ? "closed" : "name"); return; }
-
-      const { data: student } = await supabase
-        .from("game_students").select("*").eq("id", storedId).maybeSingle();
+      const student = savedStudentId(sessionId) ? (await loadRoster(sessionId))?.me : null;
+      if (gone) return;
       if (!student) {
-        localStorage.removeItem(`hash_student_${sessionId}`);
+        forgetStudent(sessionId);
         setStage(closed ? "closed" : "name");
         return;
       }
-      setMe(student);
-
-      // Resume by question id rather than by a stored counter: the counter can
-      // drift if a write fails, but a response row is proof the question was
-      // actually answered. The score is recomputed from those rows too, since
-      // game_students.correct_answers is only ever written once, at the very
-      // end — see the finish-time write in `next()` below.
-      const { data: responses } = await supabase
-        .from("question_responses").select("question_id, is_correct").eq("student_id", student.id);
-      const done = new Set((responses ?? []).map((r: any) => r.question_id));
-      setScore((responses ?? []).filter((r: any) => r.is_correct).length);
-      const next = list.findIndex(q => !done.has(q.id));
-
-      if (next === -1 || list.length === 0) setStage("done");
-      else if (closed) setStage("closed");
-      else { setIdx(next); setStage("question"); }
+      await resume(closed);
+    };
+    (async () => {
+      while (!gone) {
+        try { await load(); return; }
+        catch { await new Promise(r => setTimeout(r, 2000)); }
+      }
     })();
+    return () => { gone = true; };
   }, [sessionId]);
+
+  const joinMessage = (code: JoinError) => {
+    if (code === "name") return ar ? "اكتب اسمك أول" : "Enter your name first";
+    if (code === "closed") return ar ? "هذا الواجب مقفل" : "This homework is closed";
+    if (code === "full") return ar ? "اكتمل العدد في هذا الواجب" : "This homework is full";
+    return ar
+      ? "هذا الاسم مستخدم الحين في جوال ثاني. انتظر نصف دقيقة أو اختر اسم ثاني."
+      : "That name is being used on another phone right now. Wait half a minute or pick another name.";
+  };
 
   const start = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!name.trim() || !sessionId || joining) return;
     setJoining(true);
     try {
-      const { data: student, error } = await supabase
-        .from("game_students").insert({ session_id: sessionId, name: name.trim() }).select().single();
-      if (error) throw error;
-      localStorage.setItem(`hash_student_${sessionId}`, student.id);
-      setMe(student);
-      setIdx(0);
-      setStage(questions.length ? "question" : "done");
-    } catch (err: any) {
-      toast.error(err.message || (ar ? "تعذّر البدء" : "Could not start"));
+      // Already joined if the last try got in but couldn't load the questions.
+      const joined = savedStudentId(sessionId) ? (await loadRoster(sessionId))?.me : null;
+      if (!joined) {
+        const res = await joinGame(sessionId, { name: name.trim() });
+        if (res.error) { toast.error(joinMessage(res.error)); return; }
+      }
+      await resume(false);
+    } catch {
+      toast.error(ar ? "تعذّر البدء" : "Could not start");
     } finally {
       setJoining(false);
     }
@@ -135,36 +155,46 @@ const Homework = () => {
 
   const q = questions[idx];
 
+  useEffect(() => { attemptRef.current = newAttempt(); }, [q?.id]);
+
   const answer = async (choice: number) => {
-    if (picked !== null || !q || !me) return;
+    if (pickedRef.current !== null || !q || !sessionId) return;
+    pickedRef.current = choice;
     playSelect();
     setPicked(choice);
-    const correct = choice === q.correct_index;
-    if (correct) { playCorrect(); setScore(s => s + 1); } else playWrong();
-    setStage("reveal");
+    const attempt = attemptRef.current;
 
-    // Fire-and-forget, like the live modes: a slow round trip must never hold
-    // up the reveal a student is waiting on. A dropped write costs one row and
-    // the resume logic simply re-asks that question. This is the only write
-    // per question — game_students itself is untouched until the assignment
-    // is actually finished (see `next()`), so the teacher's monitor has
-    // nothing to update on and a mid-quiz refresh is a no-op for them.
-    supabase.from("question_responses").insert({
-      session_id: sessionId, student_id: me.id, question_id: q.id,
-      question_index: idx, answer_index: choice, is_correct: correct,
-    }).then(() => {});
+    // One row per question; the student's totals are untouched until the
+    // assignment is actually finished (see `next()`), so the teacher's monitor
+    // has nothing to update on and a mid-quiz refresh is a no-op for them.
+    const r = await sendAnswer(sessionId, q.id, choice, attempt);
+    if (!aliveRef.current || attempt !== attemptRef.current) return;
+
+    if (!r) {
+      pickedRef.current = null;
+      setPicked(null);
+      // Refused for good if the homework closed while they were on it.
+      const s = await loadSession(sessionId).catch(() => null);
+      if (!aliveRef.current) return;
+      if (s && (s.status !== "running" || (dueAt && Date.now() > new Date(dueAt).getTime()))) setStage("closed");
+      else toast.error(ar ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again");
+      return;
+    }
+
+    setQuestions(list => list.map(x => x.id === q.id ? { ...x, correct_index: r.correct_index } : x));
+    if (r.correct) { playCorrect(); setScore(s => s + 1); } else playWrong();
+    setStage("reveal");
   };
 
   const next = () => {
+    pickedRef.current = null;
     setPicked(null);
     if (idx + 1 >= questions.length) {
       playGameOver();
       setStage("done");
-      // The one and only game_students write: this is what the teacher's
+      // The one write of the student's totals: this is what the teacher's
       // monitor actually watches, so a submission is what makes it move.
-      supabase.from("game_students").update({
-        total_answers: questions.length, correct_answers: score,
-      }).eq("id", me.id).then(() => {});
+      asStudent(sessionId!, "st_finish").catch(() => {});
     } else { setIdx(i => i + 1); setStage("question"); }
   };
 
@@ -241,7 +271,7 @@ const Homework = () => {
             {quizTitle || (ar ? "واجب" : "Homework")}
           </h1>
           <p className="text-sm" style={{ color: "hsl(199 15% 45%)" }}>
-            {ar ? `${questions.length} سؤال · اكتب اسمك للبدء` : `${questions.length} questions · enter your name to begin`}
+            {ar ? "اكتب اسمك للبدء" : "Enter your name to begin"}
           </p>
           {dueLabel && (
             <p className="text-xs font-bold" style={{ color: "#C8783A" }}>
@@ -314,7 +344,8 @@ const Homework = () => {
 
   // ── Question / reveal ────────────────────────────────────────────────────
   if (!q) return shell(null);
-  const showResult = picked !== null;
+  // Right and wrong are only known once the server has answered.
+  const showResult = q.correct_index != null;
 
   return shell(
     <div className="flex-1 flex flex-col max-w-md mx-auto w-full gap-4 min-h-0">
@@ -344,11 +375,11 @@ const Homework = () => {
             if (isCorrect) shadow = "shadow-[5px_5px_0_0_hsl(var(--nb-border))] scale-[1.02]";
             else if (isPicked) bg = "hsl(0 84% 60%)";
             else opacity = 0.35;
-          }
+          } else if (isPicked) shadow = "shadow-[2px_2px_0_0_hsl(var(--nb-border))] translate-y-[2px]";
           return (
             <button
               key={i}
-              disabled={showResult}
+              disabled={picked !== null}
               onClick={() => answer(i)}
               className={cn("relative rounded-2xl px-3 py-4 min-h-[84px] flex items-center justify-center font-bold text-sm md:text-base leading-snug text-center transition-all active:scale-[0.97]",
                 NB, shadow)}

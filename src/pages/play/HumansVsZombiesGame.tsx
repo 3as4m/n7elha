@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { X, Zap, Crosshair, Shield, Radar, Timer, BatteryMedium, Lock, DoorOpen, Snowflake, Megaphone } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { cn } from "@/lib/utils";
+import { loadSession, loadQuestions, loadRoster, watchRoom, sendAnswer, newAttempt, tellServer } from "@/lib/studentApi";
 import PaintJoystick, { type JoystickVector } from "@/components/game/PaintJoystick";
 import { playCorrect, playWrong } from "@/lib/sound";
 import { resizeCanvas, faceImage } from "@/lib/paintFightRender";
@@ -28,15 +29,17 @@ import {
 // A top-down building on every phone, camera on you, and you only see what's
 // in your line of sight. See src/lib/humansVsZombies.ts for the rules and for
 // who decides what: this client decides whether IT was tagged or stunned and
-// nothing else, and writes nothing but its own row.
+// nothing else. It never writes tables: it reports events about itself to the
+// server (st_hvz), which adds the points, and answers are checked there too.
 //
 // Everything that changes per frame lives in refs, driven by one
 // requestAnimationFrame loop started once per match (same shape as Paint Fight).
 //
-// `preview` swaps Supabase for a handful of local bots and a stand-in quiz, so
+// `preview` swaps the server for a handful of local bots and a stand-in quiz, so
 // the whole mode can be played at /join/hvz-preview without hosting a session.
 
-type Q = { id: string; text: string; options: string[]; correct_index: number; image_url?: string };
+/** `correct_index` is missing until the question on screen has been answered. */
+type Q = { id: string; text: string; options: string[]; correct_index?: number; image_url?: string };
 type Phase = "waiting" | "playing" | "done";
 type Peer = {
   id: string; name: string; team: Team;
@@ -112,6 +115,12 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
   const questionsRef  = useRef<Q[]>([]);
   const lastQIdRef    = useRef<string | null>(null);
   const pickedRef     = useRef<number | null>(null);
+  /** Id of the question on screen, so a late reply can't touch a newer one. */
+  const attemptRef    = useRef("");
+  const aliveRef      = useRef(true);
+  const overRef       = useRef(false);
+  /** Set once the game itself has changed our team; the server row may lag behind after that. */
+  const teamChangedRef = useRef(false);
   const showQuizRef   = useRef(false);
   const localWriteAtRef = useRef(0);
   const startedAtRef  = useRef(0);
@@ -143,10 +152,11 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     chanRef.current?.send({ type: "broadcast", event, payload });
   };
 
-  const writeRow = (patch: { team?: Team; crypto?: number; total_answers?: number; correct_answers?: number }) => {
+  /** Report something that happened to us or because of us; the server adds the points. */
+  const report = (event: "turned" | "cured" | "stun" | "cure" | "infect" | "bite") => {
     if (preview) return;
     localWriteAtRef.current = Date.now();
-    supabase.from("game_students").update(patch).eq("id", studentId).then(undefined, () => {});
+    tellServer(sessionId, "st_hvz", { p_event: event });
   };
 
   // ── What happens to us / because of us. Shared by the network handlers and
@@ -162,7 +172,7 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     say(ko
       ? (isAr ? `أسقطت ${victimName}! عاد إلى المختبر` : `You knocked out ${victimName}! Back to the lab`)
       : (isAr ? `أصبت ${victimName}!` : `You stunned ${victimName}!`), false);
-    writeRow({ crypto: p.points });
+    report(ko ? "cure" : "stun");
   };
   const onCured = (by: string, byName: string, victimName: string) => {
     const isAr = arRef.current;
@@ -171,7 +181,7 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     const p = pRef.current;
     p.points += POINTS.stun + POINTS.knockout; p.stuns++;
     say(isAr ? `عالجت ${victimName}! صار معكم` : `You cured ${victimName}! They're on your side now`, false);
-    writeRow({ crypto: p.points });
+    report("cure");
   };
   const onInfected = (by: string, byName: string, victimName: string) => {
     const isAr = arRef.current;
@@ -181,7 +191,7 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     p.points += POINTS.infect; p.infects++;
     fxRef.current.shake(10);
     say(isAr ? `حوّلت ${victimName} إلى زومبي!` : `You turned ${victimName}!`, false);
-    writeRow({ crypto: p.points });
+    report("infect");
   };
   const onBitten = (by: string, byName: string, victimName: string, left: number) => {
     const isAr = arRef.current;
@@ -190,7 +200,7 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     const p = pRef.current;
     p.points += POINTS.bite;
     say(isAr ? `عضضت ${victimName}!` : `You bit ${victimName}!`, false);
-    writeRow({ crypto: p.points });
+    report("bite");
   };
   /** A Freeze or Scream went off at (x, y): apply it to us if we're in range. */
   const onPower = (kind: "freeze" | "scream", x: number, y: number, byName: string) => {
@@ -277,15 +287,6 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     }
 
     const ch = supabase.channel(`hvz-${sessionId}`, { config: { broadcast: { self: false } } })
-      .on("postgres_changes", { event: "*", schema: "public", table: "game_sessions", filter: `id=eq.${sessionId}` },
-        (p: any) => setSession((prev: any) => ({ ...prev, ...p.new })))
-      .on("postgres_changes", { event: "UPDATE", schema: "public", table: "game_students", filter: `id=eq.${studentId}` },
-        (p: any) => {
-          if (Date.now() - localWriteAtRef.current < 2000) return;
-          setMe((prev: any) => ({ ...prev, ...p.new }));
-          // The teacher's Start can make us a zombie after we loaded.
-          if (p.new?.team === "zombie" && pRef.current.team === "human") becomeZombieQuietly();
-        })
       .on("broadcast", { event: "pos" }, ({ payload }: any) => {
         if (!payload?.id || payload.id === studentId) return;
         upsertPeer(payload.id, payload);
@@ -346,24 +347,49 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
       .subscribe();
     chanRef.current = ch;
 
+    let isSetUp = false;
+    const unwatch = watchRoom(sessionId, {
+      session: (s) => setSession((prev: any) => ({ ...prev, ...s })),
+      roster: (roster) => {
+        const row = roster?.me;
+        // Not before setup has placed us, and not right after our own events.
+        if (!row || !isSetUp || Date.now() - localWriteAtRef.current < 2000) return;
+        setMe((prev: any) => ({
+          ...prev, ...row,
+          crypto: Math.max(prev?.crypto ?? 0, row.crypto ?? 0),
+          correct_answers: Math.max(prev?.correct_answers ?? 0, row.correct_answers ?? 0),
+          total_answers: Math.max(prev?.total_answers ?? 0, row.total_answers ?? 0),
+        }));
+        // The teacher's Start can make us a zombie after we loaded.
+        if (row.team === "zombie" && pRef.current.team === "human" && !teamChangedRef.current) becomeZombieQuietly();
+      },
+    });
+
+    /** A dropped request at mount mustn't leave the phone with no player or questions. */
+    const retry = async <T,>(read: () => Promise<T>): Promise<T | undefined> => {
+      while (!cancelled) {
+        try { return await read(); } catch { await new Promise(r => setTimeout(r, 1500)); }
+      }
+    };
+
     (async () => {
-      const { data: s } = await supabase.from("game_sessions").select("*").eq("id", sessionId).maybeSingle();
+      const s = await retry(() => loadSession(sessionId));
       if (cancelled) return;
       setSession(s);
-      if (s?.quiz_id) {
-        const { data: qs } = await supabase.from("questions").select("*").eq("quiz_id", s.quiz_id).order("position");
-        if (cancelled) return;
-        questionsRef.current = (qs ?? []).map((q: any) => ({ ...q, options: Array.isArray(q.options) ? q.options : [] })) as Q[];
-      }
-      const { data: m } = await supabase.from("game_students").select("*").eq("id", studentId).maybeSingle();
+      const qs = await retry(() => loadQuestions(sessionId));
+      if (cancelled) return;
+      questionsRef.current = qs ?? [];
+      const m = (await retry(() => loadRoster(sessionId)))?.me;
       if (cancelled) return;
       if (m) setMe(m);
       setup(s, m);
+      isSetUp = true;
       setReady(true);
     })();
 
     return () => {
       cancelled = true;
+      unwatch();
       supabase.removeChannel(ch);
       chanRef.current = null;
     };
@@ -401,6 +427,7 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     if (session.status === "lobby") setPhase("waiting");
     else if (session.status === "running") setPhase("playing");
     else if (session.status === "finished") setPhase("done");
+    overRef.current = session.status === "finished";
     startedAtRef.current = session.started_at ? new Date(session.started_at).getTime() : Date.now();
     const minutes = Number(session.settings?.minutes);
     endsAtRef.current = Number.isFinite(minutes) && minutes > 0 ? startedAtRef.current + minutes * 60_000 : null;
@@ -467,7 +494,8 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
       fxRef.current.shake(16, 450);
       setShowQuiz(false);
       say(arRef.current ? `${by.name} حوّلك إلى زومبي!` : `${by.name} got you! You're a zombie now`, true);
-      writeRow({ team: "zombie" });
+      teamChangedRef.current = true;
+      report("turned");
       send("infect", { victim: studentId, by: by.id, byName: by.name, victimName: nameRef.current });
       onInfectedRef.current(by.id, by.name, nameRef.current);
     };
@@ -491,7 +519,8 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
         if (p.power === "scream") p.power = null;
         fxRef.current.ring(p.x, p.y, HVZ.human, 100);
         say(arRef.current ? `${shooterName} عالجك! رجعت إنسان` : `${shooterName} cured you! You're human again`, false);
-        writeRow({ team: "human" });
+        teamChangedRef.current = true;
+        report("cured");
         send("cure", { victim: studentId, by: b.by, byName: shooterName, victimName: nameRef.current });
         onCuredRef.current(b.by, shooterName, nameRef.current);
         return;
@@ -905,7 +934,9 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     let q = list[Math.floor(Math.random() * list.length)];
     if (list.length > 1 && q.id === lastQIdRef.current) q = list[(list.indexOf(q) + 1) % list.length];
     lastQIdRef.current = q.id;
-    setCurrentQ(q);
+    attemptRef.current = newAttempt();
+    // The preview's samples carry their answer; it stays off screen until the pick.
+    setCurrentQ({ id: q.id, text: q.text, options: q.options, image_url: q.image_url });
     setPicked(null);
     pickedRef.current = null;
   };
@@ -919,13 +950,37 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
     if (phase === "playing" && (hud.energy <= 0 || hud.ko > 0) && !showQuiz) openQuiz();
   }, [hud.energy, hud.ko, phase, showQuiz]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const answer = (idx: number) => {
+  useEffect(() => {
+    aliveRef.current = true;
+    return () => { aliveRef.current = false; };
+  }, []);
+
+  /** The preview's stand-in for the server: check against the sample's own answer. */
+  const checkSample = (id: string, idx: number) => {
+    const right = questionsRef.current.find(q => q.id === id)?.correct_index ?? -1;
+    return { correct: idx === right, correct_index: right, me: null };
+  };
+
+  const answer = async (idx: number) => {
     if (!currentQ || !me || pickedRef.current !== null) return;
     pickedRef.current = idx;
     setPicked(idx);
-    const correct = idx === currentQ.correct_index;
+    const q = currentQ, attempt = attemptRef.current;
+    const r = preview ? checkSample(q.id, idx) : await sendAnswer(sessionId, q.id, idx, attempt);
+    if (!aliveRef.current || overRef.current) return;
+    // The quiz may have been closed and reopened while the reply was on its way.
+    const sameQ = () => attemptRef.current === attempt;
     const p = pRef.current;
     const isAr = arRef.current;
+    if (!r) {
+      if (!sameQ()) return;
+      pickedRef.current = null;
+      setPicked(null);
+      say(isAr ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again", true);
+      return;
+    }
+    const correct = r.correct;
+    if (sameQ()) setCurrentQ({ ...q, correct_index: r.correct_index });
     if (correct) {
       p.streak++;
       p.points += POINTS.correct;
@@ -951,19 +1006,13 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
       p.streak = 0;
       playWrong();
     }
+    // The HUD number can be ahead of the server while events are in flight.
+    if (r.me) p.points = Math.max(p.points, r.me.crypto ?? 0);
     setHud(h => ({ ...h, ammo: p.ammo, charges: p.charges, streak: p.streak, points: p.points, shield: p.shield, energy: p.energy, ko: p.koLeft, lives: p.lives }));
-
-    const updates: { total_answers: number; crypto: number; correct_answers?: number } = { total_answers: (me.total_answers ?? 0) + 1, crypto: p.points };
-    if (correct) updates.correct_answers = (me.correct_answers ?? 0) + 1;
-    setMe((prev: any) => ({ ...prev, ...updates }));
-    writeRow(updates);
-    if (!preview) {
-      supabase.from("question_responses").insert({
-        session_id: sessionId, student_id: me.id, question_id: currentQ.id,
-        question_index: me.total_answers ?? 0, answer_index: idx, is_correct: correct,
-      }).then(undefined, () => {});
-    }
-    setTimeout(() => nextQuestion(), 850);
+    setMe((prev: any) => r.me
+      ? { ...prev, ...r.me, crypto: p.points }
+      : { ...prev, crypto: p.points, total_answers: (prev?.total_answers ?? 0) + 1, correct_answers: (prev?.correct_answers ?? 0) + (correct ? 1 : 0) });
+    setTimeout(() => { if (aliveRef.current && sameQ()) nextQuestion(); }, 850);
   };
 
   const zombie = hud.team === "zombie";
@@ -1135,7 +1184,7 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
       )}
 
       {toast && (
-        <div className="absolute inset-x-0 top-[50%] flex justify-center px-8 pointer-events-none">
+        <div className="absolute inset-x-0 top-[50%] z-50 flex justify-center px-8 pointer-events-none">
           <div className="px-5 py-2.5 rounded-full text-sm font-extrabold text-center shadow-lg"
             style={{ background: toast.bad ? "#B4342F" : "#1E7A45" }}>
             {toast.text}
@@ -1239,15 +1288,16 @@ const HumansVsZombiesGame = ({ sessionId, studentId, preview = false }: Props) =
                 {currentQ.options.map((opt, i) => {
                   const isCorrect = i === currentQ.correct_index;
                   const isPicked = picked === i;
-                  const show = picked !== null;
+                  const show = currentQ.correct_index != null;
                   let bg = ANSWER_COLORS[i % 4], col = "#FFFFFF";
                   if (show && isCorrect) bg = "#22a35a";
                   else if (show && isPicked) bg = "#d64545";
                   else if (show) { bg = "rgba(255,255,255,0.06)"; col = "rgba(255,255,255,0.35)"; }
                   return (
-                    <button key={i} disabled={show} onClick={() => answer(i)}
+                    <button key={i} disabled={picked !== null} onClick={() => answer(i)}
                       className={cn("min-h-[84px] px-3 py-4 rounded-[24px] text-[15px] font-extrabold text-center flex items-center justify-center transition-all duration-200 active:scale-95",
-                        show && isCorrect && "animate-answer-correct scale-[1.03]", show && isPicked && !isCorrect && "animate-answer-wrong")}
+                        show && isCorrect && "animate-answer-correct scale-[1.03]", show && isPicked && !isCorrect && "animate-answer-wrong",
+                        !show && picked !== null && !isPicked && "opacity-50")}
                       style={{ background: bg, color: col, boxShadow: show ? "none" : "0 5px 0 0 rgba(0,0,0,0.35)" }}>
                       {opt}
                     </button>
