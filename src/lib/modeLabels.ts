@@ -9,6 +9,7 @@ export const MODE_LABEL: Record<string, { ar: string; en: string }> = {
   humansvszombies: { ar: "البشر ضد الزومبي", en: "Humans vs Zombies" },
   dontlookdown: { ar: "لا تشوف تحت", en: "Don't Look Down" },
   paintfight: { ar: "معركة الطلاء", en: "Paint Fight" },
+  guesswho: { ar: "مين هو؟", en: "Who Is It?" },
   physical: { ar: "الألعاب الفيزيائية", en: "Physical" },
   homework: { ar: "واجب منزلي", en: "Homework" },
 };

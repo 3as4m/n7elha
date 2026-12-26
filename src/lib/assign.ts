@@ -12,12 +12,21 @@
 // doesn't stop it. Either way a student gets one go. The class leaderboard
 // fills in over the days as students play.
 //
-// Only modes a student can play alone qualify: Don't Look Down is a solo climb
-// and Classic a solo score race. The rest need a projector (Lava Floor) or
+// Only modes a student can play alone qualify: Don't Look Down is a solo climb,
+// Classic a solo score race, Who Is It a match against a bot sitting in for a
+// classmate. The rest need a projector (Lava Floor) or
 // classmates playing at the same moment (Crypto Rush, Pass It, Paint Fight,
 // Humans vs Zombies), so they stay Host only.
 
-export const ASSIGNABLE_MODES = ["dontlookdown", "classic"] as const;
+export const ASSIGNABLE_MODES = ["guesswho", "dontlookdown", "classic"] as const;
+
+/** Games made for home: they never show under Host. */
+export const HOME_ONLY_MODES = ["guesswho"] as const;
+export const isHomeOnly = (mode: string) => (HOME_ONLY_MODES as readonly string[]).includes(mode);
+
+/** Games that say themselves when the student is done: Who Is It asks missed
+ *  questions again and finishes its last round after the final one. */
+export const endsItself = (mode: string | null | undefined) => mode === "guesswho";
 
 export const isAssignable = (mode: string | null | undefined) =>
   !!mode && (ASSIGNABLE_MODES as readonly string[]).includes(mode);

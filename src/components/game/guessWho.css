@@ -1,0 +1,53 @@
+/* Who Is It (GuessWhoGame): the cards, the rival, the reveals. */
+.who-tile { transform-box: fill-box; transform-origin: 50% 100%; }
+.who-tile > .who-card { transform-box: fill-box; transform-origin: 50% 100%; transition: transform .22s cubic-bezier(.3,1.6,.5,1), opacity .2s; }
+.who-tile.lift > .who-card { transform: translateY(-8px); }
+.who-tile.dim > .who-card { opacity: .42; }
+.who-tile.deal > .who-card { animation: who-stand .38s cubic-bezier(.3,1.5,.5,1) both; }
+.who-tile.fall > .who-card { animation: who-fall .34s cubic-bezier(.6,0,.9,.5) both; }
+.who-tile.fall > .who-flap { animation: who-flap .3s ease-out both; }
+@keyframes who-stand { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes who-fall {
+  0% { transform: scaleY(1); } 18% { transform: scaleY(1.05) skewX(-3deg); }
+  99% { transform: scaleY(.12); opacity: 1; } 100% { transform: scaleY(.12); opacity: 0; }
+}
+@keyframes who-flap { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 45% { transform: translateY(-3px); } 100% { transform: none; opacity: 1; } }
+.who-blink { animation: who-blink 4.6s infinite; }
+@keyframes who-blink { 0%, 95%, 100% { transform: scaleY(1); } 97.5% { transform: scaleY(.08); } }
+.who-sweat { animation: who-sweat 1.5s ease-in infinite; }
+@keyframes who-sweat { 0% { transform: translateY(-.06px); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(.34px); opacity: 0; } }
+/* The rival sits still: they react with their face, and only lean a little, slowly.
+   They're drawn in a -1..1 box, so lengths here are in those units, and the origin
+   is a fixed point at their base (a fill-box origin wobbles with the sweat drop). */
+.who-rival { transform-box: view-box; transform-origin: 0 1px; transition: transform .7s ease-in-out; }
+.who-rival.think { transform: rotate(-2.5deg); }
+.who-rival.slump { transform: scaleY(.965); }
+.who-bubble { animation: who-bubble .3s cubic-bezier(.3,1.7,.5,1) both; }
+@keyframes who-bubble { from { transform: scale(.2) rotate(-8deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.who-sheet { animation: who-sheet .42s cubic-bezier(.2,1.15,.4,1) both; }
+.who-sheet.out { animation: who-sheet-out .28s ease-in both; }
+@keyframes who-sheet { from { transform: translateY(105%) rotate(2deg); } to { transform: none; } }
+@keyframes who-sheet-out { to { transform: translateY(108%) rotate(-2deg); } }
+.who-flipcard { animation: who-flipcard .9s cubic-bezier(.2,1.3,.4,1) .25s both; }
+@keyframes who-flipcard { 0% { transform: translateY(60vh) rotateY(540deg) rotate(-30deg) scale(.4); } 100% { transform: rotate(-3deg); } }
+.who-pop { animation: who-pop .4s cubic-bezier(.3,1.7,.5,1) both; }
+@keyframes who-pop { from { transform: scale(.4); opacity: 0; } to { transform: none; opacity: 1; } }
+.who-confetti { animation: who-confetti 2.6s linear infinite; }
+@keyframes who-confetti { from { transform: translateY(-12vh) rotate(0); } to { transform: translateY(112vh) rotate(540deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .who-blink, .who-sweat, .who-confetti { animation: none !important; }
+}
+/* English: heavier and a step smaller than the Arabic hand lettering */
+.who-game[lang="en"] [style*="--who-hand"] { font-weight: 800; letter-spacing: -.01em; zoom: .82; line-height: 1.15; }
+.who-game[lang="en"] .who-label { zoom: 1 !important; }
+
+/* the three cards of a draw */
+.who-draw { perspective: 700px; animation: who-draw .5s cubic-bezier(.2,1.3,.4,1) both; transition: transform .35s cubic-bezier(.3,1.5,.5,1), opacity .3s; }
+.who-draw:not(:disabled):active { transform: translateY(4px) scale(.97); }
+.who-draw.picked { transform: translateY(-14px) scale(1.14); z-index: 2; }
+.who-draw.left { opacity: .45; transform: scale(.88); }
+.who-turn { transform-style: preserve-3d; transition: transform .5s cubic-bezier(.4,.1,.3,1.2); }
+.who-turn.up { transform: rotateY(180deg); }
+.who-side { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.who-front { transform: rotateY(180deg); }
+@keyframes who-draw { from { transform: translateY(260px) rotate(14deg); } }

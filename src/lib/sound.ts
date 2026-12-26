@@ -188,3 +188,10 @@ export function playGameOver() {
   setTimeout(() => tone(560, 140, "sine"), 100);
   setTimeout(() => tone(440, 160, "sine"), 200);
 }
+
+// Who Is It: one name card falling on the tray. A wave of them is many calls.
+export function playClack(step = 0) {
+  if (!guard()) return;
+  noiseBurst(1500 + (step % 5) * 170, 3, 45);
+  tone(250 + (step % 5) * 24, 60, "triangle");
+}

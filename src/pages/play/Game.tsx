@@ -17,6 +17,7 @@ import { WrongScreen, NewPassword } from "@/components/game/CryptoScreens";
 import HotPotatoGame from "./HotPotatoGame";
 import LavaFloorGame from "./LavaFloorGame";
 import ClassicGame from "./ClassicGame";
+import GuessWhoGame from "./GuessWhoGame";
 import HumansVsZombiesGame from "./HumansVsZombiesGame";
 import DontLookDownGame from "./DontLookDownGame";
 import PaintFightGame from "./PaintFightGame";
@@ -332,6 +333,11 @@ const Game = () => {
   // Played at home: the student's own clock and the class board around the game.
   if (isAssignment(session.settings) && studentId) {
     const m = session.settings?.mode;
+    if (m === "guesswho") return (
+      <AssignClock session={session} studentId={studentId}>
+        {finish => <GuessWhoGame sessionId={sessionId!} studentId={studentId} onDone={finish} />}
+      </AssignClock>
+    );
     const inner = m === "dontlookdown"
       ? <DontLookDownGame sessionId={sessionId!} studentId={studentId} />
       : <ClassicGame sessionId={sessionId!} studentId={studentId} />;

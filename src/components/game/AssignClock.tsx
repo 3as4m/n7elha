@@ -9,7 +9,7 @@ import { Timer } from "lucide-react";
 import { loadQuestions, loadRoster, watchRoom } from "@/lib/studentApi";
 import { Avatar } from "@/components/Avatar";
 import { ShapeField } from "@/components/site/Buddy";
-import { assignmentClosed, assignScore, assignTimed, assignScoreLabel, personalEndsAt, rankAssignment } from "@/lib/assign";
+import { endsItself, assignmentClosed, assignScore, assignTimed, assignScoreLabel, personalEndsAt, rankAssignment } from "@/lib/assign";
 import { playGameOver } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 
@@ -23,12 +23,15 @@ const mmss = (ms: number) => {
 };
 
 export const AssignClock = ({ session, studentId, children }: {
-  session: any; studentId: string; children: React.ReactNode;
+  session: any; studentId: string;
+  /** A game that ends itself (see endsItself) gets the function to call when it does. */
+  children: React.ReactNode | ((finish: () => void) => React.ReactNode);
 }) => {
   const ar = session.settings?.lang === "ar";
   const mode: string = session.settings?.mode;
   const [me, setMe] = useState<any>(null);
   const [now, setNow] = useState(Date.now());
+  const [finished, setFinished] = useState(false);
   const [board, setBoard] = useState<any[] | null>(null);
   const timed = assignTimed(mode);
   const roster = useRef<any[]>([]);
@@ -46,7 +49,7 @@ export const AssignClock = ({ session, studentId, children }: {
   }, []);
 
   const endsAt = personalEndsAt(me, session.settings);
-  const allAnswered = !timed && total > 0 && (me?.total_answers ?? 0) >= total;
+  const allAnswered = endsItself(mode) ? finished : !timed && total > 0 && (me?.total_answers ?? 0) >= total;
   const over = assignmentClosed(session, now) || (endsAt !== null && now >= endsAt) || allAnswered;
 
   // Once over, read the class back for the leaderboard. A short wait first so
@@ -64,11 +67,12 @@ export const AssignClock = ({ session, studentId, children }: {
   if (!me) return null;
 
   if (!over) {
-    if (endsAt === null) return <>{children}</>;
+    const game = typeof children === "function" ? children(() => setFinished(true)) : children;
+    if (endsAt === null) return <>{game}</>;
     const left = endsAt - now;
     return (
       <>
-        {children}
+        {game}
         <div className="pointer-events-none fixed top-2 left-1/2 -translate-x-1/2 z-[60]">
           <div className={cn("flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-sm font-black tabular-nums", NB,
             left < 30_000 && "bg-[#FFD9CC]")} style={{ color: SLATE }} dir="ltr">

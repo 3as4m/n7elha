@@ -3,7 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/lib/auth";
-import { Copy, Play, Users, Zap, Heart, Skull, Timer, Trophy, Flame, ChevronLeft, Check, Minus, Plus, ListChecks, Biohazard, ChevronUp, QrCode, Link2, Presentation, House } from "lucide-react";
+import { Copy, Play, Users, Zap, Heart, Skull, Timer, Trophy, Flame, ChevronLeft, Check, Minus, Plus, ListChecks, Biohazard, ChevronUp, QrCode, Link2, Presentation, House, ScanFace } from "lucide-react";
 import { BitcoinIcon, LavaBucketIcon, DynamiteIcon, PaintRollerIcon } from "@/components/game/icons";
 import { computeArenaSize } from "@/lib/paintFight";
 import { roomsFor, zeroCount } from "@/lib/humansVsZombies";
@@ -11,14 +11,14 @@ import { LF_MODES, LAVA_START, MIN_RATE, type LfMode } from "@/lib/lavaFloor";
 import { toast } from "@/components/ui/sonner";
 import { readSettings } from "@/lib/sessionSettings";
 import { PlayerRow } from "@/components/teacher/PlayerManager";
-import { assignTimed, isAssignable } from "@/lib/assign";
+import { assignTimed, isAssignable, isHomeOnly } from "@/lib/assign";
 
 const genCode = () => {
   const c = "0123456789";
   return Array.from({ length: 4 }, () => c[Math.floor(Math.random() * c.length)]).join("");
 };
 
-type GameMode = "crypto_rush" | "hotpotato" | "lavafloor" | "classic" | "humansvszombies" | "dontlookdown" | "paintfight" | "physical";
+type GameMode = "crypto_rush" | "hotpotato" | "lavafloor" | "classic" | "humansvszombies" | "dontlookdown" | "paintfight" | "physical" | "guesswho";
 
 const MODES: { id: GameMode; icon: React.ReactNode; label: string; labelAr: string; desc: string; descAr: string; accent: string; num: string }[] = [
   {
@@ -30,6 +30,16 @@ const MODES: { id: GameMode; icon: React.ReactNode; label: string; labelAr: stri
     descAr: "أجب بسرعة، اكسب أكثر — سباق الأسئلة الأصلي",
     accent: "#8FC44A",
     num: "00",
+  },
+  {
+    id: "guesswho",
+    icon: <ScanFace className="h-6 w-6" strokeWidth={2} />,
+    label: "Who Is It?",
+    labelAr: "مين هو؟",
+    desc: "Answer right, ask about the hidden character, find them first",
+    descAr: "جاوب صح، اسأل عن الشخصية المخفية، واكشفها قبل خصمك",
+    accent: "#E8794A",
+    num: "10",
   },
   {
     id: "crypto_rush",
@@ -491,7 +501,7 @@ const HostGame = () => {
 
   // ── Mode picker ───────────────────────────────────────────────────────────
   if (!mode) {
-    const offered = delivery === "assign" ? MODES.filter(m => isAssignable(m.id)) : MODES;
+    const offered = delivery === "assign" ? MODES.filter(m => isAssignable(m.id)) : MODES.filter(m => !isHomeOnly(m.id));
     return (
       <div className="min-h-full p-6 md:p-10" style={{ background: "hsl(var(--background))" }}>
         <div className="max-w-2xl mx-auto space-y-8">
@@ -622,6 +632,19 @@ const HostGame = () => {
                     <span>{assigning
                       ? (ar ? "كل طالب يجاوب على كل الأسئلة مرة، وأعلى نقاط يتصدر" : "Every student answers each question once; most points leads")
                       : (ar ? "أعلى نقاط عند انتهاء الوقت يفوز" : "Highest points when time runs out wins")}</span>
+                  </div>
+                </>
+              )}
+              {mode === "guesswho" && (
+                <>
+                  <p className="text-black/65 leading-relaxed">
+                    {ar
+                      ? "كل طالب يجلس قدام خصم، وكل واحد معه شخصية مخفية. إذا جاوب صح يسحب بطاقة، وأغلبها يخليه يسأل عن شخصية خصمه، مثل: عليها شماغ؟ ومن لا تنطبق عليه الإجابة يسقط من اللوحة. يفوز من يكشف شخصية الثاني أول. زملاؤه اللي دخلوا قبله يظهرون في اللوحة بأسمائهم."
+                      : "Each student sits across from a rival, and both hold a hidden character. A right answer draws a card, and most cards let them ask about it, like \"Wearing glasses?\", and everyone who doesn't match falls off the board. Whoever works out the other's character first wins. Classmates who joined earlier show up on the board by name."}
+                  </p>
+                  <div className="flex items-center gap-2 text-black/45">
+                    <Trophy className="h-4 w-4 shrink-0" style={{ color: selectedAccent }} />
+                    <span>{ar ? "السؤال اللي يغلط فيه يرجع له، ونحسب لك أول محاولة بس" : "Missed questions come back; you only see the first try"}</span>
                   </div>
                 </>
               )}

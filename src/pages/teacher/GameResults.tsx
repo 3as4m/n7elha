@@ -73,7 +73,7 @@ const GameResults = () => {
   const ar = (session?.settings?.lang ?? i18n.language) === "ar";
   const mode = session?.settings?.mode ?? "crypto_rush";
   // classic and humansvszombies also score by accumulated points stored in the `crypto` column
-  const isPointsMode = mode === "crypto_rush" || mode === "classic" || mode === "humansvszombies" || mode === "dontlookdown";
+  const isPointsMode = mode === "crypto_rush" || mode === "classic" || mode === "humansvszombies" || mode === "dontlookdown" || mode === "guesswho";
   const hvzWinner = session?.settings?.winner as ("humans" | "zombies" | undefined);
 
   const ranked = useMemo(
