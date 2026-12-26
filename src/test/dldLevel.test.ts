@@ -1,136 +1,121 @@
-import { describe, it, expect } from "vitest";
+import { describe, expect, it } from "vitest";
 import {
-  buildClimb, climbHeightFor, singleReach, doubleReach, JUMP_APEX, DOUBLE_APEX,
-  WORLD, type Climb,
+  buildClimb, climbHeightFor, groundSpawn, KINDS, move, newMover, offsetAt, singleReach, surfaceAt, WORLD, type Climb, type Link,
 } from "@/lib/dontLookDown";
-import { BAND_ART, BAND_ORDER, artW } from "@/lib/dldArt";
-import { ART } from "@/lib/dldArtManifest";
 
-// The climb is generated, and its length follows the session timer, so it can't
-// be eyeballed once and trusted. These run the real generator across the whole
-// range of session lengths and check the thing that actually matters: that
-// every jump it asks for is a jump the physics can make.
+// Every session gets its own course, so none can be looked over by hand. A bot
+// with the real physics has to make every single move of many of them.
 
-const DURATIONS = [3, 5, 8, 10, 15, 20, 30, 40];
-const climbs = DURATIONS.map(m => [m, buildClimb(m)] as const);
+const DT = 1 / 120, STEP = 1000 / 120;
+const W = WORLD.playerW;
 
-/**
- * The climb proper. The tutorial trail's practice bumps are excluded: they sit
- * on walkable ground, so getting past one is never a jump you are forced into,
- * and pairing them into the chain would measure jumps nobody has to make.
- */
-const chainOf = (c: Climb) => c.platforms.filter(p => !p.tutorial);
-
-/** Edge-to-edge gap into platform `i` of the chain, and the rise to get there. */
-const jump = (c: Climb, i: number) => {
-  const chain = chainOf(c);
-  const a = chain[i - 1], b = chain[i];
-  const centre = Math.abs(b.x + b.w / 2 - (a.x + a.w / 2));
-  return { dy: b.y - a.y, gap: centre - (a.w + b.w) / 2, needsDouble: !!b.needsDouble };
+/** Can a player standing on `from` get onto `to`? Tries a spread of starts, take-offs and moments. */
+const makes = (c: Climb, link: Link, double: boolean, exact = false): boolean => {
+  const A = c.pieces[link.from], B = c.pieces[link.to];
+  const wind = link.wind !== undefined ? c.winds[link.wind] : null;
+  const moving = !!(A.move || B.move);
+  const side = Math.sign(B.x + B.w / 2 - (A.x + A.w / 2)) || 1;
+  // `wait`: go straight up first and steer late, which is how you dodge something overhead.
+  for (const wait of link.how === "jump" ? [0, 0.12, 0.3, 0.5] : [0]) for (const t0 of moving ? [0, 500, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4400] : [0])
+    for (const back of [0, 14, 60, 130]) for (const later of double ? [0.2, 0.3, 0.42, 0.55, 0.75] : [9]) {
+      let ms = t0;
+      const off = offsetAt(A, ms), edge = side > 0 ? A.x + A.w + off.x : A.x + off.x;
+      const m = newMover(side > 0 ? edge - W * 0.7 - back : edge - W * 0.3 + back, 0);
+      m.y = link.how === "spring" ? A.y + 30 : surfaceAt(A, m.x + W / 2, off);
+      if (link.how === "wall") m.x = A.x + A.w / 2 - W / 2;
+      m.grounded = true;
+      let jumpedAt = -1, tap = false, touched = false;
+      for (let i = 0; i < 620; i++, ms += STEP) {
+        const o = offsetAt(B, ms), goal = B.x + B.w / 2 + o.x, over = m.y > B.y + o.y - 4;
+        let aim: number | null = goal, jump = false;
+        if (link.how === "wall") { jump = !tap && (m.grounded || (m.wall !== 0 && ms - m.wallAt < 20)); touched ||= m.wall !== 0; if (!over && touched) aim = null; }
+        else if (link.how === "wind") { aim = over ? goal : wind!.x + wind!.w / 2; }
+        else if (link.how !== "spring") {
+          if (jumpedAt < 0) { jump = true; jumpedAt = i * DT; }
+          else if (double && !m.usedDouble && i * DT - jumpedAt >= later) jump = !tap;
+          else jump = tap && i * DT - jumpedAt < 0.1;
+        }
+        if (jumpedAt >= 0 && i * DT - jumpedAt < wait) aim = null;
+        const d = aim === null ? 0 : aim - (m.x + W / 2) - (m.vx * Math.abs(m.vx)) / (2 * WORLD.moveDecel);
+        move(m, { left: d < -9, right: d > 9, jump }, c, ms, DT, { jump: true, double });
+        tap = jump;
+        // Landing on a later piece is a shortcut, not a failure.
+        if (m.on !== null && (m.on === link.to || (!exact && m.on > link.to)) && !c.pieces[m.on].tutorial) return true;
+        if ((B.spring && m.vy === B.spring) || (B.art === "fan" && c.winds.some(w => w.x === B.x && m.x + W / 2 > w.x && m.x + W / 2 < w.x + w.w && m.y >= w.y))) return true;
+        if (m.grounded && m.on !== link.from && jumpedAt >= 0) break;
+      }
+    }
+  return false;
 };
 
-describe.each(climbs)("Don't Look Down — %i minute climb", (minutes, c) => {
-  it("is as tall as the session is long", () => {
-    expect(c.summitY).toBeGreaterThanOrEqual(climbHeightFor(minutes));
-    expect(c.summitY).toBeLessThan(climbHeightFor(minutes) * 1.35);
+const LENGTHS = [3, 5, 8, 10, 15, 20, 40];
+const SEEDS = Array.from({ length: Number(process.env.SEEDS ?? 6) }, (_, i) => `session-${i}`);
+const all = LENGTHS.flatMap(m => SEEDS.map(s => buildClimb(m, s)));
+
+describe("Don't Look Down course", () => {
+  it("can be climbed, every move of it, and without the double jump where it doesn't ask for it", () => {
+    const stuck: string[] = [];
+    for (const c of all) for (const l of c.route) {
+      const B = c.pieces[l.to];
+      if (!makes(c, l, !!B.needsDouble)) stuck.push(`${c.minutes}min ${c.seed} #${l.to} ${l.how} ${c.pieces[l.from].art}->${B.art} dx${Math.round(B.x - c.pieces[l.from].x)} dy${Math.round(B.y - c.pieces[l.from].y)} ${B.zone}`);
+    }
+    if (process.env.SHOW) console.log(stuck.length, "of", all.reduce((n, c) => n + c.route.length, 0), "\n" + stuck.slice(0, 25).join("\n"));
+    expect(stuck).toEqual([]);
+  }, 240_000);
+
+  it("really needs the double jump where it says so", () => {
+    let asked = 0, dodged = 0; // a trampoline nearby can be a clever way around, now and then
+    for (const c of all) for (const l of c.route) if (c.pieces[l.to].needsDouble) {
+      asked++; if (makes(c, l, false, true)) dodged++;
+      expect(c.pieces[l.to].y).toBeGreaterThan(c.summitY * 0.08);
+    }
+    expect(asked).toBeGreaterThan(20);
+    expect(dodged / asked).toBeLessThan(0.05);
+  }, 120_000);
+
+  it("makes the second jump lower than the first", () => {
+    const up = (double: boolean) => {
+      const c = all[0], m = newMover(-300, 0); let top = 0; m.grounded = true;
+      for (let i = 0, ms = 0; i < 240; i++, ms += STEP) { move(m, { left: false, right: false, jump: i === 0 || (double && i === 49) }, c, ms, DT, { jump: true, double: true }); top = Math.max(top, m.y); }
+      return top;
+    };
+    const one = up(false), second = up(true) - one;
+    expect(second).toBeGreaterThan(one * 0.35);
+    expect(second).toBeLessThan(one * 0.6);
   });
 
-  it("never asks for a rise past what that jump can reach", () => {
-    for (let i = 1; i < chainOf(c).length; i++) {
-      const { dy, needsDouble } = jump(c, i);
-      expect(dy, `platform ${i}`).toBeLessThan(needsDouble ? DOUBLE_APEX : JUMP_APEX);
+  it("is as tall as the session is long, and never over what the server accepts", () => {
+    for (const c of all) {
+      expect(c.summitY).toBeGreaterThanOrEqual(climbHeightFor(c.minutes));
+      expect(c.summitY + singleReach(0) * 0.6).toBeLessThan(c.minutes * 770 + 500);
     }
   });
 
-  it("never asks for a gap longer than that jump carries", () => {
-    for (let i = 1; i < chainOf(c).length; i++) {
-      const { dy, gap, needsDouble } = jump(c, i);
-      const reach = needsDouble ? doubleReach(dy) : singleReach(dy);
-      expect(gap, `platform ${i} (dy ${dy})`).toBeLessThan(reach);
+  it("is wide, winds, and goes through all three worlds", () => {
+    for (const c of all) {
+      expect(new Set(c.pieces.map(p => p.zone)).size).toBe(3);
+      if (c.minutes >= 5) expect(c.maxX - c.minX).toBeGreaterThan(2600);
+      expect(c.maxX - c.minX).toBeLessThan(9000);
     }
   });
 
-  it("keeps every jump clearable with a double jump, whatever else it asks", () => {
-    for (let i = 1; i < chainOf(c).length; i++) {
-      const { dy, gap } = jump(c, i);
-      expect(gap).toBeLessThan(doubleReach(dy));
+  it("mixes different ways up", () => {
+    for (const c of all.filter(c => c.minutes >= 8)) {
+      const has = [c.winds.length > 0, c.pieces.some(p => p.solid), c.pieces.some(p => p.spring), c.pieces.some(p => p.move), c.pieces.some(p => p.crumble), c.pieces.some(p => p.art === "line"), c.pieces.some(p => p.needsDouble)];
+      expect(has.filter(Boolean).length, `${c.minutes} ${c.seed}`).toBeGreaterThanOrEqual(c.minutes >= 15 ? 7 : 5);
     }
+    expect(KINDS.length).toBe(13);
   });
 
-  it("asks for a double jump only high enough up to have bought one", () => {
-    for (const p of c.platforms) {
-      if (p.needsDouble) expect(p.y).toBeGreaterThan(c.summitY * 0.5);
-    }
+  it("is the same for everybody in a session and different in the next one", () => {
+    expect(buildClimb(8, "a")).toEqual(buildClimb(8, "a"));
+    expect(buildClimb(8, "a").pieces).not.toEqual(buildClimb(8, "b").pieces);
   });
 
-  it("opens every stage on a checkpoint", () => {
-    for (const s of new Set(c.platforms.map(p => p.stage)))
-      expect(c.platforms.find(p => p.stage === s)!.checkpoint, `stage ${s}`).toBe(true);
-  });
-
-  it("starts on a long flat base with the controls spelled out", () => {
-    expect(c.platforms[0].w).toBeGreaterThan(WORLD.playerW * 20);
-    expect(c.hints.length).toBeGreaterThan(2);
-  });
-
-  it("goes down as well as up", () => {
-    const drops = c.platforms.filter((p, i) => i > 0 && p.y < c.platforms[i - 1].y);
-    if (minutes >= 8) expect(drops.length).toBeGreaterThan(3);
-  });
-
-  it("builds every platform out of whole, unstretched sprites", () => {
-    for (const p of c.platforms.filter(p => !p.ground)) {
-      expect(p.sprites.length).toBeGreaterThan(0);
-      expect(p.w).toBe(p.sprites.reduce((n, s) => n + artW(s.id), 0));
-      for (const s of p.sprites) expect(ART[s.id]).toBeDefined();
-    }
-  });
-
-  it("keeps the tutorial trail clear of the climb", () => {
-    const ground = c.platforms.find(p => p.ground)!;
-    const tower = chainOf(c).filter(p => !p.ground);
-    // The trail ends before the tower starts, so the parkour never hangs over it.
-    expect(ground.x + ground.w).toBeLessThanOrEqual(Math.min(...tower.map(p => p.x)));
-  });
-
-  it("starts on one wide ground trail that is drawn as ground, not as blocks", () => {
-    const ground = c.platforms.filter(p => p.ground);
-    expect(ground).toHaveLength(1);
-    expect(ground[0]).toBe(c.platforms[0]);
-    expect(ground[0].sprites).toHaveLength(0);
-    expect(ground[0].y).toBe(c.groundY);
-    expect(ground[0].w).toBeGreaterThan(WORLD.playerW * 10);
-  });
-
-  it("has small perches to land on, not just wide ledges", () => {
-    const widths = c.platforms.map(p => p.w);
-    // The shortest round is a warm-up and never unlocks the precision stages.
-    if (minutes >= 5) expect(Math.min(...widths)).toBeLessThan(WORLD.playerW * 2.2);
-    expect(new Set(widths).size, "a range of platform sizes").toBeGreaterThan(8);
-  });
-
-  it("stays in a readable corridor instead of wandering sideways", () => {
-    const xs = chainOf(c).filter(p => !p.ground).flatMap(p => [p.x, p.x + p.w]);
-    expect(Math.max(...xs) - Math.min(...xs)).toBeLessThan(4200);
-  });
-});
-
-describe("art", () => {
-  it("gives every band all three roles to build from", () => {
-    for (const band of BAND_ORDER)
-      for (const role of ["tile", "ledge", "perch"] as const)
-        expect(BAND_ART[band][role].length, `${band}/${role}`).toBeGreaterThan(0);
-  });
-
-  it("uses every block that was baked, and every prop with a top to land on", () => {
-    const pooled = new Set(BAND_ORDER.flatMap(b => [...BAND_ART[b].tile, ...BAND_ART[b].ledge, ...BAND_ART[b].perch]));
-    const missing = (Object.keys(ART) as (keyof typeof ART)[])
-      .filter(id => (ART[id].kind === "block" || ART[id].stand) && !pooled.has(id));
-    expect(missing, `unused: ${missing.join(", ")}`).toEqual([]);
-  });
-
-  it("reaches every band's art over a long climb", () => {
-    const seen = new Set(buildClimb(30).platforms.flatMap(p => p.sprites.map(s => s.id)));
-    expect(seen.size).toBeGreaterThan(60);
+  it("starts on open street with room to try the controls", () => {
+    const c = all[0], s = groundSpawn(c);
+    expect(s.x).toBeGreaterThan(c.pieces[0].x);
+    expect(c.pieces[0].w).toBeGreaterThan(1000);
+    expect(c.hints.length).toBeGreaterThan(3);
   });
 });

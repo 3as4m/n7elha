@@ -1,107 +1,82 @@
-import { useEffect, useRef, useState, useCallback, useMemo } from "react";
+// ── Don't Look Down (لا تشوف تحت) ────────────────────────────────────────────
+// The phone's screen. The course and its physics are in dontLookDown.ts, the
+// drawing in dontLookDownRender.ts. Right answers fill the energy that running and
+// jumping spend, a wrong one takes a little; a fall costs the height and nothing else.
+//
+// The server is only reached through `io`, so /join/dld-preview can play a made-up
+// class with the very same screen.
+
+import { type CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { Volume2, VolumeX, X } from "lucide-react";
 import { toast } from "@/components/ui/sonner";
-import { Store, X, ChevronUp, Zap, Battery, Feather, ArrowUp, ArrowLeft, ArrowRight, Trophy, HelpCircle } from "lucide-react";
 import QuestionImage from "@/components/game/QuestionImage";
-import { supabase } from "@/integrations/supabase/client";
-import { GainChip } from "@/components/game/GameFeedback";
-import { cn } from "@/lib/utils";
-import { PixelShield } from "@/components/PixelIcons";
-import { Avatar } from "@/components/Avatar";
-import {
-  WORLD, ENERGY, toMetres, streakMultiplier,
-  INCOME_TIERS, STREAK_INSURANCE_TIERS, MULTIPLIER_INSURANCE_TIERS,
-  ENERGY_TANK_TIERS, BATTERY_TIERS,
-  DOUBLE_JUMP_COST, FEATHER_FALL_COST, FEATHER_FALL_MS, FEATHER_FALL_GRAVITY_SCALE,
-  buildClimb, groundSpawn,
-} from "@/lib/dontLookDown";
-import {
-  setupPixelCanvas, setupOverlayCanvas, drawSky, drawStars, drawCloud, drawBlock,
-  drawCharacter, drawNameTag, drawScenery, drawTopFog, drawGround, drawPlatform, drawHint, forEachCloud,
-} from "@/lib/dontLookDownRender";
-import { PX, themeBlendAt, themeIndexAt, starAlphaAt, THEMES, STARRY_FROM } from "@/lib/dldLevel";
-import { artH } from "@/lib/dldArt";
-import { readSettings } from "@/lib/sessionSettings";
-import {
-  asStudent, loadQuestions, loadRoster, loadSession, newAttempt, sendAnswer, tellServer, watchRoom,
-  type PhoneQuestion,
-} from "@/lib/studentApi";
 import MissedReview from "@/components/game/MissedReview";
+import { BUDDY_SHAPES } from "@/components/site/buddyShapes";
+import { supabase } from "@/integrations/supabase/client";
+import { cn } from "@/lib/utils";
+import { GATE_STYLE } from "@/lib/ghostRaceRender";
+import { resolveColor, resolveFace } from "@/lib/avatarIdentity";
+import { isMuted, playBrick, playClack, playCorrect, playGameOver, playSelect, playTurbo, playWrong, primeAudio, setMuted } from "@/lib/sound";
+import { buildClimb, type Climb, ENERGY, groundSpawn, move, newMover, toMetres } from "@/lib/dontLookDown";
+import { CORAL, CREAM, drawBackdrop, drawClimber, drawCourse, drawDust, drawName, INK, LIME, type Look, PLAYER_MID, setupCanvas, SUN, TEAL, type View, zoomFor } from "@/lib/dontLookDownRender";
+import {
+  loadQuestions, loadRoster, loadSession, newAttempt, sendAnswer, tellServer, watchRoom, type PhoneQuestion,
+} from "@/lib/studentApi";
+import "@/components/game/dontLookDown.css";
 
 type Phase = "waiting" | "playing" | "done";
-type ShopTab = "economy" | "parkour";
-type Peer = { id: string; name: string; x: number; y: number; face: number; t: number; avatarColor?: number | null; avatarFace?: number | null };
+type Peer = { id: string; name: string; x: number; y: number; face: number; air?: boolean; t: number; avatarColor?: number | null; avatarFace?: number | null; look?: Look; sx?: number; sy?: number; vx?: number };
+type Answer = { correct: boolean; correct_index: number; me: any };
 
-// Floating white HUD chip, matching the reference's rounded pills over the sky.
-/* HUD chips are slabs, not soft pills: hard 2px outline and an offset shadow,
-   so they sit in the pixel world instead of floating over it. */
-const PILL = "flex items-center gap-2 px-2.5 py-1 pointer-events-none";
-const PILL_STYLE: React.CSSProperties = {
-  background: "rgba(255,255,255,0.94)",
-  border: "2px solid #12151f",
-  boxShadow: "0 3px 0 0 rgba(18,21,31,0.5)",
+/** Everything the game asks of the server. */
+export type DldIO = {
+  session: () => Promise<any>;
+  questions: () => Promise<PhoneQuestion[]>;
+  me: () => Promise<any>;
+  watch: (on: { session: (s: any) => void; me: (m: any) => void }) => () => void;
+  answer: (question: string, pick: number, attempt: string) => Promise<Answer | null>;
+  height: (h: number) => void;
 };
+const serverIO = (id: string): DldIO => ({
+  session: () => loadSession(id),
+  questions: () => loadQuestions(id),
+  me: async () => (await loadRoster(id))?.me,
+  watch: on => watchRoom(id, { session: on.session, roster: r => { if (r) on.me(r.me); } }),
+  answer: (q, pick, attempt) => sendAnswer(id, q, pick, attempt) as Promise<Answer | null>,
+  height: h => tellServer(id, "st_height", { p_height: h }),
+});
 
-/* Every control is the same slab: hard outline, lit top edge, offset shadow. */
-const CTRL: React.CSSProperties = {
-  border: `2px solid ${"#12151f"}`,
-  borderTopWidth: 4,
-  borderTopColor: "rgba(255,255,255,0.75)",
-  boxShadow: "0 5px 0 0 #12151f",
-};
-/** Clamped against the short axis, so landscape shrinks rather than crowds. */
-const CTRL_D = "clamp(3.6rem, 17.5vmin, 4.75rem)";
-const JUMP_D = "clamp(4.4rem, 21vmin, 5.75rem)";
+const NB = "border-[3px] border-[#14282D]";
+const PRESS = "shadow-[4px_4px_0_0_#14282D] active:translate-x-[3px] active:translate-y-[3px] active:shadow-[1px_1px_0_0_#14282D] transition-[transform,box-shadow] duration-75";
+const lookOf = (name: string, color?: number | null, face?: number | null): Look => { const img = new Image(); img.src = resolveFace(name, face); return { name, color: resolveColor(name, color), face: img }; };
 
-/* The jump button is the primary action, so it takes the gold the in-world
-   signs use. Nothing in this world is purple. */
-const GOLD = "#ffc94d";
-const INK = "#12151f";
-
-interface Props { sessionId: string; studentId: string; }
-
-/* The quiz screen borrows the top band's sky ramp and a sparse star field, so
-   answering reads as a pause inside the climb rather than a different screen. */
-/* Fixed rather than random per render, so the burst does not reshuffle itself
-   on every frame the celebration is on screen. */
-const CONFETTI = Array.from({ length: 34 }, (_, i) => ({
-  left: `${(i * 37) % 100}%`,
-  color: ["#ffd876", "#7fe0a2", "#7dd3fc", "#f87171", "#ffffff"][i % 5],
-  dur: `${1.7 + ((i * 13) % 16) / 10}s`,
-  delay: `${((i * 7) % 20) / 10}s`,
-}));
-
-const DLD_SKY = "linear-gradient(180deg,#05060f 0%,#0a0c1d 34%,#11142f 68%,#191d44 100%)";
-const DLD_STARS = [
-  ["12%", "14%"], ["31%", "7%"], ["58%", "18%"], ["77%", "9%"], ["91%", "24%"],
-  ["7%", "38%"], ["44%", "31%"], ["68%", "44%"], ["23%", "56%"], ["86%", "52%"],
-  ["37%", "71%"], ["61%", "82%"], ["15%", "88%"], ["94%", "77%"],
-].map(([x, y]) => `radial-gradient(1px 1px at ${x} ${y}, rgba(255,255,255,0.75) 50%, transparent 50%)`).join(",");
-
-const DontLookDownGame = ({ sessionId, studentId }: Props) => {
+const Bolt = ({ className }: { className?: string }) => (
+  <svg viewBox="-19 -28 38 56" className={className} aria-hidden><path d="M4 -24L-14 4H-2L-6 24L15 -6H3Z" fill={SUN} stroke={INK} strokeWidth="4" strokeLinejoin="round" /></svg>
+);
+const DontLookDownGame = ({ sessionId, studentId, io, spawnY }: { sessionId: string; studentId: string; io?: DldIO; /** Preview only: start this high up. */ spawnY?: number }) => {
   const navigate = useNavigate();
   const { i18n } = useTranslation();
+  const api = useMemo(() => io ?? serverIO(sessionId), [io, sessionId]);
 
   const [session, setSession]     = useState<any>(null);
   const [questions, setQuestions] = useState<PhoneQuestion[]>([]);
   const [me, setMe]               = useState<any>(null);
   const [phase, setPhase]         = useState<Phase>("waiting");
-  const [showQuiz, setShowQuiz]   = useState(false);
-  const [showShop, setShowShop]   = useState(false);
-  const [shopTab, setShopTab]     = useState<ShopTab>("parkour");
+  const [sheet, setSheet]         = useState<"quiz" | null>(null);
   const [currentQ, setCurrentQ]   = useState<PhoneQuestion | null>(null);
   const [picked, setPicked]       = useState<number | null>(null);
+  const [checked, setChecked]     = useState<{ correct: boolean; correct_index: number } | null>(null);
   const [qSeed, setQSeed]         = useState(0);
   const [showSummit, setShowSummit] = useState(false);
+  const [muted, setMute]          = useState(isMuted());
 
-  // HUD mirrors of the physics state — updated on a throttle, not every frame,
-  // so the 60fps loop never triggers a React render.
-  const [hud, setHud] = useState({ energy: ENERGY.start, grounded: false, featherUntil: 0, height: 0 });
-  const [now, setNow] = useState(Date.now());
+  // Copies of the physics for the screen, a few times a second, so the 60fps loop
+  // never renders React.
+  const [hud, setHud] = useState({ energy: ENERGY.start as number, height: 0, up: 0, back: 0, peers: [] as { id: string; up: number; color: string }[] });
 
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const overlayRef = useRef<HTMLCanvasElement | null>(null);
   const keysRef   = useRef<Set<string>>(new Set());
   const peersRef  = useRef<Record<string, Peer>>({});
   const chanRef   = useRef<any>(null);
@@ -109,110 +84,85 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
   // One id per question shown: a retry is counted once, and a late reply can
   // tell that another question is up by now.
   const attemptRef = useRef("");
+  const lastQRef  = useRef("");
   const aliveRef  = useRef(true);
   const phaseRef  = useRef<Phase>("waiting");
-  const buyingRef = useRef(false);
   const localWriteAtRef = useRef(0);
   const meRef     = useRef<any>(null);
   const summitRef = useRef(false);
 
-  // All mutable per-frame physics state. Deliberately outside React.
-  const pRef = useRef({
-    x: 0, y: 4, vx: 0, vy: 0,
-    grounded: false, usedDoubleJump: false, face: 1,
-    energy: ENERGY.start, featherUntil: 0,
-    checkpointIndex: 0, maxHeight: 0,
-    camX: 0, camY: 0, camInit: false,
-  });
+  // Everything that changes each frame, outside React.
+  const run = useRef({ m: newMover(0, 4), energy: ENERGY.start as number, maxHeight: 0, cam: null as null | { x: number; y: number }, dust: [] as { x: number; y: number; t: number; up: boolean }[], landedAt: 0, next: null as number | null });
 
   const settings = session?.settings ?? {};
-  // Built from the session's length: a five minute round gets a climb you can
-  // finish, a twenty minute one gets four times as much of it.
-  const climb = useMemo(() => buildClimb(settings.minutes ?? 5), [settings.minutes]);
-  const climbRef = useRef(climb);
+  const climb = useMemo(() => buildClimb(settings.minutes ?? 5, sessionId), [settings.minutes, sessionId]);
+  const climbRef = useRef<Climb>(climb);
   climbRef.current = climb;
   const ar   = (settings.lang ?? i18n.language) === "ar";
-  const cash = me?.crypto ?? 0;
 
-  const incomeTier   = INCOME_TIERS.find(t => t.level === (me?.income_tier ?? 1)) ?? INCOME_TIERS[0];
-  const streakIns    = STREAK_INSURANCE_TIERS.find(t => t.level === (me?.streak_drain_tier ?? 1)) ?? STREAK_INSURANCE_TIERS[0];
-  const multIns      = MULTIPLIER_INSURANCE_TIERS.find(t => t.level === (me?.cash_insurance_tier ?? 1)) ?? MULTIPLIER_INSURANCE_TIERS[0];
-  const energyTank   = ENERGY_TANK_TIERS.find(t => t.level === (me?.energy_tier ?? 1)) ?? ENERGY_TANK_TIERS[0];
-  const battery      = BATTERY_TIERS.find(t => t.level === (me?.battery_tier ?? 1)) ?? BATTERY_TIERS[0];
-  const hasDoubleJump = !!me?.double_jump;
-  const maxEnergy    = energyTank.maxEnergy;
-  const streak       = me?.streak ?? 0;
+  const myLook = useMemo(() => lookOf(me?.name ?? "?", me?.avatar_color, me?.avatar_face), [me?.name, me?.avatar_color, me?.avatar_face]);
+  const lookRef = useRef(myLook);
+  lookRef.current = myLook;
 
   useEffect(() => { meRef.current = me; }, [me]);
   useEffect(() => { phaseRef.current = phase; }, [phase]);
   useEffect(() => {
     aliveRef.current = true;
-    return () => { aliveRef.current = false; };
+    const touch = () => primeAudio();
+    window.addEventListener("pointerdown", touch, { once: true });
+    return () => { aliveRef.current = false; window.removeEventListener("pointerdown", touch); };
   }, []);
 
   /** Takes a row from the server. The best height never goes down: the phone may be ahead of it. */
-  const mergeRow = (row: any) => setMe((prev: any) => ({
+  const mergeRow = useCallback((row: any) => setMe((prev: any) => ({
     ...prev, ...row, height_reached: Math.max(prev?.height_reached ?? 0, row.height_reached ?? 0),
-  }));
+  })), []);
   /** A reply to something this phone just did: hold off live reads that may be older. */
   const takeReply = (row: any) => { localWriteAtRef.current = Date.now(); mergeRow(row); };
 
-  // ── Initial load ──────────────────────────────────────────────────────────
+  // ── Loading and live updates ──────────────────────────────────────────────
   useEffect(() => {
     let gone = false;
     (async () => {
-      // Questions are only read here, so a dropped request is tried again.
       while (!gone) {
         try {
-          const s = await loadSession(sessionId);
-          const qs = await loadQuestions(sessionId);
-          const m = (await loadRoster(sessionId))?.me;
+          const s = await api.session(), qs = await api.questions(), m = await api.me();
           if (gone) return;
-          setSession(s);
-          setQuestions(qs);
           if (m) {
             mergeRow(m);
-            // Built straight from the session that just loaded rather than from the
-            // ref, which is still holding the placeholder climb until React rerenders.
-            const sp = groundSpawn(buildClimb(readSettings(s?.settings).minutes ?? 5));
-            pRef.current.x = sp.x; pRef.current.y = sp.y;
-            pRef.current.maxHeight = m.height_reached ?? 0;
-            pRef.current.energy = ENERGY.start;
+            // From the session that just loaded: the ref still holds the placeholder course.
+            const c = buildClimb(s?.settings?.minutes ?? 5, sessionId);
+            const p = spawnY ? c.pieces.filter(q => q.checkpoint).reduce((a, b) => (Math.abs(b.y - spawnY) < Math.abs(a.y - spawnY) ? b : a)) : null;
+            const at = p ? { x: p.x + p.w / 2, y: p.y + 4 } : groundSpawn(c);
+            run.current.m = newMover(at.x, at.y); run.current.cam = null; run.current.maxHeight = m.height_reached ?? 0;
           }
+          setSession(s); setQuestions(qs);
           return;
-        } catch {
-          await new Promise(r => setTimeout(r, 2000));
-        }
+        } catch { await new Promise(r => setTimeout(r, 2000)); }
       }
     })();
     return () => { gone = true; };
-  }, [sessionId, studentId]);
+  }, [api, sessionId, studentId, spawnY, mergeRow]);
 
-  // ── Live updates: session status + own row ────────────────────────────────
-  useEffect(() => watchRoom(sessionId, {
+  useEffect(() => api.watch({
     session: setSession,
-    roster: roster => {
-      // A kicked player is Game.tsx's business.
-      if (!roster) return;
-      // Ignore reads that may predate our own write for a moment.
-      if (Date.now() - localWriteAtRef.current < 2000) return;
-      mergeRow(roster.me);
-    },
-  }), [sessionId]);
+    // Reads that may predate our own write are ignored for a moment. (A kicked player is Game.tsx's business.)
+    me: row => { if (Date.now() - localWriteAtRef.current >= 2000) mergeRow(row); },
+  }), [api, mergeRow]);
 
-  // ── Position broadcast ────────────────────────────────────────────────────
   useEffect(() => {
+    if (io) return;
     const ch = supabase.channel(`dld-${sessionId}`, { config: { broadcast: { self: false } } })
       .on("broadcast", { event: "pos" }, ({ payload }: any) => {
         if (!payload?.id || payload.id === studentId) return;
-        peersRef.current[payload.id] = { ...payload, t: Date.now() };
+        const old = peersRef.current[payload.id];
+        peersRef.current[payload.id] = { ...payload, t: Date.now(), sx: old?.sx, sy: old?.sy, look: old?.look ?? lookOf(payload.name ?? "?", payload.avatarColor, payload.avatarFace) };
       })
       .subscribe();
     chanRef.current = ch;
     return () => { supabase.removeChannel(ch); chanRef.current = null; };
-  }, [sessionId, studentId]);
+  }, [sessionId, studentId, io]);
 
-  // ── Status → phase ────────────────────────────────────────────────────────
   useEffect(() => {
     if (!session) return;
     if (session.status === "lobby") setPhase("waiting");
@@ -222,7 +172,14 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
       toast.error(ar ? "أغلق المعلّم الردهة" : "The teacher closed the lobby");
       navigate("/join");
     }
-  }, [session?.status]);
+  }, [session?.status]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    if (phase !== "done") return;
+    playGameOver();
+    const h = Math.round(run.current.maxHeight);
+    if (h > (meRef.current?.height_reached ?? 0)) api.height(h);
+  }, [phase, api]);
 
   // ── Keyboard ──────────────────────────────────────────────────────────────
   useEffect(() => {
@@ -233,317 +190,142 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
     };
     const up = (e: KeyboardEvent) => keysRef.current.delete(e.key.toLowerCase());
     const blur = () => keysRef.current.clear();
-    window.addEventListener("keydown", down);
-    window.addEventListener("keyup", up);
-    window.addEventListener("blur", blur);
-    return () => {
-      window.removeEventListener("keydown", down);
-      window.removeEventListener("keyup", up);
-      window.removeEventListener("blur", blur);
-    };
+    window.addEventListener("keydown", down); window.addEventListener("keyup", up); window.addEventListener("blur", blur);
+    return () => { window.removeEventListener("keydown", down); window.removeEventListener("keyup", up); window.removeEventListener("blur", blur); };
   }, []);
+  const holdKey = (key: string, on: boolean) => { if (on) keysRef.current.add(key); else keysRef.current.delete(key); };
+  const hold = (key: string) => ({
+    onPointerDown: (e: React.PointerEvent) => { e.preventDefault(); holdKey(key, true); },
+    onPointerUp: () => holdKey(key, false), onPointerLeave: () => holdKey(key, false), onPointerCancel: () => holdKey(key, false),
+    onContextMenu: (e: React.MouseEvent) => e.preventDefault(),
+  });
+  // You stand still while a sheet is open.
+  const sheetRef = useRef(sheet);
+  sheetRef.current = sheet;
+  useEffect(() => { if (sheet) keysRef.current.clear(); }, [sheet]);
 
-  // ── Touch controls write into the same key set the physics loop reads ────
-  const holdKey = (key: string, on: boolean) => {
-    if (on) keysRef.current.add(key); else keysRef.current.delete(key);
-  };
-
-  // There is deliberately no void and no checkpoint respawn: if you fall you
-  // land back on the grass and climb again. Losing the height IS the cost.
-
-  // ── Physics + render loop ─────────────────────────────────────────────────
+  // ── The loop ──────────────────────────────────────────────────────────────
+  // A fall takes you back to the street and there is no respawn: the height IS the cost.
   useEffect(() => {
     if (phase !== "playing") return;
     const canvas = canvasRef.current;
     if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
+    let raf = 0, last = performance.now(), acc = 0, hudAcc = 0, netAcc = 0, dbAcc = 0, clock = Date.now();
+    const STEP = 1 / 120;
 
-    let raf = 0;
-    let last = performance.now();
-    let acc = 0;
-    let hudAcc = 0;
-    let netAcc = 0;
-    let dbAcc = 0;
-    const STEP = 1 / 120; // fixed physics step
-
-    const physics = (dt: number) => {
-      const p = pRef.current;
-      const m = meRef.current;
-      const tank = ENERGY_TANK_TIERS.find(t => t.level === (m?.energy_tier ?? 1)) ?? ENERGY_TANK_TIERS[0];
-      const batt = BATTERY_TIERS.find(t => t.level === (m?.battery_tier ?? 1)) ?? BATTERY_TIERS[0];
-      const canDouble = !!m?.double_jump;
-      const cap = tank.maxEnergy;
-      const nowMs = Date.now();
-
-      const keys = keysRef.current;
-      const left  = keys.has("arrowleft") || keys.has("a");
-      const right = keys.has("arrowright") || keys.has("d");
-      const jump  = keys.has("arrowup") || keys.has(" ") || keys.has("w");
-
-      // Out of energy → total freeze until a correct answer refuels them.
-      if (p.energy <= 0) {
-        p.energy = 0;
-        p.vx = 0; p.vy = 0;
-        return;
-      }
-
-      // Horizontal
-      if (left && !right) {
-        p.vx -= WORLD.moveAccel * dt; p.face = -1;
-        p.energy -= ENERGY.moveDrainPerSec * batt.drainMult * dt;
-      } else if (right && !left) {
-        p.vx += WORLD.moveAccel * dt; p.face = 1;
-        p.energy -= ENERGY.moveDrainPerSec * batt.drainMult * dt;
-      } else {
-        const d = WORLD.moveDecel * dt;
-        p.vx = p.vx > 0 ? Math.max(0, p.vx - d) : Math.min(0, p.vx + d);
-      }
-      p.vx = Math.max(-WORLD.maxRunSpeed, Math.min(WORLD.maxRunSpeed, p.vx));
-
-      // Jump — edge-triggered via the jumpLatch flag
-      if (jump && !(p as any).jumpLatch) {
-        (p as any).jumpLatch = true;
-        const cost = ENERGY.jumpCost * batt.drainMult;
-        if (p.grounded && p.energy >= cost) {
-          p.vy = WORLD.jumpVelocity; p.grounded = false; p.usedDoubleJump = false; p.energy -= cost;
-        } else if (!p.grounded && canDouble && !p.usedDoubleJump && p.energy >= cost) {
-          p.vy = WORLD.doubleJumpVelocity; p.usedDoubleJump = true; p.energy -= cost;
-        }
-      } else if (!jump) {
-        (p as any).jumpLatch = false;
-      }
-
-      // Gravity (halved while Feather Fall is active)
-      const gScale = nowMs < p.featherUntil ? FEATHER_FALL_GRAVITY_SCALE : 1;
-      p.vy += WORLD.gravity * gScale * dt;
-      if (p.vy < WORLD.maxFallSpeed) p.vy = WORLD.maxFallSpeed;
-
-      const prevY = p.y;
-      p.x += p.vx * dt;
-      p.y += p.vy * dt;
-      if (p.energy < 0) p.energy = 0;
-      if (p.energy > cap) p.energy = cap;
-
-      // One-way platform collision: only land when descending through the top.
-      p.grounded = false;
-      if (p.vy <= 0) {
-        const plats = climbRef.current.platforms;
-        for (let i = 0; i < plats.length; i++) {
-          const pl = plats[i];
-          const overlapX = p.x + WORLD.playerW > pl.x && p.x < pl.x + pl.w;
-          if (!overlapX) continue;
-          if (prevY >= pl.y && p.y <= pl.y) {
-            p.y = pl.y; p.vy = 0; p.grounded = true; p.usedDoubleJump = false;
-            if (pl.y >= climbRef.current.summitY && !summitRef.current) {
-              summitRef.current = true;
-              setShowSummit(true);
-            }
-            break;
-          }
-        }
-      }
-
-      // The grass is solid, unlike the one-way blocks — you never pass through
-      // it, you just walk on it and start climbing again.
-      if (p.y <= climbRef.current.groundY) {
-        p.y = climbRef.current.groundY;
-        if (p.vy < 0) p.vy = 0;
-        p.grounded = true;
-        p.usedDoubleJump = false;
-      }
-
-      if (p.y > p.maxHeight) p.maxHeight = p.y;
+    const physics = () => {
+      const r = run.current, p = r.m, c = climbRef.current;
+      clock += STEP * 1000;
+      // Out of energy: frozen on the spot until a right answer.
+      if (r.energy <= 0) { r.energy = 0; p.vx = 0; p.vy = 0; return; }
+      const keys = sheetRef.current ? new Set<string>() : keysRef.current;
+      const input = { left: keys.has("arrowleft") || keys.has("a"), right: keys.has("arrowright") || keys.has("d"), jump: keys.has("arrowup") || keys.has(" ") || keys.has("w") };
+      const wasY = p.y, wasV = p.vy;
+      const out = move(p, input, c, clock, STEP, { jump: r.energy >= ENERGY.jumpCost, double: r.energy >= ENERGY.doubleCost });
+      if (input.left !== input.right) r.energy -= ENERGY.moveDrainPerSec * STEP;
+      if (out.jumped) { r.energy -= out.jumped === "double" ? ENERGY.doubleCost : ENERGY.jumpCost; playClack(out.jumped === "double" ? 5 : out.jumped === "wall" ? 3 : 0); r.dust.push({ x: p.x + PLAYER_MID, y: wasY, t: clock, up: true }); }
+      if (out.sprung) { playTurbo(); r.dust.push({ x: p.x + PLAYER_MID, y: p.y, t: clock, up: true }); }
+      if (out.landed && wasV < -250) r.landedAt = clock;
+      if (out.landed && wasV < -500) { r.dust.push({ x: p.x + PLAYER_MID, y: p.y, t: clock, up: false }); if (wasV < -1100) { playBrick(); navigator.vibrate?.(30); } }
+      r.energy = Math.max(0, r.energy);
+      if (p.y > r.maxHeight) r.maxHeight = p.y;
+      if (p.on !== null && c.pieces[p.on].summit && !summitRef.current) { summitRef.current = true; playGameOver(); setShowSummit(true); }
     };
 
-    const draw = () => {
-      const p = pRef.current;
-      // The whole scene is painted into a small pixel buffer; CSS scales it up
-      // with nearest-neighbour so every layer shares one pixel grid.
-      const { ctx: bctx, bw, bh, zoom } = setupPixelCanvas(canvas);
-      if (!bctx) return;
-      // Faces, names and hint signs go on the sharp layer; everything else
-      // stays on the pixel grid.
-      const octx = overlayRef.current
-        ? setupOverlayCanvas(overlayRef.current, bw, bh, zoom).ctx
-        : null;
-      const sharp = octx ?? bctx;
+    const draw = (dt: number) => {
+      const { c, w, h } = setupCanvas(canvas);
+      if (!c) return;
+      const r = run.current, p = r.m, climb = climbRef.current, k = zoomFor(w, h);
+      // The player sits a little below the middle, with the view leaning the way they're
+      // headed, and never more than a strip of street showing.
+      // Standing on the way up, the view leans toward the next ledge so it's never a blind jump.
+      if (p.on !== null) { const to = climb.route.find(l => l.from === p.on)?.to; r.next = to === undefined ? null : climb.pieces[to].x + climb.pieces[to].w / 2; }
+      const lean = r.next === null ? 0 : Math.max(-170, Math.min(170, (r.next - p.x - PLAYER_MID) * 0.5));
+      const tx = p.x + PLAYER_MID + p.vx * 0.12 + lean, ty = Math.max(p.y + 60 + Math.max(-150, Math.min(60, p.vy * 0.09)), h / 2 / k - 190);
+      if (!r.cam || Math.abs(ty - r.cam.y) > 1800) r.cam = { x: tx, y: ty };
+      const ease = 1 - Math.exp(-dt * 5);
+      r.cam.x += (tx - r.cam.x) * ease; r.cam.y += (ty - r.cam.y) * (p.vy < -900 ? 1 - Math.exp(-dt * 13) : ease);
+      const v: View = { w, h, k, x: r.cam.x, y: r.cam.y }, f = r.cam.y / climb.summitY;
+      const sx = (x: number) => w / 2 + (x - v.x) * k, sy = (y: number) => h / 2 - (y - v.y) * k;
+      drawBackdrop(c, v, f);
+      drawCourse(c, v, climb, p, clock, ar);
 
-      // Camera in world units, player centred horizontally and sitting low so
-      // there is more sky than floor on screen. Near the start the ground never
-      // takes more than a fifth of the screen: below that is only dirt.
-      const viewW = bw / PX, viewH = bh / PX;
-      const targetCamX = p.x + WORLD.playerW / 2 - viewW / 2;
-      const targetCamY = Math.max(p.y - viewH * 0.38, climbRef.current.groundY - viewH * 0.2);
-      if (!p.camInit) { p.camX = targetCamX; p.camY = targetCamY; p.camInit = true; }
-      p.camX += (targetCamX - p.camX) * 0.12;
-      p.camY += (targetCamY - p.camY) * 0.12;
-
-      // Snap to whole buffer pixels — a fractional camera makes a pixel scene
-      // shimmer as it scrolls.
-      const camBX = Math.round(p.camX * PX);
-      const camBY = Math.round(p.camY * PX);
-      const sx = (wx: number) => Math.round(wx * PX) - camBX;
-      const sy = (wy: number) => bh - (Math.round(wy * PX) - camBY);
-
-      const blend = themeBlendAt(climbRef.current, p.y);
-      drawSky(bctx, bw, bh, blend);
-
-      // Stars fade in as the city dusk gives way to orbit.
-      const ti = themeIndexAt(climbRef.current, p.y);
-      const starAlpha = starAlphaAt(climbRef.current, p.y);
-      drawStars(bctx, bw, bh, p.camX * PX, p.camY * PX, starAlpha);
-
-      // Parallax clouds — thinner out in orbit.
-      const cloudAlpha = ti > STARRY_FROM ? 0 : 1;
-      if (cloudAlpha > 0) {
-        forEachCloud(camBX, camBY, bw, bh, (px, py, c) => {
-          bctx.globalAlpha = (0.55 + c.depth * 0.45) * cloudAlpha;
-          drawCloud(bctx, px, py, c.s);
-        });
-        bctx.globalAlpha = 1;
-      }
-
-      // Solid ground under the starting platform, then the void below it.
-      // Ground sits just under the starting block's base so the first platform
-      // reads as standing on it rather than sunk into it.
-      const groundTop = sy(climbRef.current.groundY);
-      if (groundTop < bh) drawGround(bctx, groundTop, bw, bh, camBX);
-
-      // Blocks
-      // Scenery behind the platforms: buildings, and the black hole over the top.
-      for (const p of climbRef.current.scenery) {
-        if (!p.back) continue;
-        const px = sx(p.x), py = sy(p.y);
-        if (px < -420 || px > bw + 420 || py < -420 || py > bh + 420) continue;
-        drawScenery(bctx, px, py, p.id, 0.85);
-      }
-
-      for (const pl of climbRef.current.platforms) {
-        const x = sx(pl.x), y = sy(pl.y);
-        const wpx = Math.round(pl.w * PX), hpx = Math.round(pl.h * PX);
-        if (x + wpx < -8 || x > bw + 8) continue;
-        if (y > bh + 8 || y + hpx < -8) continue;
-        drawPlatform(bctx, x, y, pl.sprites);
-      }
-
-      // Signs along the starting ground — what the controls are, and which way
-      // is up — so the first thing a player meets is not a blind jump.
-      // Scenery in front: street furniture lining the trail.
-      for (const p of climbRef.current.scenery) {
-        if (p.back) continue;
-        const px = sx(p.x), py = sy(p.y);
-        if (px < -120 || px > bw + 120 || py < -120 || py > bh + 120) continue;
-        drawScenery(bctx, px, py, p.id);
-      }
-
-      for (const hint of climbRef.current.hints) {
-        const x = sx(hint.x), y = sy(hint.y);
-        if (x < -80 || x > bw + 80 || y < -20 || y > bh + 20) continue;
-        drawHint(sharp, x, y, ar ? hint.ar : hint.en);
-      }
-
-      // Other climbers
-      const cutoff = Date.now() - 5000;
-      const tSec = Date.now() / 1000;
+      const now = Date.now();
       for (const id of Object.keys(peersRef.current)) {
-        const peer = peersRef.current[id];
-        if (peer.t < cutoff) { delete peersRef.current[id]; continue; }
-        const x = sx(peer.x), y = sy(peer.y);
-        if (x < -30 || x > bw + 30 || y < -30 || y > bh + 30) continue;
-        drawCharacter(sharp, x, y, WORLD.playerW * PX, WORLD.playerH * PX, peer.name ?? "?", (peer.face ?? 1) as 1 | -1, {
-          t: tSec, alpha: 0.75, grounded: true, colorIndex: peer.avatarColor, faceIndex: peer.avatarFace,
-        });
-        drawNameTag(sharp, x + (WORLD.playerW * PX) / 2, y - 22, peer.name ?? "");
+        const q = peersRef.current[id];
+        if (q.t < now - 5000) { delete peersRef.current[id]; continue; }
+        const e = 1 - Math.exp(-dt * 14), was = q.sx ?? q.x;
+        q.sx = was + (q.x - was) * e; q.sy = (q.sy ?? q.y) + (q.y - (q.sy ?? q.y)) * e; q.vx = dt ? (q.sx - was) / dt : 0;
+        const X = sx(q.sx + PLAYER_MID), Y = sy(q.sy);
+        if (X < -40 || X > w + 40 || Y < -40 || Y > h + 80) continue;
+        drawClimber(c, X, Y, k, q.look!, { t: now, vx: q.vx, run: q.sx, air: q.air, vy: q.air ? 0 : undefined, face: q.face as 1 | -1, alpha: 0.72 });
+        drawName(c, X, Y - 78 * k, q.name ?? "", 11);
       }
 
-      // Self
-      const pxs = sx(p.x), pys = sy(p.y);
-      const frozen = p.energy <= 0;
-      if (Date.now() < p.featherUntil) {
-        // glide aura, as a chunky ring rather than a soft ellipse
-        bctx.fillStyle = "rgba(255,255,255,0.5)";
-        bctx.fillRect(pxs - 3, pys - 26, WORLD.playerW * PX + 6, 1);
-        bctx.fillRect(pxs - 4, pys - 14, 1, 12);
-        bctx.fillRect(pxs + WORLD.playerW * PX + 3, pys - 14, 1, 12);
-      }
-      drawCharacter(sharp, pxs, pys, WORLD.playerW * PX, WORLD.playerH * PX, meRef.current?.name ?? "?", p.face as 1 | -1, {
-        t: tSec, vx: p.vx, grounded: p.grounded, frozen,
-        colorIndex: meRef.current?.avatar_color, faceIndex: meRef.current?.avatar_face,
+      r.dust = r.dust.filter(d => clock - d.t < 380);
+      for (const d of r.dust) drawDust(c, sx(d.x), sy(d.y), k, (clock - d.t) / 380, d.up);
+      const frozen = r.energy <= 0;
+      drawClimber(c, sx(p.x + PLAYER_MID), sy(p.y), k, lookRef.current, {
+        t: now, vx: p.vx, vy: p.vy, run: p.x, landed: clock - r.landedAt, air: !p.grounded, face: p.face, frozen, wall: p.wall && clock - p.wallAt < 60 ? p.wall : 0,
       });
-      drawNameTag(sharp, pxs + (WORLD.playerW * PX) / 2, pys - 22, meRef.current?.name ?? "");
-
-      // Last, so it hazes the blocks rather than sitting behind them.
-      drawTopFog(bctx, bw, bh, blend);
     };
 
     const frame = (t: number) => {
-      let dt = (t - last) / 1000;
-      last = t;
-      if (dt > 0.25) dt = 0.25; // tab was backgrounded — don't teleport
-      acc += dt; hudAcc += dt; netAcc += dt; dbAcc += dt;
-
-      while (acc >= STEP) { physics(STEP); acc -= STEP; }
-      draw();
-
-      // HUD at ~12Hz instead of 60 — keeps React out of the hot path
+      const dt = Math.min(0.25, (t - last) / 1000); // a tab that was away doesn't teleport
+      last = t; acc += dt; hudAcc += dt; netAcc += dt; dbAcc += dt;
+      while (acc >= STEP) { physics(); acc -= STEP; }
+      draw(dt);
+      const r = run.current, p = r.m;
       if (hudAcc >= 0.08) {
         hudAcc = 0;
-        const p = pRef.current;
-        setHud({ energy: p.energy, grounded: p.grounded, featherUntil: p.featherUntil, height: p.y });
-        setNow(Date.now());
-      }
-      // Broadcast position at ~15Hz
-      if (netAcc >= 0.066) {
-        netAcc = 0;
-        const p = pRef.current;
-        chanRef.current?.send({
-          type: "broadcast", event: "pos",
-          payload: {
-            id: studentId, name: meRef.current?.name ?? "", x: Math.round(p.x), y: Math.round(p.y), face: p.face,
-            avatarColor: meRef.current?.avatar_color, avatarFace: meRef.current?.avatar_face,
-          },
+        const top = climbRef.current.summitY, far = p.x - climbRef.current.startX;
+        setHud({
+          energy: r.energy, height: Math.max(0, p.y), up: Math.min(1, Math.max(0, p.y / top)),
+          back: p.y < 40 && Math.abs(far) > 700 && far > 0 ? -1 : 0,
+          peers: Object.values(peersRef.current).map(q => ({ id: q.id, up: Math.min(1, Math.max(0, q.y / top)), color: q.look!.color })),
         });
       }
-      // Persist best height every 3s so the teacher leaderboard ranks the climb
+      if (netAcc >= 0.066) {
+        netAcc = 0;
+        chanRef.current?.send({ type: "broadcast", event: "pos", payload: {
+          id: studentId, name: meRef.current?.name ?? "", x: Math.round(p.x), y: Math.round(p.y), face: p.face, air: !p.grounded, avatarColor: meRef.current?.avatar_color, avatarFace: meRef.current?.avatar_face,
+        } });
+      }
+      // The best height goes to the server every 3s, which is what the class is ranked on.
       if (dbAcc >= 3) {
         dbAcc = 0;
-        const p = pRef.current;
-        const m = meRef.current;
-        if (m && Math.round(p.maxHeight) > (m.height_reached ?? 0)) {
-          const h = Math.round(p.maxHeight);
+        const top = Math.round(r.maxHeight);
+        if (meRef.current && top > (meRef.current.height_reached ?? 0)) {
           localWriteAtRef.current = Date.now();
-          setMe((prev: any) => ({ ...prev, height_reached: h }));
-          tellServer(sessionId, "st_height", { p_height: h });
+          setMe((prev: any) => ({ ...prev, height_reached: top }));
+          api.height(top);
         }
       }
       raf = requestAnimationFrame(frame);
     };
     raf = requestAnimationFrame(frame);
     return () => cancelAnimationFrame(raf);
-  }, [phase, sessionId, studentId, ar]);
+  }, [phase, studentId, ar, api]);
 
-  // ── Trivia ────────────────────────────────────────────────────────────────
+  // ── Questions ─────────────────────────────────────────────────────────────
   useEffect(() => {
-    if (!showQuiz || questions.length === 0) return;
-    setCurrentQ(questions[Math.floor(Math.random() * questions.length)]);
-    setPicked(null);
+    if (sheet !== "quiz" || questions.length === 0) return;
+    const others = questions.filter(q => q.id !== lastQRef.current), from = others.length ? others : questions;
+    const q = from[Math.floor(Math.random() * from.length)];
+    lastQRef.current = q.id;
+    setCurrentQ(q); setPicked(null); setChecked(null);
     pickedRef.current = null;
     attemptRef.current = newAttempt();
-  }, [showQuiz, qSeed, questions.length]);
+  }, [sheet, qSeed, questions]);
 
   const answer = async (idx: number) => {
     if (!currentQ || !me || pickedRef.current !== null) return;
     pickedRef.current = idx;
     setPicked(idx);
     const attempt = attemptRef.current;
-    const cashBefore = me.crypto ?? 0;
-
-    const r = await sendAnswer(sessionId, currentQ.id, idx, attempt);
+    const r = await api.answer(currentQ.id, idx, attempt);
     if (!aliveRef.current) return;
-    const over = phaseRef.current === "done";
-    const stillUp = attempt === attemptRef.current;
-
+    const over = phaseRef.current === "done", stillUp = attempt === attemptRef.current;
     if (!r) {
       if (!stillUp || over) return;
       pickedRef.current = null;
@@ -551,523 +333,196 @@ const DontLookDownGame = ({ sessionId, studentId }: Props) => {
       toast.error(ar ? "ما وصلت إجابتك، جرّب مرة ثانية" : "Your answer didn't go through, try again");
       return;
     }
-
-    // The answer counted, so the row and the energy are owed even if the
-    // student has moved on to another question.
-    if (stillUp) setCurrentQ(q => q && { ...q, correct_index: r.correct_index });
+    // It counted, so the row and the energy are owed even if another question is up by now.
     takeReply(r.me);
     if (over) return;
-
-    if (r.correct) {
-      const gain = ENERGY.rewardPerCorrect * streakMultiplier(r.me.streak);
-      const tank = ENERGY_TANK_TIERS.find(t => t.level === (r.me.energy_tier ?? 1)) ?? ENERGY_TANK_TIERS[0];
-      const p = pRef.current;
-      p.energy = Math.min(tank.maxEnergy, p.energy + gain);
-    } else {
-      const lost = cashBefore - r.me.crypto;
-      toast.error(lost > 0 ? (ar ? `خطأ! -$${lost}` : `Wrong! -$${lost}`) : (ar ? "إجابة خاطئة" : "Wrong answer"));
-    }
-
-    if (stillUp) setTimeout(() => { if (attempt === attemptRef.current) setQSeed(s => s + 1); }, 900);
+    // No limit on what you can save up.
+    run.current.energy = Math.max(0, run.current.energy + (r.correct ? ENERGY.rewardPerCorrect : -ENERGY.wrongCost));
+    if (r.correct) playCorrect(); else playWrong();
+    if (!stillUp) return;
+    setChecked({ correct: r.correct, correct_index: r.correct_index });
+    if (r.correct) setTimeout(() => { if (attempt === attemptRef.current) setQSeed(s => s + 1); }, 1000);
   };
+  const shut = () => { attemptRef.current = ""; setSheet(null); };
 
-  // ── Purchases ─────────────────────────────────────────────────────────────
-  // The `cash < cost` guard can pass on a stale balance (a wrong answer can
-  // land between render and tap), so the server checks the price against the
-  // live row and says `ok: false` if it's no longer affordable.
-  const sendBuy = async (item: string, onRefused?: () => void) => {
-    try {
-      const res = await asStudent<{ ok: boolean; me: any }>(sessionId, "st_buy", { p_item: item });
-      if (!res) throw new Error("no key");
-      if (!aliveRef.current) return;
-      takeReply(res.me);
-      if (!res.ok) {
-        onRefused?.();
-        toast.error(ar ? "لم تعد تملك ما يكفي" : "No longer affordable");
-      }
-    } catch {
-      // Unknown whether it went through: show what the server has.
-      const roster = await loadRoster(sessionId).catch(() => null);
-      if (roster && aliveRef.current) takeReply(roster.me);
-    }
-  };
+  // ── On screen ─────────────────────────────────────────────────────────────
+  const low = hud.energy <= ENERGY.low, frozen = hud.energy <= 0;
+  const hand = { fontFamily: "var(--dld-hand)" };
+  const outline = (w: number): CSSProperties => ({ WebkitTextStroke: `${w}px ${INK}`, paintOrder: "stroke fill", strokeLinejoin: "round", color: CREAM } as CSSProperties);
+  const shell = { background: "#8FD0CC", color: INK, touchAction: "none", "--dld-hand": ar ? "'ArslanWessam', 'Almarai', sans-serif" : "'Outfit', system-ui, sans-serif" } as CSSProperties;
+  const pill = cn("flex h-10 items-center gap-1.5 rounded-full px-3 text-[19px] font-extrabold tabular-nums shadow-[3px_3px_0_0_#14282D]", NB);
+  const best = toMetres(Math.max(run.current.maxHeight, me?.height_reached ?? 0));
+  const m = ar ? "م" : "m";
 
-  const buy = (item: string, patch: any, cost: number, label: string) => {
-    if (!me || cash < cost || buyingRef.current) return;
-    buyingRef.current = true;
-    const next = { ...patch, crypto: Math.max(0, cash - cost) };
-    localWriteAtRef.current = Date.now();
-    setMe((prev: any) => ({ ...prev, ...next }));
-    toast.success(label);
-    sendBuy(item);
-    setTimeout(() => { buyingRef.current = false; }, 400);
-  };
-
-  const activateFeatherFall = () => {
-    if (!me || cash < FEATHER_FALL_COST || buyingRef.current) return;
-    buyingRef.current = true;
-    pRef.current.featherUntil = Date.now() + FEATHER_FALL_MS;
-    const remaining = Math.max(0, cash - FEATHER_FALL_COST);
-    localWriteAtRef.current = Date.now();
-    setMe((prev: any) => ({ ...prev, crypto: remaining }));
-    toast.success(ar ? "سقوط الريشة مفعّل!" : "Feather Fall active!");
-    sendBuy("feather", () => { pRef.current.featherUntil = 0; });
-    setShowShop(false);
-    setTimeout(() => { buyingRef.current = false; }, 400);
-  };
-
-  const nextIncome = INCOME_TIERS.find(t => t.level === incomeTier.level + 1);
-  const nextStreakIns = STREAK_INSURANCE_TIERS.find(t => t.level === streakIns.level + 1);
-  const nextMultIns = MULTIPLIER_INSURANCE_TIERS.find(t => t.level === multIns.level + 1);
-  const nextTank = ENERGY_TANK_TIERS.find(t => t.level === energyTank.level + 1);
-  const nextBattery = BATTERY_TIERS.find(t => t.level === battery.level + 1);
-
-  const energyPct = Math.max(0, Math.min(100, (hud.energy / maxEnergy) * 100));
-  const frozen = hud.energy <= 0;
-  // Warned before committing to a jump, rather than after falling off one.
-  const lowEnergy = !frozen && hud.energy <= ENERGY.low;
-  const featherLeft = Math.max(0, Math.ceil((hud.featherUntil - now) / 1000));
-
-  // ── Waiting ───────────────────────────────────────────────────────────────
-  if (phase === "waiting") {
+  if (phase !== "playing") {
+    const done = phase === "done";
     return (
-      <div className="fixed inset-0 flex flex-col items-center justify-center gap-5 px-6 text-center"
-        style={{ background: "linear-gradient(180deg,#5fc5ef 0%,#8bd9f7 55%,#b6e8fb 100%)", color: "#0f172a" }}>
-        <ChevronUp className="h-14 w-14" style={{ color: "#0f172a" }} />
-        <div className="px-5 py-4 rounded-2xl shadow-lg" style={{ background: "rgba(255,255,255,0.93)" }}>
-          <div className="text-[10px] tracking-[0.4em] uppercase mb-2" style={{ color: "#64748b" }}>
-            {ar ? "لا تشوف تحت" : "DON'T LOOK DOWN"}
-          </div>
-          <div className="text-xl font-extrabold">{me?.name ?? "—"}</div>
-        </div>
-        <p className="text-sm max-w-xs leading-relaxed font-semibold" style={{ color: "#0f3d5c" }}>
-          {ar
-            ? "أجب على الأسئلة لكسب الطاقة، واستخدم الطاقة للجري والقفز. تسلّق لأعلى نقطة ممكنة."
-            : "Answer questions to earn energy. Spend energy running and jumping. Climb as high as you can."}
-        </p>
-        <div className="text-xs font-bold animate-pulse" style={{ color: "#0f3d5c" }}>
-          {ar ? "بانتظار المعلّم..." : "Waiting for the teacher..."}
+      <div className="dld fixed inset-0 overflow-hidden" lang={ar ? "ar" : "en"} style={shell}>
+        <Scene f={done ? Math.min(1, best / Math.max(1, toMetres(climb.summitY))) : 0.02} climb={climb} look={me ? myLook : null} />
+        <div className="relative z-10 flex h-full flex-col items-center px-6 pt-[max(9dvh,1.5rem)] text-center">
+          <h1 dir="auto" className="dld-pop text-[clamp(44px,13vw,68px)] leading-[1.15]" style={{ ...hand, ...outline(12), fontWeight: ar ? 400 : 900 }}>
+            {done ? (ar ? "انتهى التسلق!" : "Climb over!") : (ar ? "لا تشوف تحت" : "Don't look down")}
+          </h1>
+          {done ? (
+            <>
+              <p dir="auto" className="dld-pop mt-3 text-[64px] font-extrabold leading-none tabular-nums" style={{ ...outline(12), color: SUN }}>{best}<span className="text-[32px]"> {m}</span></p>
+              <p dir="auto" className="mt-4 text-[19px] font-extrabold" style={outline(6)}>{ar ? `${me?.correct_answers ?? 0} إجابة صح` : `${me?.correct_answers ?? 0} right answers`}</p>
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+                <button onClick={() => navigate("/join")} className={cn("rounded-full px-9 pb-2 pt-1 text-[25px] leading-tight", NB, PRESS)} style={{ background: LIME, ...hand }}>{ar ? "خروج" : "Exit"}</button>
+                {!io && <MissedReview sessionId={sessionId} studentId={studentId} ar={ar} className="bg-[#FFF8E6]" />}
+              </div>
+            </>
+          ) : (
+            <>
+              <p dir="auto" className="mt-3 max-w-[330px] text-[18px] font-extrabold leading-relaxed" style={outline(5)}>{ar ? "جاوب عشان تشحن طاقتك، ونط لأعلى مكان تقدر توصله" : "Answer to fill your energy, then jump as high as you can"}</p>
+              <p dir="auto" className="mt-5 text-[15px] font-extrabold" style={outline(5)}>{ar ? "ننتظر المعلّم يبدأ" : "Waiting for the teacher to start"}</p>
+            </>
+          )}
         </div>
       </div>
     );
   }
 
-  // ── Finished ──────────────────────────────────────────────────────────────
-  if (phase === "done") {
-    return (
-      <div className="fixed inset-0 flex flex-col items-center justify-center gap-5 px-6 text-center"
-        style={{ background: "linear-gradient(180deg,#5fc5ef 0%,#8bd9f7 55%,#b6e8fb 100%)", color: "#0f172a" }}>
-        <Trophy className="h-16 w-16" style={{ color: "#f59e0b" }} />
-        <div className="text-2xl font-extrabold">{ar ? "انتهى التسلّق" : "Climb Over"}</div>
-        <div className="flex gap-3">
-          {[
-            { label: ar ? "الارتفاع" : "HEIGHT", value: `${toMetres(Math.max(pRef.current.maxHeight, me?.height_reached ?? 0))}m`, color: "#0284c7" },
-            { label: ar ? "النقود" : "CASH", value: `$${cash}`, color: "#b45309" },
-            { label: ar ? "صحيح" : "CORRECT", value: `${me?.correct_answers ?? 0}`, color: "#15803d" },
-          ].map(s => (
-            <div key={s.label} className="px-4 py-3 rounded-2xl shadow-md" style={{ background: "rgba(255,255,255,0.93)" }}>
-              <div className="text-[9px] tracking-widest font-bold" style={{ color: "#64748b" }}>{s.label}</div>
-              <div className="text-2xl font-extrabold tabular-nums" style={{ color: s.color }}>{s.value}</div>
-            </div>
-          ))}
-        </div>
-        <MissedReview sessionId={sessionId} studentId={studentId} ar={ar} className="mt-2 bg-white/90" />
-        <button onClick={() => navigate("/join")}
-          className="mt-3 px-7 py-3 text-sm font-black active:translate-y-[3px] transition-transform"
-          style={{ ...CTRL, background: GOLD, color: "#3b2606", borderTopColor: "#ffe9a8" }}>
-          {ar ? "خروج" : "EXIT"}
-        </button>
-      </div>
-    );
-  }
-
-  // ── Playing ───────────────────────────────────────────────────────────────
   return (
-    <div className="fixed inset-0 overflow-hidden select-none" style={{ background: "#8bd9f7", touchAction: "none" }}>
-      <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" style={{ imageRendering: "pixelated" }} />
-      <canvas ref={overlayRef} className="absolute inset-0 h-full w-full pointer-events-none" />
+    <div className="dld fixed inset-0 isolate select-none overflow-hidden" lang={ar ? "ar" : "en"} dir="ltr" style={shell}>
+      <canvas ref={canvasRef} className="absolute inset-0 h-full w-full" aria-hidden />
 
-      {/* ── HUD: floating white pills over the sky ── */}
-      <div className="absolute inset-x-0 top-0 p-3 pointer-events-none" style={{ paddingTop: "max(0.75rem, env(safe-area-inset-top))" }}>
-        <div className="flex items-start justify-between gap-3">
-          <div className="flex flex-col gap-2 items-start">
-            <div className={PILL} style={PILL_STYLE}>
-              <span className="text-base font-black tabular-nums" style={{ color: "#1e293b" }}>
-                {toMetres(hud.height)}m
-              </span>
+      {/* height on one side, energy on the other; homework's clock sits between them */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-10 px-3" style={{ paddingTop: "max(0.75rem, env(safe-area-inset-top))" }}>
+        <div className="mx-auto flex max-w-[640px] items-start justify-between">
+          <div dir="auto" className={cn(pill, "-rotate-2")} style={{ background: CREAM }}>{toMetres(hud.height)}<span className="text-[14px]">{m}</span></div>
+          <div className="flex flex-col items-end gap-2.5">
+            <div className={cn(pill, "h-12 rotate-1 pl-2 text-[25px]", low && "dld-low")} style={{ background: low ? CORAL : CREAM }} role="status" aria-label={`${ar ? "الطاقة" : "Energy"} ${Math.round(hud.energy)}`}>
+              <Bolt className="-my-2 h-11 w-8" />{Math.round(hud.energy)}
             </div>
-            <div className={cn(PILL, lowEnergy && "animate-pulse")} style={{ ...PILL_STYLE, minWidth: 152 }}>
-              <Zap className="h-3.5 w-3.5 shrink-0" style={{ color: frozen ? "#dc2626" : lowEnergy ? "#b45309" : "#0284c7" }} />
-              <div className="flex-1 h-2 overflow-hidden" style={{ background: "rgba(15,23,42,0.14)" }}>
-                <div className="h-full transition-[width] duration-100"
-                  style={{ width: `${energyPct}%`, background: frozen ? "#dc2626" : lowEnergy ? "#f59e0b" : "#0ea5e9" }} />
-              </div>
-              <span className="text-[11px] font-extrabold tabular-nums shrink-0"
-                style={{ color: frozen ? "#dc2626" : lowEnergy ? "#b45309" : "#0f172a" }}>{Math.round(hud.energy)}</span>
-            </div>
-            {featherLeft > 0 && (
-              <div className={PILL} style={{ ...PILL_STYLE, background: "#0ea5e9" }}>
-                <Feather className="h-3.5 w-3.5" style={{ color: "white" }} />
-                <span className="text-xs font-extrabold tabular-nums text-white">{featherLeft}s</span>
-              </div>
-            )}
-          </div>
-
-          <div className="flex flex-col gap-2 items-end">
-            <div className={PILL} style={PILL_STYLE}>
-              <PixelShield className="h-3.5 w-3.5" />
-              <span className="text-sm font-extrabold tabular-nums" style={{ color: "#1e293b" }}>${cash}</span>
-            </div>
+            <button onClick={() => { setMuted(!muted); setMute(!muted); }} aria-label={ar ? (muted ? "شغّل الصوت" : "اكتم الصوت") : (muted ? "Sound on" : "Sound off")} className="pointer-events-auto grid h-10 w-10 place-items-center" style={{ color: INK }}>
+              {muted ? <VolumeX size={23} strokeWidth={2.6} /> : <Volume2 size={23} strokeWidth={2.6} />}
+            </button>
           </div>
         </div>
       </div>
 
-      {frozen && (
-        <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 flex justify-center pointer-events-none px-6">
-          <div className="px-5 py-3 rounded-2xl text-sm font-extrabold text-center animate-pulse shadow-lg"
-            style={{ background: "rgba(220,38,38,0.95)", color: "white" }}>
-            {ar ? "لا توجد طاقة — أجب سؤالاً!" : "OUT OF ENERGY — ANSWER A QUESTION!"}
-          </div>
+      {/* the whole climb on a rail: you, and the class */}
+      <div className="pointer-events-none absolute left-[14px] top-[118px] z-[5] w-[11px] rounded-full border-[2.5px] border-[#14282D]" style={{ background: CREAM, bottom: "calc(max(1.1rem, env(safe-area-inset-bottom)) + 108px)" }} aria-hidden>
+        <div className="absolute inset-x-0 bottom-0 rounded-full" style={{ height: `${hud.up * 100}%`, background: TEAL }} />
+        <svg viewBox="-54 -54 108 108" className="absolute -left-[9px] -top-[22px] w-6"><circle r="48" fill="#FFE9A8" stroke={INK} strokeWidth="10" /><circle cx="-14" cy="-10" r="11" fill="#E9C96F" /><circle cx="16" cy="14" r="8" fill="#E9C96F" /></svg>
+        {hud.peers.map(q => <span key={q.id} className="absolute left-1/2 h-3 w-3 -translate-x-1/2 translate-y-1/2 rounded-full border-2 border-[#14282D] transition-[bottom] duration-300" style={{ bottom: `${q.up * 100}%`, background: q.color }} />)}
+        <span className="absolute left-1/2 h-[19px] w-[19px] -translate-x-1/2 translate-y-1/2 rounded-full border-[3px] border-[#14282D]" style={{ bottom: `${hud.up * 100}%`, background: myLook.color }} />
+      </div>
+
+      {hud.back !== 0 && !sheet && (
+        <div dir="auto" className="dld-back pointer-events-none absolute left-9 top-[44%] z-10 flex items-center gap-2 text-[20px] font-extrabold" style={outline(6)}>
+          <svg viewBox="-20 -20 40 40" className="h-9 w-9"><path d="M12 -15L-14 0L12 15Z" fill={SUN} stroke={INK} strokeWidth="4" strokeLinejoin="round" /></svg>{ar ? "البداية من هنا" : "Start is this way"}
         </div>
       )}
+      {frozen && !sheet && (
+        <p dir="auto" className="dld-pop pointer-events-none absolute inset-x-6 top-[27%] z-10 text-center text-[clamp(30px,9vw,42px)] leading-tight" style={{ ...hand, ...outline(9), fontWeight: ar ? 400 : 900 }}>
+          {ar ? "خلصت طاقتك! جاوب" : "Out of energy! Answer"}
+        </p>
+      )}
 
-      {lowEnergy && (
-        <div className="absolute inset-x-0 z-10 flex justify-center pointer-events-none px-6"
-          style={{ top: "calc(max(0.75rem, env(safe-area-inset-top)) + 5.5rem)" }}>
-          <div className="flex items-center gap-2 px-4 py-2 text-xs font-black animate-pulse"
-            style={{ background: "#f59e0b", color: "#3b2606", border: "2px solid #12151f", borderTopWidth: 4, borderTopColor: "#ffe9a8", boxShadow: "0 4px 0 0 #12151f" }}>
-            <Zap className="h-3.5 w-3.5" />
-            {ar ? "طاقة منخفضة" : "LOW ENERGY"}
+      {/* controls: walking on the left, everything else stacked down the right edge */}
+      <div className="absolute inset-x-0 bottom-0 z-10 flex items-end justify-between pl-3 pr-1.5" style={{ paddingBottom: "max(1.1rem, env(safe-area-inset-bottom))", pointerEvents: "none" }}>
+        <div className="flex gap-3" style={{ pointerEvents: "auto" }}>
+          {([["arrowleft", "M9 -14L-13 0L9 14Z", ar ? "يسار" : "Left"], ["arrowright", "M-9 -14L13 0L-9 14Z", ar ? "يمين" : "Right"]] as const).map(([key, d, label]) => (
+            <button key={key} {...hold(key)} aria-label={label} className={cn("dld-ctrl grid place-items-center rounded-[24px]", NB, PRESS)} style={{ background: CREAM }}>
+              <svg viewBox="-22 -22 44 44" className="h-[62%] w-[62%]"><path d={d} fill={INK} stroke={INK} strokeWidth="4" strokeLinejoin="round" /></svg>
+            </button>
+          ))}
+        </div>
+        <div className="flex flex-col items-end gap-3 [@media(max-height:480px)]:flex-row [@media(max-height:480px)]:items-end" style={{ pointerEvents: "auto" }}>
+          <button onClick={() => { playSelect(); setQSeed(s => s + 1); setSheet("quiz"); }} className={cn("dld-side flex flex-col items-center justify-center rounded-[22px]", NB, PRESS, low && "dld-call")} style={{ background: low ? CORAL : SUN }}>
+            <Bolt className="h-8 w-7" /><span className="text-[13px] font-extrabold leading-tight">{ar ? "جاوب" : "Answer"}</span>
+          </button>
+          <button {...hold(" ")} aria-label={ar ? "نط" : "Jump"} className={cn("dld-jump grid place-items-center rounded-full text-[33px] leading-none", NB, PRESS)} style={{ background: LIME, ...hand }}>
+            <span className={ar ? "pt-1.5" : "text-[21px] font-black"}>{ar ? "نط" : "Jump"}</span>
+          </button>
+        </div>
+      </div>
+
+      {/* sheets of paper over the climb */}
+      {sheet && (
+        <div className="absolute inset-0 z-20 flex items-end justify-center px-2" onClick={shut}>
+          <div onClick={e => e.stopPropagation()} className="dld-sheet relative w-full max-w-[560px]">
+            <svg viewBox="0 0 400 100" preserveAspectRatio="none" className="absolute inset-0 h-full w-full overflow-visible" aria-hidden>
+              <path d="M2 3L200 0L398 4L395 60L399 112L1 112L5 55Z" fill={INK} transform="translate(3 -1.6)" /><path d="M2 3L200 0L398 4L395 60L399 112L1 112L5 55Z" fill={CREAM} />
+            </svg>
+            <button onClick={() => { playSelect(); shut(); }} aria-label={ar ? "إغلاق" : "Close"} className={cn("absolute left-4 top-3 z-10 grid h-11 w-11 place-items-center rounded-[15px]", NB, PRESS)} style={{ background: CREAM }}><X size={22} strokeWidth={3.4} /></button>
+
+            {sheet === "quiz" && currentQ && (
+              <div className="relative max-h-[84dvh] overflow-y-auto overscroll-contain px-4 pb-6 pt-4" style={{ touchAction: "pan-y" }}>
+                <div className="mb-3 flex h-10 items-center justify-end gap-2 pr-1 text-[17px] font-extrabold tabular-nums">
+                  <Bolt className="h-7 w-5" />{Math.round(hud.energy)}
+                </div>
+                <div key={qSeed} className="dld-q">
+                  {currentQ.image_url && <QuestionImage src={currentQ.image_url} ar={ar} className="mb-3" imgClassName="max-h-[min(30dvh,calc(100dvh-430px))]" />}
+                  <p dir="auto" className={cn("mx-auto mb-4 max-w-[470px] text-center font-extrabold leading-snug", currentQ.text.length > 110 ? "text-[16px]" : currentQ.text.length > 60 ? "text-[18px]" : "text-[21px]")}>{currentQ.text}</p>
+                  <div className="grid grid-cols-2 gap-3">
+                    {currentQ.options.map((o, i) => {
+                      const a = GATE_STYLE[i % 4], right = checked?.correct_index === i, tall = !currentQ.image_url && currentQ.options.every(x => x.length <= 26);
+                      return (
+                        <button key={i} disabled={picked !== null} onClick={() => answer(i)}
+                          className={cn("relative flex items-center justify-center rounded-[20px] text-center font-extrabold leading-snug transition-all duration-200", tall ? "min-h-[92px] flex-col gap-1.5 px-2 py-2.5" : "min-h-[62px] py-2 pl-3 pr-11", o.length > 34 ? "text-[13px]" : "text-[17px]", NB,
+                            picked === null ? PRESS : checked && right ? "dld-right shadow-[4px_4px_0_0_#14282D]" : picked === i ? "translate-x-[3px] translate-y-[3px]" : "shadow-[4px_4px_0_0_#14282D]")}
+                          style={{ background: a.bg, color: a.fg, filter: checked && !right ? "saturate(.3) brightness(.85)" : undefined }}>
+                          <svg viewBox="-1.05 -1.05 2.1 2.1" className={tall ? "h-7 w-7" : "absolute right-3 top-1/2 h-6 w-6 -translate-y-1/2"} aria-hidden><path d={BUDDY_SHAPES[a.shape].d} fill={a.fg} opacity=".85" /></svg>
+                          <span dir="auto">{o}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+                {checked && !checked.correct && (
+                  <div className="dld-pop mt-4 flex items-center gap-3">
+                    <button onClick={() => { playSelect(); setQSeed(s => s + 1); }} className={cn("flex-1 rounded-full pb-2 pt-1 text-[23px] leading-tight", NB, PRESS)} style={{ background: SUN, ...hand }}>{ar ? "سؤال ثاني" : "Next question"}</button>
+                    <span dir="ltr" className="flex items-center gap-0.5 text-[20px] font-extrabold tabular-nums" style={{ color: "#B9522A" }}>-{ENERGY.wrongCost}<Bolt className="h-8 w-6" /></span>
+                  </div>
+                )}
+                {checked?.correct && (
+                  <div className="dld-earn pointer-events-none absolute inset-x-0 top-[34%] flex items-center justify-center gap-5 text-[46px] font-extrabold tabular-nums leading-none" style={{ ...outline(12), fontFamily: "'Outfit', sans-serif" }}>
+                    <span dir="ltr" className="flex items-center gap-1">+{ENERGY.rewardPerCorrect}<Bolt className="h-14 w-10" /></span>
+                  </div>
+                )}
+              </div>
+            )}
+
           </div>
         </div>
       )}
 
       {showSummit && (
-        <div className="absolute inset-0 z-50 flex flex-col items-center justify-center overflow-hidden select-none"
-          style={{ background: "rgba(5,6,15,0.86)" }}
-          onClick={() => setShowSummit(false)}>
-          <div className="pointer-events-none absolute left-1/2 top-1/2 h-[160vmax] w-[160vmax] -translate-x-1/2 -translate-y-1/2 animate-dld-summit-rays"
-            style={{ background: "conic-gradient(from 0deg, rgba(255,216,118,0.16) 0 6deg, transparent 6deg 30deg)" }} />
-
-          {CONFETTI.map((c, i) => (
-            <span key={i} aria-hidden
-              className="pointer-events-none absolute top-0 h-2.5 w-2.5 animate-dld-confetti"
-              style={{ left: c.left, background: c.color, animationDuration: c.dur, animationDelay: c.delay }} />
-          ))}
-
-          <div className="relative flex flex-col items-center animate-dld-summit-pop">
-            <Avatar name={meRef.current?.name ?? "?"} size="xl"
-              colorIndex={meRef.current?.avatar_color} faceIndex={meRef.current?.avatar_face} />
-            <Trophy className="h-8 w-8 mt-4" style={{ color: "#ffd876" }} />
-            <div className="mt-2 text-3xl sm:text-4xl font-black tracking-tight text-center" style={{ color: "#ffd876" }}>
-              {ar ? "وصلت القمة!" : "SUMMIT REACHED!"}
-            </div>
-            <div className="mt-3 px-5 py-2 text-lg font-black tabular-nums"
-              style={{ background: "#2f3646", color: "#dce4f0", border: "2px solid #12151f", borderTopWidth: 4, borderTopColor: "#7fe0a2", boxShadow: "0 5px 0 0 #12151f" }}>
-              {toMetres(hud.height)}m
-            </div>
-            <p className="mt-6 text-xs font-bold" style={{ color: "rgba(220,228,240,0.6)" }}>
-              {ar ? "المس للمتابعة" : "TAP TO KEEP CLIMBING"}
-            </p>
-          </div>
-        </div>
-      )}
-
-      {/* ── Controls ────────────────────────────────────────────────────────
-          dir="ltr" is load-bearing: the site runs RTL, which was mirroring the
-          control bar so move and jump swapped sides between screens. Movement
-          is always left, jump is always right. Sizes are in vmin so landscape,
-          where height is the scarce axis, shrinks them instead of cramping. */}
-      <div dir="ltr" className="absolute inset-x-0 bottom-0 z-10 flex items-end justify-between gap-3 p-4"
-        style={{ paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}>
-        <div className="flex items-end gap-4">
-          {([["arrowleft", ArrowLeft], ["arrowright", ArrowRight]] as const).map(([key, Icon]) => (
-            <button key={key}
-              onPointerDown={e => { e.preventDefault(); holdKey(key, true); }}
-              onPointerUp={() => holdKey(key, false)}
-              onPointerLeave={() => holdKey(key, false)}
-              onPointerCancel={() => holdKey(key, false)}
-              className="flex items-center justify-center active:translate-y-[3px] transition-transform"
-              style={{ ...CTRL, width: CTRL_D, height: CTRL_D, background: "#f4f8fb", color: "#1e293b" }}>
-              <Icon style={{ width: "45%", height: "45%" }} strokeWidth={2.6} />
-            </button>
-          ))}
-        </div>
-
-        <div className="flex items-end gap-4">
-          <button onClick={() => setShowShop(true)}
-            className="flex flex-col items-center justify-center gap-0.5 active:translate-y-[3px] transition-transform"
-            style={{ ...CTRL, width: CTRL_D, height: CTRL_D, background: "#f4f8fb", color: "#1e293b" }}>
-            <Store style={{ width: "34%", height: "34%" }} strokeWidth={2.4} />
-            <span className="text-[9px] font-black">{ar ? "متجر" : "SHOP"}</span>
-          </button>
-          <button
-            onPointerDown={e => { e.preventDefault(); holdKey(" ", true); }}
-            onPointerUp={() => holdKey(" ", false)}
-            onPointerLeave={() => holdKey(" ", false)}
-            onPointerCancel={() => holdKey(" ", false)}
-            className="flex flex-col items-center justify-center active:translate-y-[3px] transition-transform"
-            style={{ ...CTRL, width: JUMP_D, height: JUMP_D, background: GOLD, color: "#3b2606", borderTopColor: "#ffe9a8" }}>
-            <ArrowUp style={{ width: "44%", height: "44%" }} strokeWidth={2.8} />
-            {hasDoubleJump && <span className="text-[9px] font-black tracking-wider">x2</span>}
-          </button>
-        </div>
-      </div>
-
-      {/* Sits directly above the movement pad, on the same side, so the two
-          things a thumb reaches for are never on opposite edges. */}
-      <button dir="ltr" onClick={() => { setQSeed(s => s + 1); setShowQuiz(true); }}
-        className={cn("absolute left-4 z-10 px-4 py-2.5 text-sm font-black active:translate-y-[3px] transition-transform",
-          frozen && "animate-pulse")}
-        style={{
-          ...CTRL,
-          background: frozen ? "#dc2626" : "#12203a",
-          color: frozen ? "#ffffff" : "#ffd876",
-          borderTopColor: frozen ? "#fca5a5" : "#3d4560",
-          bottom: `calc(env(safe-area-inset-bottom) + 1rem + ${CTRL_D} + 0.75rem)`,
-        }}>
-        {ar ? "أجب على الأسئلة" : "Answer Questions"}
-      </button>
-
-      {/* ── Quiz overlay ── */}
-      {/* ── Questions ──────────────────────────────────────────────────────
-          Dressed as part of the climb rather than as a generic quiz sheet: the
-          night sky the player is climbing through, the question on a slab like
-          the hint signs in the world, and each answer built as a platform with
-          a lit top edge that settles under you when you press it. */}
-      {showQuiz && (
-        <div className="absolute inset-0 z-40 flex flex-col" style={{ background: DLD_SKY }}>
-          <div className="pointer-events-none absolute inset-0" style={{ backgroundImage: DLD_STARS }} />
-
-          <div className="relative flex items-center justify-between px-4 py-3 shrink-0"
-            style={{ paddingTop: "max(0.75rem, env(safe-area-inset-top))", borderBottom: "2px solid rgba(125,211,252,0.16)" }}>
-            <div className="flex items-center gap-2">
-              <GainChip value={Math.round(hud.energy)} className="flex items-center gap-1.5 px-2.5 py-1 text-sm font-black tabular-nums overflow-hidden"
-                style={{ background: "#2f3646", color: "#7dd3fc", border: "2px solid #12151f", borderTopColor: "#98a3b5" }}
-                popStyle={{ background: "#38bdf8", color: "#0B1020" }}>
-                <Zap className="h-4 w-4" />
-                <span>{Math.round(hud.energy)}/{maxEnergy}</span>
-              </GainChip>
-              <GainChip value={me ? me.crypto ?? 0 : null} label={n => `+$${n}`}
-                className="flex items-center gap-1 px-2.5 py-1 text-sm font-black tabular-nums overflow-hidden"
-                style={{ background: "#2f3646", color: "#ffd876", border: "2px solid #12151f", borderTopColor: "#98a3b5" }}
-                popStyle={{ background: "#ffd876", color: "#0B1020" }}>
-                <span>${me?.crypto ?? 0}</span>
-              </GainChip>
-            </div>
-            <button onClick={() => setShowQuiz(false)}
-              className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-black active:translate-y-[2px] transition-transform"
-              style={{ background: "#2f3646", color: "#dce4f0", border: "2px solid #12151f", borderTopColor: "#98a3b5", boxShadow: "0 3px 0 0 #12151f" }}>
-              <X className="h-3.5 w-3.5" />{ar ? "تسلّق" : "CLIMB"}
-            </button>
-          </div>
-
-          {currentQ && (
-            <div className="relative flex-1 flex flex-col gap-4 p-4 min-h-0 overflow-y-auto">
-              {/* The question, on a sign like the ones staked into the level */}
-              <div className="shrink-0 px-4 py-4"
-                style={{ background: "rgba(12,16,26,0.85)", border: "2px solid #12151f", borderTopColor: "#3d4560", boxShadow: "0 4px 0 0 #12151f" }}>
-                {currentQ.image_url && (
-                  <QuestionImage src={currentQ.image_url} ar={ar} className="mb-3" />
-                )}
-                <p className="text-base font-bold leading-snug text-center" style={{ color: "#ffd876" }}>
-                  {currentQ.text}
-                </p>
-              </div>
-
-              <div className="grid grid-cols-2 gap-3 flex-1 min-h-0">
-                {currentQ.options.map((opt, i) => {
-                  const isCorrect = i === currentQ.correct_index;
-                  const isPicked = picked === i;
-                  // Right and wrong are only known once the server has answered.
-                  const show = currentQ.correct_index != null;
-                  const waiting = !show && isPicked;
-                  // A platform: dark stone body, a lit top edge, a hard shadow
-                  // underneath so it reads as something with thickness.
-                  let body = "#2f3646", top = "#98a3b5", col = "#dce4f0", dim = false;
-                  if (show && isCorrect)     { body = "#1f4635"; top = "#7fe0a2"; col = "#b8f5d0"; }
-                  else if (show && isPicked) { body = "#4a2230"; top = "#f87171"; col = "#fecaca"; }
-                  else if (show)             { body = "#20242f"; top = "#3d4560"; col = "#5d6780"; dim = true; }
-                  else if (waiting)          { top = "#7dd3fc"; }
-                  return (
-                    <button key={i} disabled={picked !== null} onClick={() => answer(i)}
-                      className={cn(
-                        "relative flex items-center justify-center px-3 py-4 text-sm font-bold transition-all",
-                        !show && "active:translate-y-[3px]",
-                        waiting && "translate-y-[3px]",
-                      )}
-                      style={{
-                        minHeight: 82,
-                        background: body,
-                        color: col,
-                        border: "2px solid #12151f",
-                        borderTopWidth: 4,
-                        borderTopColor: top,
-                        boxShadow: show || waiting ? "0 2px 0 0 #12151f" : "0 5px 0 0 #12151f",
-                        opacity: dim ? 0.55 : 1,
-                      }}>
-                      <span className="absolute top-1.5 start-2 h-2 w-2" style={{ background: top }} aria-hidden />
-                      {opt}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-        </div>
-      )}
-
-      {/* ── Shop ── */}
-      {showShop && (
-        <div className="absolute inset-0 z-40 flex items-end sm:items-center justify-center"
-          style={{ background: "rgba(0,0,0,0.7)" }} onClick={() => setShowShop(false)}>
-          <div onClick={e => e.stopPropagation()}
-            className="w-full sm:max-w-sm rounded-t-2xl sm:rounded-2xl p-4 max-h-[86vh] overflow-y-auto"
-            style={{ background: "#101728", border: "1px solid rgba(255,255,255,0.12)",
-                     paddingBottom: "max(1rem, env(safe-area-inset-bottom))" }}>
-            <div className="flex items-center justify-between mb-3">
-              <span className="text-sm font-black tracking-widest" style={{ color: "hsl(210 30% 90%)" }}>
-                {ar ? "المتجر" : "SHOP"}
-              </span>
-              <div className="flex items-center gap-1.5">
-                <PixelShield className="h-4 w-4" />
-                <span className="font-black tabular-nums text-sm" style={{ color: "hsl(45 76% 64%)" }}>${cash}</span>
-              </div>
-            </div>
-
-            <div className="flex gap-2 mb-3">
-              {(["parkour", "economy"] as ShopTab[]).map(tab => (
-                <button key={tab} onClick={() => setShopTab(tab)}
-                  className="flex-1 py-2 rounded-lg text-xs font-black transition-all"
-                  style={{
-                    background: shopTab === tab ? "rgba(56,189,248,0.16)" : "rgba(255,255,255,0.04)",
-                    border: `2px solid ${shopTab === tab ? "#38bdf8" : "rgba(255,255,255,0.1)"}`,
-                    color: shopTab === tab ? "#7dd3fc" : "rgba(255,255,255,0.45)",
-                  }}>
-                  {tab === "parkour" ? (ar ? "المهارات" : "PARKOUR") : (ar ? "الاقتصاد" : "ECONOMY")}
-                </button>
-              ))}
-            </div>
-
-            {shopTab === "economy" && (
-              <div className="space-y-3">
-                <ShopRow ar={ar} labelEn="MONEY PER QUESTION" labelAr="النقود لكل سؤال"
-                  current={ar ? incomeTier.nameAr : incomeTier.nameEn}
-                  next={nextIncome && { name: ar ? nextIncome.nameAr : nextIncome.nameEn, cost: nextIncome.cost,
-                    detail: `$${incomeTier.payout} → $${nextIncome.payout}` }}
-                  cash={cash} onBuy={() => nextIncome && buy("income", { income_tier: nextIncome.level }, nextIncome.cost, ar ? nextIncome.nameAr : nextIncome.nameEn)} />
-                <ShopRow ar={ar} labelEn="STREAK INSURANCE" labelAr="تأمين السلسلة"
-                  current={ar ? streakIns.nameAr : streakIns.nameEn}
-                  next={nextStreakIns && { name: ar ? nextStreakIns.nameAr : nextStreakIns.nameEn, cost: nextStreakIns.cost,
-                    detail: ar ? `تفقد ${nextStreakIns.dropBy} فقط` : `drop only ${nextStreakIns.dropBy} on a miss` }}
-                  cash={cash} onBuy={() => nextStreakIns && buy("streak", { streak_drain_tier: nextStreakIns.level }, nextStreakIns.cost, ar ? nextStreakIns.nameAr : nextStreakIns.nameEn)} />
-                <ShopRow ar={ar} labelEn="MULTIPLIER INSURANCE" labelAr="تأمين المضاعف"
-                  current={ar ? multIns.nameAr : multIns.nameEn}
-                  next={nextMultIns && { name: ar ? nextMultIns.nameAr : nextMultIns.nameEn, cost: nextMultIns.cost,
-                    detail: ar ? `تفقد ${nextMultIns.lossPct}% فقط` : `lose only ${nextMultIns.lossPct}%` }}
-                  cash={cash} onBuy={() => nextMultIns && buy("insurance", { cash_insurance_tier: nextMultIns.level }, nextMultIns.cost, ar ? nextMultIns.nameAr : nextMultIns.nameEn)} />
-              </div>
-            )}
-
-            {shopTab === "parkour" && (
-              <div className="space-y-3">
-                <ShopRow ar={ar} labelEn="ENERGY TANK" labelAr="خزان الطاقة" icon={<Zap className="h-4 w-4" />}
-                  current={`${energyTank.maxEnergy}`}
-                  next={nextTank && { name: ar ? nextTank.nameAr : nextTank.nameEn, cost: nextTank.cost,
-                    detail: `${energyTank.maxEnergy} → ${nextTank.maxEnergy} ${ar ? "طاقة" : "energy"}` }}
-                  cash={cash} onBuy={() => nextTank && buy("energy", { energy_tier: nextTank.level }, nextTank.cost, ar ? nextTank.nameAr : nextTank.nameEn)} />
-
-                <ShopRow ar={ar} labelEn="EFFICIENCY BATTERIES" labelAr="بطاريات الكفاءة" icon={<Battery className="h-4 w-4" />}
-                  current={ar ? battery.nameAr : battery.nameEn}
-                  next={nextBattery && { name: ar ? nextBattery.nameAr : nextBattery.nameEn, cost: nextBattery.cost,
-                    detail: ar ? `استهلاك أقل بنسبة ${Math.round((1 - nextBattery.drainMult) * 100)}%` : `${Math.round((1 - nextBattery.drainMult) * 100)}% less energy used` }}
-                  cash={cash} onBuy={() => nextBattery && buy("battery", { battery_tier: nextBattery.level }, nextBattery.cost, ar ? nextBattery.nameAr : nextBattery.nameEn)} />
-
-                <div>
-                  <div className="flex items-center justify-between px-1 pb-1.5 text-[10px] tracking-widest uppercase"
-                    style={{ color: "rgba(255,255,255,0.4)" }}>
-                    <span>{ar ? "القفزة المزدوجة" : "DOUBLE JUMP"}</span>
-                    {hasDoubleJump && <span style={{ color: "#4ade80" }}>{ar ? "مملوكة" : "OWNED"}</span>}
-                  </div>
-                  {hasDoubleJump ? (
-                    <div className="text-center text-xs py-2" style={{ color: "#4ade80" }}>
-                      {ar ? "اقفز مرة أخرى في الهواء" : "Jump again in mid-air"}
-                    </div>
-                  ) : (
-                    <BuyButton ar={ar} cash={cash} cost={DOUBLE_JUMP_COST}
-                      name={ar ? "القفزة المزدوجة" : "Double Jump"}
-                      detail={ar ? "قفزة إضافية في الهواء" : "one extra jump while airborne"}
-                      onBuy={() => buy("jump", { double_jump: true }, DOUBLE_JUMP_COST, ar ? "القفزة المزدوجة!" : "Double Jump unlocked!")} />
-                  )}
-                </div>
-
-                <div>
-                  <div className="flex items-center justify-between px-1 pb-1.5 text-[10px] tracking-widest uppercase"
-                    style={{ color: "rgba(255,255,255,0.4)" }}>
-                    <span>{ar ? "سقوط الريشة" : "FEATHER FALL"}</span>
-                    {featherLeft > 0 && <span style={{ color: "#7dd3fc" }}>{featherLeft}s</span>}
-                  </div>
-                  <BuyButton ar={ar} cash={cash} cost={FEATHER_FALL_COST}
-                    name={ar ? "تفعيل" : "Activate"}
-                    detail={ar ? `نصف الجاذبية لمدة ${FEATHER_FALL_MS / 1000} ثانية` : `half gravity for ${FEATHER_FALL_MS / 1000}s`}
-                    onBuy={activateFeatherFall} />
-                </div>
-              </div>
-            )}
-
-            <button onClick={() => setShowShop(false)}
-              className="w-full mt-3 py-2.5 rounded-lg text-xs font-bold"
-              style={{ background: "rgba(255,255,255,0.06)", color: "rgba(255,255,255,0.6)" }}>
-              {ar ? "إغلاق" : "CLOSE"}
-            </button>
-          </div>
-        </div>
+        <button className="absolute inset-0 z-30 flex flex-col items-center justify-start pt-[17dvh]" onClick={() => setShowSummit(false)}>
+          <span dir="auto" className="dld-pop text-[clamp(48px,15vw,84px)] leading-tight" style={{ ...hand, ...outline(14), color: SUN, fontWeight: ar ? 400 : 900 }}>{ar ? "وصلت القمر!" : "You're on the moon!"}</span>
+          <span dir="auto" className="dld-pop mt-2 text-[40px] font-extrabold tabular-nums" style={outline(10)}>{toMetres(climb.summitY)} {m}</span>
+          <span dir="auto" className="mt-4 text-[16px] font-extrabold" style={outline(5)}>{ar ? "اضغط عشان تكمل" : "Tap to carry on"}</span>
+        </button>
       )}
     </div>
   );
 };
 
-// ── Shop building blocks ────────────────────────────────────────────────────
-const BuyButton = ({ ar, cash, cost, name, detail, onBuy }: {
-  ar: boolean; cash: number; cost: number; name: string; detail: string; onBuy: () => void;
-}) => {
-  const can = cash >= cost;
-  return (
-    <button disabled={!can} onClick={onBuy}
-      className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-start transition-all"
-      style={{
-        background: can ? "rgba(56,189,248,0.1)" : "rgba(255,255,255,0.03)",
-        border: `2px solid ${can ? "#38bdf8" : "rgba(255,255,255,0.08)"}`,
-        color: can ? "hsl(210 30% 90%)" : "rgba(255,255,255,0.3)",
-      }}>
-      <div className="flex-1 min-w-0">
-        <div className="text-sm font-bold truncate">{name}</div>
-        <div className="text-[10px] opacity-70">{detail}</div>
-      </div>
-      <div className="flex items-center gap-1 shrink-0 font-black tabular-nums text-sm">
-        <PixelShield className="h-3.5 w-3.5" />{cost}
-      </div>
-    </button>
-  );
+/** The world behind the waiting and end screens, with you standing on it as high as you got. */
+const Scene = ({ f, climb, look }: { f: number; climb: Climb; look: Look | null }) => {
+  const ref = useRef<HTMLCanvasElement>(null);
+  useEffect(() => {
+    let raf = 0;
+    const paint = () => {
+      const el = ref.current; if (!el) return;
+      const { c, w, h } = setupCanvas(el);
+      if (c) {
+        // The rest nearest to that height, just under the middle of the screen.
+        const spot = climb.pieces.filter((p, i) => i > 0 && p.checkpoint && !p.solid).reduce((a, b) => (Math.abs(b.y / climb.summitY - f) < Math.abs(a.y / climb.summitY - f) ? b : a));
+        const k = zoomFor(w, h), v: View = { w, h, k, x: spot.x + spot.w * 0.5, y: spot.y + (h * 0.24) / k };
+        drawBackdrop(c, v, v.y / climb.summitY);
+        drawCourse(c, v, { ...climb, hints: [] }, null, Date.now(), true);
+        if (look) drawClimber(c, w / 2, h / 2 - (spot.y - v.y) * k, k * 1.5, look, { t: Date.now() });
+      }
+      raf = requestAnimationFrame(paint);
+    };
+    raf = requestAnimationFrame(paint);
+    return () => cancelAnimationFrame(raf);
+  }, [f, climb, look]);
+  return <canvas ref={ref} className="absolute inset-0 h-full w-full" aria-hidden />;
 };
-
-const ShopRow = ({ ar, labelEn, labelAr, current, next, cash, onBuy, icon }: {
-  ar: boolean; labelEn: string; labelAr: string; current: string;
-  next: { name: string; cost: number; detail: string } | undefined | null;
-  cash: number; onBuy: () => void; icon?: React.ReactNode;
-}) => (
-  <div>
-    <div className="flex items-center justify-between px-1 pb-1.5 text-[10px] tracking-widest uppercase"
-      style={{ color: "rgba(255,255,255,0.4)" }}>
-      <span className="flex items-center gap-1.5">{icon}{ar ? labelAr : labelEn}</span>
-      <span style={{ color: "#7dd3fc" }}>{current}</span>
-    </div>
-    {next ? (
-      <BuyButton ar={ar} cash={cash} cost={next.cost} name={next.name} detail={next.detail} onBuy={onBuy} />
-    ) : (
-      <div className="text-center text-xs py-2" style={{ color: "hsl(45 76% 60%)" }}>{ar ? "أقصى مستوى" : "MAX LEVEL"}</div>
-    )}
-  </div>
-);
 
 export default DontLookDownGame;

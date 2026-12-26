@@ -1,20 +1,22 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+// ── Don't Look Down, projector ──────────────────────────────────────────────
+// The climbing happens on the phones; the board is the race. Every climber stands
+// on a block with their name on it, at the best height they've reached, over the
+// same sky the phones are in. The course can be over a kilometer tall, so the board
+// never shows all of it: the camera frames the class and pulls back as it spreads
+// out, and the bar on the left says which part of the climb that is.
+
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { Maximize } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
-import { Button } from "@/components/ui/button";
-import { Square, Maximize, Flag, Crown } from "lucide-react";
-import { buildClimb, toMetres, type Climb } from "@/lib/dontLookDown";
 import { Avatar } from "@/components/Avatar";
-import { THEMES } from "@/lib/dldLevel";
+import { buildClimb, type Climb, toMetres } from "@/lib/dontLookDown";
+import { CORAL, CREAM, drawBackdrop, drawBlock, drawClimber, INK, LIME, type Look, setupCanvas } from "@/lib/dontLookDownRender";
+import { resolveColor, resolveFace } from "@/lib/avatarIdentity";
 import { useConfirmDialog } from "@/hooks/use-confirm-dialog";
-import { TEAL } from "@/components/teacher/DashboardAccents";
-
-// ── Don't Look Down, projector ──────────────────────────────────────────────
-// No game view up here: the climbing happens on the phones. The board is the
-// race — the whole climb as one tall track, its bands in their own sky colors,
-// every climber pinned at the best height they've reached — and the ranking
-// beside it.
+import { cn } from "@/lib/utils";
+import "@/components/game/dontLookDown.css";
 
 /** `demo` fills the board with made-up climbers for the dev preview; nothing is read or written. */
 interface Props { session: any; sessionId: string; demo?: { students: any[] } }
@@ -35,7 +37,7 @@ const DontLookDownMonitor = ({ session, sessionId, demo }: Props) => {
   const mm        = String(Math.floor(left / 60)).padStart(2, "0");
   const ss        = String(left % 60).padStart(2, "0");
   // Same climb the students are on — it is built from the session's length.
-  const climb = useMemo(() => buildClimb(session?.settings?.minutes ?? 5), [session?.settings?.minutes]);
+  const climb = useMemo(() => buildClimb(session?.settings?.minutes ?? 5, sessionId), [session?.settings?.minutes, sessionId]);
 
   useEffect(() => {
     if (!sessionId || demo) return;
@@ -88,186 +90,125 @@ const DontLookDownMonitor = ({ session, sessionId, demo }: Props) => {
   };
 
   const ranked = [...students].sort((a, b) => (b.height_reached ?? 0) - (a.height_reached ?? 0));
-  const summitM = toMetres(climb.summitY);
+  const NB = "border-[3px] border-[#14282D] shadow-[4px_4px_0_0_#14282D]";
+  const m = ar ? "م" : "m";
 
   return (
-    <div className="fixed inset-0 overflow-hidden" style={{
-      background: CREAM, color: INK,
-      fontFamily: "'Outfit', 'Almarai', system-ui, sans-serif",
-    }}>
+    <div className="dld fixed inset-0 flex overflow-hidden" dir="ltr" lang={ar ? "ar" : "en"} style={{ background: "#8FD0CC", color: INK }}>
       {ConfirmDialog}
-      <div className="h-full flex flex-col px-6 pt-4 pb-5 gap-4">
-        {/* Top: code, clock, controls. */}
-        <div dir="ltr" className="grid grid-cols-[1fr_auto_1fr] items-center gap-4 shrink-0">
-          <div className="flex items-baseline gap-5 text-sm font-bold" style={{ color: MUTED }}>
-            <span className="flex items-baseline gap-2">
-              {ar ? "الرمز" : "CODE"}
-              <span className="text-2xl font-black tracking-[0.2em]" style={{ color: INK }}>{session?.code}</span>
-            </span>
-            <span className="flex items-baseline gap-1.5">
-              <span className="text-xl font-black tabular-nums" style={{ color: INK }}>{students.length}</span>
-              {ar ? "متسلق" : students.length === 1 ? "climber" : "climbers"}
-            </span>
+      <div className="relative min-w-0 flex-1">
+        <Race climb={climb} students={students} ar={ar} />
+        <div className="absolute inset-x-5 top-4 flex items-start justify-between gap-4">
+          <div dir={ar ? "rtl" : "ltr"} className={cn("flex h-14 items-center gap-3 rounded-full px-6", NB)} style={{ background: CREAM }}>
+            <span className="text-base font-extrabold opacity-60">{ar ? "الرمز" : "Code"}</span>
+            <span dir="ltr" className="text-3xl font-black tracking-[0.14em]" style={{ fontFamily: "'Outfit', sans-serif" }}>{session?.code}</span>
           </div>
-          <div className="text-5xl font-black tabular-nums tracking-tight transition-colors" style={{ color: left <= 30 ? "#D64545" : INK }}>
-            {mm}:{ss}
-          </div>
-          <div className="flex justify-end gap-2">
-            <Button size="sm" variant="ghost" onClick={goFullscreen} className="text-[#2B3F45] hover:bg-[#2B3F45]/10 hover:text-[#2B3F45]">
-              <Maximize className="h-4 w-4" />
-            </Button>
-            <Button size="sm" onClick={endNow} className="bg-destructive hover:bg-destructive/90 text-white font-bold">
-              <Square className="h-4 w-4 me-1" />{ar ? "إنهاء" : "END"}
-            </Button>
-          </div>
+          <div className={cn("rounded-full px-8 py-1.5 text-5xl font-extrabold tabular-nums leading-[1.15]", NB)} style={{ background: left <= 30 ? CORAL : CREAM }}>{mm}:{ss}</div>
+          <button onClick={goFullscreen} aria-label={ar ? "ملء الشاشة" : "Full screen"} className={cn("grid h-14 w-14 place-items-center rounded-full", NB)} style={{ background: CREAM }}><Maximize className="h-6 w-6" strokeWidth={2.6} /></button>
         </div>
+      </div>
 
-        <div dir="ltr" className="flex-1 min-h-0 grid grid-cols-[3fr_2fr] xl:grid-cols-[1fr_23rem] gap-8">
-          <RaceTrack climb={climb} students={ranked} ar={ar} />
-
-          {/* Who is highest. */}
-          <div className="min-h-0 flex flex-col" dir={ar ? "rtl" : "ltr"}>
-            <div className="pb-3 text-xs font-black tracking-[0.25em] shrink-0" style={{ color: MUTED }}>{ar ? "الأعلى" : "HIGHEST"}</div>
-            {ranked.length === 0 && (
-              <div className="py-10 text-center text-base font-bold" style={{ color: MUTED }}>
-                {ar ? "بانتظار المتسلقين" : "Waiting for climbers"}
-              </div>
-            )}
-            <div className="min-h-0 overflow-y-auto">
-              {ranked.map((s, i) => {
-                const m = toMetres(s.height_reached ?? 0);
-                const top = i === 0;
-                return (
-                  <div key={s.id} className={`flex items-center gap-3 border-b border-[#2B3F45]/10 ${top ? "py-4" : "py-2.5"}`}>
-                    <span className="w-6 text-center text-sm font-black tabular-nums" style={{ color: top ? INK : MUTED }}>{i + 1}</span>
-                    <div className="relative shrink-0">
-                      <Avatar name={s.name ?? "?"} colorIndex={s.avatar_color} faceIndex={s.avatar_face} size={top ? 48 : 36} />
-                      {top && <Crown className="absolute -top-3 start-1/2 -translate-x-1/2 rtl:translate-x-1/2 h-5 w-5" style={{ color: INK, fill: GOLD }} />}
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <div className={`truncate font-extrabold ${top ? "text-xl" : "text-base"}`}>{s.name}</div>
-                      <div className="mt-1 h-1.5 rounded-full bg-[#2B3F45]/10 overflow-hidden">
-                        <div className="h-full rounded-full transition-[width] duration-700" style={{
-                          width: `${Math.min(100, (m / Math.max(1, summitM)) * 100)}%`,
-                          background: top ? GOLD : TEAL,
-                        }} />
-                      </div>
-                    </div>
-                    <div dir="ltr" className={`shrink-0 font-black tabular-nums ${top ? "text-2xl" : "text-lg"}`} style={{ color: INK }}>
-                      {m}<span className="text-sm ms-0.5" style={{ color: MUTED }}>m</span>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
+      {/* who's highest, on a sheet of paper */}
+      <div className="relative w-[clamp(270px,27vw,420px)] shrink-0">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="absolute inset-y-0 -left-4 h-full w-[calc(100%+1rem)]" aria-hidden><path d="M2.5 -2L0 38L3.2 71L.8 102H104V-2Z" fill={INK} /><path d="M4.2 -2L1.7 38L4.9 71L2.5 102H104V-2Z" fill={CREAM} /></svg>
+        <div dir={ar ? "rtl" : "ltr"} className="relative flex h-full flex-col px-5 pb-4 pt-4">
+          <div className="mb-2 flex shrink-0 items-center justify-between">
+            <h2 className="text-[42px] leading-tight" style={{ fontFamily: ar ? "'ArslanWessam', 'Almarai'" : "'Outfit'", fontWeight: ar ? 400 : 900 }}>{ar ? "الأعلى" : "Highest"}</h2>
+            <button onClick={endNow} className={cn("rounded-full px-5 py-1.5 text-base font-extrabold", NB)} style={{ background: CORAL }}>{ar ? "إنهاء" : "End"}</button>
           </div>
+          {ranked.length === 0 && <p className="py-10 text-center text-lg font-extrabold opacity-60">{ar ? "ننتظر المتسلقين" : "Waiting for climbers"}</p>}
+          <ol className="min-h-0 flex-1 overflow-y-auto">
+            {ranked.map((s, i) => (
+              <li key={s.id} className={cn("flex items-center gap-3", i ? "py-1.5" : "py-2.5")}>
+                <span className={cn("w-7 shrink-0 text-center font-extrabold tabular-nums", i ? "text-lg opacity-55" : "text-2xl")}>{i + 1}</span>
+                <Avatar name={s.name ?? "?"} colorIndex={s.avatar_color} faceIndex={s.avatar_face} size={i ? 40 : 60} />
+                <span dir="auto" className={cn("min-w-0 flex-1 truncate font-extrabold", i ? "text-lg" : "text-2xl")}>{s.name}</span>
+                <span className={cn("shrink-0 font-extrabold tabular-nums", i ? "text-xl" : "text-3xl")}>{toMetres(s.height_reached ?? 0)}<span className="ms-1 text-[.6em]">{m}</span></span>
+              </li>
+            ))}
+          </ol>
         </div>
       </div>
     </div>
   );
 };
 
-const CREAM = "#F3E7C9";
-const INK = "#14282D";
-const MUTED = "rgba(43,63,69,0.6)";
-const GOLD = "#FACC15";
+/** The class on the climb. */
+const Race = ({ climb, students, ar }: { climb: Climb; students: any[]; ar: boolean }) => {
+  const canvas = useRef<HTMLCanvasElement>(null), list = useRef(students), looks = useRef(new Map<string, Look>()), frameBar = useRef<HTMLDivElement>(null);
+  list.current = students;
+  useEffect(() => {
+    let raf = 0, last = performance.now(), cam: { lo: number; hi: number } | null = null;
+    const shown = new Map<string, { y: number; x: number | null; lane: number }>();
+    const frame = (t: number) => {
+      const dt = Math.min(0.1, (t - last) / 1000); last = t;
+      raf = requestAnimationFrame(frame);
+      const el = canvas.current; if (!el) return;
+      const { c, w, h } = setupCanvas(el); if (!c) return;
+      const all = [...list.current].sort((a, b) => (b.height_reached ?? 0) - (a.height_reached ?? 0)), n = Math.max(1, all.length);
 
-const FACE = 46;      // avatar size on the track
-const SLOT_H = 66;    // avatar + name: how close two climbers can sit before one steps aside
-const LANE_W = 74;
+      // Frame the class: the leader near the top, and the back of the pack at the bottom.
+      // A few far behind (or not playing) don't drag the camera down with them.
+      const hs = all.map(s => s.height_reached ?? 0), top = hs[0] ?? 0, low = hs[Math.min(n - 1, Math.floor(n * 0.88))] ?? 0;
+      const lo = Math.max(0, Math.min(low, top - 500)), hi = Math.max(top, lo + 700);
+      cam ??= { lo, hi };
+      const e = 1 - Math.exp(-dt * 1.6); cam.lo += (lo - cam.lo) * e; cam.hi += (hi - cam.hi) * e;
 
-/** The whole climb as one tall track from the ground to the summit, each band
-    a stripe in its own sky colors, and every climber pinned at their best
-    height. Climbers who'd land on top of each other step sideways into the
-    next lane instead of stacking. */
-const RaceTrack = ({ climb, students, ar }: { climb: Climb; students: any[]; ar: boolean }) => {
-  const box = useRef<HTMLDivElement>(null);
-  const [size, setSize] = useState({ w: 800, h: 600 });
-  useLayoutEffect(() => {
-    const el = box.current;
-    if (!el) return;
-    const ro = new ResizeObserver(([e]) => setSize({ w: e.contentRect.width, h: e.contentRect.height }));
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
+      // Blocks shrink with the class so nobody covers anybody.
+      const left = 134, right = w - 34, size = Math.max(0.55, Math.min(1.25, Math.sqrt(((right - left) * (h - 230)) / (n * 21000))));
+      const bw = 104 * size, bh = 27 * size, tall = 92 * size, floor = h - 58 - bh, roof = 112 + tall;
+      const Y = (y: number) => floor - ((y - cam!.lo) / (cam!.hi - cam!.lo)) * (floor - roof);
+      const lanes = Math.max(1, Math.floor((right - left) / (bw + 10))), step = (right - left) / lanes;
 
-  const summit = Math.max(1, climb.summitY);
-  const at = (h: number) => Math.min(1, Math.max(0, h / summit));
-  let prev = 0;
-  const bands = climb.bandEdges.map(e => {
-    const from = prev;
-    prev = Math.min(e.upto, summit);
-    return { band: e.band, from: at(from), to: at(prev), upto: prev };
-  }).filter(b => b.to > b.from);
+      const mid = (cam.lo + cam.hi) / 2, k = (floor - roof) / (cam.hi - cam.lo);
+      drawBackdrop(c, { w, h, k: 0.6, x: 0, y: mid * 0.8 }, Math.min(1, mid / climb.summitY));
 
-  // Lay the climbers out bottom to top, in lanes from the start edge.
-  const lanes = Math.max(1, Math.floor((size.w - 52 - 70) / LANE_W) + 1);
-  const near = SLOT_H / Math.max(1, size.h);
-  const placed: { s: any; y: number; lane: number }[] = [];
-  [...students].sort((a, b) => (a.height_reached ?? 0) - (b.height_reached ?? 0)).forEach(s => {
-    const y = at(s.height_reached ?? 0);
-    const taken = placed.filter(p => Math.abs(p.y - y) < near).map(p => p.lane);
-    let lane = 0;
-    while (taken.includes(lane)) lane++;
-    placed.push({ s, y, lane: lane % lanes });
-  });
-  const leaderId = students[0]?.id;
+      // height lines
+      const every = [50, 100, 200, 250, 500, 1000, 2000, 2500, 5000].find(s => s * k > 74) ?? 10000;
+      c.textBaseline = "alphabetic"; c.textAlign = "left"; c.font = "800 17px 'Almarai', sans-serif";
+      for (let y = Math.ceil(cam.lo / every) * every; Y(y) > 96; y += every) {
+        c.setLineDash([1, 13]); c.strokeStyle = "rgba(255,248,230,.75)"; c.lineWidth = 3; c.beginPath(); c.moveTo(left - 50, Y(y)); c.lineTo(right + 10, Y(y)); c.stroke(); c.setLineDash([]);
+        c.direction = ar ? "rtl" : "ltr"; const label = `${toMetres(y)} ${ar ? "م" : "m"}`; c.lineWidth = 5; c.strokeStyle = INK; c.textAlign = "left"; c.strokeText(label, left - 76, Y(y) - 8); c.fillStyle = CREAM; c.fillText(label, left - 76, Y(y) - 8);
+      }
 
-  // Each zone's middle sky color at its center, the ground's horizon at the
-  // bottom and the top of space at the summit, so nothing jumps at an edge.
-  const themeOf = (id: string) => THEMES.find(th => th.id === id);
-  const stops = bands.map(b => `${themeOf(b.band)?.sky[2]} ${(((b.from + b.to) / 2) * 100).toFixed(1)}%`);
-  const sky = bands.length
-    ? `linear-gradient(to top, ${themeOf(bands[0].band)?.sky[4]} 0%, ${stops.join(", ")}, ${themeOf(bands[bands.length - 1].band)?.sky[0]} 100%)`
-    : undefined;
+      // Everyone keeps their lane while there's room in it, and steps aside when there isn't.
+      const taken: number[][] = Array.from({ length: lanes }, () => []);
+      const spots = all.map((s, i) => {
+        const p = shown.get(s.id) ?? { y: s.height_reached ?? 0, x: null, lane: (i * 5 + Math.floor(i / lanes) * 2) % lanes };
+        p.lane %= lanes; // the window may have been resized to fewer lanes
+        p.y += ((s.height_reached ?? 0) - p.y) * (1 - Math.exp(-dt * 3));
+        const y = Math.min(floor + bh * 0.4, Y(p.y)), free = (l: number) => taken[l].every(q => Math.abs(q - y) > tall + bh + 4);
+        if (!free(p.lane)) {
+          const open = [...Array(lanes).keys()].filter(free);
+          if (open.length) p.lane = open.reduce((a, b) => (Math.abs(b - p.lane) < Math.abs(a - p.lane) ? b : a));
+          else p.lane = [...Array(lanes).keys()].reduce((a, b) => (Math.min(...taken[b].map(q => Math.abs(q - y))) > Math.min(...taken[a].map(q => Math.abs(q - y))) ? b : a));
+        }
+        taken[p.lane].push(y);
+        const x = left + (p.lane + 0.5) * step; p.x = p.x === null ? x : p.x + (x - p.x) * (1 - Math.exp(-dt * 5));
+        shown.set(s.id, p);
+        return { s, x: p.x, y, up: (s.height_reached ?? 0) - p.y > 12 };
+      });
+      for (const { s, x, y, up } of spots.reverse()) {
+        const id = `${s.name}|${s.avatar_color}|${s.avatar_face}`;
+        if (!looks.current.has(id)) { const face = new Image(); face.src = resolveFace(s.name ?? "?", s.avatar_face); looks.current.set(id, { name: s.name ?? "?", color: resolveColor(s.name ?? "?", s.avatar_color), face }); }
+        let lane = 0; for (let i = 0; i < (s.id as string).length; i++) lane = (lane * 31 + (s.id as string).charCodeAt(i)) & 1023;
+        drawBlock(c, x, y, bw, bh, lane, s.name ?? "");
+        drawClimber(c, x, y, size * 1.15, looks.current.get(id)!, { t: Date.now(), air: up, vy: up ? 500 : 0 });
+      }
+      if (frameBar.current) { frameBar.current.style.bottom = `${(cam.lo / climb.summitY) * 100}%`; frameBar.current.style.height = `${Math.min(100, ((cam.hi - cam.lo) / climb.summitY) * 100)}%`; }
+    };
+    raf = requestAnimationFrame(frame);
+    return () => cancelAnimationFrame(raf);
+  }, [climb, ar]);
 
   return (
-    <div className="min-h-0 flex flex-col">
-      <div className="flex items-center justify-between pb-3 shrink-0" dir={ar ? "rtl" : "ltr"}>
-        <div className="text-xs font-black tracking-[0.25em]" style={{ color: MUTED }}>{ar ? "السباق إلى القمة" : "RACE TO THE TOP"}</div>
-        <div className="flex items-center gap-1.5 text-xs font-bold" style={{ color: MUTED }}>
-          <Flag className="h-3.5 w-3.5" style={{ color: INK }} />{ar ? "القمة" : "Summit"}
-          <span dir="ltr" className="tabular-nums" style={{ color: INK }}>{toMetres(climb.summitY)}m</span>
-        </div>
+    <>
+      <canvas ref={canvas} className="absolute inset-0 h-full w-full" aria-hidden />
+      <div className="absolute bottom-7 left-6 top-[118px] w-4 rounded-full border-[3px] border-[#14282D]" style={{ background: CREAM }} role="img" aria-label={ar ? `القمة ${toMetres(climb.summitY)} متر` : `Summit at ${toMetres(climb.summitY)} meters`}>
+        <svg viewBox="-54 -54 108 108" className="absolute -left-[13px] -top-[32px] w-9"><circle r="48" fill="#FFE9A8" stroke={INK} strokeWidth="10" /><circle cx="-14" cy="-10" r="11" fill="#E9C96F" /><circle cx="16" cy="14" r="8" fill="#E9C96F" /></svg>
+        <div ref={frameBar} className="absolute -left-[9px] -right-[9px] min-h-[18px] rounded-[9px] border-[3px] border-[#14282D]" style={{ background: LIME }} />
       </div>
-      <div className="relative flex-1 min-h-0 rounded-[28px] overflow-hidden border-2 border-[hsl(var(--nb-border))] shadow-[5px_5px_0_0_hsl(var(--nb-border))]">
-        {/* one sky up the whole track, each zone's color fading into the next */}
-        <div className="absolute inset-0" style={{ background: sky }} />
-        {/* the zones, ground at the bottom */}
-        <div className="absolute inset-0 flex flex-col-reverse">
-          {bands.map(b => {
-            const t = THEMES.find(th => th.id === b.band);
-            return (
-              <div key={b.band} className="relative border-t border-white/20" style={{ height: `${(b.to - b.from) * 100}%` }}>
-                <div dir={ar ? "rtl" : "ltr"} className="absolute top-2 right-4 flex items-baseline gap-2 text-sm font-extrabold text-white whitespace-nowrap"
-                  style={{ textShadow: "0 1px 2px rgba(0,0,0,0.35)" }}>
-                  {t ? (ar ? t.nameAr : t.nameEn) : ""}
-                  <span dir="ltr" className="text-xs tabular-nums text-white/75">{toMetres(b.upto)}m</span>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-        {/* the track itself, a rail up the start edge */}
-        <div className="absolute inset-y-4 left-6 w-1.5 rounded-full bg-white/60" />
-        {/* the climbers */}
-        <div ref={box} className="absolute top-12 bottom-11 left-0 right-0">
-          {placed.map(({ s, y, lane }) => {
-            const lead = s.id === leaderId;
-            return (
-              <div key={s.id} className="absolute flex flex-col items-center w-[70px] transition-[bottom,left] duration-700 ease-out"
-                style={{ bottom: `calc(${y * 100}% - ${FACE / 2}px)`, left: `${52 + lane * LANE_W}px` }}>
-                <div className="relative rounded-full" style={{ boxShadow: lead ? `0 0 0 3px ${GOLD}` : "0 0 0 2px #FFFFFF" }}>
-                  <Avatar name={s.name ?? "?"} colorIndex={s.avatar_color} faceIndex={s.avatar_face} size={FACE} />
-                  {lead && <Crown className="absolute -top-4 left-1/2 -translate-x-1/2 h-5 w-5" style={{ color: INK, fill: GOLD }} />}
-                </div>
-                <div className="mt-1 max-w-full truncate rounded-full px-1.5 text-xs font-extrabold" style={{ background: lead ? GOLD : "rgba(20,40,45,0.7)", color: lead ? INK : "#FFFFFF" }}>{s.name}</div>
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    </div>
+    </>
   );
 };
 

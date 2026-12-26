@@ -76,8 +76,9 @@ const GameResults = () => {
   // classic and humansvszombies also score by accumulated points stored in the `crypto` column
   const isPointsMode = mode === "crypto_rush" || mode === "classic" || mode === "humansvszombies" || mode === "dontlookdown" || mode === "guesswho" || mode === "ghostrace";
   // Ghost Race is won on time, so that is what its results show.
-  const scoreText = (s: any) => mode === "ghostrace" ? assignScoreText(s, mode) : fmt(s.crypto);
-  const scoreName = mode === "ghostrace" ? (ar ? "الوقت" : "Time") : ar ? "النقاط" : "Points";
+  // Don't Look Down on height.
+  const scoreText = (s: any) => mode === "ghostrace" ? assignScoreText(s, mode) : mode === "dontlookdown" ? `${toMetres(s.height_reached ?? 0)} ${ar ? "م" : "m"}` : fmt(s.crypto);
+  const scoreName = mode === "ghostrace" ? (ar ? "الوقت" : "Time") : mode === "dontlookdown" ? (ar ? "الارتفاع" : "Height") : ar ? "النقاط" : "Points";
   const hvzWinner = session?.settings?.winner as ("humans" | "zombies" | undefined);
 
   const ranked = useMemo(
@@ -110,7 +111,7 @@ const GameResults = () => {
     const rows = ranked.map((s, i) => {
       const a = s.total_answers ? (s.correct_answers / s.total_answers) * 100 : 0;
       const metric = mode === "paintfight" ? paintPctFor(s.id).toFixed(0)
-        : mode === "ghostrace" ? scoreText(s) : isPointsMode ? String(s.crypto) : (s.eliminated ? (ar ? "أُقصي" : "Eliminated") : (ar ? "نجا" : "Survived"));
+        : mode === "ghostrace" ? scoreText(s) : mode === "dontlookdown" ? String(toMetres(s.height_reached ?? 0)) : isPointsMode ? String(s.crypto) : (s.eliminated ? (ar ? "أُقصي" : "Eliminated") : (ar ? "نجا" : "Survived"));
       return { id: s.id, cells: [String(i + 1), s.name, metric, String(s.correct_answers), String(s.total_answers), a.toFixed(0)] };
     });
     const csv = resultsCsv(header, rows, questions, responses, ar ? "نسبة الإجابات الصحيحة" : "% right");
@@ -381,7 +382,6 @@ const GameResults = () => {
                       ar ? "صحيح" : "Correct", ar ? "الدقة" : "Accuracy",
                       ...(mode === "crypto_rush" ? [ar ? "الاختراقات" : "Hacks"] : []),
                       ...(mode === "humansvszombies" ? [ar ? "الفريق" : "Team"] : []),
-                      ...(mode === "dontlookdown" ? [ar ? "الارتفاع" : "Height"] : []),
                     ].map(h => (
                       <th key={h} className="px-4 py-3 text-[10px] tracking-widest text-primary/70 text-start first:text-start text-center first-of-type:text-start font-bold">
                         {h}
@@ -433,11 +433,6 @@ const GameResults = () => {
                                 : s.team === "human" ? (ar ? "بشر" : "human")
                                 : "—"}
                             </span>
-                          </td>
-                        }
-                        {mode === "dontlookdown" &&
-                          <td className="px-4 py-3 text-center font-black tabular-nums text-primary">
-                            {toMetres(s.height_reached ?? 0)}m
                           </td>
                         }
                       </tr>

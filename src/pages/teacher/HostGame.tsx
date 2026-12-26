@@ -727,8 +727,8 @@ const HostGame = () => {
                 <>
                   <p className="text-black/65 leading-relaxed">
                     {ar
-                      ? "لعبة منصات جانبية. كل حركة وقفزة تستهلك طاقة، والطريقة الوحيدة لاستعادتها هي الإجابة الصحيحة. النقود تشتري خزانات طاقة أكبر وقفزة مزدوجة وسقوط الريشة. الفائز هو من يصل لأعلى ارتفاع."
-                      : "A side-scrolling climb. Running and jumping burn energy, and the only way to refill it is answering correctly. Cash buys bigger tanks, a double jump, and Feather Fall. Highest climber wins."}
+                      ? "لعبة منصات جانبية. كل حركة وقفزة تستهلك طاقة، والإجابة الصحيحة هي الطريقة الوحيدة لشحنها، والخاطئة تنقص منها قليلاً. الخريطة تتغير في كل لعبة. الفائز هو من يصل لأعلى ارتفاع."
+                      : "A side-scrolling climb. Running and jumping burn energy, and right answers are the only way to fill it up; a wrong one takes a little away. The map is different every game. Highest climber wins."}
                   </p>
                   <div className="flex items-center gap-2 text-black/45">
                     <ChevronUp className="h-4 w-4 shrink-0" style={{ color: selectedAccent }} />

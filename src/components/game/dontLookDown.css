@@ -1,0 +1,22 @@
+/* Don't Look Down: the paper and buttons over the climb (the climb is a canvas). */
+.dld { font-family: 'Almarai', 'Outfit', system-ui, sans-serif; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.dld-ctrl { width: clamp(60px, 18vmin, 78px); height: clamp(60px, 18vmin, 78px); touch-action: none; }
+.dld-side { width: clamp(72px, 21vmin, 90px); height: clamp(68px, 19.5vmin, 84px); }
+.dld-jump { width: clamp(80px, 23vmin, 100px); height: clamp(80px, 23vmin, 100px); touch-action: none; }
+.dld-pop { animation: dld-pop .32s cubic-bezier(.3,1.7,.5,1) both; }
+@keyframes dld-pop { from { opacity: 0; scale: .6; } to { opacity: 1; scale: 1; } }
+.dld-sheet { animation: dld-sheet .34s cubic-bezier(.2,1.2,.4,1) both; }
+@keyframes dld-sheet { from { transform: translateY(105%) rotate(2deg); } to { transform: none; } }
+.dld-q { animation: dld-q .22s ease-out both; }
+@keyframes dld-q { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
+.dld-right { animation: dld-right .4s cubic-bezier(.3,1.8,.5,1) both; }
+@keyframes dld-right { from { scale: .94; } to { scale: 1.05; } }
+.dld-earn { animation: dld-earn 1s cubic-bezier(.2,1.4,.4,1) both; }
+@keyframes dld-earn { 0% { opacity: 0; transform: scale(.4); } 25%, 75% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-90px) scale(.8); } }
+.dld-call { animation: dld-call .8s ease-in-out infinite alternate; }
+@keyframes dld-call { from { scale: 1; } to { scale: 1.07; } }
+.dld-low { animation: dld-low .6s ease-in-out infinite alternate; }
+@keyframes dld-low { from { box-shadow: 0 0 0 0 #E8794A; } to { box-shadow: 0 0 0 4px #E8794A; } }
+.dld-back { animation: dld-back .7s ease-in-out infinite alternate; }
+@keyframes dld-back { from { transform: none; } to { transform: translateX(-8px); } }
+@media (prefers-reduced-motion: reduce) { .dld-call, .dld-low, .dld-back { animation: none; } }
